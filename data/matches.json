@@ -60462,19 +60462,19 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
           "v": 0
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tirosArco": {
           "l": 2,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
@@ -60489,7 +60489,7 @@
         "gameUrlName": "real-madrid-vs-alaves",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "16'",
+        "minuto": "26'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -60599,7 +60599,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
@@ -60607,11 +60607,11 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 5
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "atajadas": {
@@ -60627,7 +60627,7 @@
         "gameUrlName": "inter-milan-vs-genoa",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "30'",
+        "minuto": "40'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
