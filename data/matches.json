@@ -60181,28 +60181,28 @@
       "local": "Manchester United",
       "visitante": "Brentford",
       "fechaHora": "2026-11-28T12:00",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 4
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 1
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 5,
+          "v": 5
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 8,
+          "v": 4
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 8
         }
       },
       "source": {
@@ -60211,15 +60211,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "manchester-united-vs-brentford",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 12",
-        "ganador": null,
+        "ganador": 2,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Old Trafford",
-        "arbitro": "Robert Jones",
-        "infoDia": "2026-11-28"
+        "arbitro": "Robert Jones"
       }
     },
     {
@@ -60227,28 +60227,28 @@
       "local": "Leeds United",
       "visitante": "Coventry",
       "fechaHora": "2026-11-28T12:00",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 3,
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 9,
+          "v": 3
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 6,
+          "v": 3
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 3
         }
       },
       "source": {
@@ -60257,15 +60257,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "leeds-united-vs-coventry",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 12",
-        "ganador": null,
+        "ganador": 1,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Elland Road",
-        "arbitro": "P. Tierney",
-        "infoDia": "2026-11-28"
+        "arbitro": "P. Tierney"
       }
     },
     {
@@ -60273,28 +60273,28 @@
       "local": "Ipswich",
       "visitante": "Aston Villa",
       "fechaHora": "2026-11-28T14:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 2
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 3
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 3
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 5
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 1
         }
       },
       "source": {
@@ -60303,15 +60303,31 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "ipswich-vs-aston-villa",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "2°",
+        "statusEnum": 2,
+        "minuto": "49'",
         "ronda": "Fecha 12",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Portman Road",
-        "arbitro": "Michael Salisbury",
-        "infoDia": "2026-11-28"
+        "arbitro": "Michael Salisbury"
+      },
+      "foto2T": {
+        "minuto": "49'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 3
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 5
+        },
+        "atajadas": {
+          "l": 3,
+          "v": 1
+        }
       }
     },
     {
@@ -60319,28 +60335,28 @@
       "local": "Real Betis",
       "visitante": "Rayo Vallecano",
       "fechaHora": "2026-11-28T10:00",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 4,
+          "v": 2
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 9,
+          "v": 2
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 5,
+          "v": 4
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 5
         }
       },
       "source": {
@@ -60349,15 +60365,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "real-betis-vs-rayo-vallecano",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
+        "ganador": 2,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Estadio La Cartuja de Sevilla",
-        "arbitro": "Lluís Bestard",
-        "infoDia": "2026-11-28"
+        "arbitro": "Lluís Bestard"
       }
     },
     {
@@ -60365,28 +60381,28 @@
       "local": "Málaga CF",
       "visitante": "Athletic Club",
       "fechaHora": "2026-11-28T12:15",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 4
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 3
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 9,
+          "v": 5
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 5,
+          "v": 8
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 4,
+          "v": 2
         }
       },
       "source": {
@@ -60395,15 +60411,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "malaga-vs-athletic-bilbao",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
+        "ganador": 2,
+        "alargue": false,
         "tv": "Paramount+, DSports",
         "estadio": "Estadio La Rosaleda",
-        "arbitro": "Miguel Ortiz",
-        "infoDia": "2026-11-28"
+        "arbitro": "Miguel Ortiz"
       }
     },
     {
@@ -60411,27 +60427,27 @@
       "local": "Elche CF",
       "visitante": "Atlético de Madrid",
       "fechaHora": "2026-11-28T14:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 3
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 4
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -60441,15 +60457,31 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "elche-vs-atletico-madrid",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "2°",
+        "statusEnum": 2,
+        "minuto": "47'",
         "ronda": "Fecha 14",
         "ganador": null,
+        "alargue": false,
         "tv": "Paramount+, DSports",
         "estadio": "Estadio Manuel Martínez Valero",
-        "arbitro": "Alejandro Quintero",
-        "infoDia": "2026-11-28"
+        "arbitro": "Alejandro Quintero"
+      },
+      "foto2T": {
+        "minuto": "47'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 4
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 0
+        }
       }
     },
     {
@@ -60503,28 +60535,28 @@
       "local": "Frosinone",
       "visitante": "Parma",
       "fechaHora": "2026-11-28T11:00",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 3,
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 3
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 10,
+          "v": 5
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 10,
+          "v": 4
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 4,
+          "v": 7
         }
       },
       "source": {
@@ -60533,15 +60565,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "frosinone-vs-parma",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 13",
-        "ganador": null,
+        "ganador": 1,
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Benito Stirpe",
-        "arbitro": "Kevin Bonacina",
-        "infoDia": "2026-11-28"
+        "arbitro": "Kevin Bonacina"
       }
     },
     {
@@ -60549,28 +60581,28 @@
       "local": "Torino",
       "visitante": "Lazio",
       "fechaHora": "2026-11-28T14:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 2
         },
         "tarjetas": {
           "l": 0,
           "v": 0
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 7
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 7,
+          "v": 3
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 6
         }
       },
       "source": {
@@ -60579,15 +60611,31 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "torino-vs-lazio",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "2°",
+        "statusEnum": 2,
+        "minuto": "78'",
         "ronda": "Fecha 13",
         "ganador": null,
+        "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico Grande Torino",
-        "arbitro": "Daniele Chiffi",
-        "infoDia": "2026-11-28"
+        "arbitro": "Daniele Chiffi"
+      },
+      "foto2T": {
+        "minuto": "78'",
+        "enPausa": false,
+        "corners": {
+          "l": 3,
+          "v": 7
+        },
+        "tirosArco": {
+          "l": 7,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 6
+        }
       }
     },
     {
