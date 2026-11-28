@@ -60473,12 +60473,12 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "atajadas": {
           "l": 0,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -60489,7 +60489,7 @@
         "gameUrlName": "real-madrid-vs-alaves",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "48'",
+        "minuto": "58'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -60498,19 +60498,19 @@
         "arbitro": "César Soto"
       },
       "foto2T": {
-        "minuto": "48'",
+        "minuto": "58'",
         "enPausa": false,
         "corners": {
           "l": 5,
           "v": 0
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "atajadas": {
           "l": 0,
-          "v": 3
+          "v": 4
         }
       }
     },
@@ -60623,15 +60623,15 @@
           "v": 0
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 5
         },
         "tirosArco": {
           "l": 4,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 0
         }
       },
@@ -60643,7 +60643,7 @@
         "gameUrlName": "inter-milan-vs-genoa",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "60'",
+        "minuto": "70'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
@@ -60652,18 +60652,18 @@
         "arbitro": "G. Ayroldi"
       },
       "foto2T": {
-        "minuto": "60'",
+        "minuto": "70'",
         "enPausa": false,
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 5
         },
         "tirosArco": {
           "l": 4,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 0
         }
       }
