@@ -60281,12 +60281,12 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 4
         },
         "corners": {
-          "l": 2,
-          "v": 6
+          "l": 3,
+          "v": 7
         },
         "tirosArco": {
           "l": 4,
@@ -60305,7 +60305,7 @@
         "gameUrlName": "ipswich-vs-aston-villa",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "69'",
+        "minuto": "79'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60314,11 +60314,11 @@
         "arbitro": "Michael Salisbury"
       },
       "foto2T": {
-        "minuto": "69'",
+        "minuto": "79'",
         "enPausa": false,
         "corners": {
-          "l": 2,
-          "v": 6
+          "l": 3,
+          "v": 7
         },
         "tirosArco": {
           "l": 4,
@@ -60435,20 +60435,20 @@
           "v": 3
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "corners": {
           "l": 3,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
-          "l": 2,
+          "l": 4,
           "v": 4
         },
         "atajadas": {
           "l": 1,
-          "v": 0
+          "v": 2
         }
       },
       "source": {
@@ -60459,7 +60459,7 @@
         "gameUrlName": "elche-vs-atletico-madrid",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "67'",
+        "minuto": "77'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -60468,19 +60468,19 @@
         "arbitro": "Alejandro Quintero"
       },
       "foto2T": {
-        "minuto": "67'",
+        "minuto": "77'",
         "enPausa": false,
         "corners": {
           "l": 3,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
-          "l": 2,
+          "l": 4,
           "v": 4
         },
         "atajadas": {
           "l": 1,
-          "v": 0
+          "v": 2
         }
       }
     },
