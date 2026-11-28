@@ -55968,7 +55968,7 @@
       "local": "Deportivo Madryn",
       "visitante": "Gimnasia y Esgrima",
       "fechaHora": "2026-11-28T20:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -55976,12 +55976,12 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "corners": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 2,
@@ -55998,9 +55998,9 @@
         "leagueName": "Primera Nacional",
         "country": "Argentina",
         "gameUrlName": "dep.-madryn-vs-gimnasia-jujuy",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "41'",
+        "minuto": "45'",
         "ronda": null,
         "ganador": null,
         "alargue": false,
@@ -59491,7 +59491,7 @@
       "local": "Vélez Sarsfield",
       "visitante": "Independiente",
       "fechaHora": "2026-11-28T20:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -59500,7 +59500,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 2,
@@ -59521,9 +59521,9 @@
         "leagueName": "Liga Profesional",
         "country": "Argentina",
         "gameUrlName": "velez-sarsfield-vs-independiente",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+1'",
+        "minuto": "45'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": false,
