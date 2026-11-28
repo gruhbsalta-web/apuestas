@@ -55998,15 +55998,15 @@
         "leagueName": "Primera Nacional",
         "country": "Argentina",
         "gameUrlName": "dep.-madryn-vs-gimnasia-jujuy",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "1'",
         "ronda": null,
         "ganador": null,
+        "alargue": false,
         "tv": "LPF Premium",
         "estadio": "Estadio Abel Sastre",
-        "arbitro": "Joaquín Gil",
-        "infoDia": "2026-11-28"
+        "arbitro": "Joaquín Gil"
       }
     },
     {
@@ -59521,15 +59521,15 @@
         "leagueName": "Liga Profesional",
         "country": "Argentina",
         "gameUrlName": "velez-sarsfield-vs-independiente",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "6'",
         "ronda": "Cuartos de Final",
         "ganador": null,
+        "alargue": false,
         "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol), Premier Sports Player",
         "estadio": "Jose Amalfitani",
-        "arbitro": "Facundo Tello Figueroa",
-        "infoDia": "2026-11-28"
+        "arbitro": "Facundo Tello Figueroa"
       }
     },
     {
