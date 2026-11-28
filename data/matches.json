@@ -60458,18 +60458,18 @@
       "visitante": "Alavés",
       "fechaHora": "2026-11-28T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
           "v": 2
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "corners": {
-          "l": 10,
+          "l": 13,
           "v": 1
         },
         "tirosArco": {
@@ -60487,31 +60487,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "real-madrid-vs-alaves",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "88'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Santiago Bernabéu",
         "arbitro": "César Soto"
-      },
-      "foto2T": {
-        "minuto": "88'",
-        "enPausa": false,
-        "corners": {
-          "l": 10,
-          "v": 1
-        },
-        "tirosArco": {
-          "l": 7,
-          "v": 2
-        },
-        "atajadas": {
-          "l": 0,
-          "v": 6
-        }
       }
     },
     {
