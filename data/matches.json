@@ -60469,7 +60469,7 @@
           "v": 0
         },
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 0
         },
         "tirosArco": {
@@ -60489,7 +60489,7 @@
         "gameUrlName": "real-madrid-vs-alaves",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "36'",
+        "minuto": "45+1'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
