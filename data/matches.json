@@ -60274,18 +60274,18 @@
       "visitante": "Aston Villa",
       "fechaHora": "2026-11-28T14:30",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
           "v": 2
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 5
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 7
         },
         "tirosArco": {
@@ -60303,31 +60303,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "ipswich-vs-aston-villa",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "89'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Portman Road",
         "arbitro": "Michael Salisbury"
-      },
-      "foto2T": {
-        "minuto": "89'",
-        "enPausa": false,
-        "corners": {
-          "l": 3,
-          "v": 7
-        },
-        "tirosArco": {
-          "l": 5,
-          "v": 8
-        },
-        "atajadas": {
-          "l": 6,
-          "v": 3
-        }
       }
     },
     {
@@ -60428,15 +60412,15 @@
       "visitante": "Atlético de Madrid",
       "fechaHora": "2026-11-28T14:30",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
           "v": 3
         },
         "tarjetas": {
-          "l": 2,
-          "v": 2
+          "l": 3,
+          "v": 3
         },
         "corners": {
           "l": 5,
@@ -60457,31 +60441,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "elche-vs-atletico-madrid",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "87'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "Paramount+, DSports",
         "estadio": "Estadio Manuel Martínez Valero",
         "arbitro": "Alejandro Quintero"
-      },
-      "foto2T": {
-        "minuto": "87'",
-        "enPausa": false,
-        "corners": {
-          "l": 5,
-          "v": 1
-        },
-        "tirosArco": {
-          "l": 5,
-          "v": 4
-        },
-        "atajadas": {
-          "l": 1,
-          "v": 3
-        }
       }
     },
     {
