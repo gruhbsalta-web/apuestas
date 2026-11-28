@@ -60466,19 +60466,19 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "corners": {
-          "l": 8,
+          "l": 10,
           "v": 1
         },
         "tirosArco": {
-          "l": 5,
+          "l": 7,
           "v": 2
         },
         "atajadas": {
           "l": 0,
-          "v": 4
+          "v": 6
         }
       },
       "source": {
@@ -60489,7 +60489,7 @@
         "gameUrlName": "real-madrid-vs-alaves",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "76'",
+        "minuto": "88'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -60498,19 +60498,19 @@
         "arbitro": "César Soto"
       },
       "foto2T": {
-        "minuto": "76'",
+        "minuto": "88'",
         "enPausa": false,
         "corners": {
-          "l": 8,
+          "l": 10,
           "v": 1
         },
         "tirosArco": {
-          "l": 5,
+          "l": 7,
           "v": 2
         },
         "atajadas": {
           "l": 0,
-          "v": 4
+          "v": 6
         }
       }
     },
@@ -60612,7 +60612,7 @@
       "visitante": "Genoa",
       "fechaHora": "2026-11-28T16:45",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 4,
@@ -60641,31 +60641,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "inter-milan-vs-genoa",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "88'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 13",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Giuseppe Meazza",
         "arbitro": "G. Ayroldi"
-      },
-      "foto2T": {
-        "minuto": "88'",
-        "enPausa": false,
-        "corners": {
-          "l": 4,
-          "v": 7
-        },
-        "tirosArco": {
-          "l": 4,
-          "v": 3
-        },
-        "atajadas": {
-          "l": 3,
-          "v": 0
-        }
       }
     },
     {
