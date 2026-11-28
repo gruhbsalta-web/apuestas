@@ -60487,15 +60487,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "real-madrid-vs-alaves",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "6'",
         "ronda": "Fecha 14",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Santiago Bernabéu",
-        "arbitro": "César Soto",
-        "infoDia": "2026-11-28"
+        "arbitro": "César Soto"
       }
     },
     {
@@ -60603,11 +60603,11 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 2,
           "v": 3
         },
         "tirosArco": {
@@ -60627,7 +60627,7 @@
         "gameUrlName": "inter-milan-vs-genoa",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "11'",
+        "minuto": "20'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
