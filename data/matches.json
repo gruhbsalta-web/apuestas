@@ -60608,7 +60608,7 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 3
         },
         "tirosArco": {
           "l": 0,
@@ -60625,15 +60625,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "inter-milan-vs-genoa",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "11'",
         "ronda": "Fecha 13",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Giuseppe Meazza",
-        "arbitro": "G. Ayroldi",
-        "infoDia": "2026-11-28"
+        "arbitro": "G. Ayroldi"
       }
     },
     {
