@@ -60286,15 +60286,15 @@
         },
         "corners": {
           "l": 2,
-          "v": 3
-        },
-        "tirosArco": {
-          "l": 3,
           "v": 6
         },
-        "atajadas": {
+        "tirosArco": {
           "l": 4,
-          "v": 1
+          "v": 8
+        },
+        "atajadas": {
+          "l": 6,
+          "v": 2
         }
       },
       "source": {
@@ -60305,7 +60305,7 @@
         "gameUrlName": "ipswich-vs-aston-villa",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "59'",
+        "minuto": "69'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60314,19 +60314,19 @@
         "arbitro": "Michael Salisbury"
       },
       "foto2T": {
-        "minuto": "59'",
+        "minuto": "69'",
         "enPausa": false,
         "corners": {
           "l": 2,
-          "v": 3
-        },
-        "tirosArco": {
-          "l": 3,
           "v": 6
         },
-        "atajadas": {
+        "tirosArco": {
           "l": 4,
-          "v": 1
+          "v": 8
+        },
+        "atajadas": {
+          "l": 6,
+          "v": 2
         }
       }
     },
@@ -60439,7 +60439,7 @@
           "v": 1
         },
         "corners": {
-          "l": 1,
+          "l": 3,
           "v": 0
         },
         "tirosArco": {
@@ -60459,7 +60459,7 @@
         "gameUrlName": "elche-vs-atletico-madrid",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "57'",
+        "minuto": "67'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -60468,10 +60468,10 @@
         "arbitro": "Alejandro Quintero"
       },
       "foto2T": {
-        "minuto": "57'",
+        "minuto": "67'",
         "enPausa": false,
         "corners": {
-          "l": 1,
+          "l": 3,
           "v": 0
         },
         "tirosArco": {
@@ -60582,19 +60582,19 @@
       "visitante": "Lazio",
       "fechaHora": "2026-11-28T14:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
           "v": 2
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
           "l": 3,
-          "v": 7
+          "v": 8
         },
         "tirosArco": {
           "l": 7,
@@ -60611,31 +60611,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "torino-vs-lazio",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "88'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 13",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico Grande Torino",
         "arbitro": "Daniele Chiffi"
-      },
-      "foto2T": {
-        "minuto": "88'",
-        "enPausa": false,
-        "corners": {
-          "l": 3,
-          "v": 7
-        },
-        "tirosArco": {
-          "l": 7,
-          "v": 4
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 6
-        }
       }
     },
     {
