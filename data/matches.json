@@ -55977,11 +55977,11 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 2,
@@ -56000,7 +56000,7 @@
         "gameUrlName": "dep.-madryn-vs-gimnasia-jujuy",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "31'",
+        "minuto": "41'",
         "ronda": null,
         "ganador": null,
         "alargue": false,
@@ -59499,20 +59499,20 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "corners": {
           "l": 2,
-          "v": 6
+          "v": 7
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 4
         },
         "atajadas": {
           "l": 4,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -59523,7 +59523,7 @@
         "gameUrlName": "velez-sarsfield-vs-independiente",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "36'",
+        "minuto": "45+1'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": false,
