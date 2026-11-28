@@ -60487,15 +60487,31 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "real-madrid-vs-alaves",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "48'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Santiago Bernabéu",
         "arbitro": "César Soto"
+      },
+      "foto2T": {
+        "minuto": "48'",
+        "enPausa": false,
+        "corners": {
+          "l": 5,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 1
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 3
+        }
       }
     },
     {
@@ -60599,7 +60615,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 3,
+          "l": 4,
           "v": 0
         },
         "tarjetas": {
@@ -60611,7 +60627,7 @@
           "v": 5
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "atajadas": {
@@ -60627,7 +60643,7 @@
         "gameUrlName": "inter-milan-vs-genoa",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "50'",
+        "minuto": "60'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
@@ -60636,14 +60652,14 @@
         "arbitro": "G. Ayroldi"
       },
       "foto2T": {
-        "minuto": "50'",
+        "minuto": "60'",
         "enPausa": false,
         "corners": {
           "l": 3,
           "v": 5
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "atajadas": {
