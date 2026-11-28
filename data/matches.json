@@ -60457,7 +60457,7 @@
       "local": "Real Madrid",
       "visitante": "Alavés",
       "fechaHora": "2026-11-28T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -60487,9 +60487,9 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "real-madrid-vs-alaves",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+1'",
+        "minuto": "45'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -60625,15 +60625,31 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "inter-milan-vs-genoa",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "50'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Giuseppe Meazza",
         "arbitro": "G. Ayroldi"
+      },
+      "foto2T": {
+        "minuto": "50'",
+        "enPausa": false,
+        "corners": {
+          "l": 3,
+          "v": 5
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 0
+        }
       }
     },
     {
