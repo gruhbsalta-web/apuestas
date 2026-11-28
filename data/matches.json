@@ -60469,16 +60469,16 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
+          "l": 4,
           "v": 0
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "atajadas": {
           "l": 0,
-          "v": 2
+          "v": 3
         }
       },
       "source": {
@@ -60489,7 +60489,7 @@
         "gameUrlName": "real-madrid-vs-alaves",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "26'",
+        "minuto": "36'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -60595,11 +60595,11 @@
       "local": "Inter Milan",
       "visitante": "Genoa",
       "fechaHora": "2026-11-28T16:45",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "tarjetas": {
@@ -60611,7 +60611,7 @@
           "v": 5
         },
         "tirosArco": {
-          "l": 1,
+          "l": 3,
           "v": 2
         },
         "atajadas": {
@@ -60625,9 +60625,9 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "inter-milan-vs-genoa",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "40'",
+        "minuto": "45'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
