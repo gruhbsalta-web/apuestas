@@ -60277,23 +60277,23 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "tarjetas": {
           "l": 0,
-          "v": 3
+          "v": 4
         },
         "corners": {
           "l": 2,
           "v": 3
         },
         "tirosArco": {
-          "l": 2,
-          "v": 5
+          "l": 3,
+          "v": 6
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 1
         }
       },
@@ -60305,7 +60305,7 @@
         "gameUrlName": "ipswich-vs-aston-villa",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "49'",
+        "minuto": "59'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60314,18 +60314,18 @@
         "arbitro": "Michael Salisbury"
       },
       "foto2T": {
-        "minuto": "49'",
+        "minuto": "59'",
         "enPausa": false,
         "corners": {
           "l": 2,
           "v": 3
         },
         "tirosArco": {
-          "l": 2,
-          "v": 5
+          "l": 3,
+          "v": 6
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 1
         }
       }
@@ -60431,11 +60431,11 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 3
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "corners": {
@@ -60443,7 +60443,7 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 4
         },
         "atajadas": {
@@ -60459,7 +60459,7 @@
         "gameUrlName": "elche-vs-atletico-madrid",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "47'",
+        "minuto": "57'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -60468,14 +60468,14 @@
         "arbitro": "Alejandro Quintero"
       },
       "foto2T": {
-        "minuto": "47'",
+        "minuto": "57'",
         "enPausa": false,
         "corners": {
           "l": 1,
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 4
         },
         "atajadas": {
@@ -60598,10 +60598,10 @@
         },
         "tirosArco": {
           "l": 7,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 6
         }
       },
@@ -60613,7 +60613,7 @@
         "gameUrlName": "torino-vs-lazio",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "78'",
+        "minuto": "88'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
@@ -60622,7 +60622,7 @@
         "arbitro": "Daniele Chiffi"
       },
       "foto2T": {
-        "minuto": "78'",
+        "minuto": "88'",
         "enPausa": false,
         "corners": {
           "l": 3,
@@ -60630,10 +60630,10 @@
         },
         "tirosArco": {
           "l": 7,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 6
         }
       }
