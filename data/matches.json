@@ -60708,28 +60708,28 @@
       "local": "Everton",
       "visitante": "Liverpool",
       "fechaHora": "2026-11-29T09:00",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 5,
+          "v": 9
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 4,
+          "v": 3
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 3
         }
       },
       "source": {
@@ -60738,15 +60738,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "everton-vs-liverpool",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 12",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Hill Dickinson Stadium",
-        "arbitro": "Michael Oliver",
-        "infoDia": "2026-11-29"
+        "arbitro": "Michael Oliver"
       }
     },
     {
@@ -60784,15 +60784,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "sunderland-vs-tottenham",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "13'",
         "ronda": "Fecha 12",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadium of Light",
-        "arbitro": "P. Bankes",
-        "infoDia": "2026-11-29"
+        "arbitro": "P. Bankes"
       }
     },
     {
@@ -60813,7 +60813,7 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -60830,15 +60830,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "fulham-vs-bournemouth",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "13'",
         "ronda": "Fecha 12",
         "ganador": null,
+        "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Craven Cottage",
-        "arbitro": "Stuart Attwell",
-        "infoDia": "2026-11-29"
+        "arbitro": "Stuart Attwell"
       }
     },
     {
@@ -60858,8 +60858,8 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -60876,15 +60876,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "crystal-palace-vs-hull-city",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "13'",
         "ronda": "Fecha 12",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Selhurst Park",
-        "arbitro": "Jarred Gillett",
-        "infoDia": "2026-11-29"
+        "arbitro": "Jarred Gillett"
       }
     },
     {
@@ -60897,7 +60897,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -60909,7 +60909,7 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
@@ -60922,15 +60922,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "brighton-vs-newcastle-united",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "13'",
         "ronda": "Fecha 12",
         "ganador": null,
+        "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "American Express Community Stadium",
-        "arbitro": "Simon Hooper",
-        "infoDia": "2026-11-29"
+        "arbitro": "Simon Hooper"
       }
     },
     {
@@ -60984,7 +60984,7 @@
       "local": "Valencia CF",
       "visitante": "Osasuna",
       "fechaHora": "2026-11-29T10:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -60992,20 +60992,20 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 4,
+          "v": 2
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         }
       },
       "source": {
@@ -61014,15 +61014,31 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "valencia-vs-osasuna",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "2°",
+        "statusEnum": 2,
+        "minuto": "61'",
         "ronda": "Fecha 14",
         "ganador": null,
+        "alargue": false,
         "tv": "Paramount+, DSports",
         "estadio": "Estadio de Mestalla",
-        "arbitro": "Javier Alberola",
-        "infoDia": "2026-11-29"
+        "arbitro": "Javier Alberola"
+      },
+      "foto2T": {
+        "minuto": "61'",
+        "enPausa": false,
+        "corners": {
+          "l": 4,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 1
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 1
+        }
       }
     },
     {
@@ -61168,28 +61184,28 @@
       "local": "Udinese",
       "visitante": "Fiorentina",
       "fechaHora": "2026-11-29T08:30",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 2
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 4
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 4,
+          "v": 3
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 3
         }
       },
       "source": {
@@ -61198,15 +61214,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "udinese-vs-fiorentina",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 13",
-        "ganador": null,
+        "ganador": 1,
+        "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Bluenergy Stadium",
-        "arbitro": "Federico La Penna",
-        "infoDia": "2026-11-29"
+        "arbitro": "Federico La Penna"
       }
     },
     {
@@ -61227,7 +61243,7 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -61244,15 +61260,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "sassuolo-vs-napoli",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "18'",
         "ronda": "Fecha 13",
         "ganador": null,
+        "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "MAPEI Stadium - Città del Tricolore",
-        "arbitro": "M. Guida",
-        "infoDia": "2026-11-29"
+        "arbitro": "M. Guida"
       }
     },
     {
@@ -61522,7 +61538,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
@@ -61565,7 +61581,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
@@ -61706,7 +61722,7 @@
       "id": "promiedos_ejacijh",
       "local": "River Plate",
       "visitante": "Independiente",
-      "fechaHora": "2026-12-06T11:00",
+      "fechaHora": "2026-12-06T14:00",
       "finPrimerTiempo": false,
       "finPartido": false,
       "stats": {
