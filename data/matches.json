@@ -59573,7 +59573,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "corners": {
@@ -59597,7 +59597,7 @@
         "gameUrlName": "rosario-central-vs-barracas-central",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "74'",
+        "minuto": "84'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": false,
@@ -59606,7 +59606,7 @@
         "arbitro": "Pablo Dóvalo"
       },
       "foto2T": {
-        "minuto": "74'",
+        "minuto": "84'",
         "enPausa": false,
         "corners": {
           "l": 5,
@@ -61143,7 +61143,7 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "tarjetas": {
           "l": 1,
@@ -61154,12 +61154,12 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
-          "v": 4
+          "l": 7,
+          "v": 5
         },
         "atajadas": {
           "l": 2,
-          "v": 3
+          "v": 6
         }
       },
       "source": {
@@ -61170,7 +61170,7 @@
         "gameUrlName": "real-sociedad-vs-sevilla",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "75'",
+        "minuto": "84'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -61179,19 +61179,19 @@
         "arbitro": "Carlos Muñiz"
       },
       "foto2T": {
-        "minuto": "75'",
+        "minuto": "84'",
         "enPausa": false,
         "corners": {
           "l": 1,
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
-          "v": 4
+          "l": 7,
+          "v": 5
         },
         "atajadas": {
           "l": 2,
-          "v": 3
+          "v": 6
         }
       }
     },
@@ -61339,7 +61339,7 @@
       "visitante": "Juventus",
       "fechaHora": "2026-11-29T16:45",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 3,
@@ -61351,7 +61351,7 @@
         },
         "corners": {
           "l": 11,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
           "l": 8,
@@ -61368,31 +61368,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "como-vs-juventus",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+2'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 13",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Giuseppe Sinigaglia",
         "arbitro": "Maurizio Mariani"
-      },
-      "foto2T": {
-        "minuto": "90+2'",
-        "enPausa": false,
-        "corners": {
-          "l": 11,
-          "v": 2
-        },
-        "tirosArco": {
-          "l": 8,
-          "v": 1
-        },
-        "atajadas": {
-          "l": 1,
-          "v": 5
-        }
       }
     },
     {
@@ -61570,7 +61554,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
@@ -61613,7 +61597,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
