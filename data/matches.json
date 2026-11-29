@@ -61060,15 +61060,31 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "deportivo-la-coruna-vs-barcelona",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "48'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "Paramount+, DSports",
         "estadio": "Estadio Abanca-Riazor",
         "arbitro": "Isidro Díaz de Mera Escuderos"
+      },
+      "foto2T": {
+        "minuto": "48'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 7
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 6
+        },
+        "atajadas": {
+          "l": 4,
+          "v": 2
+        }
       }
     },
     {
