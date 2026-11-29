@@ -61085,19 +61085,19 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 4
+          "v": 5
         },
         "corners": {
           "l": 3,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -61108,7 +61108,7 @@
         "gameUrlName": "celta-vigo-vs-villarreal",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "78'",
+        "minuto": "88'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -61117,19 +61117,19 @@
         "arbitro": "Jon González"
       },
       "foto2T": {
-        "minuto": "78'",
+        "minuto": "88'",
         "enPausa": false,
         "corners": {
           "l": 3,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         }
       }
     },
