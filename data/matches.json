@@ -59603,7 +59603,7 @@
         "tv": "ESPN Premium",
         "estadio": "Estadio Gigante de Arroyito",
         "arbitro": "Pablo Dóvalo",
-        "infoDia": "2026-11-28"
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -60056,14 +60056,7 @@
         "country": "Argentina",
         "gameUrlName": "instituto-ac-cordoba-vs-river-plate",
         "statusShort": "Final",
-        "statusEnum": 3,
-        "minuto": "",
-        "ronda": "Cuartos de Final",
-        "ganador": 2,
-        "alargue": false,
-        "tv": "ESPN Premium",
-        "estadio": "Estadio Monumental Presidente Perón",
-        "arbitro": "Nazareno Arasa"
+        "ronda": "Cuartos de Final"
       }
     },
     {
@@ -60707,7 +60700,7 @@
         "tv": "ESPN, Disney+ Estándar, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
         "estadio": "Estadio Alberto José Armando",
         "arbitro": "Darío Herrera",
-        "infoDia": "2026-11-28"
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -60753,7 +60746,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Hill Dickinson Stadium",
         "arbitro": "Michael Oliver",
-        "infoDia": "2026-11-28"
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -60799,7 +60792,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadium of Light",
         "arbitro": "P. Bankes",
-        "infoDia": "2026-11-28"
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -60845,7 +60838,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Craven Cottage",
         "arbitro": "Stuart Attwell",
-        "infoDia": "2026-11-28"
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -60891,7 +60884,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Selhurst Park",
         "arbitro": "Jarred Gillett",
-        "infoDia": "2026-11-28"
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -60937,7 +60930,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "American Express Community Stadium",
         "arbitro": "Simon Hooper",
-        "infoDia": "2026-11-28"
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -60983,7 +60976,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Emirates Stadium",
         "arbitro": "John Brooks",
-        "infoDia": "2026-11-28"
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -61028,7 +61021,8 @@
         "ganador": null,
         "tv": "Paramount+, DSports",
         "estadio": "Estadio de Mestalla",
-        "infoDia": "2026-11-28"
+        "arbitro": "Javier Alberola",
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -61073,7 +61067,8 @@
         "ganador": null,
         "tv": "Paramount+, DSports",
         "estadio": "Estadio Abanca-Riazor",
-        "infoDia": "2026-11-28"
+        "arbitro": "Isidro Díaz de Mera Escuderos",
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -61118,7 +61113,8 @@
         "ganador": null,
         "tv": "Paramount+, DSports",
         "estadio": "Estadio Abanca-Balaídos",
-        "infoDia": "2026-11-28"
+        "arbitro": "Jon González",
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -61163,7 +61159,8 @@
         "ganador": null,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Estadio Municipal de Anoeta",
-        "infoDia": "2026-11-28"
+        "arbitro": "Carlos Muñiz",
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -61209,7 +61206,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Bluenergy Stadium",
         "arbitro": "Federico La Penna",
-        "infoDia": "2026-11-28"
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -61255,7 +61252,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "MAPEI Stadium - Città del Tricolore",
         "arbitro": "M. Guida",
-        "infoDia": "2026-11-28"
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -61301,7 +61298,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico (Rome)",
         "arbitro": "Giuseppe Collu",
-        "infoDia": "2026-11-28"
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -61347,7 +61344,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Giuseppe Sinigaglia",
         "arbitro": "Maurizio Mariani",
-        "infoDia": "2026-11-28"
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -61390,9 +61387,9 @@
         "minuto": "",
         "ronda": "Fecha 14",
         "ganador": null,
-        "tv": "ESPN3 Sudamérica, Disney+ Premium",
+        "tv": "ESPN 3, Disney+ Premium",
         "estadio": "RCDE Stadium",
-        "infoDia": "2026-11-28"
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -61438,7 +61435,7 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Ettore Giardiniero - Via del Mare",
         "arbitro": "Mattia Drigo",
-        "infoDia": "2026-11-28"
+        "infoDia": "2026-11-29"
       }
     },
     {
@@ -61484,17 +61481,235 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Unipol Domus",
         "arbitro": "Marco Di Bello",
-        "infoDia": "2026-11-28"
+        "infoDia": "2026-11-29"
+      }
+    },
+    {
+      "id": "promiedos_ejacifd",
+      "local": "Colón",
+      "visitante": "Tristan Suárez",
+      "fechaHora": "2026-12-02T14:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "ebj",
+        "leagueName": "Primera Nacional",
+        "country": "Argentina",
+        "gameUrlName": "colon-vs-tristan-suarez",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": null,
+        "ganador": null,
+        "infoDia": "2026-11-29"
+      }
+    },
+    {
+      "id": "promiedos_ejacife",
+      "local": "Deportivo Madryn",
+      "visitante": "Atlanta",
+      "fechaHora": "2026-12-02T14:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "ebj",
+        "leagueName": "Primera Nacional",
+        "country": "Argentina",
+        "gameUrlName": "dep.-madryn-vs-atlanta",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": null,
+        "ganador": null,
+        "infoDia": "2026-11-29"
+      }
+    },
+    {
+      "id": "promiedos_ejaciff",
+      "local": "Atlanta",
+      "visitante": "Deportivo Madryn",
+      "fechaHora": "2026-12-06T14:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "ebj",
+        "leagueName": "Primera Nacional",
+        "country": "Argentina",
+        "gameUrlName": "atlanta-vs-dep.-madryn",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": null,
+        "ganador": null,
+        "infoDia": "2026-11-29"
+      }
+    },
+    {
+      "id": "promiedos_ejacifg",
+      "local": "Tristan Suárez",
+      "visitante": "Colón",
+      "fechaHora": "2026-12-06T14:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "ebj",
+        "leagueName": "Primera Nacional",
+        "country": "Argentina",
+        "gameUrlName": "tristan-suarez-vs-colon",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": null,
+        "ganador": null,
+        "infoDia": "2026-11-29"
+      }
+    },
+    {
+      "id": "promiedos_ehebjhh",
+      "local": "Coventry",
+      "visitante": "Ipswich",
+      "fechaHora": "2026-12-01T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "coventry-vs-ipswich",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 13",
+        "ganador": null,
+        "tv": "Disney+ Estándar",
+        "estadio": "Coventry Building Society Arena",
+        "arbitro": "Andrew Kitchen",
+        "infoDia": "2026-11-29"
       }
     }
   ],
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-11-28",
-    "h": "2026-11-28",
-    "bb": "2026-11-28",
-    "bh": "2026-11-28"
+    "fhc": "2026-11-29",
+    "h": "2026-11-29",
+    "bb": "2026-11-29",
+    "bh": "2026-11-29"
   },
   "apuestasCargar": [
     {
