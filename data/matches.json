@@ -55973,7 +55973,7 @@
       "stats": {
         "goles": {
           "l": 2,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 2,
@@ -55981,7 +55981,7 @@
         },
         "corners": {
           "l": 1,
-          "v": 3
+          "v": 5
         },
         "tirosArco": {
           "l": 3,
@@ -56000,7 +56000,7 @@
         "gameUrlName": "dep.-madryn-vs-gimnasia-jujuy",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "81'",
+        "minuto": "90'",
         "ronda": null,
         "ganador": null,
         "alargue": false,
@@ -56009,11 +56009,11 @@
         "arbitro": "Joaquín Gil"
       },
       "foto2T": {
-        "minuto": "81'",
+        "minuto": "90'",
         "enPausa": false,
         "corners": {
           "l": 1,
-          "v": 3
+          "v": 5
         },
         "tirosArco": {
           "l": 3,
@@ -59537,9 +59537,9 @@
         "leagueName": "Liga Profesional",
         "country": "Argentina",
         "gameUrlName": "velez-sarsfield-vs-independiente",
-        "statusShort": "2°",
+        "statusShort": "Antes de TE",
         "statusEnum": 2,
-        "minuto": "88'",
+        "minuto": "90'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": false,
@@ -59548,8 +59548,8 @@
         "arbitro": "Facundo Tello Figueroa"
       },
       "foto2T": {
-        "minuto": "88'",
-        "enPausa": false,
+        "minuto": "90'",
+        "enPausa": true,
         "corners": {
           "l": 5,
           "v": 11
