@@ -60942,23 +60942,23 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tarjetas": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 1,
           "v": 2
         },
         "tirosArco": {
-          "l": 2,
-          "v": 2
+          "l": 3,
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         }
       },
@@ -60970,7 +60970,7 @@
         "gameUrlName": "arsenal-vs-manchester-city",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "38'",
+        "minuto": "45+3'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -61031,15 +61031,15 @@
       "visitante": "FC Barcelona",
       "fechaHora": "2026-11-29T12:15",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
-          "v": 4
+          "v": 5
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 4,
@@ -61047,7 +61047,7 @@
         },
         "tirosArco": {
           "l": 5,
-          "v": 11
+          "v": 12
         },
         "atajadas": {
           "l": 7,
@@ -61060,31 +61060,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "deportivo-la-coruna-vs-barcelona",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+1'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "Paramount+, DSports",
         "estadio": "Estadio Abanca-Riazor",
         "arbitro": "Isidro Díaz de Mera Escuderos"
-      },
-      "foto2T": {
-        "minuto": "90+1'",
-        "enPausa": false,
-        "corners": {
-          "l": 4,
-          "v": 8
-        },
-        "tirosArco": {
-          "l": 5,
-          "v": 11
-        },
-        "atajadas": {
-          "l": 7,
-          "v": 4
-        }
       }
     },
     {
@@ -61288,11 +61272,11 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
@@ -61308,7 +61292,7 @@
         "gameUrlName": "as-roma-vs-monza",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "8'",
+        "minuto": "18'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
