@@ -61318,7 +61318,7 @@
           "v": 1
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 0
         },
         "tirosArco": {
@@ -61338,7 +61338,7 @@
         "gameUrlName": "como-vs-juventus",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "52'",
+        "minuto": "62'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
@@ -61347,10 +61347,10 @@
         "arbitro": "Maurizio Mariani"
       },
       "foto2T": {
-        "minuto": "52'",
+        "minuto": "62'",
         "enPausa": false,
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 0
         },
         "tirosArco": {
