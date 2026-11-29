@@ -60755,7 +60755,7 @@
       "visitante": "Tottenham",
       "fechaHora": "2026-11-29T11:05",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
@@ -60784,31 +60784,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "sunderland-vs-tottenham",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+3'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 12",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadium of Light",
         "arbitro": "P. Bankes"
-      },
-      "foto2T": {
-        "minuto": "90+3'",
-        "enPausa": false,
-        "corners": {
-          "l": 1,
-          "v": 5
-        },
-        "tirosArco": {
-          "l": 1,
-          "v": 4
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 1
-        }
       }
     },
     {
@@ -60817,7 +60801,7 @@
       "visitante": "Bournemouth",
       "fechaHora": "2026-11-29T11:05",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
@@ -60825,19 +60809,19 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 4
+          "v": 5
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 6
         },
         "atajadas": {
           "l": 4,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -60846,31 +60830,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "fulham-vs-bournemouth",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+2'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 12",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Craven Cottage",
         "arbitro": "Stuart Attwell"
-      },
-      "foto2T": {
-        "minuto": "90+2'",
-        "enPausa": false,
-        "corners": {
-          "l": 2,
-          "v": 2
-        },
-        "tirosArco": {
-          "l": 2,
-          "v": 6
-        },
-        "atajadas": {
-          "l": 4,
-          "v": 1
-        }
       }
     },
     {
@@ -60879,10 +60847,10 @@
       "visitante": "Hull City",
       "fechaHora": "2026-11-29T11:05",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 3
         },
         "tarjetas": {
@@ -60890,16 +60858,16 @@
           "v": 4
         },
         "corners": {
-          "l": 4,
-          "v": 4
+          "l": 5,
+          "v": 5
         },
         "tirosArco": {
-          "l": 2,
+          "l": 4,
           "v": 5
         },
         "atajadas": {
           "l": 2,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -60908,31 +60876,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "crystal-palace-vs-hull-city",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+4'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 12",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Selhurst Park",
         "arbitro": "Jarred Gillett"
-      },
-      "foto2T": {
-        "minuto": "90+4'",
-        "enPausa": false,
-        "corners": {
-          "l": 4,
-          "v": 4
-        },
-        "tirosArco": {
-          "l": 2,
-          "v": 5
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 1
-        }
       }
     },
     {
@@ -60941,7 +60893,7 @@
       "visitante": "Newcastle United",
       "fechaHora": "2026-11-29T11:05",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
@@ -60953,15 +60905,15 @@
         },
         "corners": {
           "l": 3,
-          "v": 3
+          "v": 5
         },
         "tirosArco": {
-          "l": 7,
+          "l": 8,
           "v": 2
         },
         "atajadas": {
           "l": 1,
-          "v": 7
+          "v": 8
         }
       },
       "source": {
@@ -60970,31 +60922,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "brighton-vs-newcastle-united",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+4'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 12",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "American Express Community Stadium",
         "arbitro": "Simon Hooper"
-      },
-      "foto2T": {
-        "minuto": "90+4'",
-        "enPausa": false,
-        "corners": {
-          "l": 3,
-          "v": 3
-        },
-        "tirosArco": {
-          "l": 7,
-          "v": 2
-        },
-        "atajadas": {
-          "l": 1,
-          "v": 7
-        }
       }
     },
     {
@@ -61094,7 +61030,7 @@
       "local": "RC Deportivo",
       "visitante": "FC Barcelona",
       "fechaHora": "2026-11-29T12:15",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -61107,7 +61043,7 @@
         },
         "corners": {
           "l": 1,
-          "v": 6
+          "v": 7
         },
         "tirosArco": {
           "l": 3,
@@ -61124,9 +61060,9 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "deportivo-la-coruna-vs-barcelona",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "42'",
+        "minuto": "45'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
