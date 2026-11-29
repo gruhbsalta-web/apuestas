@@ -55969,7 +55969,7 @@
       "visitante": "Gimnasia y Esgrima",
       "fechaHora": "2026-11-28T20:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
@@ -55998,31 +55998,15 @@
         "leagueName": "Primera Nacional",
         "country": "Argentina",
         "gameUrlName": "dep.-madryn-vs-gimnasia-jujuy",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+9'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": null,
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "LPF Premium",
         "estadio": "Estadio Abel Sastre",
         "arbitro": "Joaquín Gil"
-      },
-      "foto2T": {
-        "minuto": "90+9'",
-        "enPausa": false,
-        "corners": {
-          "l": 1,
-          "v": 5
-        },
-        "tirosArco": {
-          "l": 3,
-          "v": 2
-        },
-        "atajadas": {
-          "l": 1,
-          "v": 1
-        }
       }
     },
     {
@@ -59511,7 +59495,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tarjetas": {
@@ -59519,11 +59503,11 @@
           "v": 3
         },
         "corners": {
-          "l": 5,
+          "l": 7,
           "v": 12
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 8
         },
         "atajadas": {
@@ -59539,7 +59523,7 @@
         "gameUrlName": "velez-sarsfield-vs-independiente",
         "statusShort": "TE",
         "statusEnum": 2,
-        "minuto": "99'",
+        "minuto": "105'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": true,
@@ -60058,22 +60042,22 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -60085,7 +60069,7 @@
         "gameUrlName": "instituto-ac-cordoba-vs-river-plate",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "4'",
+        "minuto": "16'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": false,
