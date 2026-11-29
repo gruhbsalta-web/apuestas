@@ -61077,15 +61077,15 @@
       "visitante": "Villarreal CF",
       "fechaHora": "2026-11-29T14:30",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
           "v": 2
         },
         "tarjetas": {
-          "l": 0,
-          "v": 5
+          "l": 1,
+          "v": 6
         },
         "corners": {
           "l": 3,
@@ -61106,31 +61106,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "celta-vigo-vs-villarreal",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "88'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "Paramount+, DSports",
         "estadio": "Estadio Abanca-Balaídos",
         "arbitro": "Jon González"
-      },
-      "foto2T": {
-        "minuto": "88'",
-        "enPausa": false,
-        "corners": {
-          "l": 3,
-          "v": 2
-        },
-        "tirosArco": {
-          "l": 3,
-          "v": 2
-        },
-        "atajadas": {
-          "l": 0,
-          "v": 2
-        }
       }
     },
     {
