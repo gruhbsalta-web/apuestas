@@ -59570,7 +59570,7 @@
       "stats": {
         "goles": {
           "l": 2,
-          "v": 2
+          "v": 0
         },
         "tarjetas": {
           "l": 2,
@@ -59585,7 +59585,7 @@
           "v": 6
         },
         "atajadas": {
-          "l": 4,
+          "l": 6,
           "v": 1
         }
       },
@@ -59595,9 +59595,9 @@
         "leagueName": "Liga Profesional",
         "country": "Argentina",
         "gameUrlName": "rosario-central-vs-barracas-central",
-        "statusShort": "Antes pen",
+        "statusShort": "Pen",
         "statusEnum": 2,
-        "minuto": "106",
+        "minuto": "120'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": true,
@@ -59624,7 +59624,7 @@
       "stats90": {
         "goles": {
           "l": 2,
-          "v": 2
+          "v": 0
         },
         "tarjetas": {
           "l": 1,
