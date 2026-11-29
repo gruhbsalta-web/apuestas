@@ -60946,7 +60946,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "corners": {
@@ -60954,12 +60954,12 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -60970,7 +60970,7 @@
         "gameUrlName": "arsenal-vs-manchester-city",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "8'",
+        "minuto": "18'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -61062,7 +61062,7 @@
         "gameUrlName": "deportivo-la-coruna-vs-barcelona",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "61'",
+        "minuto": "71'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -61071,7 +61071,7 @@
         "arbitro": "Isidro Díaz de Mera Escuderos"
       },
       "foto2T": {
-        "minuto": "61'",
+        "minuto": "71'",
         "enPausa": false,
         "corners": {
           "l": 1,
@@ -61538,7 +61538,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": "Reducido - Semifinales",
+        "ronda": null,
         "ganador": null,
         "infoDia": "2026-11-29"
       }
@@ -61581,7 +61581,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": "Reducido - Semifinales",
+        "ronda": null,
         "ganador": null,
         "infoDia": "2026-11-29"
       }
