@@ -59574,10 +59574,10 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 3
         },
         "tirosArco": {
@@ -59595,19 +59595,19 @@
         "leagueName": "Liga Profesional",
         "country": "Argentina",
         "gameUrlName": "rosario-central-vs-barracas-central",
-        "statusShort": "2°",
+        "statusShort": "TE",
         "statusEnum": 2,
-        "minuto": "90+4'",
+        "minuto": "95'",
         "ronda": "Cuartos de Final",
         "ganador": null,
-        "alargue": false,
+        "alargue": true,
         "tv": "ESPN Premium",
         "estadio": "Estadio Gigante de Arroyito",
         "arbitro": "Pablo Dóvalo"
       },
       "foto2T": {
-        "minuto": "90+4'",
-        "enPausa": false,
+        "minuto": "90'",
+        "enPausa": true,
         "corners": {
           "l": 5,
           "v": 3
@@ -59620,6 +59620,30 @@
           "l": 3,
           "v": 1
         }
+      },
+      "stats90": {
+        "goles": {
+          "l": 2,
+          "v": 2
+        },
+        "tarjetas": {
+          "l": 1,
+          "v": 2
+        },
+        "corners": {
+          "l": 5,
+          "v": 3
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 5
+        },
+        "atajadas": {
+          "l": 3,
+          "v": 1
+        },
+        "foto": "90'",
+        "aprox": []
       }
     },
     {
@@ -61139,11 +61163,11 @@
       "visitante": "Sevilla FC",
       "fechaHora": "2026-11-29T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
-          "v": 3
+          "v": 4
         },
         "tarjetas": {
           "l": 1,
@@ -61151,11 +61175,11 @@
         },
         "corners": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
           "l": 9,
-          "v": 6
+          "v": 7
         },
         "atajadas": {
           "l": 3,
@@ -61168,31 +61192,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "real-sociedad-vs-sevilla",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+5'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Estadio Municipal de Anoeta",
         "arbitro": "Carlos Muñiz"
-      },
-      "foto2T": {
-        "minuto": "90+5'",
-        "enPausa": false,
-        "corners": {
-          "l": 2,
-          "v": 2
-        },
-        "tirosArco": {
-          "l": 9,
-          "v": 6
-        },
-        "atajadas": {
-          "l": 3,
-          "v": 7
-        }
       }
     },
     {
@@ -61554,7 +61562,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
@@ -61597,7 +61605,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
