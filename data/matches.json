@@ -60943,7 +60943,7 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 3,
@@ -60958,7 +60958,7 @@
           "v": 3
         },
         "atajadas": {
-          "l": 2,
+          "l": 1,
           "v": 2
         }
       },
@@ -60968,15 +60968,31 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "arsenal-vs-manchester-city",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "48'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Emirates Stadium",
         "arbitro": "John Brooks"
+      },
+      "foto2T": {
+        "minuto": "48'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 2
+        }
       }
     },
     {
@@ -61081,7 +61097,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -61089,11 +61105,11 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
@@ -61106,15 +61122,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "celta-vigo-vs-villarreal",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "6'",
         "ronda": "Fecha 14",
         "ganador": null,
+        "alargue": false,
         "tv": "Paramount+, DSports",
         "estadio": "Estadio Abanca-Balaídos",
-        "arbitro": "Jon González",
-        "infoDia": "2026-11-29"
+        "arbitro": "Jon González"
       }
     },
     {
@@ -61264,7 +61280,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "tarjetas": {
@@ -61272,11 +61288,11 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 0
         },
         "atajadas": {
@@ -61292,7 +61308,7 @@
         "gameUrlName": "as-roma-vs-monza",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "28'",
+        "minuto": "38'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
