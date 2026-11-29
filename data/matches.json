@@ -60759,22 +60759,22 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
-          "l": 1,
+          "l": 3,
           "v": 2
         },
         "corners": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
           "l": 1,
-          "v": 2
+          "v": 4
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         }
       },
@@ -60786,7 +60786,7 @@
         "gameUrlName": "sunderland-vs-tottenham",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "64'",
+        "minuto": "73'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60795,18 +60795,18 @@
         "arbitro": "P. Bankes"
       },
       "foto2T": {
-        "minuto": "64'",
+        "minuto": "73'",
         "enPausa": false,
         "corners": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
           "l": 1,
-          "v": 2
+          "v": 4
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         }
       }
@@ -60821,11 +60821,11 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 0,
@@ -60833,7 +60833,7 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 4
+          "v": 5
         },
         "atajadas": {
           "l": 3,
@@ -60848,7 +60848,7 @@
         "gameUrlName": "fulham-vs-bournemouth",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "62'",
+        "minuto": "72'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60857,7 +60857,7 @@
         "arbitro": "Stuart Attwell"
       },
       "foto2T": {
-        "minuto": "62'",
+        "minuto": "72'",
         "enPausa": false,
         "corners": {
           "l": 0,
@@ -60865,7 +60865,7 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 4
+          "v": 5
         },
         "atajadas": {
           "l": 3,
@@ -60887,11 +60887,11 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "corners": {
-          "l": 2,
-          "v": 3
+          "l": 3,
+          "v": 4
         },
         "tirosArco": {
           "l": 0,
@@ -60910,7 +60910,7 @@
         "gameUrlName": "crystal-palace-vs-hull-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "64'",
+        "minuto": "73'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60919,11 +60919,11 @@
         "arbitro": "Jarred Gillett"
       },
       "foto2T": {
-        "minuto": "64'",
+        "minuto": "73'",
         "enPausa": false,
         "corners": {
-          "l": 2,
-          "v": 3
+          "l": 3,
+          "v": 4
         },
         "tirosArco": {
           "l": 0,
@@ -60949,19 +60949,19 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 3
+          "v": 4
         },
         "corners": {
           "l": 2,
           "v": 3
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "atajadas": {
           "l": 1,
-          "v": 4
+          "v": 5
         }
       },
       "source": {
@@ -60972,7 +60972,7 @@
         "gameUrlName": "brighton-vs-newcastle-united",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "64'",
+        "minuto": "74'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60981,19 +60981,19 @@
         "arbitro": "Simon Hooper"
       },
       "foto2T": {
-        "minuto": "64'",
+        "minuto": "74'",
         "enPausa": false,
         "corners": {
           "l": 2,
           "v": 3
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "atajadas": {
           "l": 1,
-          "v": 4
+          "v": 5
         }
       }
     },
@@ -61099,7 +61099,7 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 0,
@@ -61107,15 +61107,15 @@
         },
         "corners": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
-          "l": 2,
-          "v": 2
+          "l": 3,
+          "v": 3
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -61126,7 +61126,7 @@
         "gameUrlName": "deportivo-la-coruna-vs-barcelona",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "12'",
+        "minuto": "22'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -61287,18 +61287,18 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 1,
-          "v": 6
+          "v": 8
         },
         "tirosArco": {
           "l": 0,
-          "v": 5
+          "v": 6
         },
         "atajadas": {
-          "l": 5,
+          "l": 6,
           "v": 0
         }
       },
@@ -61310,7 +61310,7 @@
         "gameUrlName": "sassuolo-vs-napoli",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "73'",
+        "minuto": "82'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
@@ -61319,18 +61319,18 @@
         "arbitro": "M. Guida"
       },
       "foto2T": {
-        "minuto": "73'",
+        "minuto": "82'",
         "enPausa": false,
         "corners": {
           "l": 1,
-          "v": 6
+          "v": 8
         },
         "tirosArco": {
           "l": 0,
-          "v": 5
+          "v": 6
         },
         "atajadas": {
-          "l": 5,
+          "l": 6,
           "v": 0
         }
       }
@@ -61602,7 +61602,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
@@ -61645,7 +61645,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
