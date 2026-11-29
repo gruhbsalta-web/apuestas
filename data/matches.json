@@ -55998,15 +55998,31 @@
         "leagueName": "Primera Nacional",
         "country": "Argentina",
         "gameUrlName": "dep.-madryn-vs-gimnasia-jujuy",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "50'",
         "ronda": null,
         "ganador": null,
         "alargue": false,
         "tv": "LPF Premium",
         "estadio": "Estadio Abel Sastre",
         "arbitro": "Joaquín Gil"
+      },
+      "foto2T": {
+        "minuto": "50'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 1
+        }
       }
     },
     {
@@ -59503,16 +59519,16 @@
           "v": 2
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 7
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 5
         },
         "atajadas": {
           "l": 5,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -59523,7 +59539,7 @@
         "gameUrlName": "velez-sarsfield-vs-independiente",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "48'",
+        "minuto": "58'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": false,
@@ -59532,19 +59548,19 @@
         "arbitro": "Facundo Tello Figueroa"
       },
       "foto2T": {
-        "minuto": "48'",
+        "minuto": "58'",
         "enPausa": false,
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 7
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 5
         },
         "atajadas": {
           "l": 5,
-          "v": 1
+          "v": 2
         }
       }
     },
