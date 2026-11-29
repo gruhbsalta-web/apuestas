@@ -61085,7 +61085,7 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 2
+          "v": 4
         },
         "corners": {
           "l": 3,
@@ -61108,7 +61108,7 @@
         "gameUrlName": "celta-vigo-vs-villarreal",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "68'",
+        "minuto": "78'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -61117,7 +61117,7 @@
         "arbitro": "Jon González"
       },
       "foto2T": {
-        "minuto": "68'",
+        "minuto": "78'",
         "enPausa": false,
         "corners": {
           "l": 3,
