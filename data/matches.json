@@ -59573,11 +59573,11 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 3
         },
         "corners": {
-          "l": 7,
+          "l": 8,
           "v": 3
         },
         "tirosArco": {
@@ -59597,7 +59597,7 @@
         "gameUrlName": "rosario-central-vs-barracas-central",
         "statusShort": "TE",
         "statusEnum": 2,
-        "minuto": "105'",
+        "minuto": "111'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": true,
@@ -61562,7 +61562,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": "Reducido - Semifinales",
+        "ronda": null,
         "ganador": null,
         "infoDia": "2026-11-29"
       }
@@ -61605,7 +61605,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": "Reducido - Semifinales",
+        "ronda": null,
         "ganador": null,
         "infoDia": "2026-11-29"
       }
