@@ -59507,12 +59507,12 @@
           "v": 12
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 8
         },
         "atajadas": {
           "l": 7,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -59521,9 +59521,9 @@
         "leagueName": "Liga Profesional",
         "country": "Argentina",
         "gameUrlName": "velez-sarsfield-vs-independiente",
-        "statusShort": "TE",
+        "statusShort": "Antes pen",
         "statusEnum": 2,
-        "minuto": "115'",
+        "minuto": "106",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": true,
@@ -60069,7 +60069,7 @@
         "gameUrlName": "instituto-ac-cordoba-vs-river-plate",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "26'",
+        "minuto": "36'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": false,
