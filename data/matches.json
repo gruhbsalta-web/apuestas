@@ -60968,15 +60968,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "arsenal-vs-manchester-city",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "8'",
         "ronda": "Fecha 12",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Emirates Stadium",
-        "arbitro": "John Brooks",
-        "infoDia": "2026-11-29"
+        "arbitro": "John Brooks"
       }
     },
     {
@@ -61035,7 +61035,7 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "tarjetas": {
           "l": 1,
@@ -61047,7 +61047,7 @@
         },
         "tirosArco": {
           "l": 3,
-          "v": 6
+          "v": 7
         },
         "atajadas": {
           "l": 4,
@@ -61062,7 +61062,7 @@
         "gameUrlName": "deportivo-la-coruna-vs-barcelona",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "48'",
+        "minuto": "61'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -61071,7 +61071,7 @@
         "arbitro": "Isidro Díaz de Mera Escuderos"
       },
       "foto2T": {
-        "minuto": "48'",
+        "minuto": "61'",
         "enPausa": false,
         "corners": {
           "l": 1,
@@ -61079,7 +61079,7 @@
         },
         "tirosArco": {
           "l": 3,
-          "v": 6
+          "v": 7
         },
         "atajadas": {
           "l": 4,
@@ -61538,7 +61538,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
@@ -61581,7 +61581,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
