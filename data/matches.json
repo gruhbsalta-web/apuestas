@@ -60950,15 +60950,15 @@
           "v": 2
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "tirosArco": {
           "l": 3,
-          "v": 3
+          "v": 5
         },
         "atajadas": {
-          "l": 1,
+          "l": 3,
           "v": 2
         }
       },
@@ -60970,7 +60970,7 @@
         "gameUrlName": "arsenal-vs-manchester-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "48'",
+        "minuto": "59'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60979,18 +60979,18 @@
         "arbitro": "John Brooks"
       },
       "foto2T": {
-        "minuto": "48'",
+        "minuto": "59'",
         "enPausa": false,
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "tirosArco": {
           "l": 3,
-          "v": 3
+          "v": 5
         },
         "atajadas": {
-          "l": 1,
+          "l": 3,
           "v": 2
         }
       }
@@ -61101,7 +61101,7 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 0,
@@ -61124,7 +61124,7 @@
         "gameUrlName": "celta-vigo-vs-villarreal",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "6'",
+        "minuto": "17'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -61308,7 +61308,7 @@
         "gameUrlName": "as-roma-vs-monza",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "38'",
+        "minuto": "45+3'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
