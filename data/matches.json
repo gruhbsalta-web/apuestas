@@ -59578,14 +59578,14 @@
         },
         "corners": {
           "l": 8,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
           "l": 3,
-          "v": 5
+          "v": 6
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 1
         }
       },
@@ -59595,9 +59595,9 @@
         "leagueName": "Liga Profesional",
         "country": "Argentina",
         "gameUrlName": "rosario-central-vs-barracas-central",
-        "statusShort": "TE",
+        "statusShort": "Antes pen",
         "statusEnum": 2,
-        "minuto": "111'",
+        "minuto": "106",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": true,
@@ -61562,7 +61562,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
@@ -61605,7 +61605,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
