@@ -59569,7 +59569,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "tarjetas": {
@@ -59577,11 +59577,11 @@
           "v": 2
         },
         "corners": {
-          "l": 3,
+          "l": 5,
           "v": 2
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 4
         },
         "atajadas": {
@@ -59597,7 +59597,7 @@
         "gameUrlName": "rosario-central-vs-barracas-central",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "64'",
+        "minuto": "74'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": false,
@@ -59606,14 +59606,14 @@
         "arbitro": "Pablo Dóvalo"
       },
       "foto2T": {
-        "minuto": "64'",
+        "minuto": "74'",
         "enPausa": false,
         "corners": {
-          "l": 3,
+          "l": 5,
           "v": 2
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 4
         },
         "atajadas": {
@@ -61143,11 +61143,11 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 3
+          "v": 2
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 1,
@@ -61155,7 +61155,7 @@
         },
         "tirosArco": {
           "l": 4,
-          "v": 5
+          "v": 4
         },
         "atajadas": {
           "l": 2,
@@ -61170,7 +61170,7 @@
         "gameUrlName": "real-sociedad-vs-sevilla",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "65'",
+        "minuto": "75'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -61179,7 +61179,7 @@
         "arbitro": "Carlos Muñiz"
       },
       "foto2T": {
-        "minuto": "65'",
+        "minuto": "75'",
         "enPausa": false,
         "corners": {
           "l": 1,
@@ -61187,7 +61187,7 @@
         },
         "tirosArco": {
           "l": 4,
-          "v": 5
+          "v": 4
         },
         "atajadas": {
           "l": 2,
@@ -61351,15 +61351,15 @@
         },
         "corners": {
           "l": 11,
-          "v": 0
+          "v": 2
         },
         "tirosArco": {
-          "l": 7,
+          "l": 8,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 4
+          "v": 5
         }
       },
       "source": {
@@ -61370,7 +61370,7 @@
         "gameUrlName": "como-vs-juventus",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "82'",
+        "minuto": "90+2'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
@@ -61379,19 +61379,19 @@
         "arbitro": "Maurizio Mariani"
       },
       "foto2T": {
-        "minuto": "82'",
+        "minuto": "90+2'",
         "enPausa": false,
         "corners": {
           "l": 11,
-          "v": 0
+          "v": 2
         },
         "tirosArco": {
-          "l": 7,
+          "l": 8,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 4
+          "v": 5
         }
       }
     },
