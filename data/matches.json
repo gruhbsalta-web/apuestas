@@ -60754,7 +60754,7 @@
       "local": "Sunderland",
       "visitante": "Tottenham",
       "fechaHora": "2026-11-29T11:05",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -60770,12 +60770,12 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -60784,9 +60784,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "sunderland-vs-tottenham",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "43'",
+        "minuto": "45'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60800,7 +60800,7 @@
       "local": "Fulham",
       "visitante": "Bournemouth",
       "fechaHora": "2026-11-29T11:05",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -60808,7 +60808,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "corners": {
@@ -60817,10 +60817,10 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 0
         }
       },
@@ -60830,9 +60830,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "fulham-vs-bournemouth",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "42'",
+        "minuto": "45'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60846,7 +60846,7 @@
       "local": "Crystal Palace",
       "visitante": "Hull City",
       "fechaHora": "2026-11-29T11:05",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -60876,9 +60876,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "crystal-palace-vs-hull-city",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "43'",
+        "minuto": "45'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60892,7 +60892,7 @@
       "local": "Brighton",
       "visitante": "Newcastle United",
       "fechaHora": "2026-11-29T11:05",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -60900,7 +60900,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "corners": {
@@ -60922,9 +60922,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "brighton-vs-newcastle-united",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "43'",
+        "minuto": "45'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60985,11 +60985,11 @@
       "visitante": "Osasuna",
       "fechaHora": "2026-11-29T10:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
-          "v": 2
+          "v": 1
         },
         "tarjetas": {
           "l": 3,
@@ -61000,12 +61000,12 @@
           "v": 4
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 5
         },
         "atajadas": {
-          "l": 3,
-          "v": 1
+          "l": 4,
+          "v": 2
         }
       },
       "source": {
@@ -61014,31 +61014,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "valencia-vs-osasuna",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+1'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "Paramount+, DSports",
         "estadio": "Estadio de Mestalla",
         "arbitro": "Javier Alberola"
-      },
-      "foto2T": {
-        "minuto": "90+1'",
-        "enPausa": false,
-        "corners": {
-          "l": 6,
-          "v": 4
-        },
-        "tirosArco": {
-          "l": 2,
-          "v": 5
-        },
-        "atajadas": {
-          "l": 3,
-          "v": 1
-        }
       }
     },
     {
