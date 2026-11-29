@@ -59570,7 +59570,7 @@
       "stats": {
         "goles": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 1,
@@ -59578,15 +59578,15 @@
         },
         "corners": {
           "l": 5,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
-          "l": 2,
-          "v": 4
+          "l": 3,
+          "v": 5
         },
         "atajadas": {
           "l": 3,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -59597,7 +59597,7 @@
         "gameUrlName": "rosario-central-vs-barracas-central",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "84'",
+        "minuto": "90+4'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": false,
@@ -59606,19 +59606,19 @@
         "arbitro": "Pablo Dóvalo"
       },
       "foto2T": {
-        "minuto": "84'",
+        "minuto": "90+4'",
         "enPausa": false,
         "corners": {
           "l": 5,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
-          "l": 2,
-          "v": 4
+          "l": 3,
+          "v": 5
         },
         "atajadas": {
           "l": 3,
-          "v": 0
+          "v": 1
         }
       }
     },
@@ -61142,24 +61142,24 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 3
         },
         "tarjetas": {
           "l": 1,
-          "v": 2
+          "v": 4
         },
         "corners": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 2
         },
         "tirosArco": {
-          "l": 7,
-          "v": 5
+          "l": 9,
+          "v": 6
         },
         "atajadas": {
-          "l": 2,
-          "v": 6
+          "l": 3,
+          "v": 7
         }
       },
       "source": {
@@ -61170,7 +61170,7 @@
         "gameUrlName": "real-sociedad-vs-sevilla",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "84'",
+        "minuto": "90+5'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -61179,19 +61179,19 @@
         "arbitro": "Carlos Muñiz"
       },
       "foto2T": {
-        "minuto": "84'",
+        "minuto": "90+5'",
         "enPausa": false,
         "corners": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 2
         },
         "tirosArco": {
-          "l": 7,
-          "v": 5
+          "l": 9,
+          "v": 6
         },
         "atajadas": {
-          "l": 2,
-          "v": 6
+          "l": 3,
+          "v": 7
         }
       }
     },
@@ -61554,7 +61554,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": "Reducido - Semifinales",
+        "ronda": null,
         "ganador": null,
         "infoDia": "2026-11-29"
       }
@@ -61597,7 +61597,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": "Reducido - Semifinales",
+        "ronda": null,
         "ganador": null,
         "infoDia": "2026-11-29"
       }
