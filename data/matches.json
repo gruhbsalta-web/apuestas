@@ -60942,7 +60942,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "tarjetas": {
@@ -60950,11 +60950,11 @@
           "v": 2
         },
         "corners": {
-          "l": 3,
+          "l": 5,
           "v": 2
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 5
         },
         "atajadas": {
@@ -60970,7 +60970,7 @@
         "gameUrlName": "arsenal-vs-manchester-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "79'",
+        "minuto": "89'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60979,14 +60979,14 @@
         "arbitro": "John Brooks"
       },
       "foto2T": {
-        "minuto": "79'",
+        "minuto": "89'",
         "enPausa": false,
         "corners": {
-          "l": 3,
+          "l": 5,
           "v": 2
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 5
         },
         "atajadas": {
@@ -61104,7 +61104,7 @@
           "v": 2
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "tirosArco": {
@@ -61124,7 +61124,7 @@
         "gameUrlName": "celta-vigo-vs-villarreal",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "37'",
+        "minuto": "45+2'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -61288,15 +61288,15 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "tirosArco": {
           "l": 5,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         }
       },
@@ -61308,7 +61308,7 @@
         "gameUrlName": "as-roma-vs-monza",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "47'",
+        "minuto": "57'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
@@ -61317,18 +61317,18 @@
         "arbitro": "Giuseppe Collu"
       },
       "foto2T": {
-        "minuto": "47'",
+        "minuto": "57'",
         "enPausa": false,
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "tirosArco": {
           "l": 5,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         }
       }
@@ -61554,7 +61554,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
@@ -61597,7 +61597,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
