@@ -60763,7 +60763,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 0,
@@ -60786,7 +60786,7 @@
         "gameUrlName": "sunderland-vs-tottenham",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "23'",
+        "minuto": "33'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60804,19 +60804,19 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 0,
           "v": 1
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "atajadas": {
@@ -60832,7 +60832,7 @@
         "gameUrlName": "fulham-vs-bournemouth",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "23'",
+        "minuto": "32'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60863,10 +60863,10 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -60878,7 +60878,7 @@
         "gameUrlName": "crystal-palace-vs-hull-city",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "23'",
+        "minuto": "33'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60901,19 +60901,19 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tirosArco": {
-          "l": 0,
+          "l": 2,
           "v": 2
         },
         "atajadas": {
           "l": 1,
-          "v": 0
+          "v": 2
         }
       },
       "source": {
@@ -60924,7 +60924,7 @@
         "gameUrlName": "brighton-vs-newcastle-united",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "23'",
+        "minuto": "33'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60988,7 +60988,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tarjetas": {
@@ -60996,11 +60996,11 @@
           "v": 2
         },
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 3
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 3
         },
         "atajadas": {
@@ -61016,7 +61016,7 @@
         "gameUrlName": "valencia-vs-osasuna",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "71'",
+        "minuto": "81'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -61025,14 +61025,14 @@
         "arbitro": "Javier Alberola"
       },
       "foto2T": {
-        "minuto": "71'",
+        "minuto": "81'",
         "enPausa": false,
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 3
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 3
         },
         "atajadas": {
@@ -61238,7 +61238,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
@@ -61262,7 +61262,7 @@
         "gameUrlName": "sassuolo-vs-napoli",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "28'",
+        "minuto": "38'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
@@ -61538,7 +61538,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
@@ -61581,7 +61581,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
