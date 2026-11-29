@@ -59577,7 +59577,7 @@
           "v": 3
         },
         "corners": {
-          "l": 6,
+          "l": 7,
           "v": 3
         },
         "tirosArco": {
@@ -59597,7 +59597,7 @@
         "gameUrlName": "rosario-central-vs-barracas-central",
         "statusShort": "TE",
         "statusEnum": 2,
-        "minuto": "95'",
+        "minuto": "105'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": true,
@@ -59628,7 +59628,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 2
+          "v": 1
         },
         "corners": {
           "l": 5,
