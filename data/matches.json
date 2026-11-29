@@ -59595,15 +59595,15 @@
         "leagueName": "Liga Profesional",
         "country": "Argentina",
         "gameUrlName": "rosario-central-vs-barracas-central",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "1'",
         "ronda": "Cuartos de Final",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN Premium",
         "estadio": "Estadio Gigante de Arroyito",
-        "arbitro": "Pablo Dóvalo",
-        "infoDia": "2026-11-29"
+        "arbitro": "Pablo Dóvalo"
       }
     },
     {
@@ -61314,7 +61314,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "corners": {
@@ -61322,12 +61322,12 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -61338,7 +61338,7 @@
         "gameUrlName": "como-vs-juventus",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "10'",
+        "minuto": "20'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
@@ -61522,7 +61522,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": "Reducido - Semifinales",
+        "ronda": null,
         "ganador": null,
         "infoDia": "2026-11-29"
       }
@@ -61565,7 +61565,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": "Reducido - Semifinales",
+        "ronda": null,
         "ganador": null,
         "infoDia": "2026-11-29"
       }
