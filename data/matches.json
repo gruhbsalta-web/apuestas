@@ -61106,15 +61106,31 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "celta-vigo-vs-villarreal",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "48'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "Paramount+, DSports",
         "estadio": "Estadio Abanca-Balaídos",
         "arbitro": "Jon González"
+      },
+      "foto2T": {
+        "minuto": "48'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 1
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
       }
     },
     {
@@ -61268,20 +61284,20 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "corners": {
           "l": 3,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 2
         },
         "atajadas": {
           "l": 2,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -61292,7 +61308,7 @@
         "gameUrlName": "as-roma-vs-monza",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "67'",
+        "minuto": "77'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
@@ -61301,19 +61317,19 @@
         "arbitro": "Giuseppe Collu"
       },
       "foto2T": {
-        "minuto": "67'",
+        "minuto": "77'",
         "enPausa": false,
         "corners": {
           "l": 3,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 2
         },
         "atajadas": {
           "l": 2,
-          "v": 3
+          "v": 4
         }
       }
     },
