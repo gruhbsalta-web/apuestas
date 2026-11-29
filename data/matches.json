@@ -60954,12 +60954,12 @@
           "v": 2
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 5
         },
         "atajadas": {
           "l": 3,
-          "v": 2
+          "v": 3
         }
       },
       "source": {
@@ -60970,7 +60970,7 @@
         "gameUrlName": "arsenal-vs-manchester-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "69'",
+        "minuto": "79'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60979,19 +60979,19 @@
         "arbitro": "John Brooks"
       },
       "foto2T": {
-        "minuto": "69'",
+        "minuto": "79'",
         "enPausa": false,
         "corners": {
           "l": 3,
           "v": 2
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 5
         },
         "atajadas": {
           "l": 3,
-          "v": 2
+          "v": 3
         }
       }
     },
@@ -61096,19 +61096,19 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tarjetas": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "atajadas": {
@@ -61124,7 +61124,7 @@
         "gameUrlName": "celta-vigo-vs-villarreal",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "27'",
+        "minuto": "37'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -61306,15 +61306,31 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "as-roma-vs-monza",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "47'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico (Rome)",
         "arbitro": "Giuseppe Collu"
+      },
+      "foto2T": {
+        "minuto": "47'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 5,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 2
+        }
       }
     },
     {
@@ -61538,7 +61554,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": "Reducido - Semifinales",
+        "ronda": null,
         "ganador": null,
         "infoDia": "2026-11-29"
       }
@@ -61581,7 +61597,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": "Reducido - Semifinales",
+        "ronda": null,
         "ganador": null,
         "infoDia": "2026-11-29"
       }
