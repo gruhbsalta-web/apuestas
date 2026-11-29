@@ -59508,10 +59508,10 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 4
+          "v": 5
         },
         "atajadas": {
-          "l": 4,
+          "l": 5,
           "v": 1
         }
       },
@@ -59521,15 +59521,31 @@
         "leagueName": "Liga Profesional",
         "country": "Argentina",
         "gameUrlName": "velez-sarsfield-vs-independiente",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "48'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": false,
         "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol), Premier Sports Player",
         "estadio": "Jose Amalfitani",
         "arbitro": "Facundo Tello Figueroa"
+      },
+      "foto2T": {
+        "minuto": "48'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 7
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 5
+        },
+        "atajadas": {
+          "l": 5,
+          "v": 1
+        }
       }
     },
     {
