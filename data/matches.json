@@ -61226,7 +61226,7 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 3
         },
         "tirosArco": {
@@ -61244,15 +61244,31 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "sassuolo-vs-napoli",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "52'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "MAPEI Stadium - Città del Tricolore",
         "arbitro": "M. Guida"
+      },
+      "foto2T": {
+        "minuto": "52'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 3
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 0
+        }
       }
     },
     {
@@ -61522,7 +61538,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": "Reducido - Semifinales",
+        "ronda": null,
         "ganador": null,
         "infoDia": "2026-11-29"
       }
@@ -61565,7 +61581,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": "Reducido - Semifinales",
+        "ronda": null,
         "ganador": null,
         "infoDia": "2026-11-29"
       }
