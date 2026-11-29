@@ -60034,19 +60034,19 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 0,
           "v": 1
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "atajadas": {
           "l": 1,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -60057,7 +60057,7 @@
         "gameUrlName": "instituto-ac-cordoba-vs-river-plate",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "49'",
+        "minuto": "59'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": false,
@@ -60066,19 +60066,19 @@
         "arbitro": "Nazareno Arasa"
       },
       "foto2T": {
-        "minuto": "49'",
+        "minuto": "59'",
         "enPausa": false,
         "corners": {
           "l": 0,
           "v": 1
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "atajadas": {
           "l": 1,
-          "v": 0
+          "v": 1
         }
       }
     },
