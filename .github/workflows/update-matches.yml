@@ -135,7 +135,17 @@ jobs:
             ahora=$(date +%s)
             ultima_dur=$((ahora - vuelta_ini))
             echo "Vuelta en ${ultima_dur}s"
-            # fuera de horario (00:00 a 07:59 Argentina, salvo que siga un partido) o cerca del limite de tiempo: terminar
+            # fuera de horario (00:00 a 07:59 Argentina, salvo que siga un partido): si la corrida
+            # todavia tiene tiempo, espera hasta las 08:00 y sigue (GitHub suele largar tarde,
+            # de madrugada, el respaldo de la noche); si no, termina
+            if [ "$hora" -lt 8 ] && [ "$(ritmo vivo)" != "true" ] && [ "$UNA_VEZ" != "true" ]; then
+              ocho=$(TZ=America/Argentina/Buenos_Aires date -d "today 08:00" +%s)
+              if [ $((ocho + 3600)) -lt "$limite" ]; then
+                echo "Fuera de horario: espera hasta las 08:00"
+                sleep $((ocho - $(date +%s) > 0 ? ocho - $(date +%s) : 0))
+                continue
+              fi
+            fi
             if { [ "$hora" -lt 8 ] && [ "$(ritmo vivo)" != "true" ]; } || [ $((ahora + intervalo)) -ge "$limite" ]; then
               echo "Fin del bucle (hora $hora, limite de tiempo o fuera de horario)"
               break

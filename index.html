@@ -3747,6 +3747,7 @@ async function leerEstado(){
       if(document.getElementById("view-prode").classList.contains("active") && !prode.editando) renderProde();
     }
     ultimaVista = e.ultima;
+    relanzarSiHaceFalta();
   }catch(err){ /* sin red: se reintenta */ }
 }
 function pintarSync(){
@@ -3824,6 +3825,40 @@ const REPO_API = "https://api.github.com/repos/gruhbsalta-web/apuestas/actions/w
 let pedidoManual = null;
 function leerLlave(){ try{ return localStorage.getItem(LLAVE_KEY) || ""; }catch(e){ return ""; } }
 function guardarLlave(v){ try{ if(v) localStorage.setItem(LLAVE_KEY, v); else localStorage.removeItem(LLAVE_KEY); }catch(e){} }
+
+function dispararWorkflow(llave, unaVez){
+  return fetch(REPO_API, {
+    method:"POST",
+    headers:{ "Authorization":"Bearer " + llave, "Accept":"application/vnd.github+json", "X-GitHub-Api-Version":"2022-11-28", "Content-Type":"application/json" },
+    body: JSON.stringify({ref:"master", inputs:{una_vez: unaVez ? "true" : "false"}})
+  });
+}
+// Si la app ve los datos atrasados (más de 3 vueltas sin actualizar) entre las 08:00 y
+// las 24:00, lanza sola el actualizador con la llave del celular: una vuelta ya y el bucle.
+// Como mucho una vez cada 20 minutos (se recuerda en el celular).
+const AUTO_KEY = "laFijaAutoRelanzo";
+async function relanzarSiHaceFalta(){
+  if(MODO_STATS || pedidoManual || !estadoSync) return;
+  const llave = leerLlave();
+  if(!llave) return;
+  const hora = Number(new Date().toLocaleString("en-US", {timeZone:"America/Argentina/Buenos_Aires", hour:"2-digit", hour12:false})) % 24;
+  if(hora < 8) return;
+  const intervalo = (estadoSync.intervaloMin || 10) * 60000;
+  const atraso = Date.now() - new Date(estadoSync.proxima).getTime();
+  if(!(atraso > 3 * intervalo && atraso > 10 * 60000)) return;
+  let ultimo = 0; try{ ultimo = Number(localStorage.getItem(AUTO_KEY)) || 0; }catch(e){}
+  if(Date.now() - ultimo < 20 * 60000) return;
+  try{ localStorage.setItem(AUTO_KEY, String(Date.now())); }catch(e){}
+  try{
+    const r = await dispararWorkflow(llave, true);
+    if(r.status === 204){
+      dispararWorkflow(llave, false).catch(()=>{});
+      pedidoManual = Date.now();
+      const b = document.getElementById("btn-actualizar-ya"); if(b) b.classList.add("girando");
+      pintarSync();
+    }
+  }catch(e){ /* sin red: se reintenta en 20 min */ }
+}
 
 async function pedirActualizacion(){
   const llave = leerLlave();
