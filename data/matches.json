@@ -60759,7 +60759,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 1,
@@ -60771,7 +60771,7 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
@@ -60786,7 +60786,7 @@
         "gameUrlName": "sunderland-vs-tottenham",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "33'",
+        "minuto": "43'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60808,7 +60808,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "corners": {
@@ -60817,10 +60817,10 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -60832,7 +60832,7 @@
         "gameUrlName": "fulham-vs-bournemouth",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "32'",
+        "minuto": "42'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60851,19 +60851,19 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 2,
-          "v": 1
+          "v": 3
         },
         "tirosArco": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
           "l": 1,
@@ -60878,7 +60878,7 @@
         "gameUrlName": "crystal-palace-vs-hull-city",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "33'",
+        "minuto": "43'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60924,7 +60924,7 @@
         "gameUrlName": "brighton-vs-newcastle-united",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "33'",
+        "minuto": "43'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -60989,22 +60989,22 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "corners": {
-          "l": 5,
-          "v": 3
+          "l": 6,
+          "v": 4
         },
         "tirosArco": {
           "l": 2,
-          "v": 3
+          "v": 5
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 1
         }
       },
@@ -61016,7 +61016,7 @@
         "gameUrlName": "valencia-vs-osasuna",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "81'",
+        "minuto": "90+1'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -61025,18 +61025,18 @@
         "arbitro": "Javier Alberola"
       },
       "foto2T": {
-        "minuto": "81'",
+        "minuto": "90+1'",
         "enPausa": false,
         "corners": {
-          "l": 5,
-          "v": 3
+          "l": 6,
+          "v": 4
         },
         "tirosArco": {
           "l": 2,
-          "v": 3
+          "v": 5
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 1
         }
       }
@@ -61230,7 +61230,7 @@
       "local": "Sassuolo",
       "visitante": "Napoli",
       "fechaHora": "2026-11-29T11:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -61243,14 +61243,14 @@
         },
         "corners": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
+          "l": 2,
           "v": 0
         }
       },
@@ -61260,9 +61260,9 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "sassuolo-vs-napoli",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "38'",
+        "minuto": "45'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
