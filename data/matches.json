@@ -60938,7 +60938,7 @@
       "local": "Arsenal",
       "visitante": "Manchester City",
       "fechaHora": "2026-11-29T13:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -60946,7 +60946,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "corners": {
@@ -60968,9 +60968,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "arsenal-vs-manchester-city",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+3'",
+        "minuto": "45'",
         "ronda": "Fecha 12",
         "ganador": null,
         "alargue": false,
@@ -61264,7 +61264,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
@@ -61276,12 +61276,12 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
+          "l": 4,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 2
         }
       },
       "source": {
@@ -61292,7 +61292,7 @@
         "gameUrlName": "as-roma-vs-monza",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "18'",
+        "minuto": "28'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
