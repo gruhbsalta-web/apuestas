@@ -60703,14 +60703,14 @@
         },
         "corners": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         }
       },
@@ -60722,7 +60722,7 @@
         "gameUrlName": "boca-juniors-vs-gimnasia-la-plata",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "59'",
+        "minuto": "69'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": false,
@@ -60731,18 +60731,18 @@
         "arbitro": "Darío Herrera"
       },
       "foto2T": {
-        "minuto": "59'",
+        "minuto": "69'",
         "enPausa": false,
         "corners": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         }
       }
@@ -61566,7 +61566,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
@@ -61609,7 +61609,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
