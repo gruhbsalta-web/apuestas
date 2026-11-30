@@ -61373,28 +61373,28 @@
       "local": "RCD Espanyol",
       "visitante": "Getafe CF",
       "fechaHora": "2026-11-30T17:00",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 3
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 4,
+          "v": 3
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 3
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 3
         }
       },
       "source": {
@@ -61403,15 +61403,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "espanyol-vs-getafe",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 14",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "RCDE Stadium",
-        "arbitro": "Juan Martínez",
-        "infoDia": "2026-11-30"
+        "arbitro": "Juan Martínez"
       }
     },
     {
@@ -61419,28 +61419,28 @@
       "local": "Lecce",
       "visitante": "Atalanta",
       "fechaHora": "2026-11-30T14:30",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 2
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 1
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 10,
+          "v": 2
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 8,
+          "v": 4
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 7
         }
       },
       "source": {
@@ -61449,15 +61449,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "lecce-vs-atalanta",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 13",
-        "ganador": null,
+        "ganador": 2,
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Ettore Giardiniero - Via del Mare",
-        "arbitro": "Mattia Drigo",
-        "infoDia": "2026-11-30"
+        "arbitro": "Mattia Drigo"
       }
     },
     {
@@ -61465,28 +61465,28 @@
       "local": "Cagliari",
       "visitante": "AC Milan",
       "fechaHora": "2026-11-30T16:45",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 7
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 4
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 3
         }
       },
       "source": {
@@ -61495,15 +61495,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "cagliari-vs-ac-milan",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 13",
-        "ganador": null,
+        "ganador": 2,
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Unipol Domus",
-        "arbitro": "Marco Di Bello",
-        "infoDia": "2026-11-30"
+        "arbitro": "Marco Di Bello"
       }
     },
     {
@@ -61630,7 +61630,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-30"
       }
