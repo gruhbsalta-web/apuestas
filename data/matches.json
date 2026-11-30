@@ -60720,9 +60720,9 @@
         "leagueName": "Liga Profesional",
         "country": "Argentina",
         "gameUrlName": "boca-juniors-vs-gimnasia-la-plata",
-        "statusShort": "2°",
+        "statusShort": "Antes de TE",
         "statusEnum": 2,
-        "minuto": "89'",
+        "minuto": "90'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": false,
@@ -60731,8 +60731,8 @@
         "arbitro": "Darío Herrera"
       },
       "foto2T": {
-        "minuto": "89'",
-        "enPausa": false,
+        "minuto": "90'",
+        "enPausa": true,
         "corners": {
           "l": 5,
           "v": 4
