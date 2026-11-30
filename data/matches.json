@@ -60694,7 +60694,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -60702,11 +60702,11 @@
           "v": 2
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 4
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 3
         },
         "atajadas": {
@@ -60720,12 +60720,12 @@
         "leagueName": "Liga Profesional",
         "country": "Argentina",
         "gameUrlName": "boca-juniors-vs-gimnasia-la-plata",
-        "statusShort": "Antes de TE",
+        "statusShort": "TE",
         "statusEnum": 2,
-        "minuto": "90'",
+        "minuto": "98'",
         "ronda": "Cuartos de Final",
         "ganador": null,
-        "alargue": false,
+        "alargue": true,
         "tv": "ESPN, Disney+ Estándar, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol), Como TV, Sportdigital, Sportdigital",
         "estadio": "Estadio Alberto José Armando",
         "arbitro": "Darío Herrera"
@@ -60745,6 +60745,30 @@
           "l": 3,
           "v": 4
         }
+      },
+      "stats90": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 2,
+          "v": 2
+        },
+        "corners": {
+          "l": 5,
+          "v": 4
+        },
+        "tirosArco": {
+          "l": 4,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 3,
+          "v": 4
+        },
+        "foto": "90'",
+        "aprox": []
       }
     },
     {
