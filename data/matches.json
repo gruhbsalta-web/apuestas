@@ -60707,10 +60707,10 @@
         },
         "tirosArco": {
           "l": 5,
-          "v": 4
+          "v": 5
         },
         "atajadas": {
-          "l": 4,
+          "l": 5,
           "v": 4
         }
       },
@@ -60722,7 +60722,7 @@
         "gameUrlName": "boca-juniors-vs-gimnasia-la-plata",
         "statusShort": "TE",
         "statusEnum": 2,
-        "minuto": "105'",
+        "minuto": "114'",
         "ronda": "Cuartos de Final",
         "ganador": null,
         "alargue": true,
@@ -61590,7 +61590,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
@@ -61633,7 +61633,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Semifinales",
         "ganador": null,
         "infoDia": "2026-11-29"
       }
