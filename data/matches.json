@@ -61544,7 +61544,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": "Reducido - Semifinales",
+        "ronda": null,
         "ganador": null,
         "infoDia": "2026-11-30"
       }
@@ -61587,7 +61587,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": "Reducido - Semifinales",
+        "ronda": null,
         "ganador": null,
         "infoDia": "2026-11-30"
       }
@@ -62266,6 +62266,49 @@
         "ronda": "Fecha 23",
         "ganador": null,
         "estadio": "Spotify Camp Nou",
+        "infoDia": "2026-11-30"
+      }
+    },
+    {
+      "id": "promiedos_ejadcgb",
+      "local": "Rosario Central",
+      "visitante": "Boca Juniors",
+      "fechaHora": "2026-12-06T11:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "hc",
+        "leagueName": "Liga Profesional",
+        "country": "Argentina",
+        "gameUrlName": "rosario-central-vs-boca-juniors",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": null,
+        "ganador": null,
         "infoDia": "2026-11-30"
       }
     }
