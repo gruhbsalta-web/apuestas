@@ -59524,7 +59524,7 @@
         "statusShort": "Por penales",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Cuartos de Final",
+        "ronda": "Semifinales",
         "ganador": 2,
         "alargue": true,
         "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol), Premier Sports Player",
@@ -59598,7 +59598,7 @@
         "statusShort": "Por penales",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Cuartos de Final",
+        "ronda": "Semifinales",
         "ganador": 1,
         "alargue": true,
         "tv": "ESPN Premium",
@@ -60084,7 +60084,7 @@
         "country": "Argentina",
         "gameUrlName": "instituto-ac-cordoba-vs-river-plate",
         "statusShort": "Final",
-        "ronda": "Cuartos de Final"
+        "ronda": "Semifinales"
       }
     },
     {
@@ -60721,7 +60721,7 @@
         "country": "Argentina",
         "gameUrlName": "boca-juniors-vs-gimnasia-la-plata",
         "statusShort": "En Tiempo Extra",
-        "ronda": "Cuartos de Final"
+        "ronda": "Semifinales"
       }
     },
     {
