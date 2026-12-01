@@ -61546,7 +61546,9 @@
         "minuto": "",
         "ronda": "Reducido - Semifinales",
         "ganador": null,
-        "infoDia": "2026-11-30"
+        "tv": "LPF Premium",
+        "estadio": "Estadio Brigadier General Estanislao López",
+        "infoDia": "2026-12-01"
       }
     },
     {
@@ -61589,7 +61591,9 @@
         "minuto": "",
         "ronda": "Reducido - Semifinales",
         "ganador": null,
-        "infoDia": "2026-11-30"
+        "tv": "LPF Premium",
+        "estadio": "Estadio Abel Sastre",
+        "infoDia": "2026-12-01"
       }
     },
     {
@@ -61632,7 +61636,8 @@
         "minuto": "",
         "ronda": "Reducido - Semifinales",
         "ganador": null,
-        "infoDia": "2026-11-30"
+        "estadio": "Estadio Don León Kolbovski",
+        "infoDia": "2026-12-01"
       }
     },
     {
@@ -61675,7 +61680,8 @@
         "minuto": "",
         "ronda": "Reducido - Semifinales",
         "ganador": null,
-        "infoDia": "2026-11-30"
+        "estadio": "Estadio 20 de Octubre",
+        "infoDia": "2026-12-01"
       }
     },
     {
@@ -61721,7 +61727,7 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Coventry Building Society Arena",
         "arbitro": "Andrew Kitchen",
-        "infoDia": "2026-11-30"
+        "infoDia": "2026-12-01"
       }
     },
     {
@@ -61765,7 +61771,7 @@
         "ronda": null,
         "ganador": null,
         "estadio": "Estadio Monumental",
-        "infoDia": "2026-11-30"
+        "infoDia": "2026-12-01"
       }
     },
     {
@@ -61810,7 +61816,7 @@
         "ganador": null,
         "tv": "TyC Sports, TyC Sports Play",
         "estadio": "Estadio Madre de Ciudades",
-        "infoDia": "2026-11-30"
+        "infoDia": "2026-12-01"
       }
     },
     {
@@ -61853,10 +61859,10 @@
         "minuto": "",
         "ronda": "Fecha 13",
         "ganador": null,
-        "tv": "Disney+ Estándar",
+        "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Etihad Stadium",
         "arbitro": "Chris Kavanagh",
-        "infoDia": "2026-11-30"
+        "infoDia": "2026-12-01"
       }
     },
     {
@@ -61899,10 +61905,10 @@
         "minuto": "",
         "ronda": "Fecha 13",
         "ganador": null,
-        "tv": "Disney+ Estándar",
+        "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Anfield",
         "arbitro": "Lewis Smith",
-        "infoDia": "2026-11-30"
+        "infoDia": "2026-12-01"
       }
     },
     {
@@ -61945,10 +61951,10 @@
         "minuto": "",
         "ronda": "Fecha 13",
         "ganador": null,
-        "tv": "Disney+ Estándar",
+        "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "MKM Stadium",
         "arbitro": "Craig Pawson",
-        "infoDia": "2026-11-30"
+        "infoDia": "2026-12-01"
       }
     },
     {
@@ -61991,10 +61997,10 @@
         "minuto": "",
         "ronda": "Fecha 13",
         "ganador": null,
-        "tv": "Disney+ Estándar",
+        "tv": "ESPN 3, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stamford Bridge",
         "arbitro": "Thomas Kirk",
-        "infoDia": "2026-11-30"
+        "infoDia": "2026-12-01"
       }
     },
     {
@@ -62037,10 +62043,10 @@
         "minuto": "",
         "ronda": "Fecha 13",
         "ganador": null,
-        "tv": "Disney+ Estándar",
+        "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "St. James' Park",
         "arbitro": "Darren England",
-        "infoDia": "2026-11-30"
+        "infoDia": "2026-12-01"
       }
     },
     {
@@ -62083,10 +62089,10 @@
         "minuto": "",
         "ronda": "Fecha 13",
         "ganador": null,
-        "tv": "ESPN, Disney+ Estándar",
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Gtech Community Stadium",
         "arbitro": "Samuel Barrott",
-        "infoDia": "2026-11-30"
+        "infoDia": "2026-12-01"
       }
     },
     {
@@ -62129,10 +62135,10 @@
         "minuto": "",
         "ronda": "Fecha 13",
         "ganador": null,
-        "tv": "Disney+ Estándar",
+        "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Villa Park",
         "arbitro": "Thomas Bramall",
-        "infoDia": "2026-11-30"
+        "infoDia": "2026-12-01"
       }
     },
     {
@@ -62175,10 +62181,10 @@
         "minuto": "",
         "ronda": "Fecha 13",
         "ganador": null,
-        "tv": "Disney+ Estándar",
+        "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Vitality Stadium",
         "arbitro": "Tony Harrington",
-        "infoDia": "2026-11-30"
+        "infoDia": "2026-12-01"
       }
     },
     {
@@ -62221,8 +62227,9 @@
         "minuto": "",
         "ronda": "Fecha 23",
         "ganador": null,
+        "tv": "ESPN, Disney+ Premium",
         "estadio": "Estadio Municipal de Anoeta",
-        "infoDia": "2026-11-30"
+        "infoDia": "2026-12-01"
       }
     },
     {
@@ -62265,8 +62272,9 @@
         "minuto": "",
         "ronda": "Fecha 23",
         "ganador": null,
+        "tv": "DSports",
         "estadio": "Spotify Camp Nou",
-        "infoDia": "2026-11-30"
+        "infoDia": "2026-12-01"
       }
     },
     {
@@ -62309,17 +62317,63 @@
         "minuto": "",
         "ronda": null,
         "ganador": null,
-        "infoDia": "2026-11-30"
+        "infoDia": "2026-12-01"
+      }
+    },
+    {
+      "id": "promiedos_ehebjhc",
+      "local": "Tottenham",
+      "visitante": "Fulham",
+      "fechaHora": "2026-12-03T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "tottenham-vs-fulham",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 13",
+        "ganador": null,
+        "tv": "ESPN, ESPN 2, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Tottenham Hotspur Stadium",
+        "arbitro": "P. Tierney",
+        "infoDia": "2026-12-01"
       }
     }
   ],
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-11-30",
-    "h": "2026-11-30",
-    "bb": "2026-11-30",
-    "bh": "2026-11-30"
+    "fhc": "2026-12-01",
+    "h": "2026-12-01",
+    "bb": "2026-12-01",
+    "bh": "2026-12-01"
   },
   "apuestasCargar": [
     {
