@@ -61548,7 +61548,8 @@
         "ganador": null,
         "tv": "LPF Premium",
         "estadio": "Estadio Brigadier General Estanislao López",
-        "infoDia": "2026-12-01"
+        "arbitro": "Pablo Dóvalo",
+        "infoDia": "2026-12-02"
       }
     },
     {
@@ -61593,7 +61594,8 @@
         "ganador": null,
         "tv": "LPF Premium",
         "estadio": "Estadio Abel Sastre",
-        "infoDia": "2026-12-01"
+        "arbitro": "Pablo Giménez",
+        "infoDia": "2026-12-02"
       }
     },
     {
@@ -61637,7 +61639,7 @@
         "ronda": "Reducido - Semifinales",
         "ganador": null,
         "estadio": "Estadio Don León Kolbovski",
-        "infoDia": "2026-12-01"
+        "infoDia": "2026-12-02"
       }
     },
     {
@@ -61681,53 +61683,7 @@
         "ronda": "Reducido - Semifinales",
         "ganador": null,
         "estadio": "Estadio 20 de Octubre",
-        "infoDia": "2026-12-01"
-      }
-    },
-    {
-      "id": "promiedos_ehebjhh",
-      "local": "Coventry",
-      "visitante": "Ipswich",
-      "fechaHora": "2026-12-01T17:00",
-      "finPrimerTiempo": false,
-      "finPartido": false,
-      "stats": {
-        "goles": {
-          "l": 0,
-          "v": 0
-        },
-        "tarjetas": {
-          "l": 0,
-          "v": 0
-        },
-        "corners": {
-          "l": 0,
-          "v": 0
-        },
-        "tirosArco": {
-          "l": 0,
-          "v": 0
-        },
-        "atajadas": {
-          "l": 0,
-          "v": 0
-        }
-      },
-      "source": {
-        "provider": "promiedos",
-        "leagueId": "h",
-        "leagueName": "Premier League",
-        "country": "Inglaterra",
-        "gameUrlName": "coventry-vs-ipswich",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
-        "ronda": "Fecha 13",
-        "ganador": null,
-        "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
-        "estadio": "Coventry Building Society Arena",
-        "arbitro": "Andrew Kitchen",
-        "infoDia": "2026-12-01"
+        "infoDia": "2026-12-02"
       }
     },
     {
@@ -61770,8 +61726,10 @@
         "minuto": "",
         "ronda": null,
         "ganador": null,
+        "tv": "ESPN Premium, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
         "estadio": "Estadio Monumental",
-        "infoDia": "2026-12-01"
+        "arbitro": "Hernán Mastrángelo",
+        "infoDia": "2026-12-02"
       }
     },
     {
@@ -61816,7 +61774,8 @@
         "ganador": null,
         "tv": "TyC Sports, TyC Sports Play",
         "estadio": "Estadio Madre de Ciudades",
-        "infoDia": "2026-12-01"
+        "arbitro": "Leandro Rey Hilfer",
+        "infoDia": "2026-12-02"
       }
     },
     {
@@ -61862,7 +61821,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Etihad Stadium",
         "arbitro": "Chris Kavanagh",
-        "infoDia": "2026-12-01"
+        "infoDia": "2026-12-02"
       }
     },
     {
@@ -61908,7 +61867,7 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Anfield",
         "arbitro": "Lewis Smith",
-        "infoDia": "2026-12-01"
+        "infoDia": "2026-12-02"
       }
     },
     {
@@ -61954,7 +61913,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "MKM Stadium",
         "arbitro": "Craig Pawson",
-        "infoDia": "2026-12-01"
+        "infoDia": "2026-12-02"
       }
     },
     {
@@ -62000,7 +61959,7 @@
         "tv": "ESPN 3, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stamford Bridge",
         "arbitro": "Thomas Kirk",
-        "infoDia": "2026-12-01"
+        "infoDia": "2026-12-02"
       }
     },
     {
@@ -62046,7 +62005,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "St. James' Park",
         "arbitro": "Darren England",
-        "infoDia": "2026-12-01"
+        "infoDia": "2026-12-02"
       }
     },
     {
@@ -62092,7 +62051,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Gtech Community Stadium",
         "arbitro": "Samuel Barrott",
-        "infoDia": "2026-12-01"
+        "infoDia": "2026-12-02"
       }
     },
     {
@@ -62138,7 +62097,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Villa Park",
         "arbitro": "Thomas Bramall",
-        "infoDia": "2026-12-01"
+        "infoDia": "2026-12-02"
       }
     },
     {
@@ -62184,7 +62143,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Vitality Stadium",
         "arbitro": "Tony Harrington",
-        "infoDia": "2026-12-01"
+        "infoDia": "2026-12-02"
       }
     },
     {
@@ -62229,7 +62188,8 @@
         "ganador": null,
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Estadio Municipal de Anoeta",
-        "infoDia": "2026-12-01"
+        "arbitro": "José Sánchez",
+        "infoDia": "2026-12-02"
       }
     },
     {
@@ -62272,9 +62232,10 @@
         "minuto": "",
         "ronda": "Fecha 23",
         "ganador": null,
-        "tv": "DSports",
+        "tv": "Paramount+, DSports",
         "estadio": "Spotify Camp Nou",
-        "infoDia": "2026-12-01"
+        "arbitro": "José Luis Munuera Montero",
+        "infoDia": "2026-12-02"
       }
     },
     {
@@ -62317,7 +62278,9 @@
         "minuto": "",
         "ronda": null,
         "ganador": null,
-        "infoDia": "2026-12-01"
+        "estadio": "Estadio Gigante de Arroyito",
+        "arbitro": "Facundo Tello Figueroa",
+        "infoDia": "2026-12-02"
       }
     },
     {
@@ -62363,17 +62326,153 @@
         "tv": "ESPN, ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Tottenham Hotspur Stadium",
         "arbitro": "P. Tierney",
-        "infoDia": "2026-12-01"
+        "infoDia": "2026-12-02"
+      }
+    },
+    {
+      "id": "promiedos_ehebjhh",
+      "local": "Coventry",
+      "visitante": "Ipswich",
+      "fechaHora": "2026-12-01T17:00",
+      "finPrimerTiempo": true,
+      "finPartido": true,
+      "stats": {
+        "goles": {
+          "l": 2,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 2
+        },
+        "corners": {
+          "l": 4,
+          "v": 7
+        },
+        "tirosArco": {
+          "l": 8,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 6
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "coventry-vs-ipswich",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
+        "ronda": "Fecha 13",
+        "ganador": 1,
+        "alargue": false,
+        "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Coventry Building Society Arena",
+        "arbitro": "Andrew Kitchen"
+      }
+    },
+    {
+      "id": "promiedos_ehfahhb",
+      "local": "Alavés",
+      "visitante": "RCD Espanyol",
+      "fechaHora": "2026-12-04T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bb",
+        "leagueName": "La Liga",
+        "country": "España",
+        "gameUrlName": "alaves-vs-espanyol",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 15",
+        "ganador": null,
+        "tv": "ESPN 3, Disney+ Premium",
+        "estadio": "Estadio de Mendizorroza",
+        "infoDia": "2026-12-02"
+      }
+    },
+    {
+      "id": "promiedos_ehdcgba",
+      "local": "Bologna",
+      "visitante": "AS Roma",
+      "fechaHora": "2026-12-04T16:45",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bh",
+        "leagueName": "Serie A",
+        "country": "Italia",
+        "gameUrlName": "bologna-vs-as-roma",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 14",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Stadio Renato Dall'Ara",
+        "infoDia": "2026-12-02"
       }
     }
   ],
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-01",
-    "h": "2026-12-01",
-    "bb": "2026-12-01",
-    "bh": "2026-12-01"
+    "fhc": "2026-12-02",
+    "h": "2026-12-02",
+    "bb": "2026-12-02",
+    "bh": "2026-12-02"
   },
   "apuestasCargar": [
     {
