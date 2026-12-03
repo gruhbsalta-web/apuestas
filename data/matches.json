@@ -61723,15 +61723,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "tottenham-vs-fulham",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 13",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Tottenham Hotspur Stadium",
-        "arbitro": "P. Tierney",
-        "infoDia": "2026-12-03"
+        "arbitro": "P. Tierney"
       }
     },
     {
