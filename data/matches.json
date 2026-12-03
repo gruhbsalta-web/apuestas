@@ -61698,7 +61698,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 1,
@@ -61710,7 +61710,7 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
@@ -61725,7 +61725,7 @@
         "gameUrlName": "tottenham-vs-fulham",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "20'",
+        "minuto": "30'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
