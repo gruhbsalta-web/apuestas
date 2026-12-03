@@ -61702,10 +61702,10 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "tirosArco": {
@@ -61725,7 +61725,7 @@
         "gameUrlName": "tottenham-vs-fulham",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "30'",
+        "minuto": "40'",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
