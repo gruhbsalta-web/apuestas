@@ -61786,14 +61786,14 @@
       "visitante": "RCD Espanyol",
       "fechaHora": "2026-12-04T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 3,
+          "l": 2,
           "v": 2
         },
         "tarjetas": {
-          "l": 3,
+          "l": 4,
           "v": 3
         },
         "corners": {
@@ -61806,7 +61806,7 @@
         },
         "atajadas": {
           "l": 2,
-          "v": 2
+          "v": 3
         }
       },
       "source": {
@@ -61815,31 +61815,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "alaves-vs-espanyol",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+8'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio de Mendizorroza",
         "arbitro": "Alejandro Hernández"
-      },
-      "foto2T": {
-        "minuto": "90+8'",
-        "enPausa": false,
-        "corners": {
-          "l": 9,
-          "v": 7
-        },
-        "tirosArco": {
-          "l": 5,
-          "v": 4
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 2
-        }
       }
     },
     {
