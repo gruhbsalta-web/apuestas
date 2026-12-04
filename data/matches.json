@@ -61790,23 +61790,23 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
-          "l": 6,
+          "l": 8,
           "v": 7
         },
         "tirosArco": {
-          "l": 2,
-          "v": 3
+          "l": 3,
+          "v": 4
         },
         "atajadas": {
           "l": 2,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -61817,7 +61817,7 @@
         "gameUrlName": "alaves-vs-espanyol",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "68'",
+        "minuto": "78'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -61826,19 +61826,19 @@
         "arbitro": "Alejandro Hernández"
       },
       "foto2T": {
-        "minuto": "68'",
+        "minuto": "78'",
         "enPausa": false,
         "corners": {
-          "l": 6,
+          "l": 8,
           "v": 7
         },
         "tirosArco": {
-          "l": 2,
-          "v": 3
+          "l": 3,
+          "v": 4
         },
         "atajadas": {
           "l": 2,
-          "v": 1
+          "v": 2
         }
       }
     },
@@ -61848,7 +61848,7 @@
       "visitante": "AS Roma",
       "fechaHora": "2026-12-04T16:45",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
@@ -61856,18 +61856,18 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 3
+          "v": 5
         },
         "corners": {
           "l": 3,
-          "v": 9
+          "v": 10
         },
         "tirosArco": {
           "l": 7,
-          "v": 5
+          "v": 4
         },
         "atajadas": {
-          "l": 5,
+          "l": 4,
           "v": 6
         }
       },
@@ -61877,31 +61877,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "bologna-vs-as-roma",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "89'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Renato Dall'Ara",
         "arbitro": "Matteo Marcenaro"
-      },
-      "foto2T": {
-        "minuto": "89'",
-        "enPausa": false,
-        "corners": {
-          "l": 3,
-          "v": 9
-        },
-        "tirosArco": {
-          "l": 7,
-          "v": 5
-        },
-        "atajadas": {
-          "l": 5,
-          "v": 6
-        }
       }
     },
     {
