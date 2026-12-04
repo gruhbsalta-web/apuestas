@@ -61790,19 +61790,19 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
           "v": 0
         },
         "corners": {
-          "l": 4,
-          "v": 2
+          "l": 5,
+          "v": 3
         },
         "tirosArco": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
           "l": 1,
@@ -61817,7 +61817,7 @@
         "gameUrlName": "alaves-vs-espanyol",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "41'",
+        "minuto": "45+6'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -61840,7 +61840,7 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 2,
@@ -61861,15 +61861,31 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "bologna-vs-as-roma",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "49'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Renato Dall'Ara",
         "arbitro": "Matteo Marcenaro"
+      },
+      "foto2T": {
+        "minuto": "49'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 3
+        },
+        "tirosArco": {
+          "l": 4,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 3
+        }
       }
     },
     {
