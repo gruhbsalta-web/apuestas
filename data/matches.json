@@ -61815,15 +61815,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "alaves-vs-espanyol",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "1'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio de Mendizorroza",
-        "arbitro": "Alejandro Hernández",
-        "infoDia": "2026-12-04"
+        "arbitro": "Alejandro Hernández"
       }
     },
     {
@@ -61843,8 +61843,8 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "tirosArco": {
           "l": 2,
@@ -61863,7 +61863,7 @@
         "gameUrlName": "bologna-vs-as-roma",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "6'",
+        "minuto": "16'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
