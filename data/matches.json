@@ -61797,15 +61797,15 @@
           "v": 0
         },
         "corners": {
-          "l": 5,
-          "v": 6
+          "l": 6,
+          "v": 7
         },
         "tirosArco": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         }
       },
@@ -61817,7 +61817,7 @@
         "gameUrlName": "alaves-vs-espanyol",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "58'",
+        "minuto": "68'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -61826,18 +61826,18 @@
         "arbitro": "Alejandro Hernández"
       },
       "foto2T": {
-        "minuto": "58'",
+        "minuto": "68'",
         "enPausa": false,
         "corners": {
-          "l": 5,
-          "v": 6
+          "l": 6,
+          "v": 7
         },
         "tirosArco": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         }
       }
@@ -61860,15 +61860,15 @@
         },
         "corners": {
           "l": 3,
-          "v": 8
+          "v": 9
         },
         "tirosArco": {
-          "l": 6,
-          "v": 4
+          "l": 7,
+          "v": 5
         },
         "atajadas": {
-          "l": 4,
-          "v": 5
+          "l": 5,
+          "v": 6
         }
       },
       "source": {
@@ -61879,7 +61879,7 @@
         "gameUrlName": "bologna-vs-as-roma",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "79'",
+        "minuto": "89'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -61888,19 +61888,19 @@
         "arbitro": "Matteo Marcenaro"
       },
       "foto2T": {
-        "minuto": "79'",
+        "minuto": "89'",
         "enPausa": false,
         "corners": {
           "l": 3,
-          "v": 8
+          "v": 9
         },
         "tirosArco": {
-          "l": 6,
-          "v": 4
+          "l": 7,
+          "v": 5
         },
         "atajadas": {
-          "l": 4,
-          "v": 5
+          "l": 5,
+          "v": 6
         }
       }
     },
