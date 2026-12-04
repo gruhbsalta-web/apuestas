@@ -61789,7 +61789,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -61798,7 +61798,7 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -61817,7 +61817,7 @@
         "gameUrlName": "alaves-vs-espanyol",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "1'",
+        "minuto": "11'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -61848,10 +61848,10 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         }
       },
@@ -61863,7 +61863,7 @@
         "gameUrlName": "bologna-vs-as-roma",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "16'",
+        "minuto": "26'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
