@@ -61548,7 +61548,7 @@
         "ganador": null,
         "tv": "LPF Premium",
         "estadio": "Estadio Don León Kolbovski",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -61593,7 +61593,7 @@
         "ganador": null,
         "tv": "LPF Premium",
         "estadio": "Estadio 20 de Octubre",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -61639,7 +61639,7 @@
         "tv": "ESPN Premium, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
         "estadio": "Estadio Monumental",
         "arbitro": "Hernán Mastrángelo",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -61685,7 +61685,7 @@
         "tv": "ESPN Premium, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
         "estadio": "Estadio Gigante de Arroyito",
         "arbitro": "Facundo Tello Figueroa",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -61694,26 +61694,26 @@
       "visitante": "Fulham",
       "fechaHora": "2026-12-03T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "corners": {
-          "l": 2,
+          "l": 5,
           "v": 1
         },
         "tirosArco": {
-          "l": 0,
-          "v": 2
+          "l": 1,
+          "v": 4
         },
         "atajadas": {
-          "l": 1,
+          "l": 3,
           "v": 0
         }
       },
@@ -61723,9 +61723,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "tottenham-vs-fulham",
-        "statusShort": "ET",
-        "statusEnum": 2,
-        "minuto": "45'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 13",
         "ganador": null,
         "alargue": false,
@@ -61822,7 +61822,8 @@
         "ganador": null,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio de Mendizorroza",
-        "infoDia": "2026-12-03"
+        "arbitro": "Alejandro Hernández",
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -61868,7 +61869,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Renato Dall'Ara",
         "arbitro": "Matteo Marcenaro",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -62406,7 +62407,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stamford Bridge",
         "arbitro": "Simon Hooper",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -62449,10 +62450,10 @@
         "minuto": "",
         "ronda": "Fecha 14",
         "ganador": null,
-        "tv": "Disney+ Premium, Disney+ Estándar",
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Old Trafford",
         "arbitro": "Andrew Madley",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -62498,7 +62499,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Elland Road",
         "arbitro": "Joshua Smith",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -62544,7 +62545,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Villa Park",
         "arbitro": "Stuart Attwell",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -62590,7 +62591,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Vitality Stadium",
         "arbitro": "John Brooks",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -62633,10 +62634,10 @@
         "minuto": "",
         "ronda": "Fecha 14",
         "ganador": null,
-        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "tv": "ESPN, ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "The City Ground",
         "arbitro": "Chris Kavanagh",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -62682,7 +62683,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Gtech Community Stadium",
         "arbitro": "Jarred Gillett",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -62817,9 +62818,9 @@
         "minuto": "",
         "ronda": "Fecha 15",
         "ganador": null,
-        "tv": "Paramount+, DSports",
+        "tv": " , DSports",
         "estadio": "Campos de Sport de El Sardinero",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -62862,9 +62863,9 @@
         "minuto": "",
         "ronda": "Fecha 15",
         "ganador": null,
-        "tv": "Disney+ Premium",
+        "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio de Vallecas",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -62907,9 +62908,9 @@
         "minuto": "",
         "ronda": "Fecha 15",
         "ganador": null,
-        "tv": "Disney+ Premium",
+        "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio de la Cerámica",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -62952,9 +62953,9 @@
         "minuto": "",
         "ronda": "Fecha 15",
         "ganador": null,
-        "tv": "Disney+ Premium",
+        "tv": "ESPN, Disney+ Premium",
         "estadio": "Spotify Camp Nou",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -62997,10 +62998,10 @@
         "minuto": "",
         "ronda": "Fecha 14",
         "ganador": null,
-        "tv": "Disney+ Premium, Disney+ Estándar",
+        "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "U-Power Stadium",
         "arbitro": "Edoardo Mazzoni",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -63043,10 +63044,10 @@
         "minuto": "",
         "ronda": "Fecha 14",
         "ganador": null,
-        "tv": "Disney+ Premium, Disney+ Estándar",
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Benito Stirpe",
         "arbitro": "Livio Marinelli",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
       }
     },
     {
@@ -63089,20 +63090,522 @@
         "minuto": "",
         "ronda": "Fecha 14",
         "ganador": null,
-        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "tv": "ESPN, ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Diego Armando Maradona",
         "arbitro": "Luca Zufferli",
-        "infoDia": "2026-12-03"
+        "infoDia": "2026-12-04"
+      }
+    },
+    {
+      "id": "promiedos_ehebjge",
+      "local": "Newcastle United",
+      "visitante": "Sunderland",
+      "fechaHora": "2026-12-06T11:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "newcastle-united-vs-sunderland",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 14",
+        "ganador": null,
+        "tv": "Disney+ Premium, Disney+ Estándar",
+        "estadio": "St. James' Park",
+        "arbitro": "P. Tierney",
+        "infoDia": "2026-12-04"
+      }
+    },
+    {
+      "id": "promiedos_ehebjgh",
+      "local": "Everton",
+      "visitante": "Fulham",
+      "fechaHora": "2026-12-06T11:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "everton-vs-fulham",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 14",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Hill Dickinson Stadium",
+        "arbitro": "Samuel Barrott",
+        "infoDia": "2026-12-04"
+      }
+    },
+    {
+      "id": "promiedos_ehebjgc",
+      "local": "Tottenham",
+      "visitante": "Arsenal",
+      "fechaHora": "2026-12-06T13:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "tottenham-vs-arsenal",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 14",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Tottenham Hotspur Stadium",
+        "arbitro": "Michael Oliver",
+        "infoDia": "2026-12-04"
+      }
+    },
+    {
+      "id": "promiedos_ehfahgg",
+      "local": "Osasuna",
+      "visitante": "Elche CF",
+      "fechaHora": "2026-12-06T10:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bb",
+        "leagueName": "La Liga",
+        "country": "España",
+        "gameUrlName": "osasuna-vs-elche",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 15",
+        "ganador": null,
+        "tv": " , DSports",
+        "estadio": "Estadio El Sadar",
+        "infoDia": "2026-12-04"
+      }
+    },
+    {
+      "id": "promiedos_ehfahha",
+      "local": "Athletic Club",
+      "visitante": "Real Madrid",
+      "fechaHora": "2026-12-06T12:15",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bb",
+        "leagueName": "La Liga",
+        "country": "España",
+        "gameUrlName": "athletic-bilbao-vs-real-madrid",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 15",
+        "ganador": null,
+        "tv": " , DSports",
+        "estadio": "Estadio de San Mamés",
+        "infoDia": "2026-12-04"
+      }
+    },
+    {
+      "id": "promiedos_ehfahgh",
+      "local": "Getafe CF",
+      "visitante": "Valencia CF",
+      "fechaHora": "2026-12-06T14:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bb",
+        "leagueName": "La Liga",
+        "country": "España",
+        "gameUrlName": "getafe-vs-valencia",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 15",
+        "ganador": null,
+        "tv": " , DSports",
+        "estadio": "Estadio Coliseum",
+        "infoDia": "2026-12-04"
+      }
+    },
+    {
+      "id": "promiedos_ehfahgj",
+      "local": "Atlético de Madrid",
+      "visitante": "Real Betis",
+      "fechaHora": "2026-12-06T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bb",
+        "leagueName": "La Liga",
+        "country": "España",
+        "gameUrlName": "atletico-madrid-vs-real-betis",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 15",
+        "ganador": null,
+        "tv": "ESPN 2, Disney+ Premium",
+        "estadio": "Riyadh Air Metropolitano",
+        "infoDia": "2026-12-04"
+      }
+    },
+    {
+      "id": "promiedos_ehdcgah",
+      "local": "Genoa",
+      "visitante": "Torino",
+      "fechaHora": "2026-12-06T08:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bh",
+        "leagueName": "Serie A",
+        "country": "Italia",
+        "gameUrlName": "genoa-vs-torino",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 14",
+        "ganador": null,
+        "tv": "ESPN, ESPN 2, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Stadio Comunale Luigi Ferraris",
+        "arbitro": "Mario Di Loreto",
+        "infoDia": "2026-12-04"
+      }
+    },
+    {
+      "id": "promiedos_ehdcgaf",
+      "local": "Lazio",
+      "visitante": "Atalanta",
+      "fechaHora": "2026-12-06T11:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bh",
+        "leagueName": "Serie A",
+        "country": "Italia",
+        "gameUrlName": "lazio-vs-atalanta",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 14",
+        "ganador": null,
+        "tv": "Disney+ Premium, Disney+ Estándar",
+        "estadio": "Stadio Olimpico (Rome)",
+        "arbitro": "Juan Luca Sacchi",
+        "infoDia": "2026-12-04"
+      }
+    },
+    {
+      "id": "promiedos_ehdcgag",
+      "local": "Juventus",
+      "visitante": "Udinese",
+      "fechaHora": "2026-12-06T14:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bh",
+        "leagueName": "Serie A",
+        "country": "Italia",
+        "gameUrlName": "juventus-vs-udinese",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 14",
+        "ganador": null,
+        "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Allianz Stadium",
+        "arbitro": "Rosario Abisso",
+        "infoDia": "2026-12-04"
+      }
+    },
+    {
+      "id": "promiedos_ehdcgad",
+      "local": "AC Milan",
+      "visitante": "Parma",
+      "fechaHora": "2026-12-06T16:45",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bh",
+        "leagueName": "Serie A",
+        "country": "Italia",
+        "gameUrlName": "ac-milan-vs-parma",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 14",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Stadio Giuseppe Meazza",
+        "arbitro": "Daniele Chiffi",
+        "infoDia": "2026-12-04"
       }
     }
   ],
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-03",
-    "h": "2026-12-03",
-    "bb": "2026-12-03",
-    "bh": "2026-12-03"
+    "fhc": "2026-12-04",
+    "h": "2026-12-04",
+    "bb": "2026-12-04",
+    "bh": "2026-12-04"
   },
   "apuestasCargar": [
     {
