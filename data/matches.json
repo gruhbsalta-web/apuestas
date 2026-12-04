@@ -61798,7 +61798,7 @@
         },
         "corners": {
           "l": 5,
-          "v": 4
+          "v": 6
         },
         "tirosArco": {
           "l": 2,
@@ -61817,7 +61817,7 @@
         "gameUrlName": "alaves-vs-espanyol",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "48'",
+        "minuto": "58'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -61826,11 +61826,11 @@
         "arbitro": "Alejandro Hernández"
       },
       "foto2T": {
-        "minuto": "48'",
+        "minuto": "58'",
         "enPausa": false,
         "corners": {
           "l": 5,
-          "v": 4
+          "v": 6
         },
         "tirosArco": {
           "l": 2,
@@ -61856,18 +61856,18 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 3,
-          "v": 5
+          "v": 8
         },
         "tirosArco": {
           "l": 6,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 5
         }
       },
@@ -61879,7 +61879,7 @@
         "gameUrlName": "bologna-vs-as-roma",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "69'",
+        "minuto": "79'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -61888,18 +61888,18 @@
         "arbitro": "Matteo Marcenaro"
       },
       "foto2T": {
-        "minuto": "69'",
+        "minuto": "79'",
         "enPausa": false,
         "corners": {
           "l": 3,
-          "v": 5
+          "v": 8
         },
         "tirosArco": {
           "l": 6,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 5
         }
       }
