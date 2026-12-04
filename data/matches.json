@@ -61789,24 +61789,24 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 3,
           "v": 2
         },
         "tarjetas": {
-          "l": 2,
-          "v": 0
+          "l": 3,
+          "v": 3
         },
         "corners": {
-          "l": 8,
+          "l": 9,
           "v": 7
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 4
         },
         "atajadas": {
           "l": 2,
-          "v": 3
+          "v": 2
         }
       },
       "source": {
@@ -61817,7 +61817,7 @@
         "gameUrlName": "alaves-vs-espanyol",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "88'",
+        "minuto": "90+8'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -61826,19 +61826,19 @@
         "arbitro": "Alejandro Hernández"
       },
       "foto2T": {
-        "minuto": "88'",
+        "minuto": "90+8'",
         "enPausa": false,
         "corners": {
-          "l": 8,
+          "l": 9,
           "v": 7
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 4
         },
         "atajadas": {
           "l": 2,
-          "v": 3
+          "v": 2
         }
       }
     },
