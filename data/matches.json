@@ -61797,15 +61797,15 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
+          "l": 4,
           "v": 2
         },
         "tirosArco": {
           "l": 2,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 1
         }
       },
@@ -61817,7 +61817,7 @@
         "gameUrlName": "alaves-vs-espanyol",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "31'",
+        "minuto": "41'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -61831,7 +61831,7 @@
       "local": "Bologna",
       "visitante": "AS Roma",
       "fechaHora": "2026-12-04T16:45",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -61847,12 +61847,12 @@
           "v": 3
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "atajadas": {
           "l": 2,
-          "v": 2
+          "v": 3
         }
       },
       "source": {
@@ -61861,9 +61861,9 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "bologna-vs-as-roma",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+1'",
+        "minuto": "45'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
