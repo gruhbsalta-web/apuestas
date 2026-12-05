@@ -62784,7 +62784,7 @@
       "visitante": "RC Deportivo",
       "fechaHora": "2026-12-05T10:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
@@ -62792,7 +62792,7 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 7,
@@ -62813,31 +62813,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "racing-santander-vs-deportivo-la-coruna",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+5'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 15",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": " , DSports",
         "estadio": "Campos de Sport de El Sardinero",
         "arbitro": "Ricardo De Burgos Bengoetxea"
-      },
-      "foto2T": {
-        "minuto": "90+5'",
-        "enPausa": false,
-        "corners": {
-          "l": 7,
-          "v": 11
-        },
-        "tirosArco": {
-          "l": 6,
-          "v": 5
-        },
-        "atajadas": {
-          "l": 3,
-          "v": 5
-        }
       }
     },
     {
