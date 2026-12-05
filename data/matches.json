@@ -62473,7 +62473,7 @@
           "v": 1
         },
         "corners": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "tirosArco": {
@@ -62493,7 +62493,7 @@
         "gameUrlName": "leeds-united-vs-ipswich",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "12'",
+        "minuto": "22'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62512,7 +62512,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -62524,7 +62524,7 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
@@ -62539,7 +62539,7 @@
         "gameUrlName": "aston-villa-vs-crystal-palace",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "12'",
+        "minuto": "22'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62565,7 +62565,7 @@
           "v": 1
         },
         "corners": {
-          "l": 1,
+          "l": 5,
           "v": 0
         },
         "tirosArco": {
@@ -62585,7 +62585,7 @@
         "gameUrlName": "bournemouth-vs-hull-city",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "13'",
+        "minuto": "22'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62859,15 +62859,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "rayo-vallecano-vs-levante",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "7'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio de Vallecas",
-        "arbitro": "Gil Manzano",
-        "infoDia": "2026-12-05"
+        "arbitro": "Gil Manzano"
       }
     },
     {
@@ -62971,7 +62971,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
@@ -62980,10 +62980,10 @@
         },
         "corners": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "atajadas": {
@@ -62999,7 +62999,7 @@
         "gameUrlName": "monza-vs-como",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "51'",
+        "minuto": "61'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63008,14 +63008,14 @@
         "arbitro": "Edoardo Mazzoni"
       },
       "foto2T": {
-        "minuto": "51'",
+        "minuto": "61'",
         "enPausa": false,
         "corners": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "atajadas": {
