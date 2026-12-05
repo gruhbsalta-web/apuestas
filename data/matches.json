@@ -62377,20 +62377,20 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 2
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -62401,7 +62401,7 @@
         "gameUrlName": "chelsea-vs-liverpool",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "32'",
+        "minuto": "42'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62796,7 +62796,7 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -62813,15 +62813,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "racing-santander-vs-deportivo-la-coruna",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "12'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": " , DSports",
         "estadio": "Campos de Sport de El Sardinero",
-        "arbitro": "Ricardo De Burgos Bengoetxea",
-        "infoDia": "2026-12-05"
+        "arbitro": "Ricardo De Burgos Bengoetxea"
       }
     },
     {
