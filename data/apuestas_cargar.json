@@ -202,6 +202,36 @@
       "monto": 145,
       "cuota": 46,
       "cargada": "2026-12-05T06:48"
+    },
+    {
+      "id": "bw13433168516",
+      "bwId": "13433168516",
+      "matchId": "promiedos_ehdcgac",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_ehdcgac",
+          "tipo": "ganador",
+          "pick": "visitante"
+        },
+        {
+          "matchId": "promiedos_ehdcgac",
+          "tipo": "corners",
+          "comparador": "mas",
+          "alcance": "visitante",
+          "linea": 4.5
+        },
+        {
+          "matchId": "promiedos_ehdcgac",
+          "tipo": "tirosArco",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 9.5
+        }
+      ],
+      "monto": 250,
+      "cuota": 14,
+      "cargada": "2026-12-05T17:47"
     }
   ]
 }
