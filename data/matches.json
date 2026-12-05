@@ -62416,14 +62416,14 @@
       "visitante": "Coventry",
       "fechaHora": "2026-12-05T13:35",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 3,
           "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "corners": {
@@ -62445,31 +62445,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "manchester-united-vs-coventry",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+3'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Old Trafford",
         "arbitro": "Andrew Madley"
-      },
-      "foto2T": {
-        "minuto": "90+3'",
-        "enPausa": false,
-        "corners": {
-          "l": 4,
-          "v": 5
-        },
-        "tirosArco": {
-          "l": 10,
-          "v": 6
-        },
-        "atajadas": {
-          "l": 5,
-          "v": 7
-        }
       }
     },
     {
@@ -62631,12 +62615,12 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -62645,15 +62629,31 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "nottingham-forest-vs-brighton",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "53'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "The City Ground",
         "arbitro": "Chris Kavanagh"
+      },
+      "foto2T": {
+        "minuto": "53'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 2
+        }
       }
     },
     {
@@ -62903,16 +62903,16 @@
           "v": 0
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 5
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 2
+          "v": 3
         }
       },
       "source": {
@@ -62921,15 +62921,31 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "villarreal-vs-real-sociedad",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "54'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio de la Cerámica",
         "arbitro": "José Luis Munuera Montero"
+      },
+      "foto2T": {
+        "minuto": "54'",
+        "enPausa": false,
+        "corners": {
+          "l": 6,
+          "v": 5
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 3
+        }
       }
     },
     {
@@ -63034,7 +63050,7 @@
       "stats": {
         "goles": {
           "l": 4,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 1,
@@ -63045,12 +63061,12 @@
           "v": 4
         },
         "tirosArco": {
-          "l": 7,
-          "v": 3
+          "l": 8,
+          "v": 5
         },
         "atajadas": {
-          "l": 2,
-          "v": 3
+          "l": 3,
+          "v": 4
         }
       },
       "source": {
@@ -63061,7 +63077,7 @@
         "gameUrlName": "frosinone-vs-inter-milan",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "70'",
+        "minuto": "80'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63070,19 +63086,19 @@
         "arbitro": "Livio Marinelli"
       },
       "foto2T": {
-        "minuto": "70'",
+        "minuto": "80'",
         "enPausa": false,
         "corners": {
           "l": 5,
           "v": 4
         },
         "tirosArco": {
-          "l": 7,
-          "v": 3
+          "l": 8,
+          "v": 5
         },
         "atajadas": {
-          "l": 2,
-          "v": 3
+          "l": 3,
+          "v": 4
         }
       }
     },
