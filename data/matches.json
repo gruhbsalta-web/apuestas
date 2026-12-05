@@ -62657,15 +62657,15 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "tirosArco": {
           "l": 2,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 2
         }
       },
@@ -62677,7 +62677,7 @@
         "gameUrlName": "brentford-vs-manchester-city",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "21'",
+        "minuto": "31'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62934,14 +62934,14 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -62953,7 +62953,7 @@
         "gameUrlName": "barcelona-vs-celta-vigo",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "16'",
+        "minuto": "26'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63091,7 +63091,7 @@
         "gameUrlName": "napoli-vs-lecce",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "35'",
+        "minuto": "45'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
