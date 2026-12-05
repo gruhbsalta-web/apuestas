@@ -62424,19 +62424,19 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "tirosArco": {
-          "l": 8,
-          "v": 3
+          "l": 9,
+          "v": 4
         },
         "atajadas": {
-          "l": 2,
-          "v": 5
+          "l": 3,
+          "v": 6
         }
       },
       "source": {
@@ -62447,7 +62447,7 @@
         "gameUrlName": "manchester-united-vs-coventry",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "65'",
+        "minuto": "75'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62456,19 +62456,19 @@
         "arbitro": "Andrew Madley"
       },
       "foto2T": {
-        "minuto": "65'",
+        "minuto": "75'",
         "enPausa": false,
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "tirosArco": {
-          "l": 8,
-          "v": 3
+          "l": 9,
+          "v": 4
         },
         "atajadas": {
-          "l": 2,
-          "v": 5
+          "l": 3,
+          "v": 6
         }
       }
     },
@@ -62647,7 +62647,7 @@
         "gameUrlName": "nottingham-forest-vs-brighton",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "33'",
+        "minuto": "43'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62904,7 +62904,7 @@
         },
         "corners": {
           "l": 4,
-          "v": 3
+          "v": 5
         },
         "tirosArco": {
           "l": 2,
@@ -62923,7 +62923,7 @@
         "gameUrlName": "villarreal-vs-real-sociedad",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "32'",
+        "minuto": "42'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63041,16 +63041,16 @@
           "v": 0
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "tirosArco": {
-          "l": 5,
+          "l": 6,
           "v": 2
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -63059,15 +63059,31 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "frosinone-vs-inter-milan",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "52'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Benito Stirpe",
         "arbitro": "Livio Marinelli"
+      },
+      "foto2T": {
+        "minuto": "52'",
+        "enPausa": false,
+        "corners": {
+          "l": 4,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 6,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 2
+        }
       }
     },
     {
