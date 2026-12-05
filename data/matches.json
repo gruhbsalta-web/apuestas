@@ -62466,19 +62466,19 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 3,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 2,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
@@ -62493,7 +62493,7 @@
         "gameUrlName": "leeds-united-vs-ipswich",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "63'",
+        "minuto": "73'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62502,15 +62502,15 @@
         "arbitro": "Joshua Smith"
       },
       "foto2T": {
-        "minuto": "63'",
+        "minuto": "73'",
         "enPausa": false,
         "corners": {
           "l": 3,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 2,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
@@ -62532,10 +62532,10 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 3
+          "v": 4
         },
         "corners": {
-          "l": 7,
+          "l": 9,
           "v": 0
         },
         "tirosArco": {
@@ -62555,7 +62555,7 @@
         "gameUrlName": "aston-villa-vs-crystal-palace",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "63'",
+        "minuto": "74'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62564,10 +62564,10 @@
         "arbitro": "Stuart Attwell"
       },
       "foto2T": {
-        "minuto": "63'",
+        "minuto": "74'",
         "enPausa": false,
         "corners": {
-          "l": 7,
+          "l": 9,
           "v": 0
         },
         "tirosArco": {
@@ -62590,7 +62590,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 1,
@@ -62602,10 +62602,10 @@
         },
         "tirosArco": {
           "l": 6,
-          "v": 2
+          "v": 4
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 6
         }
       },
@@ -62617,7 +62617,7 @@
         "gameUrlName": "bournemouth-vs-hull-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "63'",
+        "minuto": "73'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62626,7 +62626,7 @@
         "arbitro": "John Brooks"
       },
       "foto2T": {
-        "minuto": "63'",
+        "minuto": "73'",
         "enPausa": false,
         "corners": {
           "l": 8,
@@ -62634,10 +62634,10 @@
         },
         "tirosArco": {
           "l": 6,
-          "v": 2
+          "v": 4
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 6
         }
       }
@@ -62881,7 +62881,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
@@ -62889,11 +62889,11 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
+          "l": 4,
           "v": 3
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "atajadas": {
@@ -62909,7 +62909,7 @@
         "gameUrlName": "rayo-vallecano-vs-levante",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "49'",
+        "minuto": "59'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -62918,14 +62918,14 @@
         "arbitro": "Gil Manzano"
       },
       "foto2T": {
-        "minuto": "49'",
+        "minuto": "59'",
         "enPausa": false,
         "corners": {
-          "l": 2,
+          "l": 4,
           "v": 3
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "atajadas": {
