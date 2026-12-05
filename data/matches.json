@@ -62796,15 +62796,15 @@
         },
         "corners": {
           "l": 2,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
-          "l": 1,
+          "l": 3,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 0
+          "v": 2
         }
       },
       "source": {
@@ -62815,7 +62815,7 @@
         "gameUrlName": "racing-santander-vs-deportivo-la-coruna",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "33'",
+        "minuto": "36'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
