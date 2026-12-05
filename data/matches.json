@@ -62792,19 +62792,19 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 7,
-          "v": 10
+          "v": 11
         },
         "tirosArco": {
-          "l": 5,
+          "l": 6,
           "v": 5
         },
         "atajadas": {
           "l": 3,
-          "v": 4
+          "v": 5
         }
       },
       "source": {
@@ -62815,7 +62815,7 @@
         "gameUrlName": "racing-santander-vs-deportivo-la-coruna",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "85'",
+        "minuto": "90+5'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -62824,19 +62824,19 @@
         "arbitro": "Ricardo De Burgos Bengoetxea"
       },
       "foto2T": {
-        "minuto": "85'",
+        "minuto": "90+5'",
         "enPausa": false,
         "corners": {
           "l": 7,
-          "v": 10
+          "v": 11
         },
         "tirosArco": {
-          "l": 5,
+          "l": 6,
           "v": 5
         },
         "atajadas": {
           "l": 3,
-          "v": 4
+          "v": 5
         }
       }
     },
@@ -62983,7 +62983,7 @@
       "local": "Monza",
       "visitante": "Como",
       "fechaHora": "2026-12-05T11:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -63000,10 +63000,10 @@
         },
         "tirosArco": {
           "l": 3,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         }
       },
@@ -63013,9 +63013,9 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "monza-vs-como",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "39'",
+        "minuto": "45'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
