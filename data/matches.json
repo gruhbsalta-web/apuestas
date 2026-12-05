@@ -62493,7 +62493,7 @@
         "gameUrlName": "leeds-united-vs-ipswich",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "32'",
+        "minuto": "42'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62512,11 +62512,11 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 1
+          "v": 3
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 0,
@@ -62524,7 +62524,7 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
           "l": 0,
@@ -62539,7 +62539,7 @@
         "gameUrlName": "aston-villa-vs-crystal-palace",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "32'",
+        "minuto": "42'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62585,7 +62585,7 @@
         "gameUrlName": "bournemouth-vs-hull-city",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "32'",
+        "minuto": "42'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62833,7 +62833,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -62841,15 +62841,15 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tirosArco": {
-          "l": 0,
-          "v": 1
+          "l": 1,
+          "v": 0
         },
         "atajadas": {
-          "l": 1,
+          "l": 0,
           "v": 0
         }
       },
@@ -62861,7 +62861,7 @@
         "gameUrlName": "rayo-vallecano-vs-levante",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "17'",
+        "minuto": "27'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -62999,7 +62999,7 @@
         "gameUrlName": "monza-vs-como",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "71'",
+        "minuto": "81'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63008,7 +63008,7 @@
         "arbitro": "Edoardo Mazzoni"
       },
       "foto2T": {
-        "minuto": "71'",
+        "minuto": "81'",
         "enPausa": false,
         "corners": {
           "l": 1,
