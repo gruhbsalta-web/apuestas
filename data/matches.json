@@ -62649,7 +62649,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tarjetas": {
@@ -62658,14 +62658,14 @@
         },
         "corners": {
           "l": 7,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
-          "l": 3,
-          "v": 6
+          "l": 4,
+          "v": 7
         },
         "atajadas": {
-          "l": 5,
+          "l": 6,
           "v": 3
         }
       },
@@ -62677,7 +62677,7 @@
         "gameUrlName": "brentford-vs-manchester-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "82'",
+        "minuto": "90+2'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62686,18 +62686,18 @@
         "arbitro": "Jarred Gillett"
       },
       "foto2T": {
-        "minuto": "82'",
+        "minuto": "90+2'",
         "enPausa": false,
         "corners": {
           "l": 7,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
-          "l": 3,
-          "v": 6
+          "l": 4,
+          "v": 7
         },
         "atajadas": {
-          "l": 5,
+          "l": 6,
           "v": 3
         }
       }
@@ -62941,19 +62941,19 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 3,
+          "l": 4,
           "v": 0
         },
         "tarjetas": {
           "l": 0,
-          "v": 3
+          "v": 4
         },
         "corners": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
-          "l": 5,
+          "l": 6,
           "v": 2
         },
         "atajadas": {
@@ -62969,7 +62969,7 @@
         "gameUrlName": "barcelona-vs-celta-vigo",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "74'",
+        "minuto": "84'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -62978,14 +62978,14 @@
         "arbitro": "José Sánchez"
       },
       "foto2T": {
-        "minuto": "74'",
+        "minuto": "84'",
         "enPausa": false,
         "corners": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
-          "l": 5,
+          "l": 6,
           "v": 2
         },
         "atajadas": {
