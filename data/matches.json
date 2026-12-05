@@ -62661,12 +62661,12 @@
           "v": 3
         },
         "tirosArco": {
-          "l": 2,
-          "v": 5
+          "l": 3,
+          "v": 6
         },
         "atajadas": {
-          "l": 4,
-          "v": 2
+          "l": 5,
+          "v": 3
         }
       },
       "source": {
@@ -62677,7 +62677,7 @@
         "gameUrlName": "brentford-vs-manchester-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "53'",
+        "minuto": "62'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62686,19 +62686,19 @@
         "arbitro": "Jarred Gillett"
       },
       "foto2T": {
-        "minuto": "53'",
+        "minuto": "62'",
         "enPausa": false,
         "corners": {
           "l": 5,
           "v": 3
         },
         "tirosArco": {
-          "l": 2,
-          "v": 5
+          "l": 3,
+          "v": 6
         },
         "atajadas": {
-          "l": 4,
-          "v": 2
+          "l": 5,
+          "v": 3
         }
       }
     },
@@ -62967,15 +62967,31 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "barcelona-vs-celta-vigo",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "54'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Spotify Camp Nou",
         "arbitro": "José Sánchez"
+      },
+      "foto2T": {
+        "minuto": "54'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 1
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 1
+        }
       }
     },
     {
@@ -63107,7 +63123,7 @@
         "gameUrlName": "napoli-vs-lecce",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "69'",
+        "minuto": "78'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63116,7 +63132,7 @@
         "arbitro": "Luca Zufferli"
       },
       "foto2T": {
-        "minuto": "69'",
+        "minuto": "78'",
         "enPausa": false,
         "corners": {
           "l": 6,
