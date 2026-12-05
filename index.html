@@ -646,6 +646,7 @@
             <option value="tirosArco">Tiros al arco</option>
             <option value="atajadas">Atajadas</option>
             <option value="ganador">Ganador del partido</option>
+            <option value="ambos">Ambos equipos marcan</option>
           </select>
         </div>
         <div id="wrap-comp">
@@ -892,6 +893,7 @@ function condTxtFor(bet, m){
       return condTxtFor(x, mx) + (varios && mx ? ` [${mx.local} vs ${mx.visitante}]` : "");
     }).join(" + ");
   }
+  if(bet.tipo === "ambos") return `Ambos equipos marcan: ${bet.pick === "no" ? "No" : "Sí"}`;
   if(bet.tipo === "ganador"){
     if(bet.pick === "empate") return "Ganador: Empate";
     const nombre = bet.pick === "local" ? (m ? m.local : "local") : (m ? m.visitante : "visitante");
@@ -1006,6 +1008,14 @@ function probEstadistica(bet, m, previo){
   const st = previo ? {frac: 0} : matchStatus(m);
   const fr = Math.min(1, Math.max(0, st.frac || 0));
   const resta = k => m.finPartido ? 0 : restaDe(k, fr);
+  if(bet.tipo === "ambos"){
+    const x = esperados(m, "goles");
+    const gl = m.stats.goles.l || 0, gv = m.stats.goles.v || 0;
+    const pl = distrib(x.l * resta("goles"), x.r, 15), pv = distrib(x.v * resta("goles"), x.r, 15);
+    const marcaL = gl > 0 ? 1 : 1 - pl[0], marcaV = gv > 0 ? 1 : 1 - pv[0];
+    const si = marcaL * marcaV;
+    return {p: bet.pick === "no" ? 1 - si : si, nl: x.nl, nv: x.nv};
+  }
   if(bet.tipo === "ganador"){
     const x = esperados(m, "goles");
     const gl = m.stats.goles.l || 0, gv = m.stats.goles.v || 0;
@@ -1080,11 +1090,11 @@ function renderProbForm(){
   if(!box) return;
   const m = state.matches.find(x=>x.id === document.getElementById("sel-match").value);
   const tipo = document.getElementById("sel-tipo").value;
-  const w2 = document.getElementById("wrap-cuota2"); if(w2) w2.hidden = tipo === "ganador";
+  const w2 = document.getElementById("wrap-cuota2"); if(w2) w2.hidden = tipo === "ganador" || tipo === "ambos";
   const bet = {tipo, comparador: document.getElementById("sel-comp").value, alcance: document.getElementById("sel-alcance").value,
     pick: document.getElementById("sel-alcance").value, linea: parseNum(document.getElementById("in-linea").value),
     cuota: parseNum(document.getElementById("in-cuota").value), cuotaContra: parseNum(document.getElementById("in-cuota2").value)};
-  const r = (m && !m.finPartido && (tipo === "ganador" || isFinite(bet.linea))) ? probEstadistica(bet, m) : null;
+  const r = (m && !m.finPartido && (tipo === "ganador" || tipo === "ambos" || isFinite(bet.linea))) ? probEstadistica(bet, m) : null;
   if(!r){ box.hidden = true; box.innerHTML = ""; return; }
   const casa = probCasa(bet);
   const empezo = matchStatus(m).frac > 0;
@@ -1574,7 +1584,7 @@ function teamAverages(teamName){
 // sobre"/"Resultado" con los nombres reales de los equipos del partido.
 function updateBetForm(m){
   const tipo = document.getElementById("sel-tipo").value;
-  const isGanador = tipo === "ganador";
+  const isGanador = tipo === "ganador" || tipo === "ambos";
   document.getElementById("wrap-comp").hidden = isGanador;
   document.getElementById("wrap-linea").hidden = isGanador;
 
@@ -1583,7 +1593,10 @@ function updateBetForm(m){
   if(!sel) return;
   const prev = sel.value;
 
-  if(isGanador){
+  if(tipo === "ambos"){
+    lbl.textContent = "Ambos marcan";
+    sel.innerHTML = `<option value="si">Sí</option><option value="no">No</option>`;
+  } else if(isGanador){
     lbl.textContent = "Resultado";
     sel.innerHTML = `
       <option value="local">Gana ${m ? m.local : "el local"}</option>
@@ -2372,7 +2385,7 @@ document.getElementById("btn-add-bet").addEventListener("click", ()=>{
   const monto = parseNum(document.getElementById("in-monto").value);
   const cuota = parseNum(document.getElementById("in-cuota").value);
 
-  if(tipo === "ganador"){
+  if(tipo === "ganador" || tipo === "ambos"){
     const pick = document.getElementById("sel-alcance").value;
     if(isNaN(monto) || isNaN(cuota)){ alert("Completá monto y cuota."); return; }
     state.bets.push({id:uid(), matchId, tipo, pick, monto, cuota});
@@ -2398,7 +2411,7 @@ function seleccionDelForm(){
   const matchId = document.getElementById("sel-match").value;
   if(!matchId){ alert("Elegí un partido."); return null; }
   const tipo = document.getElementById("sel-tipo").value;
-  if(tipo === "ganador") return {matchId, tipo, pick: document.getElementById("sel-alcance").value};
+  if(tipo === "ganador" || tipo === "ambos") return {matchId, tipo, pick: document.getElementById("sel-alcance").value};
   const linea = parseNum(document.getElementById("in-linea").value);
   if(isNaN(linea)){ alert("Completá la línea."); return null; }
   return {matchId, tipo, comparador: document.getElementById("sel-comp").value, alcance: document.getElementById("sel-alcance").value, linea};
@@ -2483,6 +2496,19 @@ function evalGanadorBet(bet, m){
   return {estado: decidido ? "G" : "P", total: actual, ganancia, match:m};
 }
 
+// Ambos equipos marcan (Sí/No), con los 90'. Se define antes del final si los dos ya marcaron.
+function evalAmbosBet(bet, m){
+  const g90 = rango90(m, "goles");
+  const ambos = g => (g.l || 0) > 0 && (g.v || 0) > 0;
+  const fin90 = m.finPartido || fueAlargue(m);
+  const total = `${g90.bajo.l || 0}-${g90.bajo.v || 0}`;
+  let decidido = null;
+  if(ambos(g90.bajo)) decidido = bet.pick !== "no";
+  else if(fin90 && !ambos(g90.alto)) decidido = bet.pick === "no";
+  if(decidido === null) return {estado:"pendiente", total, ganancia:0, match:m, sin90: fin90};
+  return {estado: decidido ? "G" : "P", total, ganancia: decidido ? (bet.monto * bet.cuota - bet.monto) : 0, match:m};
+}
+
 // Combinada: se pierde apenas una selección se pierde; se gana cuando todas están ganadas.
 function evalCombinada(bet){
   const sels = bet.selecciones || [];
@@ -2501,6 +2527,7 @@ function evalBet(bet){
   const m = state.matches.find(x=>x.id===bet.matchId);
   if(!m) return {estado:"pendiente", total:0, ganancia:0};
   if(bet.tipo === "ganador") return evalGanadorBet(bet, m);
+  if(bet.tipo === "ambos") return evalAmbosBet(bet, m);
   // en el alargue ya no suma nada: se resuelve con los 90' (piso y techo si no hay dato exacto)
   const fin90 = m.finPartido || fueAlargue(m);
   const r90 = rango90(m, bet.tipo);
@@ -2547,12 +2574,12 @@ function renderBets(){
       subTxt = (bet.selecciones || []).map((x, i)=>{
         const rx = r.partes && r.partes[i], mx = state.matches.find(y=>y.id === x.matchId);
         const marca = rx && rx.estado === "G" ? "✅" : rx && rx.estado === "P" ? "❌" : "⏳";
-        const lleva = x.tipo !== "ganador" && rx && typeof rx.total === "number" ? ` (va ${rx.total})` : "";
+        const lleva = x.tipo !== "ganador" && x.tipo !== "ambos" && rx && typeof rx.total === "number" ? ` (va ${rx.total})` : "";
         return `${marca} ${condTxtFor(x, mx)}${lleva}`;
       }).join("<br>");
     }
-    else if(bet.tipo === "ganador"){
-      badgeCls = "neutral"; badgeTxt = "Pendiente"; totalLabel = "Resultado"; totalVal = "A definir";
+    else if(bet.tipo === "ganador" || bet.tipo === "ambos"){
+      badgeCls = "neutral"; badgeTxt = "Pendiente"; totalLabel = bet.tipo === "ambos" ? "Goles" : "Resultado"; totalVal = bet.tipo === "ambos" ? r.total : "A definir";
       const pe = m ? probEstadistica(bet, m) : null;
       if(pe){ badgeCls = pe.p >= 0.7 ? "alta" : pe.p >= 0.5 ? "media" : pe.p >= 0.3 ? "mediabaja" : "baja"; badgeTxt = pctTxt(pe.p); }
     } else if(m){
@@ -2746,7 +2773,7 @@ function porTipoQuien(xs){
   const tipos = [...new Set(xs.map(x=>x.tipo))];
   const filas = tipos.map(t=>{
     const ys = xs.filter(x=>x.tipo === t), n = ys.length, prom = f=> ys.reduce((s,x)=>s + f(x), 0) / n;
-    return `<tr><td>${t === "ganador" ? "Ganador" : t === "combinada" ? "Combinadas" : TIPO_LABEL[t]}</td><td>${n}</td><td>${Math.round(prom(x=>x.y)*100)}%</td><td>${Math.round(prom(x=>x.a)*100)}%</td><td>${Math.round(prom(x=>x.c)*100)}%</td></tr>`;
+    return `<tr><td>${t === "ganador" ? "Ganador" : t === "ambos" ? "Ambos marcan" : t === "combinada" ? "Combinadas" : TIPO_LABEL[t]}</td><td>${n}</td><td>${Math.round(prom(x=>x.y)*100)}%</td><td>${Math.round(prom(x=>x.a)*100)}%</td><td>${Math.round(prom(x=>x.c)*100)}%</td></tr>`;
   }).join("");
   return `<table class="tabla-quien"><thead><tr><th>Mercado</th><th>N</th><th>Salieron</th><th>La Fija</th><th>Casa</th></tr></thead><tbody>${filas}</tbody></table>`;
 }
@@ -2755,7 +2782,7 @@ function renderQuienAcierta(decididas){
   if(!box) return;
   const xs = decididas.filter(({bet})=>bet.probCarga != null && bet.probCasa != null).map(({bet, r})=>({a: bet.probCarga, c: bet.probCasa, y: r.estado === "G" ? 1 : 0, tipo: bet.tipo, previa: !!bet.probPrevia}));
   const conContra = state.bets.filter(b=>b.cuotaContra > 1);
-  const margenes = [...new Set(state.bets.map(b=>b.tipo))].map(t=>{ const m = margenMedido(t); return m ? `${t === "ganador" ? "Ganador" : t === "combinada" ? "Combinadas" : TIPO_LABEL[t]} ${Math.round(m.m*100)}% (${m.n})` : null; }).filter(Boolean);
+  const margenes = [...new Set(state.bets.map(b=>b.tipo))].map(t=>{ const m = margenMedido(t); return m ? `${t === "ganador" ? "Ganador" : t === "ambos" ? "Ambos marcan" : t === "combinada" ? "Combinadas" : TIPO_LABEL[t]} ${Math.round(m.m*100)}% (${m.n})` : null; }).filter(Boolean);
   let cuerpo;
   if(xs.length < 5){
     cuerpo = `<div class="bet-sub">Hacen falta al menos 5 apuestas definidas (van ${xs.length}).</div>`;
@@ -2795,8 +2822,8 @@ function renderResumen(){
 
   // "ganador" no es una categoria de m.stats (TIPO_LABEL), es un mercado
   // aparte -- se suma al desglose del Resumen con su propia etiqueta.
-  const categoriasResumen = [...Object.keys(TIPO_LABEL), "ganador", "combinada"];
-  const labelResumen = k => k === "ganador" ? "Ganador del partido" : k === "combinada" ? "Combinadas" : TIPO_LABEL[k];
+  const categoriasResumen = [...Object.keys(TIPO_LABEL), "ganador", "ambos", "combinada"];
+  const labelResumen = k => k === "ganador" ? "Ganador del partido" : k === "ambos" ? "Ambos marcan" : k === "combinada" ? "Combinadas" : TIPO_LABEL[k];
   const porCategoria = {};
   categoriasResumen.forEach(k=> porCategoria[k] = {g:0, p:0});
   decididas.forEach(({bet, r})=>{
@@ -2999,7 +3026,7 @@ const TIPO_ALIASES = {
   corners:"corners", corner:"corners", "córners":"corners", "córner":"corners",
   tirosarco:"tirosArco", "tirosalarco":"tirosArco", "tiros al arco":"tirosArco",
   atajadas:"atajadas", atajada:"atajadas",
-  ganador:"ganador"
+  ganador:"ganador", ambos:"ambos", btts:"ambos"
 };
 function normTipo(raw){
   const key = (raw||"").trim().toLowerCase();
@@ -3191,6 +3218,25 @@ function seleccionesDeBloque(block, m){
   });
 }
 
+// Selecciones sin línea: "<equipo|Empate>" + "Resultado Final" y "Sí|No" + "Ambos Equipos Marcarán"
+function seleccionesPickDeBloque(block, m){
+  const out = [];
+  for(const x of block.matchAll(/([^\n]+?)\s*\n\s*Resultado Final/gi)){
+    const v = foldAccents(expandSinonimos(x[1].trim().toLowerCase()));
+    let pick = null;
+    if(/^(empate|x)$/.test(v)) pick = "empate";
+    else {
+      const l = blockMentionsTeam(v, m.local), vi = blockMentionsTeam(v, m.visitante);
+      if(l && !vi) pick = "local"; else if(vi && !l) pick = "visitante";
+    }
+    out.push({matchId: m.id, tipo:"ganador", pick, _txt: x[1].trim()});
+  }
+  for(const x of block.matchAll(/\b(S[ií]|No)\s*\n\s*Ambos Equipos Marcar/gi)){
+    out.push({matchId: m.id, tipo:"ambos", pick: /^no$/i.test(x[1]) ? "no" : "si"});
+  }
+  return out;
+}
+
 function parseBetsFreeText(text){
   // cada apuesta empieza en "Sencilla"; lo de antes (barra del celular, saldo) no tiene mercado y se ignora
   const blocks = text.split(/(?=Sencilla\b)/i).map(b=>b.trim()).filter(b=>b.length>10 && /(m[aá]s|menos) de|resultado final|total de/i.test(b));
@@ -3243,12 +3289,23 @@ function parseBetsFreeText(text){
     // otra, mas cerca de "Resultado Final", confirmando el pick. Se toma la
     // ultima ocurrencia antes de esa etiqueta (la mas cercana), no la primera,
     // para no confundirla con el encabezado.
-    const sels = seleccionesDeBloque(block, m);
+    const picks = seleccionesPickDeBloque(block, m);
+    const sels = [...seleccionesDeBloque(block, m), ...picks];
     if(sels.length >= 2 || /\bselecciones\b|crea tu apuesta|combinada/i.test(block)){
-      if(sels.length < 2 || /Resultado Final|\b1X2\b|Ganador del Partido/i.test(block)){ errores.push(`${label} (${m.local} vs ${m.visitante}): es una combinada pero no pude leer todas las selecciones — armala con "+ Sumar a una combinada".`); return; }
+      const nSel = Number((block.match(/(\d+)\s*x?\s*selecciones/i) || [])[1]) || 0;
+      if(sels.length < 2 || (nSel && nSel !== sels.length)){ errores.push(`${label} (${m.local} vs ${m.visitante}): es una combinada pero no pude leer todas las selecciones — armala con "+ Sumar a una combinada".`); return; }
+      const sinPick = sels.find(x=>(x.tipo === "ganador" || x.tipo === "ambos") && !x.pick);
+      if(sinPick){ errores.push(`${label} (${m.local} vs ${m.visitante}): no reconocí el resultado "${sinPick._txt}" — armala con "+ Sumar a una combinada".`); return; }
       const sinTipo = sels.find(x=>!x.tipo);
       if(sinTipo){ errores.push(`${label} (${m.local} vs ${m.visitante}): combinada con un mercado que no reconocí ("${sinTipo._txt || "sin leer"}") — armala con "+ Sumar a una combinada".`); return; }
       bets.push({id:uid(), matchId:m.id, tipo:"combinada", selecciones: sels.map(({_txt, ...x})=>x), monto, cuota, ...faltantes, ...bw});
+      return;
+    }
+
+    // apuesta simple de "Ambos Equipos Marcarán"
+    const soloAmbos = picks.filter(x=>x.tipo === "ambos");
+    if(soloAmbos.length === 1 && sels.length === 1){
+      bets.push({id:uid(), matchId:m.id, tipo:"ambos", pick: soloAmbos[0].pick, monto, cuota, ...faltantes, ...bw});
       return;
     }
 
