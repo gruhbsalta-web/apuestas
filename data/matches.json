@@ -62424,18 +62424,18 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 4,
-          "v": 3
+          "v": 5
         },
         "tirosArco": {
           "l": 10,
-          "v": 5
+          "v": 6
         },
         "atajadas": {
-          "l": 4,
+          "l": 5,
           "v": 7
         }
       },
@@ -62447,7 +62447,7 @@
         "gameUrlName": "manchester-united-vs-coventry",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "85'",
+        "minuto": "90+3'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62456,18 +62456,18 @@
         "arbitro": "Andrew Madley"
       },
       "foto2T": {
-        "minuto": "85'",
+        "minuto": "90+3'",
         "enPausa": false,
         "corners": {
           "l": 4,
-          "v": 3
+          "v": 5
         },
         "tirosArco": {
           "l": 10,
-          "v": 5
+          "v": 6
         },
         "atajadas": {
-          "l": 4,
+          "l": 5,
           "v": 7
         }
       }
@@ -63042,7 +63042,7 @@
         },
         "corners": {
           "l": 5,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
           "l": 7,
@@ -63061,7 +63061,7 @@
         "gameUrlName": "frosinone-vs-inter-milan",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "62'",
+        "minuto": "70'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63070,11 +63070,11 @@
         "arbitro": "Livio Marinelli"
       },
       "foto2T": {
-        "minuto": "62'",
+        "minuto": "70'",
         "enPausa": false,
         "corners": {
           "l": 5,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
           "l": 7,
