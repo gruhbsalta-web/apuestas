@@ -62654,7 +62654,7 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 7,
@@ -62677,7 +62677,7 @@
         "gameUrlName": "brentford-vs-manchester-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "72'",
+        "minuto": "82'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62686,7 +62686,7 @@
         "arbitro": "Jarred Gillett"
       },
       "foto2T": {
-        "minuto": "72'",
+        "minuto": "82'",
         "enPausa": false,
         "corners": {
           "l": 7,
@@ -62941,19 +62941,19 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "tarjetas": {
           "l": 0,
-          "v": 1
+          "v": 3
         },
         "corners": {
           "l": 2,
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "atajadas": {
@@ -62969,7 +62969,7 @@
         "gameUrlName": "barcelona-vs-celta-vigo",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "64'",
+        "minuto": "74'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -62978,14 +62978,14 @@
         "arbitro": "José Sánchez"
       },
       "foto2T": {
-        "minuto": "64'",
+        "minuto": "74'",
         "enPausa": false,
         "corners": {
           "l": 2,
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "atajadas": {
@@ -63092,7 +63092,7 @@
       "visitante": "Lecce",
       "fechaHora": "2026-12-05T16:45",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
@@ -63103,15 +63103,15 @@
           "v": 1
         },
         "corners": {
-          "l": 10,
+          "l": 12,
           "v": 3
         },
         "tirosArco": {
           "l": 4,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 4
         }
       },
@@ -63121,31 +63121,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "napoli-vs-lecce",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "88'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "ESPN, ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Diego Armando Maradona",
         "arbitro": "Luca Zufferli"
-      },
-      "foto2T": {
-        "minuto": "88'",
-        "enPausa": false,
-        "corners": {
-          "l": 10,
-          "v": 3
-        },
-        "tirosArco": {
-          "l": 4,
-          "v": 2
-        },
-        "atajadas": {
-          "l": 1,
-          "v": 4
-        }
       }
     },
     {
