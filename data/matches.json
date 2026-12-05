@@ -62427,16 +62427,16 @@
           "v": 1
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 3
         },
         "tirosArco": {
-          "l": 9,
-          "v": 4
+          "l": 10,
+          "v": 5
         },
         "atajadas": {
-          "l": 3,
-          "v": 6
+          "l": 4,
+          "v": 7
         }
       },
       "source": {
@@ -62447,7 +62447,7 @@
         "gameUrlName": "manchester-united-vs-coventry",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "75'",
+        "minuto": "85'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62456,19 +62456,19 @@
         "arbitro": "Andrew Madley"
       },
       "foto2T": {
-        "minuto": "75'",
+        "minuto": "85'",
         "enPausa": false,
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 3
         },
         "tirosArco": {
-          "l": 9,
-          "v": 4
+          "l": 10,
+          "v": 5
         },
         "atajadas": {
-          "l": 3,
-          "v": 6
+          "l": 4,
+          "v": 7
         }
       }
     },
@@ -62615,7 +62615,7 @@
       "local": "Nottingham Forest",
       "visitante": "Brighton",
       "fechaHora": "2026-12-05T14:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -62645,9 +62645,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "nottingham-forest-vs-brighton",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "43'",
+        "minuto": "45'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62891,7 +62891,7 @@
       "local": "Villarreal CF",
       "visitante": "Real Sociedad",
       "fechaHora": "2026-12-05T14:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -62903,7 +62903,7 @@
           "v": 0
         },
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 5
         },
         "tirosArco": {
@@ -62921,9 +62921,9 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "villarreal-vs-real-sociedad",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "42'",
+        "minuto": "45'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63041,16 +63041,16 @@
           "v": 0
         },
         "corners": {
-          "l": 4,
-          "v": 2
+          "l": 5,
+          "v": 3
         },
         "tirosArco": {
-          "l": 6,
-          "v": 2
+          "l": 7,
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
-          "v": 2
+          "l": 2,
+          "v": 3
         }
       },
       "source": {
@@ -63061,7 +63061,7 @@
         "gameUrlName": "frosinone-vs-inter-milan",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "52'",
+        "minuto": "62'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63070,19 +63070,19 @@
         "arbitro": "Livio Marinelli"
       },
       "foto2T": {
-        "minuto": "52'",
+        "minuto": "62'",
         "enPausa": false,
         "corners": {
-          "l": 4,
-          "v": 2
+          "l": 5,
+          "v": 3
         },
         "tirosArco": {
-          "l": 6,
-          "v": 2
+          "l": 7,
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
-          "v": 2
+          "l": 2,
+          "v": 3
         }
       }
     },
