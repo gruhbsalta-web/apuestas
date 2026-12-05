@@ -62611,7 +62611,7 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
+          "l": 4,
           "v": 1
         },
         "tirosArco": {
@@ -62631,7 +62631,7 @@
         "gameUrlName": "nottingham-forest-vs-brighton",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "53'",
+        "minuto": "63'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62640,10 +62640,10 @@
         "arbitro": "Chris Kavanagh"
       },
       "foto2T": {
-        "minuto": "53'",
+        "minuto": "63'",
         "enPausa": false,
         "corners": {
-          "l": 2,
+          "l": 4,
           "v": 1
         },
         "tirosArco": {
@@ -62895,19 +62895,19 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 6,
           "v": 5
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 0
         },
         "atajadas": {
@@ -62923,7 +62923,7 @@
         "gameUrlName": "villarreal-vs-real-sociedad",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "54'",
+        "minuto": "64'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -62932,14 +62932,14 @@
         "arbitro": "José Luis Munuera Montero"
       },
       "foto2T": {
-        "minuto": "54'",
+        "minuto": "64'",
         "enPausa": false,
         "corners": {
           "l": 6,
           "v": 5
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 0
         },
         "atajadas": {
@@ -63050,23 +63050,23 @@
       "stats": {
         "goles": {
           "l": 4,
-          "v": 2
+          "v": 3
         },
         "tarjetas": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "corners": {
           "l": 5,
-          "v": 4
+          "v": 6
         },
         "tirosArco": {
-          "l": 8,
-          "v": 5
+          "l": 9,
+          "v": 7
         },
         "atajadas": {
-          "l": 3,
-          "v": 4
+          "l": 4,
+          "v": 5
         }
       },
       "source": {
@@ -63077,7 +63077,7 @@
         "gameUrlName": "frosinone-vs-inter-milan",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "80'",
+        "minuto": "90'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63086,19 +63086,19 @@
         "arbitro": "Livio Marinelli"
       },
       "foto2T": {
-        "minuto": "80'",
+        "minuto": "90'",
         "enPausa": false,
         "corners": {
           "l": 5,
-          "v": 4
+          "v": 6
         },
         "tirosArco": {
-          "l": 8,
-          "v": 5
+          "l": 9,
+          "v": 7
         },
         "atajadas": {
-          "l": 3,
-          "v": 4
+          "l": 4,
+          "v": 5
         }
       }
     },
