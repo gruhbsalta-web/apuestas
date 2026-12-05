@@ -62645,24 +62645,24 @@
       "local": "Brentford",
       "visitante": "Manchester City",
       "fechaHora": "2026-12-05T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
           "v": 0
         },
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "tirosArco": {
           "l": 2,
-          "v": 4
+          "v": 5
         },
         "atajadas": {
           "l": 4,
@@ -62675,9 +62675,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "brentford-vs-manchester-city",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "41'",
+        "minuto": "45'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62925,7 +62925,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -62937,7 +62937,7 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "atajadas": {
@@ -62953,7 +62953,7 @@
         "gameUrlName": "barcelona-vs-celta-vigo",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "36'",
+        "minuto": "45+1'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63089,15 +63089,31 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "napoli-vs-lecce",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "48'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Diego Armando Maradona",
         "arbitro": "Luca Zufferli"
+      },
+      "foto2T": {
+        "minuto": "48'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 3
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 2
+        }
       }
     },
     {
@@ -63950,6 +63966,36 @@
       "monto": 145,
       "cuota": 46,
       "cargada": "2026-12-05T06:48"
+    },
+    {
+      "id": "bw13433168516",
+      "bwId": "13433168516",
+      "matchId": "promiedos_ehdcgac",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_ehdcgac",
+          "tipo": "ganador",
+          "pick": "visitante"
+        },
+        {
+          "matchId": "promiedos_ehdcgac",
+          "tipo": "corners",
+          "comparador": "mas",
+          "alcance": "visitante",
+          "linea": 4.5
+        },
+        {
+          "matchId": "promiedos_ehdcgac",
+          "tipo": "tirosArco",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 9.5
+        }
+      ],
+      "monto": 250,
+      "cuota": 14,
+      "cargada": "2026-12-05T17:47"
     }
   ]
 }
