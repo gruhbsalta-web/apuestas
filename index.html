@@ -990,17 +990,54 @@ function restaDe(k, frac){
   if(frac <= 0.5) return s2 + (1 - s2) * (0.5 - frac) / 0.5;
   return s2 * (1 - frac) / 0.5;
 }
+// Probabilidad de que se cumplan juntas varias selecciones de goles de un partido.
+function probGolesConjunta(sels, m, previo){
+  if(!m || !m.stats) return null;
+  if(previo) m = Object.assign({}, m, {stats: emptyStats(), finPartido: false});
+  const st = previo ? {frac: 0} : matchStatus(m);
+  const fr = Math.min(1, Math.max(0, st.frac || 0));
+  const rg = m.finPartido ? 0 : restaDe("goles", fr);
+  const x = esperados(m, "goles");
+  const gl = m.stats.goles.l || 0, gv = m.stats.goles.v || 0;
+  const pl = distrib(x.l * rg, x.r, 20), pv = distrib(x.v * rg, x.r, 20);
+  const cumple = (L, V) => sels.every(s=>{
+    if(s.tipo === "ganador") return s.pick === (L > V ? "local" : V > L ? "visitante" : "empate");
+    if(s.tipo === "ambos") return (L > 0 && V > 0) === (s.pick !== "no");
+    const val = s.alcance === "local" ? L : s.alcance === "visitante" ? V : L + V;
+    const mas = s.alcance === "cualquiera" ? (L > s.linea || V > s.linea) : val > s.linea;
+    return s.comparador === "menos" ? !mas : mas;
+  });
+  let p = 0;
+  pl.forEach((a,i)=>pv.forEach((b,j)=>{ if(cumple(gl+i, gv+j)) p += a*b; }));
+  return {p, nl: x.nl, nv: x.nv};
+}
+
 function probEstadistica(bet, m, previo){
   if(bet && bet.tipo === "combinada"){
-    // producto de las selecciones (se toman como independientes)
+    // Las selecciones de goles del mismo partido (ganador, ambos marcan, goles) dependen
+    // entre sí: se calculan juntas sobre los resultados posibles. El resto se multiplica
+    // como independiente.
+    const sels = bet.selecciones || [];
+    if(!sels.length) return null;
+    const esGol = x => x.tipo === "ganador" || x.tipo === "ambos" || x.tipo === "goles";
     let p = 1, nl = Infinity, nv = Infinity;
-    for(const x of (bet.selecciones || [])){
-      const mx = state.matches.find(y=>y.id === x.matchId);
-      const r = mx ? probEstadistica(x, mx, previo) : null;
+    const grupos = {};
+    for(const x of sels){
+      if(esGol(x)) (grupos[x.matchId] = grupos[x.matchId] || []).push(x);
+      else {
+        const mx = state.matches.find(y=>y.id === x.matchId);
+        const r = mx ? probEstadistica(x, mx, previo) : null;
+        if(!r) return null;
+        p *= r.p; nl = Math.min(nl, r.nl ?? Infinity); nv = Math.min(nv, r.nv ?? Infinity);
+      }
+    }
+    for(const [id, gs] of Object.entries(grupos)){
+      const mx = state.matches.find(y=>y.id === id);
+      const r = mx ? (gs.length > 1 ? probGolesConjunta(gs, mx, previo) : probEstadistica(gs[0], mx, previo)) : null;
       if(!r) return null;
       p *= r.p; nl = Math.min(nl, r.nl ?? Infinity); nv = Math.min(nv, r.nv ?? Infinity);
     }
-    return (bet.selecciones || []).length ? {p, nl, nv} : null;
+    return {p, nl, nv};
   }
   if(!m || !m.stats || !bet) return null;
   // previo: como se veía antes del partido (para apuestas ya definidas, cargadas antes de esto)
