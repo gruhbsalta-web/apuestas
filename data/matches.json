@@ -62378,10 +62378,10 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 2
+          "v": 4
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 2
         },
         "tirosArco": {
@@ -62401,7 +62401,7 @@
         "gameUrlName": "chelsea-vs-liverpool",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "51'",
+        "minuto": "61'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62410,10 +62410,10 @@
         "arbitro": "Simon Hooper"
       },
       "foto2T": {
-        "minuto": "51'",
+        "minuto": "61'",
         "enPausa": false,
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 2
         },
         "tirosArco": {
@@ -62799,7 +62799,7 @@
       "local": "Racing de Santander",
       "visitante": "RC Deportivo",
       "fechaHora": "2026-12-05T10:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -62829,9 +62829,9 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "racing-santander-vs-deportivo-la-coruna",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "42'",
+        "minuto": "45'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
