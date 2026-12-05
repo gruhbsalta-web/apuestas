@@ -62428,14 +62428,14 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 5,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         }
       },
@@ -62447,7 +62447,7 @@
         "gameUrlName": "manchester-united-vs-coventry",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "35'",
+        "minuto": "45'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62837,7 +62837,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "corners": {
@@ -63025,7 +63025,7 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "tirosArco": {
@@ -63045,7 +63045,7 @@
         "gameUrlName": "frosinone-vs-inter-milan",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "11'",
+        "minuto": "21'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
