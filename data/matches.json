@@ -62445,7 +62445,7 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "manchester-united-vs-coventry",
-        "statusShort": "Prog.",
+        "statusShort": "Demorado",
         "statusEnum": 1,
         "minuto": "",
         "ronda": "Fecha 14",
@@ -62829,7 +62829,7 @@
       "local": "Rayo Vallecano",
       "visitante": "Levante UD",
       "fechaHora": "2026-12-05T12:15",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -62842,7 +62842,7 @@
         },
         "corners": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 2,
@@ -62859,9 +62859,9 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "rayo-vallecano-vs-levante",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "37'",
+        "minuto": "45'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -62968,7 +62968,7 @@
       "visitante": "Como",
       "fechaHora": "2026-12-05T11:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
@@ -62980,7 +62980,7 @@
         },
         "corners": {
           "l": 1,
-          "v": 4
+          "v": 5
         },
         "tirosArco": {
           "l": 4,
@@ -62997,31 +62997,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "monza-vs-como",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+1'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "U-Power Stadium",
         "arbitro": "Edoardo Mazzoni"
-      },
-      "foto2T": {
-        "minuto": "90+1'",
-        "enPausa": false,
-        "corners": {
-          "l": 1,
-          "v": 4
-        },
-        "tirosArco": {
-          "l": 4,
-          "v": 3
-        },
-        "atajadas": {
-          "l": 3,
-          "v": 2
-        }
       }
     },
     {
