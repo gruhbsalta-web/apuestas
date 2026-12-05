@@ -62373,24 +62373,24 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 3,
           "v": 0
         },
         "tarjetas": {
-          "l": 2,
-          "v": 4
+          "l": 4,
+          "v": 5
         },
         "corners": {
           "l": 7,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
-          "l": 7,
+          "l": 10,
           "v": 2
         },
         "atajadas": {
           "l": 2,
-          "v": 6
+          "v": 7
         }
       },
       "source": {
@@ -62401,7 +62401,7 @@
         "gameUrlName": "chelsea-vs-liverpool",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "81'",
+        "minuto": "90+1'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62410,19 +62410,19 @@
         "arbitro": "Simon Hooper"
       },
       "foto2T": {
-        "minuto": "81'",
+        "minuto": "90+1'",
         "enPausa": false,
         "corners": {
           "l": 7,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
-          "l": 7,
+          "l": 10,
           "v": 2
         },
         "atajadas": {
           "l": 2,
-          "v": 6
+          "v": 7
         }
       }
     },
@@ -62461,7 +62461,7 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "manchester-united-vs-coventry",
-        "statusShort": "Prog.",
+        "statusShort": "Demorado",
         "statusEnum": 1,
         "minuto": "",
         "ronda": "Fecha 14",
@@ -62811,15 +62811,15 @@
           "v": 0
         },
         "corners": {
-          "l": 3,
-          "v": 6
+          "l": 5,
+          "v": 8
         },
         "tirosArco": {
           "l": 4,
-          "v": 4
+          "v": 5
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 3
         }
       },
@@ -62831,7 +62831,7 @@
         "gameUrlName": "racing-santander-vs-deportivo-la-coruna",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "55'",
+        "minuto": "65'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -62840,18 +62840,18 @@
         "arbitro": "Ricardo De Burgos Bengoetxea"
       },
       "foto2T": {
-        "minuto": "55'",
+        "minuto": "65'",
         "enPausa": false,
         "corners": {
-          "l": 3,
-          "v": 6
+          "l": 5,
+          "v": 8
         },
         "tirosArco": {
           "l": 4,
-          "v": 4
+          "v": 5
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 3
         }
       }
@@ -63011,7 +63011,7 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
@@ -63031,7 +63031,7 @@
         "gameUrlName": "monza-vs-como",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "8'",
+        "minuto": "19'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
