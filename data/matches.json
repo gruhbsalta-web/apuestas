@@ -62370,7 +62370,7 @@
       "visitante": "Liverpool",
       "fechaHora": "2026-12-05T09:30",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 3,
@@ -62399,31 +62399,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "chelsea-vs-liverpool",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+1'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stamford Bridge",
         "arbitro": "Simon Hooper"
-      },
-      "foto2T": {
-        "minuto": "90+1'",
-        "enPausa": false,
-        "corners": {
-          "l": 7,
-          "v": 3
-        },
-        "tirosArco": {
-          "l": 10,
-          "v": 2
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 7
-        }
       }
     },
     {
@@ -62811,16 +62795,16 @@
           "v": 0
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 8
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 5
         },
         "atajadas": {
           "l": 3,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -62831,7 +62815,7 @@
         "gameUrlName": "racing-santander-vs-deportivo-la-coruna",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "65'",
+        "minuto": "75'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -62840,19 +62824,19 @@
         "arbitro": "Ricardo De Burgos Bengoetxea"
       },
       "foto2T": {
-        "minuto": "65'",
+        "minuto": "75'",
         "enPausa": false,
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 8
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 5
         },
         "atajadas": {
           "l": 3,
-          "v": 3
+          "v": 4
         }
       }
     },
@@ -63031,7 +63015,7 @@
         "gameUrlName": "monza-vs-como",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "19'",
+        "minuto": "29'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
