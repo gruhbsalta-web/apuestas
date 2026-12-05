@@ -62414,7 +62414,7 @@
       "id": "promiedos_ehebjgf",
       "local": "Manchester United",
       "visitante": "Coventry",
-      "fechaHora": "2026-12-05T12:00",
+      "fechaHora": "2026-12-05T13:35",
       "finPrimerTiempo": false,
       "finPartido": false,
       "stats": {
@@ -62445,7 +62445,7 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "manchester-united-vs-coventry",
-        "statusShort": "Demorado",
+        "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
         "ronda": "Fecha 14",
@@ -62461,7 +62461,7 @@
       "local": "Leeds United",
       "visitante": "Ipswich",
       "fechaHora": "2026-12-05T12:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -62469,8 +62469,8 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
-          "v": 1
+          "l": 1,
+          "v": 2
         },
         "corners": {
           "l": 3,
@@ -62491,9 +62491,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "leeds-united-vs-ipswich",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "42'",
+        "minuto": "45'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62507,7 +62507,7 @@
       "local": "Aston Villa",
       "visitante": "Crystal Palace",
       "fechaHora": "2026-12-05T12:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -62519,16 +62519,16 @@
           "v": 1
         },
         "corners": {
-          "l": 0,
+          "l": 4,
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
-          "v": 2
+          "l": 2,
+          "v": 3
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -62537,9 +62537,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "aston-villa-vs-crystal-palace",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "42'",
+        "minuto": "45'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62553,7 +62553,7 @@
       "local": "Bournemouth",
       "visitante": "Hull City",
       "fechaHora": "2026-12-05T12:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -62565,16 +62565,16 @@
           "v": 1
         },
         "corners": {
-          "l": 5,
-          "v": 0
+          "l": 8,
+          "v": 2
         },
         "tirosArco": {
-          "l": 0,
-          "v": 1
+          "l": 4,
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 4
         }
       },
       "source": {
@@ -62583,9 +62583,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "bournemouth-vs-hull-city",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "42'",
+        "minuto": "45'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62841,16 +62841,16 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "tirosArco": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         }
       },
       "source": {
@@ -62861,7 +62861,7 @@
         "gameUrlName": "rayo-vallecano-vs-levante",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "27'",
+        "minuto": "37'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -62980,14 +62980,14 @@
         },
         "corners": {
           "l": 1,
-          "v": 1
+          "v": 4
         },
         "tirosArco": {
           "l": 4,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 2
         }
       },
@@ -62999,7 +62999,7 @@
         "gameUrlName": "monza-vs-como",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "81'",
+        "minuto": "90+1'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63008,18 +63008,18 @@
         "arbitro": "Edoardo Mazzoni"
       },
       "foto2T": {
-        "minuto": "81'",
+        "minuto": "90+1'",
         "enPausa": false,
         "corners": {
           "l": 1,
-          "v": 1
+          "v": 4
         },
         "tirosArco": {
           "l": 4,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 2
         }
       }
