@@ -62612,7 +62612,7 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -62629,15 +62629,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "nottingham-forest-vs-brighton",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "12'",
         "ronda": "Fecha 14",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "The City Ground",
-        "arbitro": "Chris Kavanagh",
-        "infoDia": "2026-12-05"
+        "arbitro": "Chris Kavanagh"
       }
     },
     {
@@ -62887,15 +62887,15 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 2
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -62905,15 +62905,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "villarreal-vs-real-sociedad",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "12'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio de la Cerámica",
-        "arbitro": "José Luis Munuera Montero",
-        "infoDia": "2026-12-05"
+        "arbitro": "José Luis Munuera Montero"
       }
     },
     {
@@ -63021,12 +63021,12 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 4,
@@ -63045,7 +63045,7 @@
         "gameUrlName": "frosinone-vs-inter-milan",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "31'",
+        "minuto": "41'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
