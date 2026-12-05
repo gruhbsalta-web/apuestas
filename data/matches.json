@@ -62657,7 +62657,7 @@
           "v": 0
         },
         "corners": {
-          "l": 5,
+          "l": 7,
           "v": 3
         },
         "tirosArco": {
@@ -62677,7 +62677,7 @@
         "gameUrlName": "brentford-vs-manchester-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "67'",
+        "minuto": "72'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62686,10 +62686,10 @@
         "arbitro": "Jarred Gillett"
       },
       "foto2T": {
-        "minuto": "67'",
+        "minuto": "72'",
         "enPausa": false,
         "corners": {
-          "l": 5,
+          "l": 7,
           "v": 3
         },
         "tirosArco": {
@@ -62954,10 +62954,10 @@
         },
         "tirosArco": {
           "l": 4,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         }
       },
@@ -62969,7 +62969,7 @@
         "gameUrlName": "barcelona-vs-celta-vigo",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "59'",
+        "minuto": "64'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -62978,7 +62978,7 @@
         "arbitro": "José Sánchez"
       },
       "foto2T": {
-        "minuto": "59'",
+        "minuto": "64'",
         "enPausa": false,
         "corners": {
           "l": 2,
@@ -62986,10 +62986,10 @@
         },
         "tirosArco": {
           "l": 4,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         }
       }
@@ -63103,16 +63103,16 @@
           "v": 1
         },
         "corners": {
-          "l": 6,
+          "l": 10,
           "v": 3
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "atajadas": {
           "l": 1,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -63123,7 +63123,7 @@
         "gameUrlName": "napoli-vs-lecce",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "83'",
+        "minuto": "88'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63132,19 +63132,19 @@
         "arbitro": "Luca Zufferli"
       },
       "foto2T": {
-        "minuto": "83'",
+        "minuto": "88'",
         "enPausa": false,
         "corners": {
-          "l": 6,
+          "l": 10,
           "v": 3
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "atajadas": {
           "l": 1,
-          "v": 3
+          "v": 4
         }
       }
     },
