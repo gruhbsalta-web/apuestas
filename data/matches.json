@@ -62658,7 +62658,7 @@
         },
         "corners": {
           "l": 5,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
           "l": 2,
@@ -62675,15 +62675,31 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "brentford-vs-manchester-city",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "53'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Gtech Community Stadium",
         "arbitro": "Jarred Gillett"
+      },
+      "foto2T": {
+        "minuto": "53'",
+        "enPausa": false,
+        "corners": {
+          "l": 5,
+          "v": 3
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 5
+        },
+        "atajadas": {
+          "l": 4,
+          "v": 2
+        }
       }
     },
     {
@@ -63071,16 +63087,16 @@
           "v": 1
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 3
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "atajadas": {
           "l": 1,
-          "v": 2
+          "v": 3
         }
       },
       "source": {
@@ -63091,7 +63107,7 @@
         "gameUrlName": "napoli-vs-lecce",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "59'",
+        "minuto": "69'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63100,19 +63116,19 @@
         "arbitro": "Luca Zufferli"
       },
       "foto2T": {
-        "minuto": "59'",
+        "minuto": "69'",
         "enPausa": false,
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 3
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "atajadas": {
           "l": 1,
-          "v": 2
+          "v": 3
         }
       }
     },
