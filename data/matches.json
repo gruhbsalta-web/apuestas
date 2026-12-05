@@ -62677,7 +62677,7 @@
         "gameUrlName": "brentford-vs-manchester-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "62'",
+        "minuto": "67'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62686,7 +62686,7 @@
         "arbitro": "Jarred Gillett"
       },
       "foto2T": {
-        "minuto": "62'",
+        "minuto": "67'",
         "enPausa": false,
         "corners": {
           "l": 5,
@@ -62941,7 +62941,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
@@ -62953,12 +62953,12 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 2,
+          "l": 4,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -62969,7 +62969,7 @@
         "gameUrlName": "barcelona-vs-celta-vigo",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "54'",
+        "minuto": "59'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -62978,19 +62978,19 @@
         "arbitro": "José Sánchez"
       },
       "foto2T": {
-        "minuto": "54'",
+        "minuto": "59'",
         "enPausa": false,
         "corners": {
           "l": 2,
           "v": 1
         },
         "tirosArco": {
-          "l": 2,
+          "l": 4,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 2
         }
       }
     },
@@ -63123,7 +63123,7 @@
         "gameUrlName": "napoli-vs-lecce",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "78'",
+        "minuto": "83'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63132,7 +63132,7 @@
         "arbitro": "Luca Zufferli"
       },
       "foto2T": {
-        "minuto": "78'",
+        "minuto": "83'",
         "enPausa": false,
         "corners": {
           "l": 6,
