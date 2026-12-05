@@ -62377,11 +62377,11 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "tirosArco": {
@@ -62401,7 +62401,7 @@
         "gameUrlName": "chelsea-vs-liverpool",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "23'",
+        "minuto": "32'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
