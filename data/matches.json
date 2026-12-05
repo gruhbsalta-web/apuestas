@@ -62431,12 +62431,12 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 5,
+          "l": 4,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 3
+          "v": 2
         }
       },
       "source": {
@@ -62447,7 +62447,7 @@
         "gameUrlName": "manchester-united-vs-coventry",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "15'",
+        "minuto": "25'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62462,7 +62462,7 @@
       "visitante": "Ipswich",
       "fechaHora": "2026-12-05T12:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
@@ -62491,31 +62491,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "leeds-united-vs-ipswich",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+3'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Elland Road",
         "arbitro": "Joshua Smith"
-      },
-      "foto2T": {
-        "minuto": "90+3'",
-        "enPausa": false,
-        "corners": {
-          "l": 3,
-          "v": 2
-        },
-        "tirosArco": {
-          "l": 3,
-          "v": 1
-        },
-        "atajadas": {
-          "l": 0,
-          "v": 1
-        }
       }
     },
     {
@@ -62524,22 +62508,22 @@
       "visitante": "Crystal Palace",
       "fechaHora": "2026-12-05T12:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 5
         },
         "corners": {
-          "l": 10,
+          "l": 12,
           "v": 0
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 4
         },
         "atajadas": {
@@ -62553,31 +62537,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "aston-villa-vs-crystal-palace",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+4'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Villa Park",
         "arbitro": "Stuart Attwell"
-      },
-      "foto2T": {
-        "minuto": "90+4'",
-        "enPausa": false,
-        "corners": {
-          "l": 10,
-          "v": 0
-        },
-        "tirosArco": {
-          "l": 6,
-          "v": 4
-        },
-        "atajadas": {
-          "l": 1,
-          "v": 4
-        }
       }
     },
     {
@@ -62586,7 +62554,7 @@
       "visitante": "Hull City",
       "fechaHora": "2026-12-05T12:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
@@ -62597,7 +62565,7 @@
           "v": 2
         },
         "corners": {
-          "l": 9,
+          "l": 13,
           "v": 2
         },
         "tirosArco": {
@@ -62615,31 +62583,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "bournemouth-vs-hull-city",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+4'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Vitality Stadium",
         "arbitro": "John Brooks"
-      },
-      "foto2T": {
-        "minuto": "90+4'",
-        "enPausa": false,
-        "corners": {
-          "l": 9,
-          "v": 2
-        },
-        "tirosArco": {
-          "l": 8,
-          "v": 4
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 8
-        }
       }
     },
     {
@@ -62885,19 +62837,19 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
           "l": 8,
-          "v": 5
+          "v": 6
         },
         "tirosArco": {
           "l": 5,
-          "v": 2
+          "v": 4
         },
         "atajadas": {
-          "l": 1,
+          "l": 3,
           "v": 3
         }
       },
@@ -62909,7 +62861,7 @@
         "gameUrlName": "rayo-vallecano-vs-levante",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "79'",
+        "minuto": "89'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -62918,18 +62870,18 @@
         "arbitro": "Gil Manzano"
       },
       "foto2T": {
-        "minuto": "79'",
+        "minuto": "89'",
         "enPausa": false,
         "corners": {
           "l": 8,
-          "v": 5
+          "v": 6
         },
         "tirosArco": {
           "l": 5,
-          "v": 2
+          "v": 4
         },
         "atajadas": {
-          "l": 1,
+          "l": 3,
           "v": 3
         }
       }
