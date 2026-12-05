@@ -1,4 +1,4 @@
-const CACHE_NAME = "apuestas-futbol-v71";
+const CACHE_NAME = "apuestas-futbol-v72";
 const ASSETS = ["./", "./index.html", "./manifest.json", "./icon.svg", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
 
 self.addEventListener("install", (event) => {
@@ -56,6 +56,25 @@ self.addEventListener("fetch", (event) => {
         })
         .catch(() => caches.match(url.pathname))
     );
+    return;
+  }
+  // La app misma (index.html): primero la red, así cada cambio llega al abrirla sin
+  // depender de cambiar la versión del cache; si no hay red (o tarda más de 4 s),
+  // la copia guardada.
+  if (event.request.mode === "navigate" || /\/(index\.html)?$/.test(url.pathname)) {
+    event.respondWith((async () => {
+      const cache = await caches.open(CACHE_NAME);
+      try {
+        const r = await Promise.race([
+          fetch(event.request, { cache: "no-store" }),
+          new Promise((_, rej) => setTimeout(() => rej(new Error("lento")), 4000))
+        ]);
+        if (r && r.ok) { cache.put(event.request, r.clone()); return r; }
+        throw new Error("sin respuesta");
+      } catch (e) {
+        return (await cache.match(event.request)) || (await cache.match("./index.html")) || fetch(event.request);
+      }
+    })());
     return;
   }
   event.respondWith(
