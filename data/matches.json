@@ -62415,7 +62415,7 @@
       "local": "Manchester United",
       "visitante": "Coventry",
       "fechaHora": "2026-12-05T13:35",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -62427,16 +62427,16 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 2,
           "v": 1
         },
         "tirosArco": {
-          "l": 5,
+          "l": 7,
           "v": 2
         },
         "atajadas": {
           "l": 2,
-          "v": 2
+          "v": 4
         }
       },
       "source": {
@@ -62445,7 +62445,7 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "manchester-united-vs-coventry",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
         "minuto": "45'",
         "ronda": "Fecha 14",
@@ -63017,7 +63017,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 3,
           "v": 1
         },
         "tarjetas": {
@@ -63029,11 +63029,11 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 2,
-          "v": 1
+          "l": 4,
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 1
         }
       },
@@ -63045,7 +63045,7 @@
         "gameUrlName": "frosinone-vs-inter-milan",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "21'",
+        "minuto": "31'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
