@@ -63922,6 +63922,34 @@
       "monto": 250,
       "cuota": 2.95,
       "cargada": "2026-11-25T14:09"
+    },
+    {
+      "id": "bw13429847952",
+      "bwId": "13429847952",
+      "matchId": "promiedos_ehebjhb",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_ehebjhb",
+          "tipo": "ganador",
+          "pick": "visitante"
+        },
+        {
+          "matchId": "promiedos_ehebjhb",
+          "tipo": "ambos",
+          "pick": "no"
+        },
+        {
+          "matchId": "promiedos_ehebjhb",
+          "tipo": "goles",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 2.5
+        }
+      ],
+      "monto": 145,
+      "cuota": 46,
+      "cargada": "2026-12-05T06:48"
     }
   ]
 }
