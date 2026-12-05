@@ -62385,12 +62385,12 @@
           "v": 2
         },
         "tirosArco": {
-          "l": 4,
+          "l": 3,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 3
+          "v": 2
         }
       },
       "source": {
@@ -62787,7 +62787,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -62795,11 +62795,11 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 3
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "atajadas": {
@@ -62815,7 +62815,7 @@
         "gameUrlName": "racing-santander-vs-deportivo-la-coruna",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "22'",
+        "minuto": "33'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
