@@ -62795,8 +62795,8 @@
           "v": 0
         },
         "corners": {
-          "l": 6,
-          "v": 8
+          "l": 7,
+          "v": 10
         },
         "tirosArco": {
           "l": 5,
@@ -62815,7 +62815,7 @@
         "gameUrlName": "racing-santander-vs-deportivo-la-coruna",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "75'",
+        "minuto": "85'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -62824,11 +62824,11 @@
         "arbitro": "Ricardo De Burgos Bengoetxea"
       },
       "foto2T": {
-        "minuto": "75'",
+        "minuto": "85'",
         "enPausa": false,
         "corners": {
-          "l": 6,
-          "v": 8
+          "l": 7,
+          "v": 10
         },
         "tirosArco": {
           "l": 5,
@@ -62987,7 +62987,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -62999,12 +62999,12 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
+          "l": 3,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -63015,7 +63015,7 @@
         "gameUrlName": "monza-vs-como",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "29'",
+        "minuto": "39'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
