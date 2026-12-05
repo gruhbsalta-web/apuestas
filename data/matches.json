@@ -62608,10 +62608,10 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 4
         },
         "tirosArco": {
@@ -62631,7 +62631,7 @@
         "gameUrlName": "nottingham-forest-vs-brighton",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "83'",
+        "minuto": "90+3'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62640,10 +62640,10 @@
         "arbitro": "Chris Kavanagh"
       },
       "foto2T": {
-        "minuto": "83'",
+        "minuto": "90+3'",
         "enPausa": false,
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 4
         },
         "tirosArco": {
@@ -62895,7 +62895,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "tarjetas": {
@@ -62903,11 +62903,11 @@
           "v": 1
         },
         "corners": {
-          "l": 6,
+          "l": 8,
           "v": 5
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 2
         },
         "atajadas": {
@@ -62923,7 +62923,7 @@
         "gameUrlName": "villarreal-vs-real-sociedad",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "84'",
+        "minuto": "90+4'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -62932,14 +62932,14 @@
         "arbitro": "José Luis Munuera Montero"
       },
       "foto2T": {
-        "minuto": "84'",
+        "minuto": "90+4'",
         "enPausa": false,
         "corners": {
-          "l": 6,
+          "l": 8,
           "v": 5
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 2
         },
         "atajadas": {
