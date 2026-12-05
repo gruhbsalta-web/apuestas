@@ -62419,7 +62419,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "tarjetas": {
@@ -62431,11 +62431,11 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 4,
-          "v": 0
+          "l": 5,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         }
       },
@@ -62447,7 +62447,7 @@
         "gameUrlName": "manchester-united-vs-coventry",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "25'",
+        "minuto": "35'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62830,7 +62830,7 @@
       "visitante": "Levante UD",
       "fechaHora": "2026-12-05T12:15",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
@@ -62841,16 +62841,16 @@
           "v": 0
         },
         "corners": {
-          "l": 8,
+          "l": 10,
           "v": 6
         },
         "tirosArco": {
-          "l": 5,
+          "l": 7,
           "v": 4
         },
         "atajadas": {
           "l": 3,
-          "v": 3
+          "v": 5
         }
       },
       "source": {
@@ -62859,31 +62859,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "rayo-vallecano-vs-levante",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "89'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 15",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio de Vallecas",
         "arbitro": "Gil Manzano"
-      },
-      "foto2T": {
-        "minuto": "89'",
-        "enPausa": false,
-        "corners": {
-          "l": 8,
-          "v": 6
-        },
-        "tirosArco": {
-          "l": 5,
-          "v": 4
-        },
-        "atajadas": {
-          "l": 3,
-          "v": 3
-        }
       }
     },
     {
@@ -63033,24 +63017,24 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
           "v": 0
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -63059,15 +63043,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "frosinone-vs-inter-milan",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "11'",
         "ronda": "Fecha 14",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Benito Stirpe",
-        "arbitro": "Livio Marinelli",
-        "infoDia": "2026-12-05"
+        "arbitro": "Livio Marinelli"
       }
     },
     {
