@@ -62420,7 +62420,7 @@
       "stats": {
         "goles": {
           "l": 3,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -62428,15 +62428,15 @@
         },
         "corners": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
-          "l": 7,
-          "v": 2
+          "l": 8,
+          "v": 3
         },
         "atajadas": {
           "l": 2,
-          "v": 4
+          "v": 5
         }
       },
       "source": {
@@ -62445,15 +62445,31 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "manchester-united-vs-coventry",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "55'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Old Trafford",
         "arbitro": "Andrew Madley"
+      },
+      "foto2T": {
+        "minuto": "55'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 8,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 5
+        }
       }
     },
     {
@@ -62611,7 +62627,7 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tirosArco": {
@@ -62631,7 +62647,7 @@
         "gameUrlName": "nottingham-forest-vs-brighton",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "12'",
+        "minuto": "22'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62883,20 +62899,20 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
-          "l": 1,
+          "l": 3,
           "v": 2
         },
         "tirosArco": {
-          "l": 0,
-          "v": 1
+          "l": 2,
+          "v": 0
         },
         "atajadas": {
-          "l": 1,
-          "v": 0
+          "l": 0,
+          "v": 2
         }
       },
       "source": {
@@ -62907,7 +62923,7 @@
         "gameUrlName": "villarreal-vs-real-sociedad",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "12'",
+        "minuto": "22'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63013,11 +63029,11 @@
       "local": "Frosinone",
       "visitante": "Inter Milan",
       "fechaHora": "2026-12-05T14:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "tarjetas": {
@@ -63025,11 +63041,11 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "atajadas": {
@@ -63043,9 +63059,9 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "frosinone-vs-inter-milan",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "41'",
+        "minuto": "45'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
