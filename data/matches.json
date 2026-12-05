@@ -62399,15 +62399,31 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "chelsea-vs-liverpool",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "51'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stamford Bridge",
         "arbitro": "Simon Hooper"
+      },
+      "foto2T": {
+        "minuto": "51'",
+        "enPausa": false,
+        "corners": {
+          "l": 5,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 1
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 2
+        }
       }
     },
     {
@@ -62788,7 +62804,7 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -62800,10 +62816,10 @@
         },
         "tirosArco": {
           "l": 3,
-          "v": 1
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         }
       },
@@ -62815,7 +62831,7 @@
         "gameUrlName": "racing-santander-vs-deportivo-la-coruna",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "36'",
+        "minuto": "42'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
