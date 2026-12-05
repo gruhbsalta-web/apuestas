@@ -62385,12 +62385,12 @@
           "v": 2
         },
         "tirosArco": {
-          "l": 3,
+          "l": 5,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 2
+          "v": 4
         }
       },
       "source": {
@@ -62401,7 +62401,7 @@
         "gameUrlName": "chelsea-vs-liverpool",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "61'",
+        "minuto": "71'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -62410,19 +62410,19 @@
         "arbitro": "Simon Hooper"
       },
       "foto2T": {
-        "minuto": "61'",
+        "minuto": "71'",
         "enPausa": false,
         "corners": {
           "l": 6,
           "v": 2
         },
         "tirosArco": {
-          "l": 3,
+          "l": 5,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 2
+          "v": 4
         }
       }
     },
