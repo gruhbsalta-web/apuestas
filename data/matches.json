@@ -63444,10 +63444,10 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 0
         }
       },
@@ -63457,15 +63457,31 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "genoa-vs-torino",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "51'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Comunale Luigi Ferraris",
         "arbitro": "Mario Di Loreto"
+      },
+      "foto2T": {
+        "minuto": "51'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 0
+        }
       }
     },
     {
