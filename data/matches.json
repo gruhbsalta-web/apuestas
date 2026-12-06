@@ -63135,15 +63135,31 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "newcastle-united-vs-sunderland",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "46'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "St. James' Park",
         "arbitro": "P. Tierney"
+      },
+      "foto2T": {
+        "minuto": "46'",
+        "enPausa": false,
+        "corners": {
+          "l": 7,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 1
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 2
+        }
       }
     },
     {
@@ -63163,16 +63179,16 @@
           "v": 1
         },
         "corners": {
-          "l": 7,
+          "l": 8,
           "v": 0
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "atajadas": {
           "l": 2,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -63181,15 +63197,31 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "everton-vs-fulham",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "51'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Hill Dickinson Stadium",
         "arbitro": "Samuel Barrott"
+      },
+      "foto2T": {
+        "minuto": "51'",
+        "enPausa": false,
+        "corners": {
+          "l": 8,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 2
+        }
       }
     },
     {
@@ -63477,7 +63509,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "tarjetas": {
@@ -63489,7 +63521,7 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 5
         },
         "atajadas": {
@@ -63503,15 +63535,31 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "lazio-vs-atalanta",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "53'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico (Rome)",
         "arbitro": "Juan Luca Sacchi"
+      },
+      "foto2T": {
+        "minuto": "53'",
+        "enPausa": false,
+        "corners": {
+          "l": 3,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 5,
+          "v": 5
+        },
+        "atajadas": {
+          "l": 3,
+          "v": 3
+        }
       }
     },
     {
