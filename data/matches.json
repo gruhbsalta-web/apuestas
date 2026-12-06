@@ -61516,7 +61516,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -61543,7 +61543,7 @@
         "gameUrlName": "atlanta-vs-dep.-madryn",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "19'",
+        "minuto": "28'",
         "ronda": "Reducido - Semifinales",
         "ganador": null,
         "alargue": false,
@@ -61606,23 +61606,23 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 2,
           "v": 1
         },
         "tirosArco": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 0
         }
       },
@@ -61634,7 +61634,7 @@
         "gameUrlName": "river-plate-vs-independiente",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "23'",
+        "minuto": "33'",
         "ronda": "Semifinales",
         "ganador": null,
         "alargue": false,
