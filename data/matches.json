@@ -63436,10 +63436,10 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "tirosArco": {
@@ -63459,7 +63459,7 @@
         "gameUrlName": "genoa-vs-torino",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "19'",
+        "minuto": "29'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
