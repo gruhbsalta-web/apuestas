@@ -277,6 +277,38 @@
       "monto": 250,
       "cuota": 3.5,
       "cargada": "2026-12-06T09:09"
+    },
+    {
+      "id": "bw13435317146",
+      "bwId": "13435317146",
+      "matchId": "promiedos_ehebjge",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_ehebjge",
+          "tipo": "corners",
+          "comparador": "mas",
+          "alcance": "visitante",
+          "linea": 2.5
+        },
+        {
+          "matchId": "promiedos_ehebjge",
+          "tipo": "goles",
+          "comparador": "menos",
+          "alcance": "combinado",
+          "linea": 3.5
+        },
+        {
+          "matchId": "promiedos_ehebjgh",
+          "tipo": "goles",
+          "comparador": "menos",
+          "alcance": "visitante",
+          "linea": 1.5
+        }
+      ],
+      "monto": 100,
+      "cuota": 2.26,
+      "cargada": "2026-12-06T10:16"
     }
   ]
 }
