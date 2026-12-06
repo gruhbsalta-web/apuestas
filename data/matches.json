@@ -63393,8 +63393,8 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
-          "v": 1
+          "l": 3,
+          "v": 2
         },
         "tirosArco": {
           "l": 2,
@@ -63413,7 +63413,7 @@
         "gameUrlName": "atletico-madrid-vs-real-betis",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "15'",
+        "minuto": "24'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63577,7 +63577,7 @@
           "v": 0
         },
         "corners": {
-          "l": 3,
+          "l": 6,
           "v": 0
         },
         "tirosArco": {
@@ -63597,7 +63597,7 @@
         "gameUrlName": "ac-milan-vs-parma",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "31'",
+        "minuto": "41'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -64588,6 +64588,70 @@
       "monto": 100,
       "cuota": 2.07,
       "cargada": "2026-12-06T10:48"
+    },
+    {
+      "id": "bw13437592561",
+      "bwId": "13437592561",
+      "matchId": "promiedos_ehdcgad",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_ehdcgad",
+          "tipo": "tarjetas",
+          "comparador": "mas",
+          "alcance": "local",
+          "linea": 0.5
+        },
+        {
+          "matchId": "promiedos_ehdcgad",
+          "tipo": "corners",
+          "comparador": "menos",
+          "alcance": "local",
+          "linea": 7.5
+        },
+        {
+          "matchId": "promiedos_ehdcgad",
+          "tipo": "goles",
+          "comparador": "menos",
+          "alcance": "combinado",
+          "linea": 3.5
+        }
+      ],
+      "monto": 250,
+      "cuota": 3.65,
+      "cargada": "2026-12-06T17:20"
+    },
+    {
+      "id": "bw13437598694",
+      "bwId": "13437598694",
+      "matchId": "promiedos_ehfahgj",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_ehfahgj",
+          "tipo": "goles",
+          "comparador": "menos",
+          "alcance": "local",
+          "linea": 3.5
+        },
+        {
+          "matchId": "promiedos_ehfahgj",
+          "tipo": "tarjetas",
+          "comparador": "menos",
+          "alcance": "visitante",
+          "linea": 2.5
+        },
+        {
+          "matchId": "promiedos_ehfahgj",
+          "tipo": "corners",
+          "comparador": "menos",
+          "alcance": "combinado",
+          "linea": 12.5
+        }
+      ],
+      "monto": 250,
+      "cuota": 2.85,
+      "cargada": "2026-12-06T17:22"
     }
   ]
 }
