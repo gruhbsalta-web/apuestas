@@ -63256,14 +63256,14 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "tirosArco": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -63275,7 +63275,7 @@
         "gameUrlName": "osasuna-vs-elche",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "9'",
+        "minuto": "19'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63432,7 +63432,7 @@
       "stats": {
         "goles": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 0,
@@ -63444,7 +63444,7 @@
         },
         "tirosArco": {
           "l": 3,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
           "l": 2,
@@ -63459,7 +63459,7 @@
         "gameUrlName": "genoa-vs-torino",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "81'",
+        "minuto": "90+1'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63468,7 +63468,7 @@
         "arbitro": "Mario Di Loreto"
       },
       "foto2T": {
-        "minuto": "81'",
+        "minuto": "90+1'",
         "enPausa": false,
         "corners": {
           "l": 5,
@@ -63476,7 +63476,7 @@
         },
         "tirosArco": {
           "l": 3,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
           "l": 2,
@@ -64445,6 +64445,38 @@
       "monto": 250,
       "cuota": 3.5,
       "cargada": "2026-12-06T09:09"
+    },
+    {
+      "id": "bw13435317146",
+      "bwId": "13435317146",
+      "matchId": "promiedos_ehebjge",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_ehebjge",
+          "tipo": "corners",
+          "comparador": "mas",
+          "alcance": "visitante",
+          "linea": 2.5
+        },
+        {
+          "matchId": "promiedos_ehebjge",
+          "tipo": "goles",
+          "comparador": "menos",
+          "alcance": "combinado",
+          "linea": 3.5
+        },
+        {
+          "matchId": "promiedos_ehebjgh",
+          "tipo": "goles",
+          "comparador": "menos",
+          "alcance": "visitante",
+          "linea": 1.5
+        }
+      ],
+      "monto": 100,
+      "cuota": 2.26,
+      "cargada": "2026-12-06T10:16"
     }
   ]
 }
