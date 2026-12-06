@@ -63340,23 +63340,23 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
-          "l": 1,
-          "v": 0
-        },
-        "corners": {
           "l": 3,
           "v": 1
         },
+        "corners": {
+          "l": 4,
+          "v": 1
+        },
         "tirosArco": {
-          "l": 2,
-          "v": 0
+          "l": 3,
+          "v": 1
         },
         "atajadas": {
           "l": 0,
-          "v": 2
+          "v": 3
         }
       },
       "source": {
@@ -63367,7 +63367,7 @@
         "gameUrlName": "getafe-vs-valencia",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "57'",
+        "minuto": "67'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63376,19 +63376,19 @@
         "arbitro": "Manuel Orellana"
       },
       "foto2T": {
-        "minuto": "57'",
+        "minuto": "67'",
         "enPausa": false,
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "tirosArco": {
-          "l": 2,
-          "v": 0
+          "l": 3,
+          "v": 1
         },
         "atajadas": {
           "l": 0,
-          "v": 2
+          "v": 3
         }
       }
     },
@@ -63536,7 +63536,7 @@
       "visitante": "Udinese",
       "fechaHora": "2026-12-06T14:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 4,
@@ -63565,31 +63565,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "juventus-vs-udinese",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Allianz Stadium",
         "arbitro": "Rosario Abisso"
-      },
-      "foto2T": {
-        "minuto": "90'",
-        "enPausa": false,
-        "corners": {
-          "l": 10,
-          "v": 0
-        },
-        "tirosArco": {
-          "l": 6,
-          "v": 0
-        },
-        "atajadas": {
-          "l": 0,
-          "v": 2
-        }
       }
     },
     {
