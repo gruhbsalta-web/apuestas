@@ -63436,19 +63436,19 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 5,
           "v": 2
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "atajadas": {
           "l": 2,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -63459,7 +63459,7 @@
         "gameUrlName": "genoa-vs-torino",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "61'",
+        "minuto": "71'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63468,19 +63468,19 @@
         "arbitro": "Mario Di Loreto"
       },
       "foto2T": {
-        "minuto": "61'",
+        "minuto": "71'",
         "enPausa": false,
         "corners": {
           "l": 5,
           "v": 2
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "atajadas": {
           "l": 2,
-          "v": 0
+          "v": 1
         }
       }
     },
