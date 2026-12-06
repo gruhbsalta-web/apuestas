@@ -61548,7 +61548,7 @@
         "ganador": null,
         "tv": "LPF Premium",
         "estadio": "Estadio Don León Kolbovski",
-        "infoDia": "2026-12-05"
+        "infoDia": "2026-12-06"
       }
     },
     {
@@ -61593,7 +61593,7 @@
         "ganador": null,
         "tv": "LPF Premium",
         "estadio": "Estadio 20 de Octubre",
-        "infoDia": "2026-12-05"
+        "infoDia": "2026-12-06"
       }
     },
     {
@@ -61636,10 +61636,10 @@
         "minuto": "",
         "ronda": "Semifinales",
         "ganador": null,
-        "tv": "ESPN Premium, Disney+ Estándar, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "tv": "ESPN Premium, Disney+ Estándar, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol), Como TV, Sportdigital, Sportdigital",
         "estadio": "Estadio Monumental",
         "arbitro": "Hernán Mastrángelo",
-        "infoDia": "2026-12-05"
+        "infoDia": "2026-12-06"
       }
     },
     {
@@ -61682,10 +61682,10 @@
         "minuto": "",
         "ronda": "Semifinales",
         "ganador": null,
-        "tv": "ESPN Premium, Disney+ Estándar, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "tv": "ESPN, ESPN Premium, Disney+ Estándar, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
         "estadio": "Estadio Gigante de Arroyito",
         "arbitro": "Facundo Tello Figueroa",
-        "infoDia": "2026-12-05"
+        "infoDia": "2026-12-06"
       }
     },
     {
@@ -63143,7 +63143,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "St. James' Park",
         "arbitro": "P. Tierney",
-        "infoDia": "2026-12-05"
+        "infoDia": "2026-12-06"
       }
     },
     {
@@ -63189,7 +63189,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Hill Dickinson Stadium",
         "arbitro": "Samuel Barrott",
-        "infoDia": "2026-12-05"
+        "infoDia": "2026-12-06"
       }
     },
     {
@@ -63235,7 +63235,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Tottenham Hotspur Stadium",
         "arbitro": "Michael Oliver",
-        "infoDia": "2026-12-05"
+        "infoDia": "2026-12-06"
       }
     },
     {
@@ -63280,7 +63280,8 @@
         "ganador": null,
         "tv": " , DSports",
         "estadio": "Estadio El Sadar",
-        "infoDia": "2026-12-05"
+        "arbitro": "Mateo Busquets",
+        "infoDia": "2026-12-06"
       }
     },
     {
@@ -63325,7 +63326,8 @@
         "ganador": null,
         "tv": " , DSports",
         "estadio": "Estadio de San Mamés",
-        "infoDia": "2026-12-05"
+        "arbitro": "Víctor García",
+        "infoDia": "2026-12-06"
       }
     },
     {
@@ -63370,7 +63372,8 @@
         "ganador": null,
         "tv": " , DSports",
         "estadio": "Estadio Coliseum",
-        "infoDia": "2026-12-05"
+        "arbitro": "Manuel Orellana",
+        "infoDia": "2026-12-06"
       }
     },
     {
@@ -63415,7 +63418,8 @@
         "ganador": null,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Riyadh Air Metropolitano",
-        "infoDia": "2026-12-05"
+        "arbitro": "Adrián Cordero",
+        "infoDia": "2026-12-06"
       }
     },
     {
@@ -63461,7 +63465,7 @@
         "tv": "ESPN, ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Comunale Luigi Ferraris",
         "arbitro": "Mario Di Loreto",
-        "infoDia": "2026-12-05"
+        "infoDia": "2026-12-06"
       }
     },
     {
@@ -63507,7 +63511,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico (Rome)",
         "arbitro": "Juan Luca Sacchi",
-        "infoDia": "2026-12-05"
+        "infoDia": "2026-12-06"
       }
     },
     {
@@ -63553,7 +63557,7 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Allianz Stadium",
         "arbitro": "Rosario Abisso",
-        "infoDia": "2026-12-05"
+        "infoDia": "2026-12-06"
       }
     },
     {
@@ -63599,7 +63603,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Giuseppe Meazza",
         "arbitro": "Daniele Chiffi",
-        "infoDia": "2026-12-05"
+        "infoDia": "2026-12-06"
       }
     },
     {
@@ -63644,7 +63648,7 @@
         "ganador": null,
         "tv": "DSports",
         "estadio": "Estadio Ramón Sánchez Pizjuán",
-        "infoDia": "2026-12-05"
+        "infoDia": "2026-12-06"
       }
     },
     {
@@ -63690,7 +63694,7 @@
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Stadio Pierluigi Penzo",
         "arbitro": "D. Doveri",
-        "infoDia": "2026-12-05"
+        "infoDia": "2026-12-06"
       }
     },
     {
@@ -63736,17 +63740,417 @@
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Stadio Artemio Franchi",
         "arbitro": "Kevin Bonacina",
-        "infoDia": "2026-12-05"
+        "infoDia": "2026-12-06"
+      }
+    },
+    {
+      "id": "promiedos_eiciebb",
+      "local": "Viking",
+      "visitante": "Feyenoord",
+      "fechaHora": "2026-12-08T14:45",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "viking-vs-feyenoord",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "estadio": "SR-Bank Arena",
+        "infoDia": "2026-12-06"
+      }
+    },
+    {
+      "id": "promiedos_eiciebc",
+      "local": "Villarreal CF",
+      "visitante": "Sabah",
+      "fechaHora": "2026-12-08T14:45",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "villarreal-vs-sabah",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "tv": "Disney+ Premium",
+        "estadio": "Estadio de la Cerámica",
+        "infoDia": "2026-12-06"
+      }
+    },
+    {
+      "id": "promiedos_eicieae",
+      "local": "Bayern Munich",
+      "visitante": "Slavia Praga",
+      "fechaHora": "2026-12-08T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "bayern-munich-vs-slavia-praha",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "tv": "FOX Sports 2 Cono Sur, Disney+ Premium",
+        "estadio": "Allianz Arena",
+        "infoDia": "2026-12-06"
+      }
+    },
+    {
+      "id": "promiedos_eicieaf",
+      "local": "FC Barcelona",
+      "visitante": "Manchester City",
+      "fechaHora": "2026-12-08T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "barcelona-vs-manchester-city",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "estadio": "Spotify Camp Nou",
+        "infoDia": "2026-12-06"
+      }
+    },
+    {
+      "id": "promiedos_eicieag",
+      "local": "Aston Villa",
+      "visitante": "PSG",
+      "fechaHora": "2026-12-08T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "aston-villa-vs-psg",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "estadio": "Villa Park",
+        "infoDia": "2026-12-06"
+      }
+    },
+    {
+      "id": "promiedos_eicieah",
+      "local": "Napoli",
+      "visitante": "Brujas",
+      "fechaHora": "2026-12-08T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "napoli-vs-club-brugge",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "estadio": "Stadio Diego Armando Maradona",
+        "infoDia": "2026-12-06"
+      }
+    },
+    {
+      "id": "promiedos_eicieai",
+      "local": "Manchester United",
+      "visitante": "RB Leipzig",
+      "fechaHora": "2026-12-08T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "manchester-united-vs-rb-leipzig",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "estadio": "Old Trafford",
+        "infoDia": "2026-12-06"
+      }
+    },
+    {
+      "id": "promiedos_eicieaj",
+      "local": "AS Roma",
+      "visitante": "Sporting CP",
+      "fechaHora": "2026-12-08T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "as-roma-vs-sporting-cp",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "tv": "ESPN 3, Disney+ Premium",
+        "estadio": "Stadio Olimpico (Rome)",
+        "infoDia": "2026-12-06"
+      }
+    },
+    {
+      "id": "promiedos_eicieba",
+      "local": "AEK Atenas",
+      "visitante": "Galatasaray",
+      "fechaHora": "2026-12-08T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "aek-athens-vs-galatasaray",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "tv": "Disney+ Premium",
+        "estadio": "OPAP Arena",
+        "infoDia": "2026-12-06"
       }
     }
   ],
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-05",
-    "h": "2026-12-05",
-    "bb": "2026-12-05",
-    "bh": "2026-12-05"
+    "fhc": "2026-12-06",
+    "h": "2026-12-06",
+    "bb": "2026-12-06",
+    "bh": "2026-12-06"
   },
   "apuestasCargar": [
     {
