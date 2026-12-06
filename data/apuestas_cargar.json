@@ -500,6 +500,106 @@
       "monto": 250,
       "cuota": 2.85,
       "cargada": "2026-12-06T17:22"
+    },
+    {
+      "id": "bw13437634026",
+      "bwId": "13437634026",
+      "matchId": "promiedos_ejacijh",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_ejacijh",
+          "tipo": "tarjetas",
+          "comparador": "menos",
+          "alcance": "combinado",
+          "linea": 5.5
+        },
+        {
+          "matchId": "promiedos_ejacijh",
+          "tipo": "goles",
+          "comparador": "menos",
+          "alcance": "local",
+          "linea": 2.5
+        }
+      ],
+      "monto": 250,
+      "cuota": 2.8,
+      "cargada": "2026-12-06T17:33"
+    },
+    {
+      "id": "bw13437636988",
+      "bwId": "13437636988",
+      "matchId": "promiedos_ejaciff",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_ejaciff",
+          "tipo": "corners",
+          "comparador": "menos",
+          "alcance": "combinado",
+          "linea": 8.5
+        },
+        {
+          "matchId": "promiedos_ejaciff",
+          "tipo": "goles",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 1.5
+        }
+      ],
+      "monto": 250,
+      "cuota": 2.8,
+      "cargada": "2026-12-06T17:34"
+    },
+    {
+      "id": "bw13437661637",
+      "bwId": "13437661637",
+      "matchId": "promiedos_ejadcgb",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_ejadcgb",
+          "tipo": "tarjetas",
+          "comparador": "menos",
+          "alcance": "local",
+          "linea": 2.5
+        },
+        {
+          "matchId": "promiedos_ejadcgb",
+          "tipo": "tirosArco",
+          "comparador": "menos",
+          "alcance": "local",
+          "linea": 4.5
+        }
+      ],
+      "monto": 250,
+      "cuota": 2.95,
+      "cargada": "2026-12-06T17:42"
+    },
+    {
+      "id": "bw13437667142",
+      "bwId": "13437667142",
+      "matchId": "promiedos_ejadcgb",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_ejadcgb",
+          "tipo": "tarjetas",
+          "comparador": "menos",
+          "alcance": "visitante",
+          "linea": 2.5
+        },
+        {
+          "matchId": "promiedos_ejadcgb",
+          "tipo": "tirosArco",
+          "comparador": "menos",
+          "alcance": "visitante",
+          "linea": 5.5
+        }
+      ],
+      "monto": 250,
+      "cuota": 2.63,
+      "cargada": "2026-12-06T17:43"
     }
   ]
 }
