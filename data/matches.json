@@ -63229,7 +63229,7 @@
         "gameUrlName": "tottenham-vs-arsenal",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "79'",
+        "minuto": "89'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63238,7 +63238,7 @@
         "arbitro": "Michael Oliver"
       },
       "foto2T": {
-        "minuto": "79'",
+        "minuto": "89'",
         "enPausa": false,
         "corners": {
           "l": 3,
@@ -63363,16 +63363,16 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -63383,7 +63383,7 @@
         "gameUrlName": "getafe-vs-valencia",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "35'",
+        "minuto": "44'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63539,19 +63539,19 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 6,
           "v": 0
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "atajadas": {
@@ -63567,7 +63567,7 @@
         "gameUrlName": "juventus-vs-udinese",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "50'",
+        "minuto": "60'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63576,14 +63576,14 @@
         "arbitro": "Rosario Abisso"
       },
       "foto2T": {
-        "minuto": "50'",
+        "minuto": "60'",
         "enPausa": false,
         "corners": {
           "l": 6,
           "v": 0
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "atajadas": {
