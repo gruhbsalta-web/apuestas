@@ -63205,7 +63205,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
@@ -63229,7 +63229,7 @@
         "gameUrlName": "tottenham-vs-arsenal",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "26'",
+        "minuto": "36'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63301,16 +63301,16 @@
           "v": 2
         },
         "corners": {
-          "l": 5,
+          "l": 7,
           "v": 4
         },
         "tirosArco": {
-          "l": 3,
+          "l": 5,
           "v": 2
         },
         "atajadas": {
           "l": 1,
-          "v": 2
+          "v": 4
         }
       },
       "source": {
@@ -63321,7 +63321,7 @@
         "gameUrlName": "athletic-bilbao-vs-real-madrid",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "79'",
+        "minuto": "89'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63330,19 +63330,19 @@
         "arbitro": "Víctor García"
       },
       "foto2T": {
-        "minuto": "79'",
+        "minuto": "89'",
         "enPausa": false,
         "corners": {
-          "l": 5,
+          "l": 7,
           "v": 4
         },
         "tirosArco": {
-          "l": 3,
+          "l": 5,
           "v": 2
         },
         "atajadas": {
           "l": 1,
-          "v": 2
+          "v": 4
         }
       }
     },
@@ -63565,15 +63565,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "juventus-vs-udinese",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "6'",
         "ronda": "Fecha 14",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Allianz Stadium",
-        "arbitro": "Rosario Abisso",
-        "infoDia": "2026-12-06"
+        "arbitro": "Rosario Abisso"
       }
     },
     {
