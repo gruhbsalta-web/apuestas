@@ -63343,7 +63343,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
@@ -63367,7 +63367,7 @@
         "gameUrlName": "getafe-vs-valencia",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "47'",
+        "minuto": "57'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63376,7 +63376,7 @@
         "arbitro": "Manuel Orellana"
       },
       "foto2T": {
-        "minuto": "47'",
+        "minuto": "57'",
         "enPausa": false,
         "corners": {
           "l": 3,
@@ -63539,7 +63539,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 3,
+          "l": 4,
           "v": 0
         },
         "tarjetas": {
@@ -63551,7 +63551,7 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 5,
+          "l": 6,
           "v": 0
         },
         "atajadas": {
@@ -63567,7 +63567,7 @@
         "gameUrlName": "juventus-vs-udinese",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "80'",
+        "minuto": "90'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63576,14 +63576,14 @@
         "arbitro": "Rosario Abisso"
       },
       "foto2T": {
-        "minuto": "80'",
+        "minuto": "90'",
         "enPausa": false,
         "corners": {
           "l": 10,
           "v": 0
         },
         "tirosArco": {
-          "l": 5,
+          "l": 6,
           "v": 0
         },
         "atajadas": {
