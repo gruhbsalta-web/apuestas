@@ -63113,19 +63113,19 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 2,
-          "v": 1
+          "l": 3,
+          "v": 3
         },
         "corners": {
-          "l": 10,
+          "l": 16,
           "v": 0
         },
         "tirosArco": {
           "l": 3,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 3
         }
       },
@@ -63137,7 +63137,7 @@
         "gameUrlName": "newcastle-united-vs-sunderland",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "55'",
+        "minuto": "90+2'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63146,18 +63146,18 @@
         "arbitro": "P. Tierney"
       },
       "foto2T": {
-        "minuto": "55'",
+        "minuto": "90+2'",
         "enPausa": false,
         "corners": {
-          "l": 10,
+          "l": 16,
           "v": 0
         },
         "tirosArco": {
           "l": 3,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 3
         }
       }
@@ -63168,27 +63168,27 @@
       "visitante": "Fulham",
       "fechaHora": "2026-12-06T11:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 2
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "corners": {
-          "l": 10,
-          "v": 0
+          "l": 11,
+          "v": 5
         },
         "tirosArco": {
-          "l": 3,
-          "v": 3
+          "l": 6,
+          "v": 6
         },
         "atajadas": {
-          "l": 2,
-          "v": 2
+          "l": 4,
+          "v": 4
         }
       },
       "source": {
@@ -63197,31 +63197,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "everton-vs-fulham",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "61'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Hill Dickinson Stadium",
         "arbitro": "Samuel Barrott"
-      },
-      "foto2T": {
-        "minuto": "61'",
-        "enPausa": false,
-        "corners": {
-          "l": 10,
-          "v": 0
-        },
-        "tirosArco": {
-          "l": 3,
-          "v": 3
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 2
-        }
       }
     },
     {
@@ -63329,20 +63313,20 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 2
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         }
       },
       "source": {
@@ -63353,7 +63337,7 @@
         "gameUrlName": "athletic-bilbao-vs-real-madrid",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "3'",
+        "minuto": "40'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63506,26 +63490,26 @@
       "visitante": "Atalanta",
       "fechaHora": "2026-12-06T11:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
           "v": 2
         },
         "tarjetas": {
-          "l": 0,
-          "v": 1
+          "l": 2,
+          "v": 4
         },
         "corners": {
-          "l": 6,
-          "v": 1
+          "l": 8,
+          "v": 3
         },
         "tirosArco": {
           "l": 5,
-          "v": 6
+          "v": 8
         },
         "atajadas": {
-          "l": 4,
+          "l": 6,
           "v": 3
         }
       },
@@ -63535,31 +63519,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "lazio-vs-atalanta",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "63'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico (Rome)",
         "arbitro": "Juan Luca Sacchi"
-      },
-      "foto2T": {
-        "minuto": "63'",
-        "enPausa": false,
-        "corners": {
-          "l": 6,
-          "v": 1
-        },
-        "tirosArco": {
-          "l": 5,
-          "v": 6
-        },
-        "atajadas": {
-          "l": 4,
-          "v": 3
-        }
       }
     },
     {
