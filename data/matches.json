@@ -63117,16 +63117,16 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -63137,7 +63137,7 @@
         "gameUrlName": "newcastle-united-vs-sunderland",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "1'",
+        "minuto": "10'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63168,10 +63168,10 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
+          "l": 2,
           "v": 0
         }
       },
@@ -63181,15 +63181,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "everton-vs-fulham",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 14",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Hill Dickinson Stadium",
-        "arbitro": "Samuel Barrott",
-        "infoDia": "2026-12-06"
+        "arbitro": "Samuel Barrott"
       }
     },
     {
@@ -63247,7 +63247,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
@@ -63273,15 +63273,31 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "osasuna-vs-elche",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "53'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio El Sadar",
         "arbitro": "Mateo Busquets"
+      },
+      "foto2T": {
+        "minuto": "53'",
+        "enPausa": false,
+        "corners": {
+          "l": 0,
+          "v": 4
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 0
+        }
       }
     },
     {
@@ -63485,16 +63501,16 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -63503,15 +63519,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "lazio-vs-atalanta",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "9'",
         "ronda": "Fecha 14",
         "ganador": null,
+        "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico (Rome)",
-        "arbitro": "Juan Luca Sacchi",
-        "infoDia": "2026-12-06"
+        "arbitro": "Juan Luca Sacchi"
       }
     },
     {
