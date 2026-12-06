@@ -63393,7 +63393,7 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
@@ -63411,15 +63411,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "atletico-madrid-vs-real-betis",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "5'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Riyadh Air Metropolitano",
-        "arbitro": "Adrián Cordero",
-        "infoDia": "2026-12-06"
+        "arbitro": "Adrián Cordero"
       }
     },
     {
@@ -63577,7 +63577,7 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
@@ -63597,7 +63597,7 @@
         "gameUrlName": "ac-milan-vs-parma",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "11'",
+        "minuto": "21'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
