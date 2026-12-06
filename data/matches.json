@@ -63137,7 +63137,7 @@
         "gameUrlName": "newcastle-united-vs-sunderland",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "41'",
+        "minuto": "45+6'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63151,7 +63151,7 @@
       "local": "Everton",
       "visitante": "Fulham",
       "fechaHora": "2026-12-06T11:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -63163,7 +63163,7 @@
           "v": 1
         },
         "corners": {
-          "l": 5,
+          "l": 7,
           "v": 0
         },
         "tirosArco": {
@@ -63181,9 +63181,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "everton-vs-fulham",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "40'",
+        "minuto": "45'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63255,8 +63255,8 @@
           "v": 1
         },
         "corners": {
-          "l": 0,
-          "v": 8
+          "l": 1,
+          "v": 11
         },
         "tirosArco": {
           "l": 4,
@@ -63275,7 +63275,7 @@
         "gameUrlName": "osasuna-vs-elche",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "83'",
+        "minuto": "90+3'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63284,11 +63284,11 @@
         "arbitro": "Mateo Busquets"
       },
       "foto2T": {
-        "minuto": "83'",
+        "minuto": "90+3'",
         "enPausa": false,
         "corners": {
-          "l": 0,
-          "v": 8
+          "l": 1,
+          "v": 11
         },
         "tirosArco": {
           "l": 4,
@@ -63489,7 +63489,7 @@
       "local": "Lazio",
       "visitante": "Atalanta",
       "fechaHora": "2026-12-06T11:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -63502,15 +63502,15 @@
         },
         "corners": {
           "l": 3,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
-          "l": 2,
+          "l": 4,
           "v": 5
         },
         "atajadas": {
           "l": 3,
-          "v": 1
+          "v": 3
         }
       },
       "source": {
@@ -63519,9 +63519,9 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "lazio-vs-atalanta",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "39'",
+        "minuto": "45'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
