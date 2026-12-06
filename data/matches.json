@@ -63385,19 +63385,19 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 4,
+          "l": 5,
           "v": 4
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 2
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 7
         },
         "atajadas": {
@@ -63413,23 +63413,23 @@
         "gameUrlName": "atletico-madrid-vs-real-betis",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "72'",
+        "minuto": "82'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
-        "estadio": "Riyadh Air Metropolitano",
+        "estadio": "Estadio Metropolitano Madrid",
         "arbitro": "Adrián Cordero"
       },
       "foto2T": {
-        "minuto": "72'",
+        "minuto": "82'",
         "enPausa": false,
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 2
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 7
         },
         "atajadas": {
@@ -63582,7 +63582,7 @@
       "visitante": "Parma",
       "fechaHora": "2026-12-06T16:45",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
@@ -63590,7 +63590,7 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 11,
@@ -63611,31 +63611,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "ac-milan-vs-parma",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+2'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Giuseppe Meazza",
         "arbitro": "Daniele Chiffi"
-      },
-      "foto2T": {
-        "minuto": "90+2'",
-        "enPausa": false,
-        "corners": {
-          "l": 11,
-          "v": 0
-        },
-        "tirosArco": {
-          "l": 4,
-          "v": 0
-        },
-        "atajadas": {
-          "l": 0,
-          "v": 3
-        }
       }
     },
     {
