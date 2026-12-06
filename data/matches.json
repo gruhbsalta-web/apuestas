@@ -63210,15 +63210,15 @@
         },
         "corners": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         }
       },
       "source": {
@@ -63229,7 +63229,7 @@
         "gameUrlName": "tottenham-vs-arsenal",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "16'",
+        "minuto": "26'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63297,12 +63297,12 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "corners": {
-          "l": 4,
-          "v": 3
+          "l": 5,
+          "v": 4
         },
         "tirosArco": {
           "l": 3,
@@ -63321,7 +63321,7 @@
         "gameUrlName": "athletic-bilbao-vs-real-madrid",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "69'",
+        "minuto": "79'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63330,11 +63330,11 @@
         "arbitro": "Víctor García"
       },
       "foto2T": {
-        "minuto": "69'",
+        "minuto": "79'",
         "enPausa": false,
         "corners": {
-          "l": 4,
-          "v": 3
+          "l": 5,
+          "v": 4
         },
         "tirosArco": {
           "l": 3,
