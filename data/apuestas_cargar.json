@@ -383,7 +383,7 @@
         {
           "matchId": "promiedos_ehdcgaf",
           "tipo": "ganador",
-          "pick": "local"
+          "pick": "12"
         },
         {
           "matchId": "promiedos_ehebjge",
@@ -403,7 +403,7 @@
       "monto": 100,
       "cuota": 2.05,
       "cargada": "2026-12-06T10:38",
-      "nota": "Lazio: doble oportunidad 12 (Lazio o Atalanta). La Fija no tiene doble oportunidad: cargada como Gana Lazio; corregir a mano si gana Atalanta."
+      "version": 1
     }
   ]
 }

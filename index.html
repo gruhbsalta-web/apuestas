@@ -800,6 +800,9 @@ const LIGA_INFO = {};
 PAISES.forEach(p => p.ligas.forEach(l => { LIGA_INFO[l.id] = { id: l.id, nombre: l.nombre, pais: p.id }; }));
 
 const TIPO_LABEL = {goles:"Goles",tarjetas:"Tarjetas",corners:"Corners",tirosArco:"Tiros al arco",atajadas:"Atajadas"};
+// Mercado ganador: pick simple (local/empate/visitante) o doble oportunidad (1X, 12, X2).
+const DOBLE_OP = {"1X":["local","empate"], "12":["local","visitante"], "X2":["empate","visitante"]};
+function pickCumple(pick, resultado){ return DOBLE_OP[pick] ? DOBLE_OP[pick].includes(resultado) : pick === resultado; }
 
 // ---------- Estado (persistido en localStorage) ----------
 const STORAGE_KEY = "futbolTrackerData_v1";
@@ -896,6 +899,7 @@ function condTxtFor(bet, m){
   if(bet.tipo === "ambos") return `Ambos equipos marcan: ${bet.pick === "no" ? "No" : "Sí"}`;
   if(bet.tipo === "ganador"){
     if(bet.pick === "empate") return "Ganador: Empate";
+    if(DOBLE_OP[bet.pick]){ const n = {local: m ? m.local : "local", visitante: m ? m.visitante : "visitante", empate: "empate"}; return `Doble oportunidad (${bet.pick}): ${DOBLE_OP[bet.pick].map(k=>n[k]).join(" o ")}`; }
     const nombre = bet.pick === "local" ? (m ? m.local : "local") : (m ? m.visitante : "visitante");
     return `Ganador: ${nombre}`;
   }
@@ -1001,7 +1005,7 @@ function probGolesConjunta(sels, m, previo){
   const gl = m.stats.goles.l || 0, gv = m.stats.goles.v || 0;
   const pl = distrib(x.l * rg, x.r, 20), pv = distrib(x.v * rg, x.r, 20);
   const cumple = (L, V) => sels.every(s=>{
-    if(s.tipo === "ganador") return s.pick === (L > V ? "local" : V > L ? "visitante" : "empate");
+    if(s.tipo === "ganador") return pickCumple(s.pick, L > V ? "local" : V > L ? "visitante" : "empate");
     if(s.tipo === "ambos") return (L > 0 && V > 0) === (s.pick !== "no");
     const val = s.alcance === "local" ? L : s.alcance === "visitante" ? V : L + V;
     const mas = s.alcance === "cualquiera" ? (L > s.linea || V > s.linea) : val > s.linea;
@@ -1059,7 +1063,8 @@ function probEstadistica(bet, m, previo){
     const pl = distrib(x.l * resta("goles"), x.r, 15), pv = distrib(x.v * resta("goles"), x.r, 15);
     let gana = 0, emp = 0, pierde = 0;
     pl.forEach((a,i)=>pv.forEach((b,j)=>{ const d = (gl+i) - (gv+j); if(d > 0) gana += a*b; else if(d === 0) emp += a*b; else pierde += a*b; }));
-    const p = bet.pick === "local" ? gana : bet.pick === "empate" ? emp : bet.pick === "visitante" ? pierde : null;
+    const pr = {local: gana, empate: emp, visitante: pierde};
+    const p = DOBLE_OP[bet.pick] ? DOBLE_OP[bet.pick].reduce((a,k)=>a + pr[k], 0) : (pr[bet.pick] ?? null);
     return p == null ? null : {p, nl: x.nl, nv: x.nv};
   }
   if(!TIPO_LABEL[bet.tipo] || !isFinite(bet.linea)) return null;
@@ -1639,6 +1644,9 @@ function updateBetForm(m){
       <option value="local">Gana ${m ? m.local : "el local"}</option>
       <option value="empate">Empate</option>
       <option value="visitante">Gana ${m ? m.visitante : "el visitante"}</option>
+      <option value="1X">Doble oportunidad 1X (${m ? m.local : "local"} o empate)</option>
+      <option value="12">Doble oportunidad 12 (${m ? m.local : "local"} o ${m ? m.visitante : "visitante"})</option>
+      <option value="X2">Doble oportunidad X2 (empate o ${m ? m.visitante : "visitante"})</option>
     `;
   } else {
     lbl.textContent = "Se cuenta sobre";
@@ -2528,7 +2536,7 @@ function evalGanadorBet(bet, m){
   if(g90.bajo !== g90.alto) return {estado:"pendiente", total:"-", ganancia:0, match:m, sin90:true};
   const {l, v} = g90.bajo;
   const actual = l > v ? "local" : v > l ? "visitante" : "empate";
-  const decidido = actual === bet.pick;
+  const decidido = pickCumple(bet.pick, actual);
   const ganancia = decidido ? (bet.monto * bet.cuota - bet.monto) : 0;
   return {estado: decidido ? "G" : "P", total: actual, ganancia, match:m};
 }
@@ -3099,9 +3107,11 @@ function buildBetFromFields(matchId, tipo, compRaw, lineaRaw, montoRaw, cuotaRaw
   if(isNaN(monto) || isNaN(cuota)) return {error:`${label}: monto/cuota no numéricos`};
 
   if(tipo === "ganador"){
-    let pick = normAlcance(alcanceRaw);
-    if(pick === "combinado" || pick === "cualquiera") return {error:`${label}: para "ganador" el alcance tiene que ser local/empate/visitante`};
-    if(swapped && pick !== "empate") pick = pick === "local" ? "visitante" : "local";
+    const dop = String(alcanceRaw || "").trim().toUpperCase().replace("2X","X2").replace("X1","1X").replace("21","12");
+    let pick = DOBLE_OP[dop] ? dop : normAlcance(alcanceRaw);
+    if(pick === "combinado" || pick === "cualquiera") return {error:`${label}: para "ganador" el alcance tiene que ser local/empate/visitante/1X/12/X2`};
+    if(swapped && DOBLE_OP[pick]) pick = pick === "1X" ? "X2" : pick === "X2" ? "1X" : "12";
+    else if(swapped && pick !== "empate") pick = pick === "local" ? "visitante" : "local";
     return {bet:{id:uid(), matchId, tipo, pick, monto, cuota}};
   }
 
@@ -3269,6 +3279,21 @@ function seleccionesPickDeBloque(block, m){
     }
     out.push({matchId: m.id, tipo:"ganador", pick, _txt: x[1].trim()});
   }
+  for(const x of block.matchAll(/([^\n]+?)\s*\n\s*Doble Oportunidad/gi)){
+    const v = foldAccents(expandSinonimos(x[1].trim().toLowerCase()));
+    const t = v.match(/^\s*(1x|12|x2)\s*$/);
+    let pick = t ? t[1].toUpperCase() : null;
+    if(!pick){
+      const partes = v.split(/\s+o\s+/);
+      if(partes.length === 2){
+        const que = s => /^(empate|x)$/.test(s.trim()) ? "empate" : blockMentionsTeam(s, m.local) && !blockMentionsTeam(s, m.visitante) ? "local" : blockMentionsTeam(s, m.visitante) && !blockMentionsTeam(s, m.local) ? "visitante" : null;
+        const a = que(partes[0]), b = que(partes[1]);
+        const k = Object.keys(DOBLE_OP).find(k=>a && b && a !== b && DOBLE_OP[k].includes(a) && DOBLE_OP[k].includes(b));
+        pick = k || null;
+      }
+    }
+    out.push({matchId: m.id, tipo:"ganador", pick, _txt: x[1].trim()});
+  }
   for(const x of block.matchAll(/\b(S[ií]|No)\s*\n\s*Ambos Equipos Marcar/gi)){
     out.push({matchId: m.id, tipo:"ambos", pick: /^no$/i.test(x[1]) ? "no" : "si"});
   }
@@ -3337,6 +3362,13 @@ function parseBetsFreeText(text){
       const sinTipo = sels.find(x=>!x.tipo);
       if(sinTipo){ errores.push(`${label} (${m.local} vs ${m.visitante}): combinada con un mercado que no reconocí ("${sinTipo._txt || "sin leer"}") — armala con "+ Sumar a una combinada".`); return; }
       bets.push({id:uid(), matchId:m.id, tipo:"combinada", selecciones: sels.map(({_txt, ...x})=>x), monto, cuota, ...faltantes, ...bw});
+      return;
+    }
+
+    // apuesta simple de "Doble Oportunidad"
+    const soloDoble = picks.filter(x=>x.tipo === "ganador" && DOBLE_OP[x.pick]);
+    if(soloDoble.length === 1 && sels.length === 1){
+      bets.push({id:uid(), matchId:m.id, tipo:"ganador", pick: soloDoble[0].pick, monto, cuota, ...faltantes, ...bw});
       return;
     }
 
@@ -3757,6 +3789,15 @@ function importarApuestasRepo(lista){
   const ya = new Set(state.importadas), firmas = new Set(state.bets.map(firmaBet));
   let n = 0;
   lista.forEach(b=>{
+    // Corrección de una apuesta ya importada: viene con "version" mayor a la que tiene el dispositivo
+    if(b && b.id && b.version){
+      const i = state.bets.findIndex(x=>x.id === b.id);
+      if(i >= 0){
+        if((state.bets[i].version || 0) < b.version){ state.bets[i] = JSON.parse(JSON.stringify(b)); n++; }
+        ya.add(b.id);
+        return;
+      }
+    }
     if(!b || !b.id || ya.has(b.id)) return;
     ya.add(b.id);
     if(firmas.has(firmaBet(b))) return;
