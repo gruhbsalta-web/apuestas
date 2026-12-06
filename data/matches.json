@@ -63227,15 +63227,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "tottenham-vs-arsenal",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "6'",
         "ronda": "Fecha 14",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Tottenham Hotspur Stadium",
-        "arbitro": "Michael Oliver",
-        "infoDia": "2026-12-06"
+        "arbitro": "Michael Oliver"
       }
     },
     {
@@ -63293,20 +63293,20 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "tarjetas": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "corners": {
-          "l": 2,
-          "v": 1
+          "l": 3,
+          "v": 2
         },
         "tirosArco": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 2
         },
         "atajadas": {
           "l": 1,
@@ -63321,7 +63321,7 @@
         "gameUrlName": "athletic-bilbao-vs-real-madrid",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "49'",
+        "minuto": "59'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63330,15 +63330,15 @@
         "arbitro": "Víctor García"
       },
       "foto2T": {
-        "minuto": "49'",
+        "minuto": "59'",
         "enPausa": false,
         "corners": {
-          "l": 2,
-          "v": 1
+          "l": 3,
+          "v": 2
         },
         "tirosArco": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 2
         },
         "atajadas": {
           "l": 1,
