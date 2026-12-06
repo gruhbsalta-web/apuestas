@@ -63386,19 +63386,19 @@
       "stats": {
         "goles": {
           "l": 5,
-          "v": 4
+          "v": 5
         },
         "tarjetas": {
           "l": 0,
           "v": 1
         },
         "corners": {
-          "l": 6,
-          "v": 2
+          "l": 7,
+          "v": 3
         },
         "tirosArco": {
           "l": 7,
-          "v": 7
+          "v": 8
         },
         "atajadas": {
           "l": 3,
@@ -63413,24 +63413,24 @@
         "gameUrlName": "atletico-madrid-vs-real-betis",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "82'",
+        "minuto": "90+2'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
-        "estadio": "Estadio Metropolitano Madrid",
+        "estadio": "Riyadh Air Metropolitano",
         "arbitro": "Adrián Cordero"
       },
       "foto2T": {
-        "minuto": "82'",
+        "minuto": "90+2'",
         "enPausa": false,
         "corners": {
-          "l": 6,
-          "v": 2
+          "l": 7,
+          "v": 3
         },
         "tirosArco": {
           "l": 7,
-          "v": 7
+          "v": 8
         },
         "atajadas": {
           "l": 3,
