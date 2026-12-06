@@ -63385,7 +63385,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
@@ -63397,11 +63397,11 @@
           "v": 2
         },
         "tirosArco": {
-          "l": 2,
-          "v": 1
+          "l": 3,
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 3,
           "v": 1
         }
       },
@@ -63413,7 +63413,7 @@
         "gameUrlName": "atletico-madrid-vs-real-betis",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "24'",
+        "minuto": "34'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63565,7 +63565,7 @@
       "local": "AC Milan",
       "visitante": "Parma",
       "fechaHora": "2026-12-06T16:45",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -63595,9 +63595,9 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "ac-milan-vs-parma",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "41'",
+        "minuto": "45'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
