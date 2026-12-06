@@ -63339,24 +63339,24 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
-          "v": 2
+          "l": 1,
+          "v": 3
         },
         "tarjetas": {
           "l": 3,
           "v": 1
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 1
         },
         "tirosArco": {
           "l": 4,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
           "l": 0,
-          "v": 4
+          "v": 3
         }
       },
       "source": {
@@ -63367,7 +63367,7 @@
         "gameUrlName": "getafe-vs-valencia",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "77'",
+        "minuto": "87'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63376,19 +63376,19 @@
         "arbitro": "Manuel Orellana"
       },
       "foto2T": {
-        "minuto": "77'",
+        "minuto": "87'",
         "enPausa": false,
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 1
         },
         "tirosArco": {
           "l": 4,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
           "l": 0,
-          "v": 4
+          "v": 3
         }
       }
     },
