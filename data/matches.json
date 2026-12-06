@@ -63577,16 +63577,16 @@
           "v": 1
         },
         "corners": {
-          "l": 6,
+          "l": 8,
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -63597,7 +63597,7 @@
         "gameUrlName": "ac-milan-vs-parma",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "54'",
+        "minuto": "64'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63606,19 +63606,19 @@
         "arbitro": "Daniele Chiffi"
       },
       "foto2T": {
-        "minuto": "54'",
+        "minuto": "64'",
         "enPausa": false,
         "corners": {
-          "l": 6,
+          "l": 8,
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         }
       }
     },
@@ -64696,28 +64696,30 @@
     },
     {
       "id": "bw13437636988",
-      "bwId": "13437636988",
+      "bwId": "13437742838",
       "matchId": "promiedos_ejaciff",
       "tipo": "combinada",
       "selecciones": [
-        {
-          "matchId": "promiedos_ejaciff",
-          "tipo": "corners",
-          "comparador": "menos",
-          "alcance": "combinado",
-          "linea": 8.5
-        },
         {
           "matchId": "promiedos_ejaciff",
           "tipo": "goles",
           "comparador": "mas",
           "alcance": "combinado",
           "linea": 1.5
+        },
+        {
+          "matchId": "promiedos_ejaciff",
+          "tipo": "corners",
+          "comparador": "menos",
+          "alcance": "visitante",
+          "linea": 3.5
         }
       ],
       "monto": 250,
-      "cuota": 2.8,
-      "cargada": "2026-12-06T17:34"
+      "cuota": 2.7,
+      "cargada": "2026-12-06T18:04",
+      "version": 1,
+      "nota": "Reemplaza a 13437636988 (cobrada/anulada en BetWarrior)."
     },
     {
       "id": "bw13437661637",
