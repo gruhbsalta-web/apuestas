@@ -63385,8 +63385,8 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 2,
-          "v": 3
+          "l": 3,
+          "v": 4
         },
         "tarjetas": {
           "l": 0,
@@ -63398,11 +63398,11 @@
         },
         "tirosArco": {
           "l": 3,
-          "v": 6
+          "v": 7
         },
         "atajadas": {
           "l": 3,
-          "v": 1
+          "v": 0
         }
       },
       "source": {
@@ -63413,7 +63413,7 @@
         "gameUrlName": "atletico-madrid-vs-real-betis",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "54'",
+        "minuto": "64'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63422,7 +63422,7 @@
         "arbitro": "Adrián Cordero"
       },
       "foto2T": {
-        "minuto": "54'",
+        "minuto": "64'",
         "enPausa": false,
         "corners": {
           "l": 3,
@@ -63430,11 +63430,11 @@
         },
         "tirosArco": {
           "l": 3,
-          "v": 6
+          "v": 7
         },
         "atajadas": {
           "l": 3,
-          "v": 1
+          "v": 0
         }
       }
     },
@@ -63585,7 +63585,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -63593,11 +63593,11 @@
           "v": 2
         },
         "corners": {
-          "l": 9,
+          "l": 11,
           "v": 0
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "atajadas": {
@@ -63613,7 +63613,7 @@
         "gameUrlName": "ac-milan-vs-parma",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "74'",
+        "minuto": "84'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63622,14 +63622,14 @@
         "arbitro": "Daniele Chiffi"
       },
       "foto2T": {
-        "minuto": "74'",
+        "minuto": "84'",
         "enPausa": false,
         "corners": {
-          "l": 9,
+          "l": 11,
           "v": 0
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "atajadas": {
