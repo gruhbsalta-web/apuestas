@@ -63381,7 +63381,7 @@
       "local": "Atlético de Madrid",
       "visitante": "Real Betis",
       "fechaHora": "2026-12-06T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -63411,7 +63411,7 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "atletico-madrid-vs-real-betis",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
         "minuto": "45'",
         "ronda": "Fecha 15",
@@ -63574,7 +63574,7 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 6,
@@ -63595,15 +63595,31 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "ac-milan-vs-parma",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "54'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Giuseppe Meazza",
         "arbitro": "Daniele Chiffi"
+      },
+      "foto2T": {
+        "minuto": "54'",
+        "enPausa": false,
+        "corners": {
+          "l": 6,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 1
+        }
       }
     },
     {
