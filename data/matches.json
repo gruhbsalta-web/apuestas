@@ -63117,7 +63117,7 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
+          "l": 4,
           "v": 0
         },
         "tirosArco": {
@@ -63137,7 +63137,7 @@
         "gameUrlName": "newcastle-united-vs-sunderland",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "10'",
+        "minuto": "21'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63155,19 +63155,19 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 0,
+          "l": 3,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "atajadas": {
@@ -63183,7 +63183,7 @@
         "gameUrlName": "everton-vs-fulham",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "10'",
+        "minuto": "20'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63256,10 +63256,10 @@
         },
         "corners": {
           "l": 0,
-          "v": 4
+          "v": 5
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "atajadas": {
@@ -63275,7 +63275,7 @@
         "gameUrlName": "osasuna-vs-elche",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "53'",
+        "minuto": "63'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63284,14 +63284,14 @@
         "arbitro": "Mateo Busquets"
       },
       "foto2T": {
-        "minuto": "53'",
+        "minuto": "63'",
         "enPausa": false,
         "corners": {
           "l": 0,
-          "v": 4
+          "v": 5
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "atajadas": {
@@ -63498,10 +63498,10 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tirosArco": {
@@ -63521,7 +63521,7 @@
         "gameUrlName": "lazio-vs-atalanta",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "9'",
+        "minuto": "19'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
