@@ -61543,7 +61543,7 @@
         "gameUrlName": "atlanta-vs-dep.-madryn",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "48'",
+        "minuto": "58'",
         "ronda": "Reducido - Semifinales",
         "ganador": null,
         "alargue": false,
@@ -61552,7 +61552,7 @@
         "arbitro": "Leandro Rey Hilfer"
       },
       "foto2T": {
-        "minuto": "48'",
+        "minuto": "58'",
         "enPausa": false,
         "corners": {
           "l": 0,
@@ -61622,7 +61622,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "tarjetas": {
@@ -61630,11 +61630,11 @@
           "v": 2
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 3
         },
         "atajadas": {
@@ -61650,7 +61650,7 @@
         "gameUrlName": "river-plate-vs-independiente",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "52'",
+        "minuto": "62'",
         "ronda": "Semifinales",
         "ganador": null,
         "alargue": false,
@@ -61659,14 +61659,14 @@
         "arbitro": "Hernán Mastrángelo"
       },
       "foto2T": {
-        "minuto": "52'",
+        "minuto": "62'",
         "enPausa": false,
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 3
         },
         "atajadas": {
