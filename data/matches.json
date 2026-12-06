@@ -63117,16 +63117,16 @@
           "v": 1
         },
         "corners": {
-          "l": 7,
+          "l": 10,
           "v": 0
         },
         "tirosArco": {
-          "l": 2,
-          "v": 1
+          "l": 3,
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
-          "v": 2
+          "l": 1,
+          "v": 3
         }
       },
       "source": {
@@ -63137,7 +63137,7 @@
         "gameUrlName": "newcastle-united-vs-sunderland",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "46'",
+        "minuto": "55'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63146,19 +63146,19 @@
         "arbitro": "P. Tierney"
       },
       "foto2T": {
-        "minuto": "46'",
+        "minuto": "55'",
         "enPausa": false,
         "corners": {
-          "l": 7,
+          "l": 10,
           "v": 0
         },
         "tirosArco": {
-          "l": 2,
-          "v": 1
+          "l": 3,
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
-          "v": 2
+          "l": 1,
+          "v": 3
         }
       }
     },
@@ -63179,7 +63179,7 @@
           "v": 1
         },
         "corners": {
-          "l": 8,
+          "l": 10,
           "v": 0
         },
         "tirosArco": {
@@ -63199,7 +63199,7 @@
         "gameUrlName": "everton-vs-fulham",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "51'",
+        "minuto": "61'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63208,10 +63208,10 @@
         "arbitro": "Samuel Barrott"
       },
       "foto2T": {
-        "minuto": "51'",
+        "minuto": "61'",
         "enPausa": false,
         "corners": {
-          "l": 8,
+          "l": 10,
           "v": 0
         },
         "tirosArco": {
@@ -63351,15 +63351,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "athletic-bilbao-vs-real-madrid",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "3'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio de San Mamés",
-        "arbitro": "Víctor García",
-        "infoDia": "2026-12-06"
+        "arbitro": "Víctor García"
       }
     },
     {
@@ -63517,15 +63517,15 @@
           "v": 1
         },
         "corners": {
-          "l": 3,
+          "l": 6,
           "v": 1
         },
         "tirosArco": {
           "l": 5,
-          "v": 5
+          "v": 6
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 3
         }
       },
@@ -63537,7 +63537,7 @@
         "gameUrlName": "lazio-vs-atalanta",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "53'",
+        "minuto": "63'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63546,18 +63546,18 @@
         "arbitro": "Juan Luca Sacchi"
       },
       "foto2T": {
-        "minuto": "53'",
+        "minuto": "63'",
         "enPausa": false,
         "corners": {
-          "l": 3,
+          "l": 6,
           "v": 1
         },
         "tirosArco": {
           "l": 5,
-          "v": 5
+          "v": 6
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 3
         }
       }
