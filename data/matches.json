@@ -63385,7 +63385,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -63393,16 +63393,16 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         }
       },
       "source": {
@@ -63413,7 +63413,7 @@
         "gameUrlName": "atletico-madrid-vs-real-betis",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "5'",
+        "minuto": "15'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -63577,16 +63577,16 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
+          "l": 3,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -63597,7 +63597,7 @@
         "gameUrlName": "ac-milan-vs-parma",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "21'",
+        "minuto": "31'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
