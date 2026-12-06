@@ -63459,7 +63459,7 @@
         "gameUrlName": "genoa-vs-torino",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "39'",
+        "minuto": "40'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -64384,6 +64384,51 @@
       "monto": 250,
       "cuota": 14,
       "cargada": "2026-12-05T17:47"
+    },
+    {
+      "id": "osasuna-elche-20261206-0909",
+      "matchId": "promiedos_ehfahgg",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_ehfahgg",
+          "tipo": "tarjetas",
+          "comparador": "mas",
+          "alcance": "local",
+          "linea": 2.5
+        },
+        {
+          "matchId": "promiedos_ehfahgg",
+          "tipo": "tirosArco",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 5.5
+        },
+        {
+          "matchId": "promiedos_ehfahgg",
+          "tipo": "corners",
+          "comparador": "mas",
+          "alcance": "local",
+          "linea": 2.5
+        },
+        {
+          "matchId": "promiedos_ehfahgg",
+          "tipo": "corners",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 6.5
+        },
+        {
+          "matchId": "promiedos_ehfahgg",
+          "tipo": "goles",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 1.5
+        }
+      ],
+      "monto": 250,
+      "cuota": 3.5,
+      "cargada": "2026-12-06T09:09"
     }
   ]
 }
