@@ -63201,24 +63201,24 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "tirosArco": {
-          "l": 1,
+          "l": 3,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -63229,7 +63229,7 @@
         "gameUrlName": "tottenham-vs-arsenal",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "36'",
+        "minuto": "45+1'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63290,26 +63290,26 @@
       "visitante": "Real Madrid",
       "fechaHora": "2026-12-06T12:15",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
           "v": 1
         },
         "tarjetas": {
-          "l": 5,
-          "v": 2
+          "l": 6,
+          "v": 3
         },
         "corners": {
-          "l": 7,
+          "l": 8,
           "v": 4
         },
         "tirosArco": {
           "l": 5,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 4
         }
       },
@@ -63319,31 +63319,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "athletic-bilbao-vs-real-madrid",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "89'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio de San Mamés",
         "arbitro": "Víctor García"
-      },
-      "foto2T": {
-        "minuto": "89'",
-        "enPausa": false,
-        "corners": {
-          "l": 7,
-          "v": 4
-        },
-        "tirosArco": {
-          "l": 5,
-          "v": 2
-        },
-        "atajadas": {
-          "l": 1,
-          "v": 4
-        }
       }
     },
     {
@@ -63567,7 +63551,7 @@
         "gameUrlName": "juventus-vs-udinese",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "6'",
+        "minuto": "16'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
