@@ -63247,7 +63247,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -63259,7 +63259,7 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
@@ -63273,15 +63273,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "osasuna-vs-elche",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "9'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio El Sadar",
-        "arbitro": "Mateo Busquets",
-        "infoDia": "2026-12-06"
+        "arbitro": "Mateo Busquets"
       }
     },
     {
@@ -63459,7 +63459,7 @@
         "gameUrlName": "genoa-vs-torino",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "71'",
+        "minuto": "81'",
         "ronda": "Fecha 14",
         "ganador": null,
         "alargue": false,
@@ -63468,7 +63468,7 @@
         "arbitro": "Mario Di Loreto"
       },
       "foto2T": {
-        "minuto": "71'",
+        "minuto": "81'",
         "enPausa": false,
         "corners": {
           "l": 5,
