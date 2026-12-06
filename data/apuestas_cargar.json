@@ -309,6 +309,38 @@
       "monto": 100,
       "cuota": 2.26,
       "cargada": "2026-12-06T10:16"
+    },
+    {
+      "id": "bw13435366522",
+      "bwId": "13435366522",
+      "matchId": "promiedos_ehfahha",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_ehdcgag",
+          "tipo": "corners",
+          "comparador": "mas",
+          "alcance": "visitante",
+          "linea": 1.5
+        },
+        {
+          "matchId": "promiedos_ehebjgc",
+          "tipo": "corners",
+          "comparador": "menos",
+          "alcance": "visitante",
+          "linea": 6.5
+        },
+        {
+          "matchId": "promiedos_ehfahha",
+          "tipo": "corners",
+          "comparador": "mas",
+          "alcance": "local",
+          "linea": 2.5
+        }
+      ],
+      "monto": 100,
+      "cuota": 2.04,
+      "cargada": "2026-12-06T10:27"
     }
   ]
 }
