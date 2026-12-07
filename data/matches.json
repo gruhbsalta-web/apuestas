@@ -61551,15 +61551,15 @@
       "visitante": "Colón",
       "fechaHora": "2026-12-06T21:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
           "v": 1
         },
         "tarjetas": {
-          "l": 5,
-          "v": 2
+          "l": 6,
+          "v": 3
         },
         "corners": {
           "l": 3,
@@ -61580,31 +61580,8 @@
         "leagueName": "Primera Nacional",
         "country": "Argentina",
         "gameUrlName": "tristan-suarez-vs-colon",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90'",
-        "ronda": "Reducido - Semifinales",
-        "ganador": null,
-        "alargue": false,
-        "tv": "LPF Premium",
-        "estadio": "Estadio 20 de Octubre",
-        "arbitro": "Yael Falcón"
-      },
-      "foto2T": {
-        "minuto": "90'",
-        "enPausa": false,
-        "corners": {
-          "l": 3,
-          "v": 4
-        },
-        "tirosArco": {
-          "l": 1,
-          "v": 1
-        },
-        "atajadas": {
-          "l": 0,
-          "v": 0
-        }
+        "statusShort": "Final",
+        "ronda": "Reducido - Semifinales"
       }
     },
     {
@@ -61651,7 +61628,7 @@
       "local": "Rosario Central",
       "visitante": "Boca Juniors",
       "fechaHora": "2026-12-06T22:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -61681,9 +61658,9 @@
         "leagueName": "Liga Profesional",
         "country": "Argentina",
         "gameUrlName": "rosario-central-vs-boca-juniors",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+11'",
+        "minuto": "45'",
         "ronda": "Semifinales",
         "ganador": null,
         "alargue": false,
