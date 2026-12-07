@@ -61555,19 +61555,19 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 4
         },
         "tirosArco": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
@@ -61582,7 +61582,7 @@
         "gameUrlName": "tristan-suarez-vs-colon",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "71'",
+        "minuto": "81'",
         "ronda": "Reducido - Semifinales",
         "ganador": null,
         "alargue": false,
@@ -61591,15 +61591,15 @@
         "arbitro": "Yael Falcón"
       },
       "foto2T": {
-        "minuto": "71'",
+        "minuto": "81'",
         "enPausa": false,
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 4
         },
         "tirosArco": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
@@ -61683,7 +61683,7 @@
         "gameUrlName": "rosario-central-vs-boca-juniors",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "36'",
+        "minuto": "45+1'",
         "ronda": "Semifinales",
         "ganador": null,
         "alargue": false,
