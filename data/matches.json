@@ -63592,28 +63592,28 @@
       "local": "Sevilla FC",
       "visitante": "Málaga CF",
       "fechaHora": "2026-12-07T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
-          "v": 0
+          "l": 6,
+          "v": 1
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 3
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 5,
+          "v": 4
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 9,
+          "v": 1
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 3
         }
       },
       "source": {
@@ -63622,15 +63622,31 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "sevilla-vs-malaga",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "2°",
+        "statusEnum": 2,
+        "minuto": "90+2'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "DSports",
         "estadio": "Estadio Ramón Sánchez Pizjuán",
-        "arbitro": "Francisco Hernández",
-        "infoDia": "2026-12-07"
+        "arbitro": "Francisco Hernández"
+      },
+      "foto2T": {
+        "minuto": "90+2'",
+        "enPausa": false,
+        "corners": {
+          "l": 5,
+          "v": 4
+        },
+        "tirosArco": {
+          "l": 9,
+          "v": 1
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 3
+        }
       }
     },
     {
@@ -63638,28 +63654,28 @@
       "local": "Venezia",
       "visitante": "Sassuolo",
       "fechaHora": "2026-12-07T14:30",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 5,
+          "v": 3
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 8,
+          "v": 3
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 8,
+          "v": 3
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 6
         }
       },
       "source": {
@@ -63668,15 +63684,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "venezia-vs-sassuolo",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
-        "tv": "ESPN 2, Disney+ Premium",
+        "ganador": 1,
+        "alargue": false,
+        "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Pierluigi Penzo",
-        "arbitro": "D. Doveri",
-        "infoDia": "2026-12-07"
+        "arbitro": "D. Doveri"
       }
     },
     {
@@ -63684,28 +63700,28 @@
       "local": "Fiorentina",
       "visitante": "Cagliari",
       "fechaHora": "2026-12-07T16:45",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 1
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 3
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 8,
+          "v": 3
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 11,
+          "v": 3
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 8
         }
       },
       "source": {
@@ -63714,15 +63730,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "fiorentina-vs-cagliari",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 14",
-        "ganador": null,
-        "tv": "ESPN 2, Disney+ Premium",
+        "ganador": 1,
+        "alargue": false,
+        "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Artemio Franchi",
-        "arbitro": "Kevin Bonacina",
-        "infoDia": "2026-12-07"
+        "arbitro": "Kevin Bonacina"
       }
     },
     {
@@ -64574,7 +64590,7 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "rayo-vallecano-vs-athletic-bilbao",
-        "statusShort": "Prog.",
+        "statusShort": "Por terminar",
         "statusEnum": 1,
         "minuto": "",
         "ronda": "Fecha 8",
@@ -64589,7 +64605,7 @@
       "id": "promiedos_ejahgbg",
       "local": "Rosario Central",
       "visitante": "River Plate",
-      "fechaHora": "2026-12-12T14:00",
+      "fechaHora": "2026-12-12T19:00",
       "finPrimerTiempo": false,
       "finPartido": false,
       "stats": {
