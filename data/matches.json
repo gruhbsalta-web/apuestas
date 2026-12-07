@@ -61632,7 +61632,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
@@ -61644,7 +61644,7 @@
           "v": 5
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "atajadas": {
@@ -61660,7 +61660,7 @@
         "gameUrlName": "rosario-central-vs-boca-juniors",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "48'",
+        "minuto": "58'",
         "ronda": "Semifinales",
         "ganador": null,
         "alargue": false,
@@ -61669,14 +61669,14 @@
         "arbitro": "Facundo Tello Figueroa"
       },
       "foto2T": {
-        "minuto": "48'",
+        "minuto": "58'",
         "enPausa": false,
         "corners": {
           "l": 1,
           "v": 5
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "atajadas": {
