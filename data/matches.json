@@ -61659,7 +61659,14 @@
         "country": "Argentina",
         "gameUrlName": "rosario-central-vs-boca-juniors",
         "statusShort": "Final",
-        "ronda": "Semifinales"
+        "statusEnum": 3,
+        "minuto": "",
+        "ronda": "Semifinales",
+        "ganador": 1,
+        "alargue": false,
+        "tv": "ESPN, ESPN Premium, Disney+ Estándar, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol), Como TV, Sportdigital, Sportdigital",
+        "estadio": "Estadio Gigante de Arroyito",
+        "arbitro": "Facundo Tello Figueroa"
       }
     },
     {
@@ -64582,10 +64589,10 @@
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-06",
-    "h": "2026-12-06",
-    "bb": "2026-12-06",
-    "bh": "2026-12-06"
+    "fhc": "2026-12-07",
+    "h": "2026-12-07",
+    "bb": "2026-12-07",
+    "bh": "2026-12-07"
   },
   "apuestasCargar": [
     {
