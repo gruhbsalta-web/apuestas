@@ -61658,15 +61658,31 @@
         "leagueName": "Liga Profesional",
         "country": "Argentina",
         "gameUrlName": "rosario-central-vs-boca-juniors",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "48'",
         "ronda": "Semifinales",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, ESPN Premium, Disney+ Estándar, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol), Como TV, Sportdigital, Sportdigital",
         "estadio": "Estadio Gigante de Arroyito",
         "arbitro": "Facundo Tello Figueroa"
+      },
+      "foto2T": {
+        "minuto": "48'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 5
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 0
+        }
       }
     },
     {
