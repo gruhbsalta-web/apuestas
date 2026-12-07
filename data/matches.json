@@ -61558,7 +61558,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "corners": {
@@ -61582,7 +61582,7 @@
         "gameUrlName": "tristan-suarez-vs-colon",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "37'",
+        "minuto": "45'",
         "ronda": "Reducido - Semifinales",
         "ganador": null,
         "alargue": false,
