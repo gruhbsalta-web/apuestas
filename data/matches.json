@@ -61542,14 +61542,7 @@
         "country": "Argentina",
         "gameUrlName": "atlanta-vs-dep.-madryn",
         "statusShort": "Final",
-        "statusEnum": 3,
-        "minuto": "",
-        "ronda": "Reducido - Semifinales",
-        "ganador": null,
-        "alargue": false,
-        "tv": "LPF Premium",
-        "estadio": "Estadio Don León Kolbovski",
-        "arbitro": "Leandro Rey Hilfer"
+        "ronda": "Reducido - Semifinales"
       }
     },
     {
@@ -61566,7 +61559,7 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 0,
@@ -61589,7 +61582,7 @@
         "gameUrlName": "tristan-suarez-vs-colon",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "7'",
+        "minuto": "17'",
         "ronda": "Reducido - Semifinales",
         "ganador": null,
         "alargue": false,
