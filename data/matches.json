@@ -61629,15 +61629,15 @@
       "visitante": "Boca Juniors",
       "fechaHora": "2026-12-06T22:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
-          "v": 3
+          "l": 2,
+          "v": 4
         },
         "corners": {
           "l": 1,
@@ -61658,31 +61658,8 @@
         "leagueName": "Liga Profesional",
         "country": "Argentina",
         "gameUrlName": "rosario-central-vs-boca-juniors",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "88'",
-        "ronda": "Semifinales",
-        "ganador": null,
-        "alargue": false,
-        "tv": "ESPN, ESPN Premium, Disney+ Estándar, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol), Como TV, Sportdigital, Sportdigital",
-        "estadio": "Estadio Gigante de Arroyito",
-        "arbitro": "Facundo Tello Figueroa"
-      },
-      "foto2T": {
-        "minuto": "88'",
-        "enPausa": false,
-        "corners": {
-          "l": 1,
-          "v": 7
-        },
-        "tirosArco": {
-          "l": 3,
-          "v": 3
-        },
-        "atajadas": {
-          "l": 3,
-          "v": 1
-        }
+        "statusShort": "Final",
+        "ronda": "Semifinales"
       }
     },
     {
@@ -63645,7 +63622,8 @@
         "ganador": null,
         "tv": "DSports",
         "estadio": "Estadio Ramón Sánchez Pizjuán",
-        "infoDia": "2026-12-06"
+        "arbitro": "Francisco Hernández",
+        "infoDia": "2026-12-07"
       }
     },
     {
@@ -63691,7 +63669,7 @@
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Stadio Pierluigi Penzo",
         "arbitro": "D. Doveri",
-        "infoDia": "2026-12-06"
+        "infoDia": "2026-12-07"
       }
     },
     {
@@ -63737,7 +63715,7 @@
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Stadio Artemio Franchi",
         "arbitro": "Kevin Bonacina",
-        "infoDia": "2026-12-06"
+        "infoDia": "2026-12-07"
       }
     },
     {
@@ -63780,8 +63758,10 @@
         "minuto": "",
         "ronda": "Fecha 6",
         "ganador": null,
+        "tv": "ESPN 2, Disney+ Premium",
         "estadio": "SR-Bank Arena",
-        "infoDia": "2026-12-06"
+        "arbitro": "Andrea Colombo",
+        "infoDia": "2026-12-07"
       }
     },
     {
@@ -63824,9 +63804,10 @@
         "minuto": "",
         "ronda": "Fecha 6",
         "ganador": null,
-        "tv": "Disney+ Premium",
+        "tv": "Fox Sports, Disney+ Premium",
         "estadio": "Estadio de la Cerámica",
-        "infoDia": "2026-12-06"
+        "arbitro": "Senad Ibrišimbegović",
+        "infoDia": "2026-12-07"
       }
     },
     {
@@ -63871,7 +63852,8 @@
         "ganador": null,
         "tv": "FOX Sports 2 Cono Sur, Disney+ Premium",
         "estadio": "Allianz Arena",
-        "infoDia": "2026-12-06"
+        "arbitro": "Goga Kikacheishvili",
+        "infoDia": "2026-12-07"
       }
     },
     {
@@ -63914,8 +63896,10 @@
         "minuto": "",
         "ronda": "Fecha 6",
         "ganador": null,
+        "tv": "ESPN, Disney+ Premium",
         "estadio": "Spotify Camp Nou",
-        "infoDia": "2026-12-06"
+        "arbitro": "Clement Turpin",
+        "infoDia": "2026-12-07"
       }
     },
     {
@@ -63958,8 +63942,10 @@
         "minuto": "",
         "ronda": "Fecha 6",
         "ganador": null,
+        "tv": "Fox Sports, Disney+ Premium",
         "estadio": "Villa Park",
-        "infoDia": "2026-12-06"
+        "arbitro": "Alejandro Hernández",
+        "infoDia": "2026-12-07"
       }
     },
     {
@@ -64002,8 +63988,10 @@
         "minuto": "",
         "ronda": "Fecha 6",
         "ganador": null,
+        "tv": "ESPN 4, Disney+ Premium",
         "estadio": "Stadio Diego Armando Maradona",
-        "infoDia": "2026-12-06"
+        "arbitro": "Felix Zwayer",
+        "infoDia": "2026-12-07"
       }
     },
     {
@@ -64046,8 +64034,10 @@
         "minuto": "",
         "ronda": "Fecha 6",
         "ganador": null,
+        "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Old Trafford",
-        "infoDia": "2026-12-06"
+        "arbitro": "Davide Massa",
+        "infoDia": "2026-12-07"
       }
     },
     {
@@ -64092,7 +64082,8 @@
         "ganador": null,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Stadio Olimpico (Rome)",
-        "infoDia": "2026-12-06"
+        "arbitro": "István Kovács",
+        "infoDia": "2026-12-07"
       }
     },
     {
@@ -64137,7 +64128,454 @@
         "ganador": null,
         "tv": "Disney+ Premium",
         "estadio": "OPAP Arena",
-        "infoDia": "2026-12-06"
+        "arbitro": "Sandro Schärer",
+        "infoDia": "2026-12-07"
+      }
+    },
+    {
+      "id": "promiedos_eicieac",
+      "local": "Slovan Bratislava",
+      "visitante": "Shakhtar Donetsk",
+      "fechaHora": "2026-12-09T14:45",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "slovan-bratislava-vs-shakhtar-donetsk",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "tv": "Fox Sports, Disney+ Premium",
+        "estadio": "Tehelne Pole Stadion",
+        "infoDia": "2026-12-07"
+      }
+    },
+    {
+      "id": "promiedos_eiciead",
+      "local": "Real Betis",
+      "visitante": "Como",
+      "fechaHora": "2026-12-09T14:45",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "real-betis-vs-como",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "estadio": "Estadio La Cartuja de Sevilla",
+        "infoDia": "2026-12-07"
+      }
+    },
+    {
+      "id": "promiedos_eicidjf",
+      "local": "Stuttgart",
+      "visitante": "Lille",
+      "fechaHora": "2026-12-09T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "stuttgart-vs-lille",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "estadio": "MHP Arena",
+        "infoDia": "2026-12-07"
+      }
+    },
+    {
+      "id": "promiedos_eicidjg",
+      "local": "PSV Eindhoven",
+      "visitante": "Atlético de Madrid",
+      "fechaHora": "2026-12-09T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "psv-eindhoven-vs-atletico-madrid",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "estadio": "Philips Stadium",
+        "infoDia": "2026-12-07"
+      }
+    },
+    {
+      "id": "promiedos_eicidjh",
+      "local": "Arsenal",
+      "visitante": "Real Madrid",
+      "fechaHora": "2026-12-09T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "arsenal-vs-real-madrid",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "estadio": "Emirates Stadium",
+        "infoDia": "2026-12-07"
+      }
+    },
+    {
+      "id": "promiedos_eicidji",
+      "local": "Borussia Dortmund",
+      "visitante": "Inter Milan",
+      "fechaHora": "2026-12-09T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "borussia-dortmund-vs-inter-milan",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "estadio": "Signal Iduna Park",
+        "infoDia": "2026-12-07"
+      }
+    },
+    {
+      "id": "promiedos_eicidjj",
+      "local": "Liverpool",
+      "visitante": "FC Porto",
+      "fechaHora": "2026-12-09T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "liverpool-vs-fc-porto",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "tv": "FOX Sports 2 Cono Sur, Disney+ Premium",
+        "estadio": "Anfield",
+        "infoDia": "2026-12-07"
+      }
+    },
+    {
+      "id": "promiedos_eicieaa",
+      "local": "Lens",
+      "visitante": "Bodo Glimt",
+      "fechaHora": "2026-12-09T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "lens-vs-bodo-glimt",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "tv": "ESPN 4, Disney+ Premium",
+        "estadio": "Stade Bollaert-Delelis",
+        "infoDia": "2026-12-07"
+      }
+    },
+    {
+      "id": "promiedos_eicieab",
+      "local": "LASK Linz",
+      "visitante": "Fenerbahce",
+      "fechaHora": "2026-12-09T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "fhc",
+        "leagueName": "Champions League",
+        "country": "Internacional",
+        "gameUrlName": "lask-linz-vs-fenerbahce-sk",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 6",
+        "ganador": null,
+        "tv": "ESPN 3, Disney+ Premium",
+        "estadio": "ראיפייסן ארנה",
+        "infoDia": "2026-12-07"
+      }
+    },
+    {
+      "id": "promiedos_ehfaidd",
+      "local": "Rayo Vallecano",
+      "visitante": "Athletic Club",
+      "fechaHora": "2026-12-09T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bb",
+        "leagueName": "La Liga",
+        "country": "España",
+        "gameUrlName": "rayo-vallecano-vs-athletic-bilbao",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 8",
+        "ganador": null,
+        "tv": "Disney+ Premium",
+        "estadio": "Estadio de Vallecas",
+        "arbitro": "José Sánchez",
+        "infoDia": "2026-12-07"
       }
     }
   ],
