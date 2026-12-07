@@ -61563,7 +61563,7 @@
         },
         "corners": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 1,
@@ -61580,15 +61580,31 @@
         "leagueName": "Primera Nacional",
         "country": "Argentina",
         "gameUrlName": "tristan-suarez-vs-colon",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "51'",
         "ronda": "Reducido - Semifinales",
         "ganador": null,
         "alargue": false,
         "tv": "LPF Premium",
         "estadio": "Estadio 20 de Octubre",
         "arbitro": "Yael Falcón"
+      },
+      "foto2T": {
+        "minuto": "51'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
       }
     },
     {
@@ -61639,7 +61655,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -61648,10 +61664,10 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
@@ -61667,7 +61683,7 @@
         "gameUrlName": "rosario-central-vs-boca-juniors",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "6'",
+        "minuto": "16'",
         "ronda": "Semifinales",
         "ganador": null,
         "alargue": false,
