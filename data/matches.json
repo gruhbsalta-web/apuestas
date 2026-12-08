@@ -63826,7 +63826,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -63834,15 +63834,15 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -63854,7 +63854,7 @@
         "gameUrlName": "bayern-munich-vs-slavia-praha",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "3'",
+        "minuto": "12'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -63880,16 +63880,16 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -63898,15 +63898,15 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "barcelona-vs-manchester-city",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "12'",
         "ronda": "Fecha 6",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Spotify Camp Nou",
-        "arbitro": "Clement Turpin",
-        "infoDia": "2026-12-08"
+        "arbitro": "Clement Turpin"
       }
     },
     {
@@ -63930,12 +63930,12 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 2
         }
       },
       "source": {
@@ -63944,15 +63944,15 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "aston-villa-vs-psg",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "12'",
         "ronda": "Fecha 6",
         "ganador": null,
+        "alargue": false,
         "tv": "Fox Sports, Disney+ Premium",
         "estadio": "Villa Park",
-        "arbitro": "Alejandro Hernández",
-        "infoDia": "2026-12-08"
+        "arbitro": "Alejandro Hernández"
       }
     },
     {
@@ -63964,23 +63964,23 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -63990,15 +63990,15 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "napoli-vs-club-brugge",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "12'",
         "ronda": "Fecha 6",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 4, Disney+ Premium",
         "estadio": "Stadio Diego Armando Maradona",
-        "arbitro": "Felix Zwayer",
-        "infoDia": "2026-12-08"
+        "arbitro": "Felix Zwayer"
       }
     },
     {
@@ -64019,14 +64019,14 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
+          "l": 2,
           "v": 0
         }
       },
@@ -64036,15 +64036,15 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "manchester-united-vs-rb-leipzig",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "11'",
         "ronda": "Fecha 6",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Old Trafford",
-        "arbitro": "Davide Massa",
-        "infoDia": "2026-12-08"
+        "arbitro": "Davide Massa"
       }
     },
     {
@@ -64064,7 +64064,7 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
@@ -64082,15 +64082,15 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "as-roma-vs-sporting-cp",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "11'",
         "ronda": "Fecha 6",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Stadio Olimpico (Rome)",
-        "arbitro": "István Kovács",
-        "infoDia": "2026-12-08"
+        "arbitro": "István Kovács"
       }
     },
     {
@@ -64103,23 +64103,23 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
           "v": 0
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -64128,15 +64128,15 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "aek-athens-vs-galatasaray",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "12'",
         "ronda": "Fecha 6",
         "ganador": null,
+        "alargue": false,
         "tv": "Disney+ Premium, Flow Sports",
         "estadio": "OPAP Arena",
-        "arbitro": "Sandro Schärer",
-        "infoDia": "2026-12-08"
+        "arbitro": "Sandro Schärer"
       }
     },
     {
