@@ -63762,7 +63762,7 @@
         "gameUrlName": "viking-vs-feyenoord",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "34'",
+        "minuto": "44'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -63788,16 +63788,16 @@
           "v": 0
         },
         "corners": {
-          "l": 3,
-          "v": 0
+          "l": 4,
+          "v": 1
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 2
         },
         "atajadas": {
           "l": 1,
-          "v": 4
+          "v": 5
         }
       },
       "source": {
@@ -63808,7 +63808,7 @@
         "gameUrlName": "villarreal-vs-sabah",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "35'",
+        "minuto": "44'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
