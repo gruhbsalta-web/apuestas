@@ -63760,15 +63760,31 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "viking-vs-feyenoord",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "47'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "SR-Bank Arena",
         "arbitro": "Andrea Colombo"
+      },
+      "foto2T": {
+        "minuto": "47'",
+        "enPausa": false,
+        "corners": {
+          "l": 3,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 0
+        }
       }
     },
     {
@@ -63806,7 +63822,7 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "villarreal-vs-sabah",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
         "minuto": "45'",
         "ronda": "Fecha 6",
@@ -63815,6 +63831,22 @@
         "tv": "Fox Sports, Disney+ Premium",
         "estadio": "Estadio de la Cerámica",
         "arbitro": "Senad Ibrišimbegović"
+      },
+      "foto2T": {
+        "minuto": "45'",
+        "enPausa": false,
+        "corners": {
+          "l": 4,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 7,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 5
+        }
       }
     },
     {
