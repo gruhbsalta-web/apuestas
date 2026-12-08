@@ -58,12 +58,21 @@ function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-async function getText(url) {
+async function getText(url, tries = 3) {
   if (!fetchImpl) throw new Error('No hay un fetch disponible en este entorno.');
-  // tope de 20 s por pedido: si Promiedos no responde, se sigue (antes podía quedar colgado)
-  const res = await fetchImpl(url, { headers: HEADERS, signal: AbortSignal.timeout(20000) });
-  if (!res.ok) throw new Error(`Fetch failed ${res.status} for ${url}`);
-  return res.text();
+  // tope de 20 s por intento y hasta 3 intentos: con mucha carga (noches de Champions)
+  // Promiedos a veces no responde a tiempo y antes se caía la vuelta entera
+  for (let i = 1; ; i++) {
+    try {
+      const res = await fetchImpl(url, { headers: HEADERS, signal: AbortSignal.timeout(20000) });
+      if (res.status === 404) throw Object.assign(new Error(`Fetch failed 404 for ${url}`), { sinReintento: true });
+      if (!res.ok) throw new Error(`Fetch failed ${res.status} for ${url}`);
+      return await res.text();
+    } catch (err) {
+      if (err.sinReintento || i >= tries) throw err;
+      await sleep(1500 * i);
+    }
+  }
 }
 
 async function getJson(url) {
@@ -91,11 +100,23 @@ function parseFechaHora(startTime) {
   return `${yyyy}-${mm}-${dd}T${hh}:${min}`;
 }
 
+// El buildId sale de una página pesada de Promiedos; se guarda el último que
+// funcionó (data/buildid.json) y se usa si esa página no responde.
+const BUILDID_PATH = path.join(__dirname, '..', 'data', 'buildid.json');
 async function resolveBuildId() {
-  const html = await getText(`${SITE}${ANCHOR_LEAGUE_PATH}`);
-  const match = html.match(/"buildId":"([^"]+)"/);
-  if (!match) throw new Error('No se pudo resolver el buildId de Next.js desde Promiedos.');
-  return match[1];
+  try {
+    const html = await getText(`${SITE}${ANCHOR_LEAGUE_PATH}`);
+    const match = html.match(/"buildId":"([^"]+)"/);
+    if (!match) throw new Error('No se pudo resolver el buildId de Next.js desde Promiedos.');
+    try { fs.writeFileSync(BUILDID_PATH, JSON.stringify({ buildId: match[1], fecha: new Date().toISOString() }) + '\n'); } catch (e) { /* no es grave */ }
+    return match[1];
+  } catch (err) {
+    try {
+      const guardado = JSON.parse(fs.readFileSync(BUILDID_PATH, 'utf8')).buildId;
+      if (guardado) { console.warn(`Promiedos no respondió la página inicial (${err.message}); se usa el buildId guardado ${guardado}`); return guardado; }
+    } catch (e) { /* sin guardado */ }
+    throw err;
+  }
 }
 
 async function resolveLeagues(buildId) {

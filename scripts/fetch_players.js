@@ -76,7 +76,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function getText(url, tries = 3) {
   for (let i = 1; ; i++) {
     try {
-      const r = await fetch(url, { headers: HEADERS });
+      const r = await fetch(url, { headers: HEADERS, signal: AbortSignal.timeout(20000) });
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       return await r.text();
     } catch (err) {
@@ -264,8 +264,15 @@ async function run() {
   }
   // Barrido completo de todas las fechas: si nunca se hizo, o si el último no fue hoy
   const barridoCompleto = !Object.keys(out.partidos || {}).length || (!RAPIDO && out.barridoCompleto !== todayInArgentina()) || process.env.BARRIDO_COMPLETO === '1';
-  const html = await getText(`${SITE}/league/primera-nacional/ebj`);
-  const buildId = (html.match(/"buildId":"([^"]+)"/) || [])[1];
+  // buildId: de la página de Promiedos o, si no responde, el último guardado por fetch_promiedos
+  let buildId = null;
+  try {
+    const html = await getText(`${SITE}/league/primera-nacional/ebj`);
+    buildId = (html.match(/"buildId":"([^"]+)"/) || [])[1];
+  } catch (err) { console.warn('Promiedos no respondió la página inicial:', err.message); }
+  if (!buildId) {
+    try { buildId = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', 'data', 'buildid.json'), 'utf8')).buildId; } catch (e) { /* sin guardado */ }
+  }
   if (!buildId) throw new Error('No se pudo resolver el buildId de Promiedos');
 
   const today = todayInArgentina();
