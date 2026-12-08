@@ -63852,15 +63852,31 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "bayern-munich-vs-slavia-praha",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "47'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
         "tv": "FOX Sports 2 Cono Sur, Disney+ Premium",
         "estadio": "Allianz Arena",
         "arbitro": "Goga Kikacheishvili"
+      },
+      "foto2T": {
+        "minuto": "47'",
+        "enPausa": false,
+        "corners": {
+          "l": 5,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 4,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 3
+        }
       }
     },
     {
@@ -63884,12 +63900,12 @@
           "v": 3
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "atajadas": {
           "l": 2,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -63898,15 +63914,31 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "barcelona-vs-manchester-city",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "48'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Spotify Camp Nou",
         "arbitro": "Clement Turpin"
+      },
+      "foto2T": {
+        "minuto": "48'",
+        "enPausa": false,
+        "corners": {
+          "l": 3,
+          "v": 3
+        },
+        "tirosArco": {
+          "l": 5,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 4
+        }
       }
     },
     {
@@ -63944,15 +63976,31 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "aston-villa-vs-psg",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "48'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
         "tv": "Fox Sports, Disney+ Premium",
         "estadio": "Villa Park",
         "arbitro": "Alejandro Hernández"
+      },
+      "foto2T": {
+        "minuto": "48'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 3
+        },
+        "tirosArco": {
+          "l": 4,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 3
+        }
       }
     },
     {
@@ -63990,15 +64038,31 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "napoli-vs-club-brugge",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "47'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 4, Disney+ Premium",
         "estadio": "Stadio Diego Armando Maradona",
         "arbitro": "Felix Zwayer"
+      },
+      "foto2T": {
+        "minuto": "47'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 4
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 4
+        },
+        "atajadas": {
+          "l": 3,
+          "v": 1
+        }
       }
     },
     {
@@ -64036,15 +64100,31 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "manchester-united-vs-rb-leipzig",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "47'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Old Trafford",
         "arbitro": "Davide Massa"
+      },
+      "foto2T": {
+        "minuto": "47'",
+        "enPausa": false,
+        "corners": {
+          "l": 0,
+          "v": 4
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 3,
+          "v": 2
+        }
       }
     },
     {
@@ -64068,12 +64148,12 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "atajadas": {
           "l": 2,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
