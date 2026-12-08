@@ -63762,25 +63762,25 @@
         "gameUrlName": "viking-vs-feyenoord",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "54'",
+        "minuto": "71'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false
       },
       "foto2T": {
-        "minuto": "49'",
+        "minuto": "72'",
         "enPausa": false,
         "corners": {
           "l": 3,
-          "v": 1
+          "v": 3
         },
         "tirosArco": {
-          "l": 2,
-          "v": 2
+          "l": 4,
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 2
         }
       }
     },
@@ -63794,23 +63794,23 @@
       "stats": {
         "goles": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
-          "l": 0,
+          "l": 3,
           "v": 0
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 5,
+          "v": 3
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 7,
+          "v": 5
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 5
         }
       },
       "source": {
@@ -63821,24 +63821,27 @@
         "gameUrlName": "villarreal-vs-sabah",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "53'",
+        "minuto": "71'",
         "ronda": "Fecha 6",
         "ganador": null,
-        "alargue": false
+        "alargue": false,
+        "tv": "Fox Sports, Disney+ Premium",
+        "estadio": "Estadio de la Cerámica",
+        "arbitro": "Senad Ibrišimbegović"
       },
       "foto2T": {
-        "minuto": "51'",
+        "minuto": "71'",
         "enPausa": false,
         "corners": {
-          "l": 4,
-          "v": 1
+          "l": 5,
+          "v": 3
         },
         "tirosArco": {
           "l": 7,
-          "v": 2
+          "v": 5
         },
         "atajadas": {
-          "l": 1,
+          "l": 3,
           "v": 5
         }
       }
@@ -64708,7 +64711,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Final",
         "ganador": null,
         "estadio": "Estadio Brigadier General Estanislao López",
         "infoDia": "2026-12-08"
