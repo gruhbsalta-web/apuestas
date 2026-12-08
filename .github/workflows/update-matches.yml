@@ -15,6 +15,8 @@ name: Update matches from Promiedos
 # Se lanza cada hora como respaldo (de 08 a 23 hs Argentina; GitHub atrasa o no larga
 # muchas corridas programadas); si ya hay una corriendo, la nueva espera en cola y
 # arranca apenas termina la anterior, asi el bucle no queda cortado.
+# Ademas: al llegar al tope de 6 h el bucle lanza la corrida siguiente, y si una
+# corrida falla (ej. GitHub pierde la maquina) la relanza relanzar.yml.
 on:
   schedule:
     - cron: '0 11-23,0-2 * * *'
@@ -27,6 +29,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # solo para lanzar la corrida siguiente del bucle (este mismo workflow)
 
 # El bucle va en un grupo; los pedidos manuales desde la app ("una vez") en otro,
 # asi corren enseguida aunque el bucle este activo.
@@ -50,6 +53,7 @@ jobs:
       - name: Actualizar en bucle
         env:
           UNA_VEZ: ${{ github.event.inputs.una_vez || 'false' }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -146,8 +150,15 @@ jobs:
                 continue
               fi
             fi
-            if { [ "$hora" -lt 8 ] && [ "$(ritmo vivo)" != "true" ]; } || [ $((ahora + intervalo)) -ge "$limite" ]; then
-              echo "Fin del bucle (hora $hora, limite de tiempo o fuera de horario)"
+            if [ "$hora" -lt 8 ] && [ "$(ritmo vivo)" != "true" ]; then
+              echo "Fin del bucle (fuera de horario)"
+              break
+            fi
+            if [ $((ahora + intervalo)) -ge "$limite" ]; then
+              # tope de 6 h de GitHub: se lanza la corrida siguiente (espera en cola
+              # y arranca apenas termina esta)
+              echo "Fin del bucle (limite de tiempo): se lanza la siguiente"
+              gh workflow run update-matches.yml --ref master -f una_vez=false || echo "No se pudo lanzar la corrida siguiente"
               break
             fi
             # ritmo fijo: la proxima vuelta arranca intervalo segundos despues del inicio de esta

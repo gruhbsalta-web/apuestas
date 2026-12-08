@@ -1,0 +1,39 @@
+name: Relanzar bucle si falla
+
+# Si una corrida del bucle termina con error (ej. "The hosted runner lost
+# communication with the server"), se lanza otra enseguida. Frenos:
+#   - solo de 08:00 a 24:00 hora Argentina
+#   - no si las ultimas 3 corridas del bucle fallaron (error repetido: queda el
+#     mail de GitHub para revisarlo)
+#   - no si ya hay una corrida del bucle corriendo o en cola
+on:
+  workflow_run:
+    workflows: ["Update matches from Promiedos"]
+    types: [completed]
+
+permissions:
+  actions: write
+
+concurrency:
+  group: relanzar
+  cancel-in-progress: false
+
+jobs:
+  relanzar:
+    if: github.event.workflow_run.conclusion == 'failure' || github.event.workflow_run.conclusion == 'timed_out'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Relanzar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          hora=$(TZ=America/Argentina/Buenos_Aires date +%H)
+          if [ "$hora" -lt 8 ]; then echo "Fuera de horario: no se relanza"; exit 0; fi
+          fallas=$(gh run list -R "$REPO" --workflow update-matches.yml --limit 3 --json conclusion -q '[.[] | select(.conclusion == "failure" or .conclusion == "timed_out")] | length')
+          if [ "$fallas" -ge 3 ]; then echo "Fallaron las ultimas 3 corridas: no se relanza (revisar el error)"; exit 0; fi
+          activas=$(gh run list -R "$REPO" --workflow update-matches.yml --limit 10 --json status -q '[.[] | select(.status == "in_progress" or .status == "queued" or .status == "pending" or .status == "waiting")] | length')
+          if [ "$activas" -gt 0 ]; then echo "Ya hay una corrida activa o en cola"; exit 0; fi
+          gh workflow run update-matches.yml -R "$REPO" --ref master -f una_vez=false
+          echo "Bucle relanzado"
