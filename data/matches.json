@@ -63827,23 +63827,23 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
           "v": 0
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
+          "l": 3,
           "v": 1
         },
         "atajadas": {
-          "l": 1,
-          "v": 0
+          "l": 0,
+          "v": 2
         }
       },
       "source": {
@@ -63854,7 +63854,7 @@
         "gameUrlName": "bayern-munich-vs-slavia-praha",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "12'",
+        "minuto": "23'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -63877,7 +63877,7 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 1,
@@ -63900,7 +63900,7 @@
         "gameUrlName": "barcelona-vs-manchester-city",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "12'",
+        "minuto": "22'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -63946,7 +63946,7 @@
         "gameUrlName": "aston-villa-vs-psg",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "12'",
+        "minuto": "22'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -63973,14 +63973,14 @@
         },
         "corners": {
           "l": 0,
-          "v": 1
+          "v": 3
         },
         "tirosArco": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 0
         }
       },
@@ -63992,7 +63992,7 @@
         "gameUrlName": "napoli-vs-club-brugge",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "12'",
+        "minuto": "22'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64019,14 +64019,14 @@
         },
         "corners": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 0
         }
       },
@@ -64038,7 +64038,7 @@
         "gameUrlName": "manchester-united-vs-rb-leipzig",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "11'",
+        "minuto": "21'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64060,11 +64060,11 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tirosArco": {
@@ -64084,7 +64084,7 @@
         "gameUrlName": "as-roma-vs-sporting-cp",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "11'",
+        "minuto": "21'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64103,7 +64103,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 1
+          "v": 0
         },
         "tarjetas": {
           "l": 0,
@@ -64111,14 +64111,14 @@
         },
         "corners": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 1,
           "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 1
         }
       },
@@ -64130,7 +64130,7 @@
         "gameUrlName": "aek-athens-vs-galatasaray",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "12'",
+        "minuto": "22'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
