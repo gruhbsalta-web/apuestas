@@ -64623,7 +64623,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Final",
         "ganador": null,
         "estadio": "Estadio Único Diego Armando Maradona",
         "infoDia": "2026-12-07"
@@ -64667,7 +64667,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Final",
         "ganador": null,
         "estadio": "Estadio Brigadier General Estanislao López",
         "infoDia": "2026-12-07"
