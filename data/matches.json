@@ -63823,7 +63823,7 @@
       "visitante": "Slavia Praga",
       "fechaHora": "2026-12-08T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 3,
@@ -63854,16 +63854,16 @@
         "gameUrlName": "bayern-munich-vs-slavia-praha",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "90+1'",
+        "minuto": "90+3'",
         "ronda": "Fecha 6",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "FOX Sports 2 Cono Sur, Disney+ Premium",
         "estadio": "Allianz Arena",
         "arbitro": "Goga Kikacheishvili"
       },
       "foto2T": {
-        "minuto": "90+1'",
+        "minuto": "90+3'",
         "enPausa": false,
         "corners": {
           "l": 12,
@@ -63885,7 +63885,7 @@
       "visitante": "Manchester City",
       "fechaHora": "2026-12-08T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
@@ -63897,7 +63897,7 @@
         },
         "corners": {
           "l": 5,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
           "l": 6,
@@ -63916,20 +63916,20 @@
         "gameUrlName": "barcelona-vs-manchester-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "90+2'",
+        "minuto": "90+4'",
         "ronda": "Fecha 6",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Spotify Camp Nou",
         "arbitro": "Clement Turpin"
       },
       "foto2T": {
-        "minuto": "90+2'",
+        "minuto": "90+4'",
         "enPausa": false,
         "corners": {
           "l": 5,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
           "l": 6,
@@ -63947,7 +63947,7 @@
       "visitante": "PSG",
       "fechaHora": "2026-12-08T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
@@ -63978,7 +63978,7 @@
         "gameUrlName": "aston-villa-vs-psg",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "90+2'",
+        "minuto": "90+4'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -63987,7 +63987,7 @@
         "arbitro": "Alejandro Hernández"
       },
       "foto2T": {
-        "minuto": "90+2'",
+        "minuto": "90+4'",
         "enPausa": false,
         "corners": {
           "l": 5,
@@ -64009,7 +64009,7 @@
       "visitante": "Brujas",
       "fechaHora": "2026-12-08T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
@@ -64021,7 +64021,7 @@
         },
         "corners": {
           "l": 4,
-          "v": 5
+          "v": 6
         },
         "tirosArco": {
           "l": 6,
@@ -64040,20 +64040,20 @@
         "gameUrlName": "napoli-vs-club-brugge",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "90+1'",
+        "minuto": "90+3'",
         "ronda": "Fecha 6",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN 4, Disney+ Premium",
         "estadio": "Stadio Diego Armando Maradona",
         "arbitro": "Felix Zwayer"
       },
       "foto2T": {
-        "minuto": "90+1'",
+        "minuto": "90+3'",
         "enPausa": false,
         "corners": {
           "l": 4,
-          "v": 5
+          "v": 6
         },
         "tirosArco": {
           "l": 6,
@@ -64071,7 +64071,7 @@
       "visitante": "RB Leipzig",
       "fechaHora": "2026-12-08T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
@@ -64102,7 +64102,7 @@
         "gameUrlName": "manchester-united-vs-rb-leipzig",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "90+1'",
+        "minuto": "90+3'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64111,7 +64111,7 @@
         "arbitro": "Davide Massa"
       },
       "foto2T": {
-        "minuto": "90+1'",
+        "minuto": "90+3'",
         "enPausa": false,
         "corners": {
           "l": 2,
@@ -64133,7 +64133,7 @@
       "visitante": "Sporting CP",
       "fechaHora": "2026-12-08T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
@@ -64144,16 +64144,16 @@
           "v": 3
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 4
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "atajadas": {
           "l": 3,
-          "v": 2
+          "v": 3
         }
       },
       "source": {
@@ -64164,7 +64164,7 @@
         "gameUrlName": "as-roma-vs-sporting-cp",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "88'",
+        "minuto": "90+1'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64173,19 +64173,19 @@
         "arbitro": "István Kovács"
       },
       "foto2T": {
-        "minuto": "88'",
+        "minuto": "90+1'",
         "enPausa": false,
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 4
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "atajadas": {
           "l": 3,
-          "v": 2
+          "v": 3
         }
       }
     },
@@ -64226,7 +64226,7 @@
         "gameUrlName": "aek-athens-vs-galatasaray",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "86'",
+        "minuto": "89'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64235,7 +64235,7 @@
         "arbitro": "Sandro Schärer"
       },
       "foto2T": {
-        "minuto": "86'",
+        "minuto": "89'",
         "enPausa": false,
         "corners": {
           "l": 4,
