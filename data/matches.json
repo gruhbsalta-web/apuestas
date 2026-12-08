@@ -63734,7 +63734,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -63751,7 +63751,7 @@
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 0
         }
       },
       "source": {
@@ -63762,7 +63762,7 @@
         "gameUrlName": "viking-vs-feyenoord",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "9'",
+        "minuto": "17'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -63780,11 +63780,11 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
@@ -63792,12 +63792,12 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 4,
+          "l": 6,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -63808,7 +63808,7 @@
         "gameUrlName": "villarreal-vs-sabah",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "10'",
+        "minuto": "18'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
