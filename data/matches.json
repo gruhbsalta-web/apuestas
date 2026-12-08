@@ -63826,7 +63826,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 3
         },
         "tarjetas": {
@@ -63838,7 +63838,7 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 3
         },
         "atajadas": {
@@ -63854,7 +63854,7 @@
         "gameUrlName": "bayern-munich-vs-slavia-praha",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "47'",
+        "minuto": "57'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -63863,14 +63863,14 @@
         "arbitro": "Goga Kikacheishvili"
       },
       "foto2T": {
-        "minuto": "47'",
+        "minuto": "57'",
         "enPausa": false,
         "corners": {
           "l": 5,
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 3
         },
         "atajadas": {
@@ -63896,15 +63896,15 @@
           "v": 2
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 3
         },
         "tirosArco": {
           "l": 5,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 4
         }
       },
@@ -63916,7 +63916,7 @@
         "gameUrlName": "barcelona-vs-manchester-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "48'",
+        "minuto": "58'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -63925,18 +63925,18 @@
         "arbitro": "Clement Turpin"
       },
       "foto2T": {
-        "minuto": "48'",
+        "minuto": "58'",
         "enPausa": false,
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 3
         },
         "tirosArco": {
           "l": 5,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 4
         }
       }
@@ -63958,16 +63958,16 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
-          "v": 3
+          "l": 2,
+          "v": 4
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -63978,7 +63978,7 @@
         "gameUrlName": "aston-villa-vs-psg",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "48'",
+        "minuto": "58'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -63987,19 +63987,19 @@
         "arbitro": "Alejandro Hernández"
       },
       "foto2T": {
-        "minuto": "48'",
+        "minuto": "58'",
         "enPausa": false,
         "corners": {
-          "l": 1,
-          "v": 3
+          "l": 2,
+          "v": 4
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 3
+          "v": 4
         }
       }
     },
@@ -64020,16 +64020,16 @@
           "v": 1
         },
         "corners": {
-          "l": 1,
+          "l": 4,
           "v": 4
         },
         "tirosArco": {
-          "l": 2,
-          "v": 4
+          "l": 3,
+          "v": 5
         },
         "atajadas": {
-          "l": 3,
-          "v": 1
+          "l": 4,
+          "v": 2
         }
       },
       "source": {
@@ -64040,7 +64040,7 @@
         "gameUrlName": "napoli-vs-club-brugge",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "47'",
+        "minuto": "57'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64049,19 +64049,19 @@
         "arbitro": "Felix Zwayer"
       },
       "foto2T": {
-        "minuto": "47'",
+        "minuto": "57'",
         "enPausa": false,
         "corners": {
-          "l": 1,
+          "l": 4,
           "v": 4
         },
         "tirosArco": {
-          "l": 2,
-          "v": 4
+          "l": 3,
+          "v": 5
         },
         "atajadas": {
-          "l": 3,
-          "v": 1
+          "l": 4,
+          "v": 2
         }
       }
     },
@@ -64078,7 +64078,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
@@ -64086,12 +64086,12 @@
           "v": 4
         },
         "tirosArco": {
-          "l": 3,
-          "v": 3
+          "l": 4,
+          "v": 4
         },
         "atajadas": {
-          "l": 3,
-          "v": 2
+          "l": 4,
+          "v": 3
         }
       },
       "source": {
@@ -64102,7 +64102,7 @@
         "gameUrlName": "manchester-united-vs-rb-leipzig",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "47'",
+        "minuto": "57'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64111,19 +64111,19 @@
         "arbitro": "Davide Massa"
       },
       "foto2T": {
-        "minuto": "47'",
+        "minuto": "57'",
         "enPausa": false,
         "corners": {
           "l": 0,
           "v": 4
         },
         "tirosArco": {
-          "l": 3,
-          "v": 3
+          "l": 4,
+          "v": 4
         },
         "atajadas": {
-          "l": 3,
-          "v": 2
+          "l": 4,
+          "v": 3
         }
       }
     },
@@ -64140,12 +64140,12 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "corners": {
           "l": 3,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 2,
@@ -64162,15 +64162,31 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "as-roma-vs-sporting-cp",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "54'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Stadio Olimpico (Rome)",
         "arbitro": "István Kovács"
+      },
+      "foto2T": {
+        "minuto": "54'",
+        "enPausa": false,
+        "corners": {
+          "l": 3,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 2
+        }
       }
     },
     {
@@ -64183,7 +64199,7 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 1,
@@ -64195,7 +64211,7 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
           "l": 2,
@@ -64208,15 +64224,31 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "aek-athens-vs-galatasaray",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "52'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
         "tv": "Disney+ Premium, Flow Sports",
         "estadio": "OPAP Arena",
         "arbitro": "Sandro Schärer"
+      },
+      "foto2T": {
+        "minuto": "52'",
+        "enPausa": false,
+        "corners": {
+          "l": 3,
+          "v": 4
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 4
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 1
+        }
       }
     },
     {
