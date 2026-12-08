@@ -64195,27 +64195,27 @@
       "visitante": "Galatasaray",
       "fechaHora": "2026-12-08T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "tarjetas": {
-          "l": 2,
-          "v": 2
-        },
-        "corners": {
           "l": 4,
           "v": 5
         },
+        "corners": {
+          "l": 5,
+          "v": 5
+        },
         "tirosArco": {
-          "l": 3,
+          "l": 5,
           "v": 6
         },
         "atajadas": {
           "l": 3,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -64224,31 +64224,15 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "aek-athens-vs-galatasaray",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "89'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
         "tv": "Disney+ Premium, Flow Sports",
         "estadio": "OPAP Arena",
         "arbitro": "Sandro Schärer"
-      },
-      "foto2T": {
-        "minuto": "89'",
-        "enPausa": false,
-        "corners": {
-          "l": 4,
-          "v": 5
-        },
-        "tirosArco": {
-          "l": 3,
-          "v": 6
-        },
-        "atajadas": {
-          "l": 3,
-          "v": 1
-        }
       }
     },
     {
