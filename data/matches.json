@@ -63852,15 +63852,15 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "bayern-munich-vs-slavia-praha",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "3'",
         "ronda": "Fecha 6",
         "ganador": null,
+        "alargue": false,
         "tv": "FOX Sports 2 Cono Sur, Disney+ Premium",
         "estadio": "Allianz Arena",
-        "arbitro": "Goga Kikacheishvili",
-        "infoDia": "2026-12-08"
+        "arbitro": "Goga Kikacheishvili"
       }
     },
     {
