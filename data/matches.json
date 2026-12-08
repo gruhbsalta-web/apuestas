@@ -63730,7 +63730,7 @@
       "local": "Viking",
       "visitante": "Feyenoord",
       "fechaHora": "2026-12-08T14:45",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -63742,15 +63742,15 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "tirosArco": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -63760,9 +63760,9 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "viking-vs-feyenoord",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "44'",
+        "minuto": "45'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -63776,7 +63776,7 @@
       "local": "Villarreal CF",
       "visitante": "Sabah",
       "fechaHora": "2026-12-08T14:45",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -63806,9 +63806,9 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "villarreal-vs-sabah",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "44'",
+        "minuto": "45'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
