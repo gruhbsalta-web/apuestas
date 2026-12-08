@@ -63742,16 +63742,16 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -63760,15 +63760,15 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "viking-vs-feyenoord",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "9'",
         "ronda": "Fecha 6",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "SR-Bank Arena",
-        "arbitro": "Andrea Colombo",
-        "infoDia": "2026-12-08"
+        "arbitro": "Andrea Colombo"
       }
     },
     {
@@ -63780,7 +63780,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -63788,16 +63788,16 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 4,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 3
         }
       },
       "source": {
@@ -63806,15 +63806,15 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "villarreal-vs-sabah",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 6",
         "ganador": null,
+        "alargue": false,
         "tv": "Fox Sports, Disney+ Premium",
         "estadio": "Estadio de la Cerámica",
-        "arbitro": "Senad Ibrišimbegović",
-        "infoDia": "2026-12-08"
+        "arbitro": "Senad Ibrišimbegović"
       }
     },
     {
