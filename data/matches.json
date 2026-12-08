@@ -63768,7 +63768,7 @@
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "SR-Bank Arena",
         "arbitro": "Andrea Colombo",
-        "infoDia": "2026-12-07"
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -63814,7 +63814,7 @@
         "tv": "Fox Sports, Disney+ Premium",
         "estadio": "Estadio de la Cerámica",
         "arbitro": "Senad Ibrišimbegović",
-        "infoDia": "2026-12-07"
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -63860,7 +63860,7 @@
         "tv": "FOX Sports 2 Cono Sur, Disney+ Premium",
         "estadio": "Allianz Arena",
         "arbitro": "Goga Kikacheishvili",
-        "infoDia": "2026-12-07"
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -63906,7 +63906,7 @@
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Spotify Camp Nou",
         "arbitro": "Clement Turpin",
-        "infoDia": "2026-12-07"
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -63952,7 +63952,7 @@
         "tv": "Fox Sports, Disney+ Premium",
         "estadio": "Villa Park",
         "arbitro": "Alejandro Hernández",
-        "infoDia": "2026-12-07"
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -63998,7 +63998,7 @@
         "tv": "ESPN 4, Disney+ Premium",
         "estadio": "Stadio Diego Armando Maradona",
         "arbitro": "Felix Zwayer",
-        "infoDia": "2026-12-07"
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -64044,7 +64044,7 @@
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Old Trafford",
         "arbitro": "Davide Massa",
-        "infoDia": "2026-12-07"
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -64090,7 +64090,7 @@
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Stadio Olimpico (Rome)",
         "arbitro": "István Kovács",
-        "infoDia": "2026-12-07"
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -64133,10 +64133,10 @@
         "minuto": "",
         "ronda": "Fecha 6",
         "ganador": null,
-        "tv": "Disney+ Premium",
+        "tv": "Disney+ Premium, Flow Sports",
         "estadio": "OPAP Arena",
         "arbitro": "Sandro Schärer",
-        "infoDia": "2026-12-07"
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -64181,7 +64181,8 @@
         "ganador": null,
         "tv": "Fox Sports, Disney+ Premium",
         "estadio": "Tehelne Pole Stadion",
-        "infoDia": "2026-12-07"
+        "arbitro": "T. Stieler",
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -64224,8 +64225,10 @@
         "minuto": "",
         "ronda": "Fecha 6",
         "ganador": null,
+        "tv": "ESPN, Disney+ Premium",
         "estadio": "Estadio La Cartuja de Sevilla",
-        "infoDia": "2026-12-07"
+        "arbitro": "Francois Letexier",
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -64268,8 +64271,10 @@
         "minuto": "",
         "ronda": "Fecha 6",
         "ganador": null,
+        "tv": "Disney+ Premium, Flow Sports",
         "estadio": "MHP Arena",
-        "infoDia": "2026-12-07"
+        "arbitro": "Donatas Rumšas",
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -64312,8 +64317,10 @@
         "minuto": "",
         "ronda": "Fecha 6",
         "ganador": null,
+        "tv": "ESPN, Disney+ Premium",
         "estadio": "Philips Stadium",
-        "infoDia": "2026-12-07"
+        "arbitro": "Halil Umut Meler",
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -64356,8 +64363,10 @@
         "minuto": "",
         "ronda": "Fecha 6",
         "ganador": null,
+        "tv": "Fox Sports, Disney+ Premium",
         "estadio": "Emirates Stadium",
-        "infoDia": "2026-12-07"
+        "arbitro": "Sven Jablonski",
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -64400,8 +64409,10 @@
         "minuto": "",
         "ronda": "Fecha 6",
         "ganador": null,
+        "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Signal Iduna Park",
-        "infoDia": "2026-12-07"
+        "arbitro": "Michael Oliver",
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -64446,7 +64457,8 @@
         "ganador": null,
         "tv": "FOX Sports 2 Cono Sur, Disney+ Premium",
         "estadio": "Anfield",
-        "infoDia": "2026-12-07"
+        "arbitro": "Serdar Gozubuyuk",
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -64491,7 +64503,8 @@
         "ganador": null,
         "tv": "ESPN 4, Disney+ Premium",
         "estadio": "Stade Bollaert-Delelis",
-        "infoDia": "2026-12-07"
+        "arbitro": "Danny Makkelie",
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -64536,7 +64549,8 @@
         "ganador": null,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "ראיפייסן ארנה",
-        "infoDia": "2026-12-07"
+        "arbitro": "João Pinheiro",
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -64582,7 +64596,7 @@
         "tv": "Disney+ Premium",
         "estadio": "Estadio de Vallecas",
         "arbitro": "José Sánchez",
-        "infoDia": "2026-12-07"
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -64625,8 +64639,9 @@
         "minuto": "",
         "ronda": "Final",
         "ganador": null,
+        "tv": "ESPN Premium, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
         "estadio": "Estadio Único Diego Armando Maradona",
-        "infoDia": "2026-12-07"
+        "infoDia": "2026-12-08"
       }
     },
     {
@@ -64670,17 +64685,17 @@
         "ronda": "Reducido - Final",
         "ganador": null,
         "estadio": "Estadio Brigadier General Estanislao López",
-        "infoDia": "2026-12-07"
+        "infoDia": "2026-12-08"
       }
     }
   ],
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-07",
-    "h": "2026-12-07",
-    "bb": "2026-12-07",
-    "bh": "2026-12-07"
+    "fhc": "2026-12-08",
+    "h": "2026-12-08",
+    "bb": "2026-12-08",
+    "bh": "2026-12-08"
   },
   "apuestasCargar": [
     {
