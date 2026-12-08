@@ -602,6 +602,31 @@
       "monto": 250,
       "cuota": 2.63,
       "cargada": "2026-12-06T17:43"
+    },
+    {
+      "id": "bw13443073420",
+      "bwId": "13443073420",
+      "matchId": "promiedos_eicieah",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_eicieah",
+          "tipo": "corners",
+          "comparador": "mas",
+          "alcance": "local",
+          "linea": 5.5
+        },
+        {
+          "matchId": "promiedos_eicieah",
+          "tipo": "tirosArco",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 12.5
+        }
+      ],
+      "monto": 212.5,
+      "cuota": 3.5,
+      "cargada": "2026-12-08T15:55"
     }
   ]
 }
