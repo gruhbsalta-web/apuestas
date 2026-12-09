@@ -3890,6 +3890,12 @@ function pintarSync(){
   const el = document.getElementById("sync-status");
   if(!el) return;
   const txt = el.querySelector("span");
+  if(llaveVencida && !MODO_STATS){
+    // sin llave válida los datos llegan solo cada ~10 min y no se puede pedir actualización
+    el.className = "sync mal";
+    txt.textContent = "La llave de GitHub venció · tocá ↻ y cargá una nueva";
+    return;
+  }
   if(!estadoSync){ el.className = "sync"; txt.textContent = "Sin datos de actualización"; return; }
   const ultima = new Date(estadoSync.ultima), prox = new Date(estadoSync.proxima);
   if(pedidoManual){
@@ -3916,7 +3922,9 @@ function pintarSync(){
   } else {
     // atrasada: amarillo mientras no se pierdan 3 vueltas seguidas (demora normal de GitHub);
     // rojo después, para pedir revisión
-    const intervalo = (estadoSync.intervaloMin || 10) * 60;
+    // leyendo la página publicada (sin lectura directa) los datos llegan cada ~10 min:
+    // no es demora mientras no pasen de eso
+    const intervalo = Math.max((estadoSync.intervaloMin || 10) * 60, ultimaLecturaDirecta ? 0 : 12 * 60);
     const atraso = -falta;
     const hace = Math.round((Date.now() - ultima) / 60000);
     if(atraso < 120){
@@ -3942,6 +3950,7 @@ const LLAVE_KEY = "warriorGithubToken";
 // cada 10 min mientras hay partidos en juego.
 let lecturaDirecta = true;
 let ultimaLecturaDirecta = false;
+let llaveVencida = false;   // GitHub respondió 401: la llave venció o se borró
 async function fetchDato(ruta){
   const llave = MODO_STATS ? "" : leerLlave();
   ultimaLecturaDirecta = false;
@@ -3951,7 +3960,8 @@ async function fetchDato(ruta){
         cache:"no-store",
         headers:{ "Authorization":"Bearer " + llave, "Accept":"application/vnd.github.raw+json", "X-GitHub-Api-Version":"2022-11-28" }
       });
-      if(r.ok){ ultimaLecturaDirecta = true; return r; }
+      if(r.ok){ ultimaLecturaDirecta = true; llaveVencida = false; return r; }
+      if(r.status === 401) llaveVencida = true;
       if(r.status === 401 || r.status === 403 || r.status === 404) lecturaDirecta = false;
     }catch(e){ /* sin red o bloqueado: se usa la página publicada */ }
   }
@@ -3960,7 +3970,11 @@ async function fetchDato(ruta){
 const REPO_API = "https://api.github.com/repos/gruhbsalta-web/apuestas/actions/workflows/update-matches.yml/dispatches";
 let pedidoManual = null;
 function leerLlave(){ try{ return localStorage.getItem(LLAVE_KEY) || ""; }catch(e){ return ""; } }
-function guardarLlave(v){ try{ if(v) localStorage.setItem(LLAVE_KEY, v); else localStorage.removeItem(LLAVE_KEY); }catch(e){} }
+function guardarLlave(v){
+  try{ if(v) localStorage.setItem(LLAVE_KEY, v); else localStorage.removeItem(LLAVE_KEY); }catch(e){}
+  // llave nueva: se vuelve a probar la lectura directa
+  lecturaDirecta = true; llaveVencida = false;
+}
 
 function dispararWorkflow(llave, unaVez){
   return fetch(REPO_API, {
@@ -3974,7 +3988,7 @@ function dispararWorkflow(llave, unaVez){
 // Como mucho una vez cada 20 minutos (se recuerda en el celular).
 const AUTO_KEY = "laFijaAutoRelanzo";
 async function relanzarSiHaceFalta(){
-  if(MODO_STATS || pedidoManual || !estadoSync) return;
+  if(MODO_STATS || pedidoManual || !estadoSync || llaveVencida) return;
   const llave = leerLlave();
   if(!llave) return;
   const hora = Number(new Date().toLocaleString("en-US", {timeZone:"America/Argentina/Buenos_Aires", hour:"2-digit", hour12:false})) % 24;
@@ -4024,7 +4038,7 @@ async function pedirActualizacion(){
     let detalle = "";
     try{ const j = await r.json(); detalle = j && j.message ? j.message : ""; }catch(e){}
     const motivo = {
-      401: "GitHub no reconoce la llave (puede estar mal copiada, incompleta o borrada).",
+      401: "GitHub no reconoce la llave: venció, se borró o está mal copiada. Creá una nueva en GitHub (mismos permisos) y pegala acá.",
       403: "La llave existe pero no tiene permiso: en GitHub, Actions tiene que estar en Read and write.",
       404: "La llave no tiene acceso al repositorio: en GitHub, en Repository access tiene que estar elegido apuestas.",
       422: "GitHub rechazó el pedido por un dato del workflow."
