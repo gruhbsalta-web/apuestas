@@ -64278,7 +64278,7 @@
         "tv": "Fox Sports, Disney+ Premium",
         "estadio": "Tehelne Pole Stadion",
         "arbitro": "T. Stieler",
-        "infoDia": "2026-12-08"
+        "infoDia": "2026-12-09"
       }
     },
     {
@@ -64324,7 +64324,7 @@
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Estadio La Cartuja de Sevilla",
         "arbitro": "Francois Letexier",
-        "infoDia": "2026-12-08"
+        "infoDia": "2026-12-09"
       }
     },
     {
@@ -64370,7 +64370,7 @@
         "tv": "Disney+ Premium, Flow Sports",
         "estadio": "MHP Arena",
         "arbitro": "Donatas Rumšas",
-        "infoDia": "2026-12-08"
+        "infoDia": "2026-12-09"
       }
     },
     {
@@ -64416,7 +64416,7 @@
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Philips Stadium",
         "arbitro": "Halil Umut Meler",
-        "infoDia": "2026-12-08"
+        "infoDia": "2026-12-09"
       }
     },
     {
@@ -64462,7 +64462,7 @@
         "tv": "Fox Sports, Disney+ Premium",
         "estadio": "Emirates Stadium",
         "arbitro": "Sven Jablonski",
-        "infoDia": "2026-12-08"
+        "infoDia": "2026-12-09"
       }
     },
     {
@@ -64508,7 +64508,7 @@
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Signal Iduna Park",
         "arbitro": "Michael Oliver",
-        "infoDia": "2026-12-08"
+        "infoDia": "2026-12-09"
       }
     },
     {
@@ -64554,7 +64554,7 @@
         "tv": "FOX Sports 2 Cono Sur, Disney+ Premium",
         "estadio": "Anfield",
         "arbitro": "Serdar Gozubuyuk",
-        "infoDia": "2026-12-08"
+        "infoDia": "2026-12-09"
       }
     },
     {
@@ -64600,7 +64600,7 @@
         "tv": "ESPN 4, Disney+ Premium",
         "estadio": "Stade Bollaert-Delelis",
         "arbitro": "Danny Makkelie",
-        "infoDia": "2026-12-08"
+        "infoDia": "2026-12-09"
       }
     },
     {
@@ -64646,7 +64646,7 @@
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "ראיפייסן ארנה",
         "arbitro": "João Pinheiro",
-        "infoDia": "2026-12-08"
+        "infoDia": "2026-12-09"
       }
     },
     {
@@ -64692,7 +64692,7 @@
         "tv": "Disney+ Premium",
         "estadio": "Estadio de Vallecas",
         "arbitro": "José Sánchez",
-        "infoDia": "2026-12-08"
+        "infoDia": "2026-12-09"
       }
     },
     {
@@ -64737,7 +64737,8 @@
         "ganador": null,
         "tv": "ESPN Premium, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
         "estadio": "Estadio Único Diego Armando Maradona",
-        "infoDia": "2026-12-08"
+        "arbitro": "Yael Falcón",
+        "infoDia": "2026-12-09"
       }
     },
     {
@@ -64780,18 +64781,109 @@
         "minuto": "",
         "ronda": "Reducido - Final",
         "ganador": null,
+        "tv": "LPF Premium",
         "estadio": "Estadio Brigadier General Estanislao López",
-        "infoDia": "2026-12-08"
+        "infoDia": "2026-12-09"
+      }
+    },
+    {
+      "id": "promiedos_ehfahfi",
+      "local": "Elche CF",
+      "visitante": "Sevilla FC",
+      "fechaHora": "2026-12-11T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bb",
+        "leagueName": "La Liga",
+        "country": "España",
+        "gameUrlName": "elche-vs-sevilla",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 16",
+        "ganador": null,
+        "tv": "ESPN 2",
+        "estadio": "Estadio Manuel Martínez Valero",
+        "infoDia": "2026-12-09"
+      }
+    },
+    {
+      "id": "promiedos_ehdcfjb",
+      "local": "Udinese",
+      "visitante": "Frosinone",
+      "fechaHora": "2026-12-11T16:45",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bh",
+        "leagueName": "Serie A",
+        "country": "Italia",
+        "gameUrlName": "udinese-vs-frosinone",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 15",
+        "ganador": null,
+        "tv": "Disney+ Premium",
+        "estadio": "Bluenergy Stadium",
+        "infoDia": "2026-12-09"
       }
     }
   ],
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-08",
-    "h": "2026-12-08",
-    "bb": "2026-12-08",
-    "bh": "2026-12-08"
+    "fhc": "2026-12-09",
+    "h": "2026-12-09",
+    "bb": "2026-12-09",
+    "bh": "2026-12-09"
   },
   "apuestasCargar": [
     {
