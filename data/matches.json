@@ -64253,15 +64253,15 @@
         },
         "corners": {
           "l": 1,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
-          "l": 0,
-          "v": 5
+          "l": 1,
+          "v": 6
         },
         "atajadas": {
-          "l": 2,
-          "v": 0
+          "l": 3,
+          "v": 1
         }
       },
       "source": {
@@ -64272,7 +64272,7 @@
         "gameUrlName": "slovan-bratislava-vs-shakhtar-donetsk",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "60'",
+        "minuto": "74'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64281,19 +64281,19 @@
         "arbitro": "T. Stieler"
       },
       "foto2T": {
-        "minuto": "60'",
+        "minuto": "74'",
         "enPausa": false,
         "corners": {
           "l": 1,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
-          "l": 0,
-          "v": 5
+          "l": 1,
+          "v": 6
         },
         "atajadas": {
-          "l": 2,
-          "v": 0
+          "l": 3,
+          "v": 1
         }
       }
     },
@@ -64314,16 +64314,16 @@
           "v": 2
         },
         "corners": {
-          "l": 4,
-          "v": 1
+          "l": 6,
+          "v": 3
         },
         "tirosArco": {
-          "l": 1,
-          "v": 0
+          "l": 0,
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
-          "v": 1
+          "l": 2,
+          "v": 0
         }
       },
       "source": {
@@ -64334,7 +64334,7 @@
         "gameUrlName": "real-betis-vs-como",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "60'",
+        "minuto": "73'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64343,19 +64343,19 @@
         "arbitro": "Francois Letexier"
       },
       "foto2T": {
-        "minuto": "60'",
+        "minuto": "73'",
         "enPausa": false,
         "corners": {
-          "l": 4,
-          "v": 1
+          "l": 6,
+          "v": 3
         },
         "tirosArco": {
-          "l": 1,
-          "v": 0
+          "l": 0,
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
-          "v": 1
+          "l": 2,
+          "v": 0
         }
       }
     },
@@ -64765,7 +64765,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Final",
         "ganador": null,
         "tv": "ESPN Premium, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
         "estadio": "Estadio Único Diego Armando Maradona",
