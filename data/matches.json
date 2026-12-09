@@ -64270,15 +64270,31 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "slovan-bratislava-vs-shakhtar-donetsk",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "49'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
         "tv": "Fox Sports, Disney+ Premium",
         "estadio": "Tehelne Pole Stadion",
         "arbitro": "T. Stieler"
+      },
+      "foto2T": {
+        "minuto": "49'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 4
+        },
+        "atajadas": {
+          "l": 3,
+          "v": 0
+        }
       }
     },
     {
@@ -64316,15 +64332,31 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "real-betis-vs-como",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "49'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Estadio La Cartuja de Sevilla",
         "arbitro": "Francois Letexier"
+      },
+      "foto2T": {
+        "minuto": "49'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
       }
     },
     {
