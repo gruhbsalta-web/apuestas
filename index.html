@@ -4075,13 +4075,23 @@ function abrirConfigLlave(aviso){
       <li>Tocá <b>Generate token</b>, copiá la llave (empieza con <b>github_pat_</b>) y pegala acá abajo.</li>
     </ol>
     <label for="in-llave">Llave de GitHub</label>
-    <input type="password" id="in-llave" autocomplete="off" placeholder="github_pat_…">
+    <input type="text" id="in-llave" name="la-fija-llave-${Date.now()}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" placeholder="github_pat_…" style="font-family:monospace">
+    <button class="btn-save" id="btn-pegar-llave" style="width:100%;margin:6px 0">📋 Pegar lo que copié</button>
     <button class="primary" id="btn-guardar-llave">Guardar y actualizar ahora</button>
     ${tiene ? '<div class="btn-row"><button class="btn-del" id="btn-borrar-llave">Borrar la llave de este celular</button></div>' : ""}
   `;
   cont.querySelector(".sheet-close").addEventListener("click", ()=> dlg.close());
+  // campo de texto común (no de contraseña): así el celular no ofrece una llave vieja guardada
+  const inLlave = cont.querySelector("#in-llave");
+  inLlave.value = "";
+  cont.querySelector("#btn-pegar-llave").addEventListener("click", async ()=>{
+    try{ const t = await navigator.clipboard.readText(); inLlave.value = (t || "").trim(); }
+    catch(e){ alert("El celular no dejó leer el portapapeles. Mantené apretado el campo y elegí Pegar."); inLlave.focus(); }
+  });
   cont.querySelector("#btn-guardar-llave").addEventListener("click", ()=>{
-    const v = cont.querySelector("#in-llave").value.trim();
+    // se toma solo la llave aunque se haya pegado con texto alrededor
+    const crudo = inLlave.value.trim();
+    const v = (crudo.match(/(github_pat_|ghp_)[A-Za-z0-9_]{20,}/) || [crudo])[0];
     if(!/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(v)){ alert("Eso no parece una llave de GitHub. Tiene que empezar con github_pat_"); return; }
     guardarLlave(v);
     dlg.close();
