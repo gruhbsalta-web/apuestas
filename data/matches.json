@@ -64245,22 +64245,22 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 3
         },
         "atajadas": {
-          "l": 0,
+          "l": 2,
           "v": 0
         }
       },
@@ -64270,15 +64270,15 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "slovan-bratislava-vs-shakhtar-donetsk",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 6",
         "ganador": null,
+        "alargue": false,
         "tv": "Fox Sports, Disney+ Premium",
         "estadio": "Tehelne Pole Stadion",
-        "arbitro": "T. Stieler",
-        "infoDia": "2026-12-09"
+        "arbitro": "T. Stieler"
       }
     },
     {
@@ -64299,7 +64299,7 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -64316,15 +64316,15 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "real-betis-vs-como",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 6",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Estadio La Cartuja de Sevilla",
-        "arbitro": "Francois Letexier",
-        "infoDia": "2026-12-09"
+        "arbitro": "Francois Letexier"
       }
     },
     {
@@ -65512,6 +65512,156 @@
       "monto": 212.5,
       "cuota": 3.5,
       "cargada": "2026-12-08T15:55"
+    },
+    {
+      "id": "bw13447069815",
+      "bwId": "13447069815",
+      "matchId": "promiedos_eicidjf",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_eicidjf",
+          "tipo": "corners",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 10.5
+        },
+        {
+          "matchId": "promiedos_eicidjf",
+          "tipo": "tirosArco",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 10.5
+        }
+      ],
+      "monto": 200,
+      "cuota": 3.4,
+      "cargada": "2026-12-09T14:51"
+    },
+    {
+      "id": "bw13447062577",
+      "bwId": "13447062577",
+      "matchId": "promiedos_eicidjj",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_eicidjj",
+          "tipo": "corners",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 10.5
+        },
+        {
+          "matchId": "promiedos_eicidjj",
+          "tipo": "tirosArco",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 11.5
+        }
+      ],
+      "monto": 200,
+      "cuota": 4.1,
+      "cargada": "2026-12-09T14:50"
+    },
+    {
+      "id": "bw13447045914",
+      "bwId": "13447045914",
+      "matchId": "promiedos_eicidji",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_eicidji",
+          "tipo": "corners",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 10.5
+        },
+        {
+          "matchId": "promiedos_eicidji",
+          "tipo": "tirosArco",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 10.5
+        }
+      ],
+      "monto": 200,
+      "cuota": 3.7,
+      "cargada": "2026-12-09T14:48"
+    },
+    {
+      "id": "bw13446989077",
+      "bwId": "13446989077",
+      "matchId": "promiedos_eiciead",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_eiciead",
+          "tipo": "corners",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 9.5
+        },
+        {
+          "matchId": "promiedos_eiciead",
+          "tipo": "tirosArco",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 10.5
+        }
+      ],
+      "monto": 250,
+      "cuota": 4,
+      "cargada": "2026-12-09T14:41"
+    },
+    {
+      "id": "bw13447005747",
+      "bwId": "13447005747",
+      "matchId": "promiedos_eicieac",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_eicieac",
+          "tipo": "corners",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 9.5
+        },
+        {
+          "matchId": "promiedos_eicieac",
+          "tipo": "tirosArco",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 9.5
+        }
+      ],
+      "monto": 212.5,
+      "cuota": 3.85,
+      "cargada": "2026-12-09T14:43"
+    },
+    {
+      "id": "bw13447033225",
+      "bwId": "13447033225",
+      "matchId": "promiedos_eicidjh",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_eicidjh",
+          "tipo": "corners",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 10.5
+        },
+        {
+          "matchId": "promiedos_eicidjh",
+          "tipo": "tirosArco",
+          "comparador": "mas",
+          "alcance": "combinado",
+          "linea": 10.5
+        }
+      ],
+      "monto": 200,
+      "cuota": 3.65,
+      "cargada": "2026-12-09T14:46"
     }
   ]
 }
