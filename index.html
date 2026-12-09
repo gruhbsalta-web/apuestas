@@ -3891,9 +3891,10 @@ function pintarSync(){
   if(!el) return;
   const txt = el.querySelector("span");
   if(llaveVencida && !MODO_STATS){
-    // sin llave válida los datos llegan solo cada ~10 min y no se puede pedir actualización
-    el.className = "sync mal";
-    txt.textContent = "La llave de GitHub venció · tocá ↻ y cargá una nueva";
+    // sin llave válida los datos llegan con hasta ~5 min de retraso y no se puede pedir
+    // actualización con ↻ (el actualizador sigue andando solo)
+    el.className = "sync esperando";
+    txt.textContent = `Llave de GitHub vencida · datos con hasta 5 min de demora${estadoSync ? " · último " + fmtHora(new Date(estadoSync.ultima)) : ""} · ↻ para renovarla`;
     return;
   }
   if(!estadoSync){ el.className = "sync"; txt.textContent = "Sin datos de actualización"; return; }
@@ -3964,6 +3965,14 @@ async function fetchDato(ruta){
       if(r.status === 401) llaveVencida = true;
       if(r.status === 401 || r.status === 403 || r.status === 404) lecturaDirecta = false;
     }catch(e){ /* sin red o bloqueado: se usa la página publicada */ }
+  }
+  // Sin llave válida: copia pública de la rama "datos" (GitHub la sirve con hasta ~5 min
+  // de retraso, contra ~10 min o más de la página publicada). Si falla, la página.
+  if(!MODO_STATS){
+    try{
+      const r = await fetch(`https://raw.githubusercontent.com/gruhbsalta-web/apuestas/datos/${ruta}`, {cache:"no-store"});
+      if(r.ok) return r;
+    }catch(e){ /* se usa la página publicada */ }
   }
   return fetch(ruta, {cache:"no-store"});
 }
