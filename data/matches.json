@@ -64471,7 +64471,7 @@
       "visitante": "Inter Milan",
       "fechaHora": "2026-12-09T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
@@ -64486,12 +64486,12 @@
           "v": 6
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 4
         },
         "atajadas": {
           "l": 3,
-          "v": 2
+          "v": 3
         }
       },
       "source": {
@@ -64500,31 +64500,15 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "borussia-dortmund-vs-inter-milan",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+5'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 6",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Signal Iduna Park",
         "arbitro": "Michael Oliver"
-      },
-      "foto2T": {
-        "minuto": "90+5'",
-        "enPausa": false,
-        "corners": {
-          "l": 4,
-          "v": 6
-        },
-        "tirosArco": {
-          "l": 4,
-          "v": 4
-        },
-        "atajadas": {
-          "l": 3,
-          "v": 2
-        }
       }
     },
     {
