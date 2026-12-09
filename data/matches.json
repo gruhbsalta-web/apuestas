@@ -64345,14 +64345,14 @@
         },
         "corners": {
           "l": 4,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 0,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 0
         }
       },
@@ -64364,7 +64364,7 @@
         "gameUrlName": "stuttgart-vs-lille",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "51'",
+        "minuto": "60'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64373,18 +64373,18 @@
         "arbitro": "Donatas Rumšas"
       },
       "foto2T": {
-        "minuto": "51'",
+        "minuto": "60'",
         "enPausa": false,
         "corners": {
           "l": 4,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 0,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 0
         }
       }
@@ -64426,7 +64426,7 @@
         "gameUrlName": "psv-eindhoven-vs-atletico-madrid",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "47'",
+        "minuto": "57'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64435,7 +64435,7 @@
         "arbitro": "Halil Umut Meler"
       },
       "foto2T": {
-        "minuto": "47'",
+        "minuto": "57'",
         "enPausa": false,
         "corners": {
           "l": 1,
@@ -64468,7 +64468,7 @@
           "v": 1
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 3
         },
         "tirosArco": {
@@ -64488,7 +64488,7 @@
         "gameUrlName": "arsenal-vs-real-madrid",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "47'",
+        "minuto": "57'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64497,10 +64497,10 @@
         "arbitro": "Sven Jablonski"
       },
       "foto2T": {
-        "minuto": "47'",
+        "minuto": "57'",
         "enPausa": false,
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 3
         },
         "tirosArco": {
@@ -64530,16 +64530,16 @@
           "v": 1
         },
         "corners": {
-          "l": 1,
-          "v": 2
+          "l": 2,
+          "v": 4
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -64548,15 +64548,31 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "borussia-dortmund-vs-inter-milan",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "55'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Signal Iduna Park",
         "arbitro": "Michael Oliver"
+      },
+      "foto2T": {
+        "minuto": "55'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 4
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 1
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 2
+        }
       }
     },
     {
@@ -64576,16 +64592,16 @@
           "v": 1
         },
         "corners": {
-          "l": 4,
+          "l": 7,
           "v": 2
         },
         "tirosArco": {
-          "l": 5,
+          "l": 6,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 5
+          "v": 6
         }
       },
       "source": {
@@ -64596,7 +64612,7 @@
         "gameUrlName": "liverpool-vs-fc-porto",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "48'",
+        "minuto": "58'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64605,19 +64621,19 @@
         "arbitro": "Serdar Gozubuyuk"
       },
       "foto2T": {
-        "minuto": "48'",
+        "minuto": "58'",
         "enPausa": false,
         "corners": {
-          "l": 4,
+          "l": 7,
           "v": 2
         },
         "tirosArco": {
-          "l": 5,
+          "l": 6,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 5
+          "v": 6
         }
       }
     },
@@ -64639,15 +64655,15 @@
         },
         "corners": {
           "l": 2,
-          "v": 2
+          "v": 4
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 2
+          "v": 3
         }
       },
       "source": {
@@ -64658,7 +64674,7 @@
         "gameUrlName": "lens-vs-bodo-glimt",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "48'",
+        "minuto": "58'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64667,19 +64683,19 @@
         "arbitro": "Danny Makkelie"
       },
       "foto2T": {
-        "minuto": "48'",
+        "minuto": "58'",
         "enPausa": false,
         "corners": {
           "l": 2,
-          "v": 2
+          "v": 4
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 2
+          "v": 3
         }
       }
     },
@@ -64692,7 +64708,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tarjetas": {
@@ -64704,7 +64720,7 @@
           "v": 4
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "atajadas": {
@@ -64720,7 +64736,7 @@
         "gameUrlName": "lask-linz-vs-fenerbahce-sk",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "49'",
+        "minuto": "59'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64729,14 +64745,14 @@
         "arbitro": "João Pinheiro"
       },
       "foto2T": {
-        "minuto": "49'",
+        "minuto": "59'",
         "enPausa": false,
         "corners": {
           "l": 1,
           "v": 4
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "atajadas": {
