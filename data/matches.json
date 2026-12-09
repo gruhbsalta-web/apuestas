@@ -64240,7 +64240,7 @@
       "local": "Slovan Bratislava",
       "visitante": "Shakhtar Donetsk",
       "fechaHora": "2026-12-09T14:45",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -64249,18 +64249,18 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 0
         }
       },
@@ -64270,9 +64270,9 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "slovan-bratislava-vs-shakhtar-donetsk",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "42'",
+        "minuto": "45'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64286,7 +64286,7 @@
       "local": "Real Betis",
       "visitante": "Como",
       "fechaHora": "2026-12-09T14:45",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -64295,10 +64295,10 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tirosArco": {
@@ -64316,9 +64316,9 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "real-betis-vs-como",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "42'",
+        "minuto": "45'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
