@@ -64341,10 +64341,10 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 0
+          "v": 3
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 3
         },
         "tirosArco": {
@@ -64364,7 +64364,7 @@
         "gameUrlName": "stuttgart-vs-lille",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "71'",
+        "minuto": "80'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64373,10 +64373,10 @@
         "arbitro": "Donatas Rumšas"
       },
       "foto2T": {
-        "minuto": "71'",
+        "minuto": "80'",
         "enPausa": false,
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 3
         },
         "tirosArco": {
@@ -64403,7 +64403,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 0
+          "v": 2
         },
         "corners": {
           "l": 1,
@@ -64426,7 +64426,7 @@
         "gameUrlName": "psv-eindhoven-vs-atletico-madrid",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "67'",
+        "minuto": "77'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64435,7 +64435,7 @@
         "arbitro": "Halil Umut Meler"
       },
       "foto2T": {
-        "minuto": "67'",
+        "minuto": "77'",
         "enPausa": false,
         "corners": {
           "l": 1,
@@ -64468,7 +64468,7 @@
           "v": 1
         },
         "corners": {
-          "l": 6,
+          "l": 7,
           "v": 3
         },
         "tirosArco": {
@@ -64488,7 +64488,7 @@
         "gameUrlName": "arsenal-vs-real-madrid",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "67'",
+        "minuto": "77'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64497,10 +64497,10 @@
         "arbitro": "Sven Jablonski"
       },
       "foto2T": {
-        "minuto": "67'",
+        "minuto": "77'",
         "enPausa": false,
         "corners": {
-          "l": 6,
+          "l": 7,
           "v": 3
         },
         "tirosArco": {
@@ -64527,11 +64527,11 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "corners": {
-          "l": 2,
-          "v": 4
+          "l": 3,
+          "v": 6
         },
         "tirosArco": {
           "l": 3,
@@ -64550,7 +64550,7 @@
         "gameUrlName": "borussia-dortmund-vs-inter-milan",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "65'",
+        "minuto": "75'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64559,11 +64559,11 @@
         "arbitro": "Michael Oliver"
       },
       "foto2T": {
-        "minuto": "65'",
+        "minuto": "75'",
         "enPausa": false,
         "corners": {
-          "l": 2,
-          "v": 4
+          "l": 3,
+          "v": 6
         },
         "tirosArco": {
           "l": 3,
@@ -64589,7 +64589,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 7,
@@ -64612,7 +64612,7 @@
         "gameUrlName": "liverpool-vs-fc-porto",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "68'",
+        "minuto": "78'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64621,7 +64621,7 @@
         "arbitro": "Serdar Gozubuyuk"
       },
       "foto2T": {
-        "minuto": "68'",
+        "minuto": "78'",
         "enPausa": false,
         "corners": {
           "l": 7,
@@ -64646,7 +64646,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 3,
+          "l": 4,
           "v": 0
         },
         "tarjetas": {
@@ -64658,7 +64658,7 @@
           "v": 4
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 1
         },
         "atajadas": {
@@ -64674,7 +64674,7 @@
         "gameUrlName": "lens-vs-bodo-glimt",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "68'",
+        "minuto": "78'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64683,14 +64683,14 @@
         "arbitro": "Danny Makkelie"
       },
       "foto2T": {
-        "minuto": "68'",
+        "minuto": "78'",
         "enPausa": false,
         "corners": {
           "l": 3,
           "v": 4
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 1
         },
         "atajadas": {
@@ -64709,19 +64709,19 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 3,
           "v": 0
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 5
         },
         "tirosArco": {
           "l": 4,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
           "l": 2,
@@ -64736,7 +64736,7 @@
         "gameUrlName": "lask-linz-vs-fenerbahce-sk",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "69'",
+        "minuto": "79'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64745,15 +64745,15 @@
         "arbitro": "João Pinheiro"
       },
       "foto2T": {
-        "minuto": "69'",
+        "minuto": "79'",
         "enPausa": false,
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 5
         },
         "tirosArco": {
           "l": 4,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
           "l": 2,
