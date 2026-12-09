@@ -64378,7 +64378,7 @@
       "local": "PSV Eindhoven",
       "visitante": "Atlético de Madrid",
       "fechaHora": "2026-12-09T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -64391,14 +64391,14 @@
         },
         "corners": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 0,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 0
         }
       },
@@ -64408,9 +64408,9 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "psv-eindhoven-vs-atletico-madrid",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+2'",
+        "minuto": "45'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64424,12 +64424,12 @@
       "local": "Arsenal",
       "visitante": "Real Madrid",
       "fechaHora": "2026-12-09T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
           "l": 2,
-          "v": 3
+          "v": 4
         },
         "tarjetas": {
           "l": 1,
@@ -64437,14 +64437,14 @@
         },
         "corners": {
           "l": 3,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
           "l": 3,
-          "v": 3
+          "v": 5
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 1
         }
       },
@@ -64454,9 +64454,9 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "arsenal-vs-real-madrid",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+1'",
+        "minuto": "45'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64470,7 +64470,7 @@
       "local": "Borussia Dortmund",
       "visitante": "Inter Milan",
       "fechaHora": "2026-12-09T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -64478,7 +64478,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "corners": {
@@ -64500,9 +64500,9 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "borussia-dortmund-vs-inter-milan",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+1'",
+        "minuto": "45'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64516,7 +64516,7 @@
       "local": "Liverpool",
       "visitante": "FC Porto",
       "fechaHora": "2026-12-09T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -64546,7 +64546,7 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "liverpool-vs-fc-porto",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
         "minuto": "45'",
         "ronda": "Fecha 6",
@@ -64562,7 +64562,7 @@
       "local": "Lens",
       "visitante": "Bodo Glimt",
       "fechaHora": "2026-12-09T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -64574,7 +64574,7 @@
           "v": 1
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "tirosArco": {
@@ -64592,9 +64592,9 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "lens-vs-bodo-glimt",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+1'",
+        "minuto": "45'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
