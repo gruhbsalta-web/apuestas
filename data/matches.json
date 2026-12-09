@@ -64332,7 +64332,7 @@
       "local": "Stuttgart",
       "visitante": "Lille",
       "fechaHora": "2026-12-09T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -64340,7 +64340,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "corners": {
@@ -64362,9 +64362,9 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "stuttgart-vs-lille",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "37'",
+        "minuto": "45'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64386,7 +64386,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "corners": {
@@ -64395,10 +64395,10 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 0
         }
       },
@@ -64410,7 +64410,7 @@
         "gameUrlName": "psv-eindhoven-vs-atletico-madrid",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "37'",
+        "minuto": "45+2'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64428,19 +64428,19 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 3
         },
         "tarjetas": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "atajadas": {
@@ -64456,7 +64456,7 @@
         "gameUrlName": "arsenal-vs-real-madrid",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "36'",
+        "minuto": "45+1'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64475,19 +64475,19 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 0,
-          "v": 1
+          "l": 1,
+          "v": 2
         },
         "tirosArco": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
@@ -64502,7 +64502,7 @@
         "gameUrlName": "borussia-dortmund-vs-inter-milan",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "36'",
+        "minuto": "45+1'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64525,19 +64525,19 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 0
-        },
-        "corners": {
-          "l": 3,
           "v": 1
         },
+        "corners": {
+          "l": 4,
+          "v": 2
+        },
         "tirosArco": {
-          "l": 3,
+          "l": 5,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 3
+          "v": 5
         }
       },
       "source": {
@@ -64548,7 +64548,7 @@
         "gameUrlName": "liverpool-vs-fc-porto",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "35'",
+        "minuto": "45'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64571,19 +64571,19 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 1,
           "v": 2
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -64594,7 +64594,7 @@
         "gameUrlName": "lens-vs-bodo-glimt",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "36'",
+        "minuto": "45+1'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64608,7 +64608,7 @@
       "local": "LASK Linz",
       "visitante": "Fenerbahce",
       "fechaHora": "2026-12-09T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -64616,12 +64616,12 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 1,
+          "l": 3,
           "v": 0
         },
         "corners": {
           "l": 1,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
           "l": 2,
@@ -64638,9 +64638,9 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "lask-linz-vs-fenerbahce-sk",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "37'",
+        "minuto": "45'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
