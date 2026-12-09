@@ -64287,14 +64287,14 @@
       "visitante": "Como",
       "fechaHora": "2026-12-09T14:45",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
           "v": 0
         },
         "tarjetas": {
-          "l": 3,
+          "l": 5,
           "v": 3
         },
         "corners": {
@@ -64316,31 +64316,15 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "real-betis-vs-como",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+6'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Estadio La Cartuja de Sevilla",
         "arbitro": "Francois Letexier"
-      },
-      "foto2T": {
-        "minuto": "90+6'",
-        "enPausa": false,
-        "corners": {
-          "l": 6,
-          "v": 5
-        },
-        "tirosArco": {
-          "l": 0,
-          "v": 3
-        },
-        "atajadas": {
-          "l": 3,
-          "v": 0
-        }
       }
     },
     {
@@ -64670,7 +64654,7 @@
       "local": "Rayo Vallecano",
       "visitante": "Athletic Club",
       "fechaHora": "2026-12-09T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -64700,9 +64684,9 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "rayo-vallecano-vs-athletic-bilbao",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+17'",
+        "minuto": "45'",
         "ronda": "Fecha 8",
         "ganador": null,
         "alargue": false,
