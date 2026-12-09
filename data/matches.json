@@ -64241,7 +64241,7 @@
       "visitante": "Shakhtar Donetsk",
       "fechaHora": "2026-12-09T14:45",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
@@ -64270,31 +64270,15 @@
         "leagueName": "Champions League",
         "country": "Internacional",
         "gameUrlName": "slovan-bratislava-vs-shakhtar-donetsk",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "85'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 6",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "Fox Sports, Disney+ Premium",
         "estadio": "Tehelne Pole Stadion",
         "arbitro": "T. Stieler"
-      },
-      "foto2T": {
-        "minuto": "85'",
-        "enPausa": false,
-        "corners": {
-          "l": 3,
-          "v": 4
-        },
-        "tirosArco": {
-          "l": 1,
-          "v": 7
-        },
-        "atajadas": {
-          "l": 4,
-          "v": 1
-        }
       }
     },
     {
@@ -64310,7 +64294,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "corners": {
@@ -64319,10 +64303,10 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 0
         }
       },
@@ -64334,7 +64318,7 @@
         "gameUrlName": "real-betis-vs-como",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "85'",
+        "minuto": "90+6'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64343,7 +64327,7 @@
         "arbitro": "Francois Letexier"
       },
       "foto2T": {
-        "minuto": "85'",
+        "minuto": "90+6'",
         "enPausa": false,
         "corners": {
           "l": 6,
@@ -64351,10 +64335,10 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 0
         }
       }
@@ -64698,15 +64682,15 @@
           "v": 1
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 3
         },
         "tirosArco": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         }
       },
@@ -64718,7 +64702,7 @@
         "gameUrlName": "rayo-vallecano-vs-athletic-bilbao",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "45+5'",
+        "minuto": "45+17'",
         "ronda": "Fecha 8",
         "ganador": null,
         "alargue": false,
