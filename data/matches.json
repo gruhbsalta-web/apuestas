@@ -64344,7 +64344,7 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
+          "l": 3,
           "v": 1
         },
         "tirosArco": {
@@ -64364,7 +64364,7 @@
         "gameUrlName": "stuttgart-vs-lille",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "27'",
+        "minuto": "37'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64395,10 +64395,10 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -64410,7 +64410,7 @@
         "gameUrlName": "psv-eindhoven-vs-atletico-madrid",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "27'",
+        "minuto": "37'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64436,8 +64436,8 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 2
         },
         "tirosArco": {
           "l": 2,
@@ -64456,7 +64456,7 @@
         "gameUrlName": "arsenal-vs-real-madrid",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "26'",
+        "minuto": "36'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64483,7 +64483,7 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 1,
@@ -64502,7 +64502,7 @@
         "gameUrlName": "borussia-dortmund-vs-inter-milan",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "26'",
+        "minuto": "36'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64528,7 +64528,7 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "tirosArco": {
@@ -64548,7 +64548,7 @@
         "gameUrlName": "liverpool-vs-fc-porto",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "25'",
+        "minuto": "35'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64566,7 +64566,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
@@ -64574,11 +64574,11 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 2
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "atajadas": {
@@ -64594,7 +64594,7 @@
         "gameUrlName": "lens-vs-bodo-glimt",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "26'",
+        "minuto": "36'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64616,7 +64616,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
@@ -64624,12 +64624,12 @@
           "v": 3
         },
         "tirosArco": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 3
         },
         "atajadas": {
-          "l": 0,
-          "v": 1
+          "l": 2,
+          "v": 2
         }
       },
       "source": {
@@ -64640,7 +64640,7 @@
         "gameUrlName": "lask-linz-vs-fenerbahce-sk",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "27'",
+        "minuto": "37'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64655,23 +64655,23 @@
       "visitante": "Athletic Club",
       "fechaHora": "2026-12-09T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
-          "v": 4
+          "v": 5
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 6
         },
         "tirosArco": {
           "l": 6,
-          "v": 5
+          "v": 6
         },
         "atajadas": {
           "l": 1,
@@ -64684,31 +64684,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "rayo-vallecano-vs-athletic-bilbao",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "85'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 8",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "Disney+ Premium",
         "estadio": "Estadio de Vallecas",
         "arbitro": "José Sánchez"
-      },
-      "foto2T": {
-        "minuto": "85'",
-        "enPausa": false,
-        "corners": {
-          "l": 2,
-          "v": 6
-        },
-        "tirosArco": {
-          "l": 6,
-          "v": 5
-        },
-        "atajadas": {
-          "l": 1,
-          "v": 6
-        }
       }
     },
     {
