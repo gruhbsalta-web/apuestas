@@ -64252,15 +64252,15 @@
           "v": 1
         },
         "corners": {
-          "l": 1,
+          "l": 3,
           "v": 4
         },
         "tirosArco": {
           "l": 1,
-          "v": 6
+          "v": 7
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 1
         }
       },
@@ -64272,7 +64272,7 @@
         "gameUrlName": "slovan-bratislava-vs-shakhtar-donetsk",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "74'",
+        "minuto": "85'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64281,18 +64281,18 @@
         "arbitro": "T. Stieler"
       },
       "foto2T": {
-        "minuto": "74'",
+        "minuto": "85'",
         "enPausa": false,
         "corners": {
-          "l": 1,
+          "l": 3,
           "v": 4
         },
         "tirosArco": {
           "l": 1,
-          "v": 6
+          "v": 7
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 1
         }
       }
@@ -64310,12 +64310,12 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
-          "v": 2
+          "l": 2,
+          "v": 3
         },
         "corners": {
           "l": 6,
-          "v": 3
+          "v": 5
         },
         "tirosArco": {
           "l": 0,
@@ -64334,7 +64334,7 @@
         "gameUrlName": "real-betis-vs-como",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "73'",
+        "minuto": "85'",
         "ronda": "Fecha 6",
         "ganador": null,
         "alargue": false,
@@ -64343,11 +64343,11 @@
         "arbitro": "Francois Letexier"
       },
       "foto2T": {
-        "minuto": "73'",
+        "minuto": "85'",
         "enPausa": false,
         "corners": {
           "l": 6,
-          "v": 3
+          "v": 5
         },
         "tirosArco": {
           "l": 0,
@@ -64691,23 +64691,23 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 3
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 2
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 2
         }
       },
       "source": {
@@ -64716,15 +64716,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "rayo-vallecano-vs-athletic-bilbao",
-        "statusShort": "Por terminar",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "45+5'",
         "ronda": "Fecha 8",
         "ganador": null,
+        "alargue": false,
         "tv": "Disney+ Premium",
         "estadio": "Estadio de Vallecas",
-        "arbitro": "José Sánchez",
-        "infoDia": "2026-12-09"
+        "arbitro": "José Sánchez"
       }
     },
     {
