@@ -64804,15 +64804,15 @@
           "v": 1
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "tirosArco": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 2
         }
       },
@@ -64824,7 +64824,7 @@
         "gameUrlName": "elche-vs-sevilla",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "79'",
+        "minuto": "89'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -64833,18 +64833,18 @@
         "arbitro": "Jon González"
       },
       "foto2T": {
-        "minuto": "79'",
+        "minuto": "89'",
         "enPausa": false,
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "tirosArco": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 2
         }
       }
@@ -64855,7 +64855,7 @@
       "visitante": "Frosinone",
       "fechaHora": "2026-12-11T16:45",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
@@ -64863,7 +64863,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 4
+          "v": 5
         },
         "corners": {
           "l": 6,
@@ -64884,31 +64884,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "udinese-vs-frosinone",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+5'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 15",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Bluenergy Stadium",
         "arbitro": "A. Calzavara"
-      },
-      "foto2T": {
-        "minuto": "90+5'",
-        "enPausa": false,
-        "corners": {
-          "l": 6,
-          "v": 6
-        },
-        "tirosArco": {
-          "l": 5,
-          "v": 11
-        },
-        "atajadas": {
-          "l": 8,
-          "v": 3
-        }
       }
     },
     {
