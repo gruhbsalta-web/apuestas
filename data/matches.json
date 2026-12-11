@@ -64868,15 +64868,31 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "udinese-vs-frosinone",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "55'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Bluenergy Stadium",
         "arbitro": "A. Calzavara"
+      },
+      "foto2T": {
+        "minuto": "55'",
+        "enPausa": false,
+        "corners": {
+          "l": 5,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 7
+        },
+        "atajadas": {
+          "l": 5,
+          "v": 2
+        }
       }
     },
     {
