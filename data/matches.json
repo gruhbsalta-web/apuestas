@@ -64843,7 +64843,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "tarjetas": {
           "l": 0,
@@ -64855,10 +64855,10 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 3
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -64868,15 +64868,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "udinese-vs-frosinone",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "13'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Bluenergy Stadium",
-        "arbitro": "A. Calzavara",
-        "infoDia": "2026-12-11"
+        "arbitro": "A. Calzavara"
       }
     },
     {
