@@ -64822,15 +64822,31 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "elche-vs-sevilla",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "49'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Estadio Manuel Martínez Valero",
         "arbitro": "Jon González"
+      },
+      "foto2T": {
+        "minuto": "49'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 1
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 2
+        }
       }
     },
     {
@@ -64847,10 +64863,10 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 1
+          "v": 3
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 1
         },
         "tirosArco": {
@@ -64870,7 +64886,7 @@
         "gameUrlName": "udinese-vs-frosinone",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "55'",
+        "minuto": "65'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -64879,10 +64895,10 @@
         "arbitro": "A. Calzavara"
       },
       "foto2T": {
-        "minuto": "55'",
+        "minuto": "65'",
         "enPausa": false,
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 1
         },
         "tirosArco": {
