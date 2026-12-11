@@ -64800,7 +64800,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "corners": {
@@ -64809,10 +64809,10 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         }
       },
@@ -64824,7 +64824,7 @@
         "gameUrlName": "elche-vs-sevilla",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "59'",
+        "minuto": "69'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -64833,7 +64833,7 @@
         "arbitro": "Jon González"
       },
       "foto2T": {
-        "minuto": "59'",
+        "minuto": "69'",
         "enPausa": false,
         "corners": {
           "l": 2,
@@ -64841,10 +64841,10 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         }
       }
@@ -64862,7 +64862,7 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 4
         },
         "corners": {
@@ -64870,12 +64870,12 @@
           "v": 2
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 9
         },
         "atajadas": {
           "l": 7,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -64886,7 +64886,7 @@
         "gameUrlName": "udinese-vs-frosinone",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "75'",
+        "minuto": "85'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -64895,19 +64895,19 @@
         "arbitro": "A. Calzavara"
       },
       "foto2T": {
-        "minuto": "75'",
+        "minuto": "85'",
         "enPausa": false,
         "corners": {
           "l": 6,
           "v": 2
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 9
         },
         "atajadas": {
           "l": 7,
-          "v": 1
+          "v": 2
         }
       }
     },
