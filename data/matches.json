@@ -64808,12 +64808,12 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 2
         }
       },
       "source": {
@@ -64824,7 +64824,7 @@
         "gameUrlName": "elche-vs-sevilla",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "26'",
+        "minuto": "36'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -64838,7 +64838,7 @@
       "local": "Udinese",
       "visitante": "Frosinone",
       "fechaHora": "2026-12-11T16:45",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -64847,19 +64847,19 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 5,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
-          "l": 2,
-          "v": 6
+          "l": 3,
+          "v": 7
         },
         "atajadas": {
-          "l": 4,
-          "v": 1
+          "l": 5,
+          "v": 2
         }
       },
       "source": {
@@ -64868,9 +64868,9 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "udinese-vs-frosinone",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "43'",
+        "minuto": "45'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
