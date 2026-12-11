@@ -64805,7 +64805,7 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -64822,15 +64822,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "elche-vs-sevilla",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "6'",
         "ronda": "Fecha 16",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Estadio Manuel Martínez Valero",
-        "arbitro": "Jon González",
-        "infoDia": "2026-12-11"
+        "arbitro": "Jon González"
       }
     },
     {
@@ -64870,7 +64870,7 @@
         "gameUrlName": "udinese-vs-frosinone",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "13'",
+        "minuto": "23'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
