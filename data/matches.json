@@ -64824,7 +64824,7 @@
         "gameUrlName": "elche-vs-sevilla",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "6'",
+        "minuto": "16'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -64842,7 +64842,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "tarjetas": {
@@ -64850,15 +64850,15 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 3,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
-          "v": 3
+          "l": 1,
+          "v": 6
         },
         "atajadas": {
-          "l": 1,
+          "l": 4,
           "v": 0
         }
       },
@@ -64870,7 +64870,7 @@
         "gameUrlName": "udinese-vs-frosinone",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "23'",
+        "minuto": "33'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
