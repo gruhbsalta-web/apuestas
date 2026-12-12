@@ -65215,10 +65215,10 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tirosArco": {
@@ -65238,7 +65238,7 @@
         "gameUrlName": "real-betis-vs-racing-santander",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "20'",
+        "minuto": "26'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65376,7 +65376,7 @@
         "gameUrlName": "como-vs-bologna",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "37'",
+        "minuto": "43'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
