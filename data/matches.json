@@ -65211,7 +65211,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -65223,10 +65223,10 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 1
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         }
       },
@@ -65238,7 +65238,7 @@
         "gameUrlName": "real-betis-vs-racing-santander",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "30'",
+        "minuto": "40'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
