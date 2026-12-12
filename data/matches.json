@@ -65218,16 +65218,16 @@
           "v": 1
         },
         "corners": {
-          "l": 3,
-          "v": 0
+          "l": 5,
+          "v": 1
         },
         "tirosArco": {
-          "l": 2,
+          "l": 4,
           "v": 4
         },
         "atajadas": {
           "l": 3,
-          "v": 2
+          "v": 4
         }
       },
       "source": {
@@ -65238,7 +65238,7 @@
         "gameUrlName": "real-betis-vs-racing-santander",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "52'",
+        "minuto": "62'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65247,19 +65247,19 @@
         "arbitro": "Miguel Ortiz"
       },
       "foto2T": {
-        "minuto": "52'",
+        "minuto": "62'",
         "enPausa": false,
         "corners": {
-          "l": 3,
-          "v": 0
+          "l": 5,
+          "v": 1
         },
         "tirosArco": {
-          "l": 2,
+          "l": 4,
           "v": 4
         },
         "atajadas": {
           "l": 3,
-          "v": 2
+          "v": 4
         }
       }
     },
@@ -65364,7 +65364,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 2,
           "v": 1
         },
         "tarjetas": {
@@ -65372,11 +65372,11 @@
           "v": 2
         },
         "corners": {
-          "l": 5,
+          "l": 7,
           "v": 3
         },
         "tirosArco": {
-          "l": 3,
+          "l": 5,
           "v": 3
         },
         "atajadas": {
@@ -65392,7 +65392,7 @@
         "gameUrlName": "como-vs-bologna",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "69'",
+        "minuto": "79'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65401,14 +65401,14 @@
         "arbitro": "M. Guida"
       },
       "foto2T": {
-        "minuto": "69'",
+        "minuto": "79'",
         "enPausa": false,
         "corners": {
-          "l": 5,
+          "l": 7,
           "v": 3
         },
         "tirosArco": {
-          "l": 3,
+          "l": 5,
           "v": 3
         },
         "atajadas": {
