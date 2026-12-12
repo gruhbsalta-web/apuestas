@@ -65223,10 +65223,10 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 2
         }
       },
@@ -65236,15 +65236,31 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "real-betis-vs-racing-santander",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "52'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Estadio La Cartuja de Sevilla",
         "arbitro": "Miguel Ortiz"
+      },
+      "foto2T": {
+        "minuto": "52'",
+        "enPausa": false,
+        "corners": {
+          "l": 3,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 4
+        },
+        "atajadas": {
+          "l": 3,
+          "v": 2
+        }
       }
     },
     {
@@ -65353,10 +65369,10 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 3
         },
         "tirosArco": {
@@ -65376,7 +65392,7 @@
         "gameUrlName": "como-vs-bologna",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "59'",
+        "minuto": "69'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65385,10 +65401,10 @@
         "arbitro": "M. Guida"
       },
       "foto2T": {
-        "minuto": "59'",
+        "minuto": "69'",
         "enPausa": false,
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 3
         },
         "tirosArco": {
