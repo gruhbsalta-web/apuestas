@@ -65361,10 +65361,10 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
+          "l": 2,
           "v": 0
         }
       },
@@ -65376,7 +65376,7 @@
         "gameUrlName": "como-vs-bologna",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "7'",
+        "minuto": "17'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -66992,6 +66992,18 @@
       "monto": 200,
       "cuota": 3.65,
       "cargada": "2026-12-09T14:46"
+    },
+    {
+      "id": "bw13458534442",
+      "bwId": "13458534442",
+      "matchId": "promiedos_ehfahga",
+      "tipo": "tirosArco",
+      "comparador": "menos",
+      "alcance": "combinado",
+      "linea": 11.5,
+      "monto": 200,
+      "cuota": 1.83,
+      "cargada": "2026-12-12T16:56"
     }
   ]
 }
