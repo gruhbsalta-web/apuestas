@@ -65374,15 +65374,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "como-vs-bologna",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "7'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Giuseppe Sinigaglia",
-        "arbitro": "M. Guida",
-        "infoDia": "2026-12-12"
+        "arbitro": "M. Guida"
       }
     },
     {
