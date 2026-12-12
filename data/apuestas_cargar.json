@@ -777,6 +777,18 @@
       "monto": 200,
       "cuota": 3.65,
       "cargada": "2026-12-09T14:46"
+    },
+    {
+      "id": "bw13458534442",
+      "bwId": "13458534442",
+      "matchId": "promiedos_ehfahga",
+      "tipo": "tirosArco",
+      "comparador": "menos",
+      "alcance": "combinado",
+      "linea": 11.5,
+      "monto": 200,
+      "cuota": 1.83,
+      "cargada": "2026-12-12T16:56"
     }
   ]
 }
