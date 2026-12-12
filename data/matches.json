@@ -64884,28 +64884,28 @@
       "local": "Liverpool",
       "visitante": "Leeds United",
       "fechaHora": "2026-12-12T12:00",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 9,
+          "v": 3
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 7,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 7
         }
       },
       "source": {
@@ -64914,15 +64914,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "liverpool-vs-leeds-united",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Anfield",
-        "arbitro": "Stuart Attwell",
-        "infoDia": "2026-12-12"
+        "arbitro": "Stuart Attwell"
       }
     },
     {
@@ -64930,28 +64930,28 @@
       "local": "Ipswich",
       "visitante": "Newcastle United",
       "fechaHora": "2026-12-12T12:00",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 3
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 4,
+          "v": 2
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 5,
+          "v": 4
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 3
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 2
         }
       },
       "source": {
@@ -64960,15 +64960,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "ipswich-vs-newcastle-united",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 15",
-        "ganador": null,
+        "ganador": 2,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Portman Road",
-        "arbitro": "P. Bankes",
-        "infoDia": "2026-12-12"
+        "arbitro": "P. Bankes"
       }
     },
     {
@@ -64976,28 +64976,28 @@
       "local": "Fulham",
       "visitante": "Brentford",
       "fechaHora": "2026-12-12T12:00",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 1
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 8,
+          "v": 2
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 7,
+          "v": 4
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 7
         }
       },
       "source": {
@@ -65006,15 +65006,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "fulham-vs-brentford",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 15",
-        "ganador": null,
+        "ganador": 2,
+        "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Craven Cottage",
-        "arbitro": "Chris Kavanagh",
-        "infoDia": "2026-12-12"
+        "arbitro": "Chris Kavanagh"
       }
     },
     {
@@ -65022,28 +65022,28 @@
       "local": "Manchester City",
       "visitante": "Chelsea",
       "fechaHora": "2026-12-12T14:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 3
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 4
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 11,
+          "v": 5
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 6,
+          "v": 3
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 3
         }
       },
       "source": {
@@ -65052,15 +65052,31 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "manchester-city-vs-chelsea",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "2°",
+        "statusEnum": 2,
+        "minuto": "90+10'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Etihad Stadium",
-        "arbitro": "Samuel Barrott",
-        "infoDia": "2026-12-12"
+        "arbitro": "Samuel Barrott"
+      },
+      "foto2T": {
+        "minuto": "90+10'",
+        "enPausa": false,
+        "corners": {
+          "l": 11,
+          "v": 5
+        },
+        "tirosArco": {
+          "l": 6,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 3
+        }
       }
     },
     {
@@ -65068,28 +65084,28 @@
       "local": "Levante UD",
       "visitante": "Alavés",
       "fechaHora": "2026-12-12T10:00",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 3
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 6,
+          "v": 3
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 2
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 5,
+          "v": 4
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 2
         }
       },
       "source": {
@@ -65098,15 +65114,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "levante-vs-alaves",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 16",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Estadio Ciudad de Valencia",
-        "arbitro": "Mateo Busquets",
-        "infoDia": "2026-12-12"
+        "arbitro": "Mateo Busquets"
       }
     },
     {
@@ -65114,28 +65130,28 @@
       "local": "Villarreal CF",
       "visitante": "Rayo Vallecano",
       "fechaHora": "2026-12-12T12:15",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 4
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 9,
+          "v": 5
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 7,
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 5
         }
       },
       "source": {
@@ -65144,15 +65160,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "villarreal-vs-rayo-vallecano",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 16",
-        "ganador": null,
+        "ganador": 1,
+        "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio de la Cerámica",
-        "arbitro": "Javier Alberola",
-        "infoDia": "2026-12-12"
+        "arbitro": "Javier Alberola"
       }
     },
     {
@@ -65160,28 +65176,28 @@
       "local": "Málaga CF",
       "visitante": "FC Barcelona",
       "fechaHora": "2026-12-12T14:30",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 6
         },
         "tarjetas": {
-          "l": 0,
+          "l": 4,
           "v": 0
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 5
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 12
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 6,
+          "v": 2
         }
       },
       "source": {
@@ -65190,15 +65206,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "malaga-vs-barcelona",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 16",
-        "ganador": null,
+        "ganador": 2,
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Estadio La Rosaleda",
-        "arbitro": "Miguel Sesma",
-        "infoDia": "2026-12-12"
+        "arbitro": "Miguel Sesma"
       }
     },
     {
@@ -65252,28 +65268,28 @@
       "local": "Cagliari",
       "visitante": "Venezia",
       "fechaHora": "2026-12-12T11:00",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 2
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 6,
+          "v": 6
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 4,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 4
         }
       },
       "source": {
@@ -65282,15 +65298,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "cagliari-vs-venezia",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 3, Disney+ Premium, Disney+ Estándar",
         "estadio": "Unipol Domus",
-        "arbitro": "Ermanno Feliciani",
-        "infoDia": "2026-12-12"
+        "arbitro": "Ermanno Feliciani"
       }
     },
     {
@@ -65298,28 +65314,28 @@
       "local": "Lecce",
       "visitante": "Sassuolo",
       "fechaHora": "2026-12-12T14:00",
-      "finPrimerTiempo": false,
-      "finPartido": false,
+      "finPrimerTiempo": true,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 3
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 5,
+          "v": 4
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 3
         }
       },
       "source": {
@@ -65328,15 +65344,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "lecce-vs-sassuolo",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
+        "statusShort": "Final",
+        "statusEnum": 3,
         "minuto": "",
         "ronda": "Fecha 15",
-        "ganador": null,
-        "tv": "Disney+ Premium, Disney+ Estándar",
+        "ganador": 2,
+        "alargue": false,
+        "tv": "Disney+ Premium",
         "estadio": "Stadio Ettore Giardiniero - Via del Mare",
-        "arbitro": "Maurizio Mariani",
-        "infoDia": "2026-12-12"
+        "arbitro": "Maurizio Mariani"
       }
     },
     {
