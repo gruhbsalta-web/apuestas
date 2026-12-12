@@ -65210,7 +65210,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tarjetas": {
@@ -65218,11 +65218,11 @@
           "v": 1
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 4
         },
         "atajadas": {
@@ -65238,7 +65238,7 @@
         "gameUrlName": "real-betis-vs-racing-santander",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "62'",
+        "minuto": "72'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65247,14 +65247,14 @@
         "arbitro": "Miguel Ortiz"
       },
       "foto2T": {
-        "minuto": "62'",
+        "minuto": "72'",
         "enPausa": false,
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 4
         },
         "atajadas": {
@@ -65392,7 +65392,7 @@
         "gameUrlName": "como-vs-bologna",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "79'",
+        "minuto": "89'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65401,7 +65401,7 @@
         "arbitro": "M. Guida"
       },
       "foto2T": {
-        "minuto": "79'",
+        "minuto": "89'",
         "enPausa": false,
         "corners": {
           "l": 7,
