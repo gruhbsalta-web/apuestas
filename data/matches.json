@@ -65238,7 +65238,7 @@
         "gameUrlName": "real-betis-vs-racing-santander",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "72'",
+        "minuto": "82'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65247,7 +65247,7 @@
         "arbitro": "Miguel Ortiz"
       },
       "foto2T": {
-        "minuto": "72'",
+        "minuto": "82'",
         "enPausa": false,
         "corners": {
           "l": 6,
@@ -65361,7 +65361,7 @@
       "visitante": "Bologna",
       "fechaHora": "2026-12-12T16:45",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
@@ -65369,7 +65369,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 7,
@@ -65390,31 +65390,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "como-vs-bologna",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "89'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 15",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Giuseppe Sinigaglia",
         "arbitro": "M. Guida"
-      },
-      "foto2T": {
-        "minuto": "89'",
-        "enPausa": false,
-        "corners": {
-          "l": 7,
-          "v": 3
-        },
-        "tirosArco": {
-          "l": 5,
-          "v": 3
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 3
-        }
       }
     },
     {
