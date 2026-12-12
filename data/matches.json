@@ -65352,20 +65352,20 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "corners": {
-          "l": 1,
-          "v": 2
+          "l": 4,
+          "v": 3
         },
         "tirosArco": {
-          "l": 1,
+          "l": 3,
           "v": 3
         },
         "atajadas": {
           "l": 2,
-          "v": 1
+          "v": 3
         }
       },
       "source": {
@@ -65376,7 +65376,7 @@
         "gameUrlName": "como-vs-bologna",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "49'",
+        "minuto": "59'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65385,19 +65385,19 @@
         "arbitro": "M. Guida"
       },
       "foto2T": {
-        "minuto": "49'",
+        "minuto": "59'",
         "enPausa": false,
         "corners": {
-          "l": 1,
-          "v": 2
+          "l": 4,
+          "v": 3
         },
         "tirosArco": {
-          "l": 1,
+          "l": 3,
           "v": 3
         },
         "atajadas": {
           "l": 2,
-          "v": 1
+          "v": 3
         }
       }
     },
