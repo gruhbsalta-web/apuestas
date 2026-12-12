@@ -142,16 +142,20 @@ jobs:
             # fuera de horario (00:00 a 07:59 Argentina, salvo que siga un partido): si la corrida
             # todavia tiene tiempo, espera hasta las 08:00 y sigue (GitHub suele largar tarde,
             # de madrugada, el respaldo de la noche); si no, termina
+            # Si no llega a las 08:00, NO termina: espera hasta casi el tope de 6 h y lanza la
+            # corrida siguiente, que sí llega. Así el bucle no depende de los programados de
+            # GitHub, que a veces no se largan en todo el día (pasó el 12/12: sin datos de 00:53 a 16:32).
             if [ "$hora" -lt 8 ] && [ "$(ritmo vivo)" != "true" ] && [ "$UNA_VEZ" != "true" ]; then
               ocho=$(TZ=America/Argentina/Buenos_Aires date -d "today 08:00" +%s)
-              if [ $((ocho + 3600)) -lt "$limite" ]; then
+              if [ $((ocho + 300)) -lt "$limite" ]; then
                 echo "Fuera de horario: espera hasta las 08:00"
                 sleep $((ocho - $(date +%s) > 0 ? ocho - $(date +%s) : 0))
                 continue
               fi
-            fi
-            if [ "$hora" -lt 8 ] && [ "$(ritmo vivo)" != "true" ]; then
-              echo "Fin del bucle (fuera de horario)"
+              echo "Fuera de horario: esta corrida no llega a las 08:00; espera al tope y lanza la siguiente"
+              hasta=$((limite - 120))
+              sleep $((hasta - $(date +%s) > 0 ? hasta - $(date +%s) : 0))
+              gh workflow run update-matches.yml --ref master -f una_vez=false || echo "No se pudo lanzar la corrida siguiente"
               break
             fi
             if [ $((ahora + intervalo)) -ge "$limite" ]; then
