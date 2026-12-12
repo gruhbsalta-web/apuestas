@@ -64716,12 +64716,12 @@
           "v": 4
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 5
         },
         "atajadas": {
           "l": 5,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -64732,7 +64732,7 @@
         "gameUrlName": "rosario-central-vs-river-plate",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "72'",
+        "minuto": "82'",
         "ronda": "Final",
         "ganador": null,
         "alargue": false,
@@ -64741,19 +64741,19 @@
         "arbitro": "Yael Falcón"
       },
       "foto2T": {
-        "minuto": "72'",
+        "minuto": "82'",
         "enPausa": false,
         "corners": {
           "l": 1,
           "v": 4
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 5
         },
         "atajadas": {
           "l": 5,
-          "v": 0
+          "v": 1
         }
       }
     },
