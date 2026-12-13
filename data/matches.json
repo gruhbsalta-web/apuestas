@@ -65423,10 +65423,10 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
@@ -65435,10 +65435,10 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 3
+          "v": 5
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 1
         }
       },
@@ -65450,7 +65450,7 @@
         "gameUrlName": "sunderland-vs-nottingham-forest",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "51'",
+        "minuto": "60'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65459,7 +65459,7 @@
         "arbitro": "Robert Jones"
       },
       "foto2T": {
-        "minuto": "51'",
+        "minuto": "60'",
         "enPausa": false,
         "corners": {
           "l": 1,
@@ -65467,10 +65467,10 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 3
+          "v": 5
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 1
         }
       }
@@ -65496,12 +65496,12 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -65512,7 +65512,7 @@
         "gameUrlName": "brighton-vs-everton",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "52'",
+        "minuto": "60'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65521,19 +65521,19 @@
         "arbitro": "Darren England"
       },
       "foto2T": {
-        "minuto": "52'",
+        "minuto": "60'",
         "enPausa": false,
         "corners": {
           "l": 1,
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 3
+          "v": 4
         }
       }
     },
@@ -65546,7 +65546,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "tarjetas": {
@@ -65554,11 +65554,11 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
-          "v": 4
+          "l": 3,
+          "v": 5
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "atajadas": {
@@ -65574,7 +65574,7 @@
         "gameUrlName": "arsenal-vs-bournemouth",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "53'",
+        "minuto": "62'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65583,14 +65583,14 @@
         "arbitro": "Andrew Madley"
       },
       "foto2T": {
-        "minuto": "53'",
+        "minuto": "62'",
         "enPausa": false,
         "corners": {
-          "l": 2,
-          "v": 4
+          "l": 3,
+          "v": 5
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "atajadas": {
@@ -65772,15 +65772,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "deportivo-la-coruna-vs-athletic-bilbao",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "2'",
         "ronda": "Fecha 16",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 4, Disney+ Premium",
         "estadio": "Estadio Abanca-Riazor",
-        "arbitro": "Carlos Muñiz Muñoz",
-        "infoDia": "2026-12-13"
+        "arbitro": "Carlos Muñiz"
       }
     },
     {
@@ -65931,23 +65931,23 @@
       "stats": {
         "goles": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "tarjetas": {
           "l": 0,
           "v": 0
         },
         "corners": {
-          "l": 3,
-          "v": 4
+          "l": 4,
+          "v": 5
         },
         "tirosArco": {
-          "l": 5,
+          "l": 6,
           "v": 3
         },
         "atajadas": {
-          "l": 1,
-          "v": 3
+          "l": 0,
+          "v": 4
         }
       },
       "source": {
@@ -65958,7 +65958,7 @@
         "gameUrlName": "inter-milan-vs-torino",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "53'",
+        "minuto": "62'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65967,19 +65967,19 @@
         "arbitro": "Luca Zufferli"
       },
       "foto2T": {
-        "minuto": "53'",
+        "minuto": "62'",
         "enPausa": false,
         "corners": {
-          "l": 3,
-          "v": 4
+          "l": 4,
+          "v": 5
         },
         "tirosArco": {
-          "l": 5,
+          "l": 6,
           "v": 3
         },
         "atajadas": {
-          "l": 1,
-          "v": 3
+          "l": 0,
+          "v": 4
         }
       }
     },
