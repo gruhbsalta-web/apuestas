@@ -64717,10 +64717,10 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 7
+          "v": 8
         },
         "atajadas": {
-          "l": 7,
+          "l": 8,
           "v": 2
         }
       },
@@ -64732,7 +64732,7 @@
         "gameUrlName": "rosario-central-vs-river-plate",
         "statusShort": "TE",
         "statusEnum": 2,
-        "minuto": "100'",
+        "minuto": "105'",
         "ronda": "Final",
         "ganador": null,
         "alargue": true,
