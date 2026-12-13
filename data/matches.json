@@ -65837,7 +65837,7 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 2
+          "v": 1
         },
         "tarjetas": {
           "l": 1,
@@ -65849,7 +65849,7 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 2
+          "v": 1
         },
         "atajadas": {
           "l": 0,
@@ -65864,7 +65864,7 @@
         "gameUrlName": "lazio-vs-as-roma",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "45+3'",
+        "minuto": "45+4'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
