@@ -65603,19 +65603,19 @@
       "visitante": "Manchester United",
       "fechaHora": "2026-12-13T16:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
           "v": 1
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "corners": {
           "l": 0,
-          "v": 7
+          "v": 10
         },
         "tirosArco": {
           "l": 4,
@@ -65632,31 +65632,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "crystal-palace-vs-manchester-united",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+2'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 15",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Selhurst Park",
         "arbitro": "Simon Hooper"
-      },
-      "foto2T": {
-        "minuto": "90+2'",
-        "enPausa": false,
-        "corners": {
-          "l": 0,
-          "v": 7
-        },
-        "tirosArco": {
-          "l": 4,
-          "v": 8
-        },
-        "atajadas": {
-          "l": 7,
-          "v": 2
-        }
       }
     },
     {
@@ -65990,8 +65974,8 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -66002,8 +65986,8 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
-          "v": 2
+          "l": 5,
+          "v": 3
         },
         "atajadas": {
           "l": 2,
@@ -66018,7 +66002,7 @@
         "gameUrlName": "napoli-vs-ac-milan",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "46'",
+        "minuto": "56'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -66027,15 +66011,15 @@
         "arbitro": "Matteo Marcenaro"
       },
       "foto2T": {
-        "minuto": "46'",
+        "minuto": "56'",
         "enPausa": false,
         "corners": {
           "l": 3,
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
-          "v": 2
+          "l": 5,
+          "v": 3
         },
         "atajadas": {
           "l": 2,
