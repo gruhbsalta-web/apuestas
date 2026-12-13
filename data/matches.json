@@ -65652,7 +65652,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -65660,7 +65660,7 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
@@ -65680,12 +65680,12 @@
         "gameUrlName": "atletico-madrid-vs-valencia",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "10'",
+        "minuto": "19'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": " , DSports",
-        "estadio": "Riyadh Air Metropolitano",
+        "estadio": "Estadio Metropolitano Madrid",
         "arbitro": "Isidro Díaz de Mera Escuderos"
       }
     },
@@ -65841,11 +65841,11 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 4
+          "v": 5
         },
         "corners": {
           "l": 2,
-          "v": 7
+          "v": 8
         },
         "tirosArco": {
           "l": 2,
@@ -65864,7 +65864,7 @@
         "gameUrlName": "lazio-vs-as-roma",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "77'",
+        "minuto": "86'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65873,11 +65873,11 @@
         "arbitro": "F. Maresca"
       },
       "foto2T": {
-        "minuto": "77'",
+        "minuto": "86'",
         "enPausa": false,
         "corners": {
           "l": 2,
-          "v": 7
+          "v": 8
         },
         "tirosArco": {
           "l": 2,
