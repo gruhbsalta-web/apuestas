@@ -64713,7 +64713,7 @@
         },
         "corners": {
           "l": 2,
-          "v": 6
+          "v": 7
         },
         "tirosArco": {
           "l": 2,
@@ -64730,9 +64730,9 @@
         "leagueName": "Liga Profesional",
         "country": "Argentina",
         "gameUrlName": "rosario-central-vs-river-plate",
-        "statusShort": "TE",
+        "statusShort": "Antes pen",
         "statusEnum": 2,
-        "minuto": "115'",
+        "minuto": "106",
         "ronda": "Final",
         "ganador": null,
         "alargue": true,
