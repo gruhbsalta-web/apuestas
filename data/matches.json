@@ -65606,23 +65606,23 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 0,
-          "v": 1
+          "v": 3
         },
         "tirosArco": {
-          "l": 3,
-          "v": 2
+          "l": 4,
+          "v": 3
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 2
         }
       },
@@ -65634,7 +65634,7 @@
         "gameUrlName": "crystal-palace-vs-manchester-united",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "52'",
+        "minuto": "62'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65643,18 +65643,18 @@
         "arbitro": "Simon Hooper"
       },
       "foto2T": {
-        "minuto": "52'",
+        "minuto": "62'",
         "enPausa": false,
         "corners": {
           "l": 0,
-          "v": 1
+          "v": 3
         },
         "tirosArco": {
-          "l": 3,
-          "v": 2
+          "l": 4,
+          "v": 3
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 2
         }
       }
@@ -65814,16 +65814,16 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 3,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 2
         }
       },
       "source": {
@@ -65834,7 +65834,7 @@
         "gameUrlName": "real-madrid-vs-osasuna",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "7'",
+        "minuto": "17'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65998,15 +65998,15 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
-          "v": 0
+          "l": 3,
+          "v": 1
         },
         "tirosArco": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         }
       },
@@ -66018,7 +66018,7 @@
         "gameUrlName": "napoli-vs-ac-milan",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "24'",
+        "minuto": "34'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
