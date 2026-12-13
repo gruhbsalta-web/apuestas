@@ -65561,7 +65561,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 3
+          "v": 5
         },
         "tarjetas": {
           "l": 2,
@@ -65573,7 +65573,7 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 5
+          "v": 7
         },
         "atajadas": {
           "l": 2,
@@ -65588,7 +65588,7 @@
         "gameUrlName": "coventry-vs-aston-villa",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "77'",
+        "minuto": "87'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65597,7 +65597,7 @@
         "arbitro": "Jarred Gillett"
       },
       "foto2T": {
-        "minuto": "77'",
+        "minuto": "87'",
         "enPausa": false,
         "corners": {
           "l": 4,
@@ -65605,7 +65605,7 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 5
+          "v": 7
         },
         "atajadas": {
           "l": 2,
@@ -65760,7 +65760,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -65772,11 +65772,11 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 2,
-          "v": 0
+          "l": 3,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         }
       },
@@ -65788,7 +65788,7 @@
         "gameUrlName": "real-sociedad-vs-getafe",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "36'",
+        "minuto": "45+1'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65972,7 +65972,7 @@
         "gameUrlName": "parma-vs-fiorentina",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "53'",
+        "minuto": "63'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65981,7 +65981,7 @@
         "arbitro": "Davide Massa"
       },
       "foto2T": {
-        "minuto": "53'",
+        "minuto": "63'",
         "enPausa": false,
         "corners": {
           "l": 3,
