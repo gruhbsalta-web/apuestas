@@ -65790,11 +65790,11 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 3,
+          "l": 4,
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "corners": {
@@ -65802,12 +65802,12 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 6,
+          "l": 8,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -65818,7 +65818,7 @@
         "gameUrlName": "real-madrid-vs-osasuna",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "69'",
+        "minuto": "78'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65827,19 +65827,19 @@
         "arbitro": "Alejandro Quintero"
       },
       "foto2T": {
-        "minuto": "69'",
+        "minuto": "78'",
         "enPausa": false,
         "corners": {
           "l": 10,
           "v": 0
         },
         "tirosArco": {
-          "l": 6,
+          "l": 8,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 3
+          "v": 4
         }
       }
     },
@@ -65987,7 +65987,7 @@
       "visitante": "AC Milan",
       "fechaHora": "2026-12-13T16:45",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
@@ -65995,19 +65995,19 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 3,
           "v": 5
         },
         "tirosArco": {
-          "l": 6,
+          "l": 8,
           "v": 7
         },
         "atajadas": {
           "l": 6,
-          "v": 5
+          "v": 7
         }
       },
       "source": {
@@ -66016,31 +66016,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "napoli-vs-ac-milan",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "86'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Diego Armando Maradona",
         "arbitro": "Matteo Marcenaro"
-      },
-      "foto2T": {
-        "minuto": "86'",
-        "enPausa": false,
-        "corners": {
-          "l": 3,
-          "v": 5
-        },
-        "tirosArco": {
-          "l": 6,
-          "v": 7
-        },
-        "atajadas": {
-          "l": 6,
-          "v": 5
-        }
       }
     },
     {
