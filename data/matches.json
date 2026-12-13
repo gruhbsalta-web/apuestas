@@ -65569,7 +65569,7 @@
         },
         "corners": {
           "l": 0,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
           "l": 0,
@@ -65588,7 +65588,7 @@
         "gameUrlName": "coventry-vs-aston-villa",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "30'",
+        "minuto": "40'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65695,26 +65695,26 @@
       "visitante": "Athletic Club",
       "fechaHora": "2026-12-13T12:15",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "corners": {
           "l": 2,
-          "v": 5
+          "v": 7
         },
         "tirosArco": {
           "l": 1,
           "v": 4
         },
         "atajadas": {
-          "l": 4,
+          "l": 3,
           "v": 0
         }
       },
@@ -65724,31 +65724,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "deportivo-la-coruna-vs-athletic-bilbao",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "85'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 4, Disney+ Premium",
         "estadio": "Estadio Abanca-Riazor",
         "arbitro": "Carlos Muñiz"
-      },
-      "foto2T": {
-        "minuto": "85'",
-        "enPausa": false,
-        "corners": {
-          "l": 2,
-          "v": 5
-        },
-        "tirosArco": {
-          "l": 1,
-          "v": 4
-        },
-        "atajadas": {
-          "l": 4,
-          "v": 0
-        }
       }
     },
     {
@@ -65952,7 +65936,7 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
@@ -65970,15 +65954,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "parma-vs-fiorentina",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "11'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Ennio Tardini",
-        "arbitro": "Davide Massa",
-        "infoDia": "2026-12-13"
+        "arbitro": "Davide Massa"
       }
     },
     {
