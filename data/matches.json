@@ -65607,7 +65607,7 @@
       "stats": {
         "goles": {
           "l": 2,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 1,
@@ -65615,14 +65615,14 @@
         },
         "corners": {
           "l": 0,
-          "v": 4
+          "v": 7
         },
         "tirosArco": {
           "l": 4,
-          "v": 5
+          "v": 8
         },
         "atajadas": {
-          "l": 5,
+          "l": 7,
           "v": 2
         }
       },
@@ -65634,7 +65634,7 @@
         "gameUrlName": "crystal-palace-vs-manchester-united",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "72'",
+        "minuto": "82'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65643,18 +65643,18 @@
         "arbitro": "Simon Hooper"
       },
       "foto2T": {
-        "minuto": "72'",
+        "minuto": "82'",
         "enPausa": false,
         "corners": {
           "l": 0,
-          "v": 4
+          "v": 7
         },
         "tirosArco": {
           "l": 4,
-          "v": 5
+          "v": 8
         },
         "atajadas": {
-          "l": 5,
+          "l": 7,
           "v": 2
         }
       }
@@ -65811,10 +65811,10 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 0
         },
         "tirosArco": {
@@ -65834,7 +65834,7 @@
         "gameUrlName": "real-madrid-vs-osasuna",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "27'",
+        "minuto": "37'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65986,7 +65986,7 @@
       "local": "Napoli",
       "visitante": "AC Milan",
       "fechaHora": "2026-12-13T16:45",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -66016,9 +66016,9 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "napoli-vs-ac-milan",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "44'",
+        "minuto": "45'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
