@@ -65932,20 +65932,20 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "corners": {
           "l": 3,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         }
       },
       "source": {
@@ -65956,7 +65956,7 @@
         "gameUrlName": "parma-vs-fiorentina",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "73'",
+        "minuto": "83'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65965,19 +65965,19 @@
         "arbitro": "Davide Massa"
       },
       "foto2T": {
-        "minuto": "73'",
+        "minuto": "83'",
         "enPausa": false,
         "corners": {
           "l": 3,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         }
       }
     },
