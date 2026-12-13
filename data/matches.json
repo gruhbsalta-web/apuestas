@@ -64812,7 +64812,7 @@
         "tv": "LPF Premium",
         "estadio": "Estadio Brigadier General Estanislao López",
         "arbitro": "Darío Herrera",
-        "infoDia": "2026-12-12"
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -65456,7 +65456,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadium of Light",
         "arbitro": "Robert Jones",
-        "infoDia": "2026-12-12"
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -65502,7 +65502,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "American Express Community Stadium",
         "arbitro": "Darren England",
-        "infoDia": "2026-12-12"
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -65548,7 +65548,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Emirates Stadium",
         "arbitro": "Andrew Madley",
-        "infoDia": "2026-12-12"
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -65594,7 +65594,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Coventry Building Society Arena",
         "arbitro": "Jarred Gillett",
-        "infoDia": "2026-12-12"
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -65640,7 +65640,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Selhurst Park",
         "arbitro": "Simon Hooper",
-        "infoDia": "2026-12-12"
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -65685,7 +65685,8 @@
         "ganador": null,
         "tv": " , DSports",
         "estadio": "Riyadh Air Metropolitano",
-        "infoDia": "2026-12-12"
+        "arbitro": "Isidro Díaz de Mera Escuderos",
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -65730,7 +65731,8 @@
         "ganador": null,
         "tv": "ESPN 4, Disney+ Premium",
         "estadio": "Estadio Abanca-Riazor",
-        "infoDia": "2026-12-12"
+        "arbitro": "Carlos Muñiz Muñoz",
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -65775,7 +65777,8 @@
         "ganador": null,
         "tv": " , DSports",
         "estadio": "Estadio Municipal de Anoeta",
-        "infoDia": "2026-12-12"
+        "arbitro": "Lluís Bestard Servera",
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -65820,7 +65823,8 @@
         "ganador": null,
         "tv": " , DSports",
         "estadio": "Santiago Bernabéu",
-        "infoDia": "2026-12-12"
+        "arbitro": "Alejandro Quintero",
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -65866,7 +65870,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico (Rome)",
         "arbitro": "F. Maresca",
-        "infoDia": "2026-12-12"
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -65912,7 +65916,7 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Giuseppe Meazza",
         "arbitro": "Luca Zufferli",
-        "infoDia": "2026-12-12"
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -65958,7 +65962,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Ennio Tardini",
         "arbitro": "Davide Massa",
-        "infoDia": "2026-12-12"
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -66004,7 +66008,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Diego Armando Maradona",
         "arbitro": "Matteo Marcenaro",
-        "infoDia": "2026-12-12"
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -66048,7 +66052,7 @@
         "ronda": "Reducido - Final",
         "ganador": null,
         "estadio": "Estadio Abel Sastre",
-        "infoDia": "2026-12-12"
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -66094,7 +66098,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "MKM Stadium",
         "arbitro": "Tony Harrington",
-        "infoDia": "2026-12-12"
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -66139,7 +66143,7 @@
         "ganador": null,
         "tv": " , DSports",
         "estadio": "RCDE Stadium",
-        "infoDia": "2026-12-12"
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -66185,7 +66189,7 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "New Balance Arena",
         "arbitro": "L. Pairetto",
-        "infoDia": "2026-12-12"
+        "infoDia": "2026-12-13"
       }
     },
     {
@@ -66231,17 +66235,17 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Allianz Stadium",
         "arbitro": "Matteo Marchetti",
-        "infoDia": "2026-12-12"
+        "infoDia": "2026-12-13"
       }
     }
   ],
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-12",
-    "h": "2026-12-12",
-    "bb": "2026-12-12",
-    "bh": "2026-12-12"
+    "fhc": "2026-12-13",
+    "h": "2026-12-13",
+    "bb": "2026-12-13",
+    "bh": "2026-12-13"
   },
   "apuestasCargar": [
     {
