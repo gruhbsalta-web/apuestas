@@ -65564,11 +65564,11 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 3,
           "v": 4
         },
         "tirosArco": {
@@ -65588,7 +65588,7 @@
         "gameUrlName": "coventry-vs-aston-villa",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "40'",
+        "minuto": "45+6'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65933,11 +65933,11 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -65956,7 +65956,7 @@
         "gameUrlName": "parma-vs-fiorentina",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "11'",
+        "minuto": "21'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
