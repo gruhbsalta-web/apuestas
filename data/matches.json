@@ -65610,7 +65610,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
@@ -65619,10 +65619,10 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -65634,7 +65634,7 @@
         "gameUrlName": "crystal-palace-vs-manchester-united",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "9'",
+        "minuto": "19'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65772,7 +65772,7 @@
         "gameUrlName": "real-sociedad-vs-getafe",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "75'",
+        "minuto": "85'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65781,7 +65781,7 @@
         "arbitro": "Lluís Bestard"
       },
       "foto2T": {
-        "minuto": "75'",
+        "minuto": "85'",
         "enPausa": false,
         "corners": {
           "l": 8,
