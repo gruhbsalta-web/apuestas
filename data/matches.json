@@ -65845,7 +65845,7 @@
         },
         "corners": {
           "l": 1,
-          "v": 0
+          "v": 2
         },
         "tirosArco": {
           "l": 1,
@@ -65864,7 +65864,7 @@
         "gameUrlName": "lazio-vs-as-roma",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "8'",
+        "minuto": "18'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
