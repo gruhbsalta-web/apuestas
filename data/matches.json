@@ -64713,15 +64713,15 @@
         },
         "corners": {
           "l": 1,
-          "v": 4
-        },
-        "tirosArco": {
-          "l": 1,
           "v": 6
         },
+        "tirosArco": {
+          "l": 2,
+          "v": 7
+        },
         "atajadas": {
-          "l": 6,
-          "v": 1
+          "l": 7,
+          "v": 2
         }
       },
       "source": {
@@ -64730,12 +64730,12 @@
         "leagueName": "Liga Profesional",
         "country": "Argentina",
         "gameUrlName": "rosario-central-vs-river-plate",
-        "statusShort": "Antes de TE",
+        "statusShort": "TE",
         "statusEnum": 2,
-        "minuto": "90'",
+        "minuto": "100'",
         "ronda": "Final",
         "ganador": null,
-        "alargue": false,
+        "alargue": true,
         "tv": "ESPN Premium, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol), Premier Sports Player, Como TV, Sportdigital, Sportdigital",
         "estadio": "Estadio Único Diego Armando Maradona",
         "arbitro": "Yael Falcón"
@@ -64755,6 +64755,30 @@
           "l": 6,
           "v": 1
         }
+      },
+      "stats90": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 2,
+          "v": 1
+        },
+        "corners": {
+          "l": 1,
+          "v": 4
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 6
+        },
+        "atajadas": {
+          "l": 6,
+          "v": 1
+        },
+        "foto": "90'",
+        "aprox": []
       }
     },
     {
