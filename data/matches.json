@@ -65678,15 +65678,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "atletico-madrid-vs-valencia",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 16",
         "ganador": null,
+        "alargue": false,
         "tv": " , DSports",
         "estadio": "Riyadh Air Metropolitano",
-        "arbitro": "Isidro Díaz de Mera Escuderos",
-        "infoDia": "2026-12-13"
+        "arbitro": "Isidro Díaz de Mera Escuderos"
       }
     },
     {
@@ -65836,23 +65836,23 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "tarjetas": {
           "l": 1,
-          "v": 3
+          "v": 4
         },
         "corners": {
-          "l": 1,
-          "v": 6
+          "l": 2,
+          "v": 7
         },
         "tirosArco": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -65864,7 +65864,7 @@
         "gameUrlName": "lazio-vs-as-roma",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "66'",
+        "minuto": "77'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65873,18 +65873,18 @@
         "arbitro": "F. Maresca"
       },
       "foto2T": {
-        "minuto": "66'",
+        "minuto": "77'",
         "enPausa": false,
         "corners": {
-          "l": 1,
-          "v": 6
+          "l": 2,
+          "v": 7
         },
         "tirosArco": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       }
