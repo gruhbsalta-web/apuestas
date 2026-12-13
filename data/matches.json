@@ -65430,16 +65430,16 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 1
         }
       },
       "source": {
@@ -65450,7 +65450,7 @@
         "gameUrlName": "sunderland-vs-nottingham-forest",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "21'",
+        "minuto": "31'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65468,8 +65468,8 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -65480,12 +65480,12 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 1,
+          "l": 3,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -65496,7 +65496,7 @@
         "gameUrlName": "brighton-vs-everton",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "21'",
+        "minuto": "31'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65522,16 +65522,16 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
-          "v": 2
+          "l": 2,
+          "v": 4
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -65542,7 +65542,7 @@
         "gameUrlName": "arsenal-vs-bournemouth",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "21'",
+        "minuto": "31'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65660,7 +65660,7 @@
           "v": 1
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "tirosArco": {
@@ -65680,7 +65680,7 @@
         "gameUrlName": "atletico-madrid-vs-valencia",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "58'",
+        "minuto": "68'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65689,10 +65689,10 @@
         "arbitro": "Isidro Díaz de Mera Escuderos"
       },
       "foto2T": {
-        "minuto": "58'",
+        "minuto": "68'",
         "enPausa": false,
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "tirosArco": {
@@ -65899,23 +65899,23 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 0,
           "v": 0
         },
         "corners": {
-          "l": 2,
-          "v": 3
+          "l": 3,
+          "v": 4
         },
         "tirosArco": {
-          "l": 2,
-          "v": 2
+          "l": 3,
+          "v": 3
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -65926,7 +65926,7 @@
         "gameUrlName": "inter-milan-vs-torino",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "21'",
+        "minuto": "31'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
