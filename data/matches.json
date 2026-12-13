@@ -65568,7 +65568,7 @@
           "v": 2
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 4
         },
         "tirosArco": {
@@ -65588,7 +65588,7 @@
         "gameUrlName": "coventry-vs-aston-villa",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "59'",
+        "minuto": "67'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65597,10 +65597,10 @@
         "arbitro": "Jarred Gillett"
       },
       "foto2T": {
-        "minuto": "59'",
+        "minuto": "67'",
         "enPausa": false,
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 4
         },
         "tirosArco": {
@@ -65764,11 +65764,11 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 0
         },
         "tirosArco": {
@@ -65788,7 +65788,7 @@
         "gameUrlName": "real-sociedad-vs-getafe",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "17'",
+        "minuto": "26'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
