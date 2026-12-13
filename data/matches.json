@@ -64731,7 +64731,42 @@
         "country": "Argentina",
         "gameUrlName": "rosario-central-vs-river-plate",
         "statusShort": "Por penales",
-        "ronda": "Final"
+        "statusEnum": 3,
+        "minuto": "",
+        "ronda": "Final",
+        "ganador": 2,
+        "alargue": true,
+        "tv": "ESPN Premium, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol), Premier Sports Player, Como TV, Sportdigital, Sportdigital",
+        "estadio": "Estadio Único Diego Armando Maradona",
+        "arbitro": "Yael Falcón"
+      },
+      "stats90": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 2,
+          "v": 1
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "foto": null,
+        "aprox": [
+          "corners",
+          "tirosArco",
+          "atajadas"
+        ]
       }
     },
     {
