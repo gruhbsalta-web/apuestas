@@ -65802,12 +65802,12 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -65816,15 +65816,31 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "real-madrid-vs-osasuna",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "49'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": " , DSports",
         "estadio": "Santiago Bernabéu",
         "arbitro": "Alejandro Quintero"
+      },
+      "foto2T": {
+        "minuto": "49'",
+        "enPausa": false,
+        "corners": {
+          "l": 9,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 5,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 4
+        }
       }
     },
     {
@@ -65983,14 +65999,14 @@
         },
         "corners": {
           "l": 3,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 5,
-          "v": 3
+          "v": 5
         },
         "atajadas": {
-          "l": 2,
+          "l": 4,
           "v": 4
         }
       },
@@ -66002,7 +66018,7 @@
         "gameUrlName": "napoli-vs-ac-milan",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "56'",
+        "minuto": "66'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -66011,18 +66027,18 @@
         "arbitro": "Matteo Marcenaro"
       },
       "foto2T": {
-        "minuto": "56'",
+        "minuto": "66'",
         "enPausa": false,
         "corners": {
           "l": 3,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 5,
-          "v": 3
+          "v": 5
         },
         "atajadas": {
-          "l": 2,
+          "l": 4,
           "v": 4
         }
       }
