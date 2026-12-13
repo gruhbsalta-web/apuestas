@@ -65790,7 +65790,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
@@ -65798,11 +65798,11 @@
           "v": 2
         },
         "corners": {
-          "l": 9,
+          "l": 10,
           "v": 0
         },
         "tirosArco": {
-          "l": 5,
+          "l": 6,
           "v": 0
         },
         "atajadas": {
@@ -65818,7 +65818,7 @@
         "gameUrlName": "real-madrid-vs-osasuna",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "49'",
+        "minuto": "59'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65827,14 +65827,14 @@
         "arbitro": "Alejandro Quintero"
       },
       "foto2T": {
-        "minuto": "49'",
+        "minuto": "59'",
         "enPausa": false,
         "corners": {
-          "l": 9,
+          "l": 10,
           "v": 0
         },
         "tirosArco": {
-          "l": 5,
+          "l": 6,
           "v": 0
         },
         "atajadas": {
@@ -65994,19 +65994,19 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
           "l": 3,
-          "v": 2
+          "v": 4
         },
         "tirosArco": {
           "l": 5,
-          "v": 5
+          "v": 6
         },
         "atajadas": {
-          "l": 4,
+          "l": 5,
           "v": 4
         }
       },
@@ -66018,7 +66018,7 @@
         "gameUrlName": "napoli-vs-ac-milan",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "66'",
+        "minuto": "76'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -66027,18 +66027,18 @@
         "arbitro": "Matteo Marcenaro"
       },
       "foto2T": {
-        "minuto": "66'",
+        "minuto": "76'",
         "enPausa": false,
         "corners": {
           "l": 3,
-          "v": 2
+          "v": 4
         },
         "tirosArco": {
           "l": 5,
-          "v": 5
+          "v": 6
         },
         "atajadas": {
-          "l": 4,
+          "l": 5,
           "v": 4
         }
       }
