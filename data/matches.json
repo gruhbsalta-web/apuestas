@@ -65561,7 +65561,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "tarjetas": {
           "l": 0,
@@ -65569,11 +65569,11 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "atajadas": {
           "l": 0,
@@ -65588,7 +65588,7 @@
         "gameUrlName": "coventry-vs-aston-villa",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "10'",
+        "minuto": "20'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65726,7 +65726,7 @@
         "gameUrlName": "deportivo-la-coruna-vs-athletic-bilbao",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "65'",
+        "minuto": "75'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65735,7 +65735,7 @@
         "arbitro": "Carlos Muñiz"
       },
       "foto2T": {
-        "minuto": "65'",
+        "minuto": "75'",
         "enPausa": false,
         "corners": {
           "l": 2,
