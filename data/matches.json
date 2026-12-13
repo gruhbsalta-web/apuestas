@@ -65790,7 +65790,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "tarjetas": {
@@ -65807,7 +65807,7 @@
         },
         "atajadas": {
           "l": 0,
-          "v": 4
+          "v": 3
         }
       },
       "source": {
@@ -65818,7 +65818,7 @@
         "gameUrlName": "real-madrid-vs-osasuna",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "59'",
+        "minuto": "69'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65827,7 +65827,7 @@
         "arbitro": "Alejandro Quintero"
       },
       "foto2T": {
-        "minuto": "59'",
+        "minuto": "69'",
         "enPausa": false,
         "corners": {
           "l": 10,
@@ -65839,7 +65839,7 @@
         },
         "atajadas": {
           "l": 0,
-          "v": 4
+          "v": 3
         }
       }
     },
@@ -65999,15 +65999,15 @@
         },
         "corners": {
           "l": 3,
-          "v": 4
+          "v": 5
         },
         "tirosArco": {
-          "l": 5,
-          "v": 6
+          "l": 6,
+          "v": 7
         },
         "atajadas": {
-          "l": 5,
-          "v": 4
+          "l": 6,
+          "v": 5
         }
       },
       "source": {
@@ -66018,7 +66018,7 @@
         "gameUrlName": "napoli-vs-ac-milan",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "76'",
+        "minuto": "86'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -66027,19 +66027,19 @@
         "arbitro": "Matteo Marcenaro"
       },
       "foto2T": {
-        "minuto": "76'",
+        "minuto": "86'",
         "enPausa": false,
         "corners": {
           "l": 3,
-          "v": 4
+          "v": 5
         },
         "tirosArco": {
-          "l": 5,
-          "v": 6
+          "l": 6,
+          "v": 7
         },
         "atajadas": {
-          "l": 5,
-          "v": 4
+          "l": 6,
+          "v": 5
         }
       }
     },
