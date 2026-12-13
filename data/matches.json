@@ -65845,7 +65845,7 @@
         },
         "corners": {
           "l": 1,
-          "v": 4
+          "v": 6
         },
         "tirosArco": {
           "l": 1,
@@ -65864,7 +65864,7 @@
         "gameUrlName": "lazio-vs-as-roma",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "56'",
+        "minuto": "66'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65873,11 +65873,11 @@
         "arbitro": "F. Maresca"
       },
       "foto2T": {
-        "minuto": "56'",
+        "minuto": "66'",
         "enPausa": false,
         "corners": {
           "l": 1,
-          "v": 4
+          "v": 6
         },
         "tirosArco": {
           "l": 1,
