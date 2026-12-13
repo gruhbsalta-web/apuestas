@@ -65448,15 +65448,31 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "sunderland-vs-nottingham-forest",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "51'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadium of Light",
         "arbitro": "Robert Jones"
+      },
+      "foto2T": {
+        "minuto": "51'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 1
+        }
       }
     },
     {
@@ -65494,15 +65510,31 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "brighton-vs-everton",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "52'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "American Express Community Stadium",
         "arbitro": "Darren England"
+      },
+      "foto2T": {
+        "minuto": "52'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 4,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 3
+        }
       }
     },
     {
@@ -65514,7 +65546,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "tarjetas": {
@@ -65526,7 +65558,7 @@
           "v": 4
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "atajadas": {
@@ -65540,15 +65572,31 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "arsenal-vs-bournemouth",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "53'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Emirates Stadium",
         "arbitro": "Andrew Madley"
+      },
+      "foto2T": {
+        "minuto": "53'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 4
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 1
+        }
       }
     },
     {
@@ -65882,7 +65930,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "tarjetas": {
@@ -65894,12 +65942,12 @@
           "v": 4
         },
         "tirosArco": {
-          "l": 3,
+          "l": 5,
           "v": 3
         },
         "atajadas": {
           "l": 1,
-          "v": 2
+          "v": 3
         }
       },
       "source": {
@@ -65908,15 +65956,31 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "inter-milan-vs-torino",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "53'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Giuseppe Meazza",
         "arbitro": "Luca Zufferli"
+      },
+      "foto2T": {
+        "minuto": "53'",
+        "enPausa": false,
+        "corners": {
+          "l": 3,
+          "v": 4
+        },
+        "tirosArco": {
+          "l": 5,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 3
+        }
       }
     },
     {
