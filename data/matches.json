@@ -65586,15 +65586,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "coventry-vs-aston-villa",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Coventry Building Society Arena",
-        "arbitro": "Jarred Gillett",
-        "infoDia": "2026-12-13"
+        "arbitro": "Jarred Gillett"
       }
     },
     {
@@ -65703,11 +65703,11 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 1,
-          "v": 3
+          "l": 2,
+          "v": 4
         },
         "tirosArco": {
           "l": 1,
@@ -65726,7 +65726,7 @@
         "gameUrlName": "deportivo-la-coruna-vs-athletic-bilbao",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "55'",
+        "minuto": "65'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65735,11 +65735,11 @@
         "arbitro": "Carlos Muñiz"
       },
       "foto2T": {
-        "minuto": "55'",
+        "minuto": "65'",
         "enPausa": false,
         "corners": {
-          "l": 1,
-          "v": 3
+          "l": 2,
+          "v": 4
         },
         "tirosArco": {
           "l": 1,
