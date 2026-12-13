@@ -65748,19 +65748,19 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "corners": {
           "l": 8,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 3,
-          "v": 1
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 3,
           "v": 2
         }
       },
@@ -65770,15 +65770,31 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "real-sociedad-vs-getafe",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "55'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio Municipal de Anoeta",
         "arbitro": "Lluís Bestard"
+      },
+      "foto2T": {
+        "minuto": "55'",
+        "enPausa": false,
+        "corners": {
+          "l": 8,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 3,
+          "v": 2
+        }
       }
     },
     {
@@ -65932,19 +65948,19 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 3,
+          "l": 5,
           "v": 2
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 3
         },
         "tirosArco": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         }
       },
@@ -65956,7 +65972,7 @@
         "gameUrlName": "parma-vs-fiorentina",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "83'",
+        "minuto": "90+3'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65965,18 +65981,18 @@
         "arbitro": "Davide Massa"
       },
       "foto2T": {
-        "minuto": "83'",
+        "minuto": "90+3'",
         "enPausa": false,
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 3
         },
         "tirosArco": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         }
       }
