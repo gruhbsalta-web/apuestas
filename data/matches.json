@@ -65431,7 +65431,7 @@
         },
         "corners": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 2,
@@ -65450,7 +65450,7 @@
         "gameUrlName": "sunderland-vs-nottingham-forest",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "31'",
+        "minuto": "41'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65469,11 +65469,11 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 1
+          "v": 0
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "corners": {
           "l": 1,
@@ -65496,7 +65496,7 @@
         "gameUrlName": "brighton-vs-everton",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "31'",
+        "minuto": "41'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65515,7 +65515,7 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -65527,10 +65527,10 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 0
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 1
         }
       },
@@ -65542,7 +65542,7 @@
         "gameUrlName": "arsenal-vs-bournemouth",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "31'",
+        "minuto": "41'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65680,7 +65680,7 @@
         "gameUrlName": "atletico-madrid-vs-valencia",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "68'",
+        "minuto": "78'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65689,7 +65689,7 @@
         "arbitro": "Isidro Díaz de Mera Escuderos"
       },
       "foto2T": {
-        "minuto": "68'",
+        "minuto": "78'",
         "enPausa": false,
         "corners": {
           "l": 3,
@@ -65926,7 +65926,7 @@
         "gameUrlName": "inter-milan-vs-torino",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "31'",
+        "minuto": "41'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
