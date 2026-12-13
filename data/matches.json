@@ -65422,7 +65422,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -65434,7 +65434,7 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
@@ -65448,15 +65448,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "sunderland-vs-nottingham-forest",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "11'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadium of Light",
-        "arbitro": "Robert Jones",
-        "infoDia": "2026-12-13"
+        "arbitro": "Robert Jones"
       }
     },
     {
@@ -65476,16 +65476,16 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -65494,15 +65494,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "brighton-vs-everton",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "11'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "American Express Community Stadium",
-        "arbitro": "Darren England",
-        "infoDia": "2026-12-13"
+        "arbitro": "Darren England"
       }
     },
     {
@@ -65514,7 +65514,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -65523,10 +65523,10 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
@@ -65540,15 +65540,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "arsenal-vs-bournemouth",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "11'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Emirates Stadium",
-        "arbitro": "Andrew Madley",
-        "infoDia": "2026-12-13"
+        "arbitro": "Andrew Madley"
       }
     },
     {
@@ -65678,15 +65678,31 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "atletico-madrid-vs-valencia",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "48'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": " , DSports",
         "estadio": "Riyadh Air Metropolitano",
         "arbitro": "Isidro Díaz de Mera Escuderos"
+      },
+      "foto2T": {
+        "minuto": "48'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 0
+        }
       }
     },
     {
@@ -65883,7 +65899,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -65891,11 +65907,11 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 3
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
@@ -65908,15 +65924,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "inter-milan-vs-torino",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "11'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Giuseppe Meazza",
-        "arbitro": "Luca Zufferli",
-        "infoDia": "2026-12-13"
+        "arbitro": "Luca Zufferli"
       }
     },
     {
