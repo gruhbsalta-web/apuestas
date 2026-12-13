@@ -65653,7 +65653,7 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -65661,11 +65661,11 @@
         },
         "corners": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
@@ -65680,7 +65680,7 @@
         "gameUrlName": "atletico-madrid-vs-valencia",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "19'",
+        "minuto": "29'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65833,19 +65833,19 @@
       "visitante": "AS Roma",
       "fechaHora": "2026-12-13T08:30",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
           "v": 1
         },
         "tarjetas": {
-          "l": 1,
+          "l": 3,
           "v": 5
         },
         "corners": {
           "l": 2,
-          "v": 8
+          "v": 13
         },
         "tirosArco": {
           "l": 2,
@@ -65862,31 +65862,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "lazio-vs-as-roma",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "86'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 15",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico (Rome)",
         "arbitro": "F. Maresca"
-      },
-      "foto2T": {
-        "minuto": "86'",
-        "enPausa": false,
-        "corners": {
-          "l": 2,
-          "v": 8
-        },
-        "tirosArco": {
-          "l": 2,
-          "v": 2
-        },
-        "atajadas": {
-          "l": 1,
-          "v": 0
-        }
       }
     },
     {
