@@ -65602,7 +65602,7 @@
       "local": "Crystal Palace",
       "visitante": "Manchester United",
       "fechaHora": "2026-12-13T16:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -65632,9 +65632,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "crystal-palace-vs-manchester-united",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "39'",
+        "minuto": "45'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -66000,15 +66000,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "napoli-vs-ac-milan",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "4'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Diego Armando Maradona",
-        "arbitro": "Matteo Marcenaro",
-        "infoDia": "2026-12-13"
+        "arbitro": "Matteo Marcenaro"
       }
     },
     {
