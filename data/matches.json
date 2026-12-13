@@ -65561,7 +65561,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "tarjetas": {
           "l": 1,
@@ -65576,7 +65576,7 @@
           "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 0,
           "v": 0
         }
       },
@@ -65586,15 +65586,31 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "coventry-vs-aston-villa",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "49'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Coventry Building Society Arena",
         "arbitro": "Jarred Gillett"
+      },
+      "foto2T": {
+        "minuto": "49'",
+        "enPausa": false,
+        "corners": {
+          "l": 3,
+          "v": 4
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
       }
     },
     {
@@ -65770,15 +65786,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "real-sociedad-vs-getafe",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "7'",
         "ronda": "Fecha 16",
         "ganador": null,
+        "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio Municipal de Anoeta",
-        "arbitro": "Lluís Bestard Servera",
-        "infoDia": "2026-12-13"
+        "arbitro": "Lluís Bestard"
       }
     },
     {
@@ -65928,7 +65944,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -65940,7 +65956,7 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
@@ -65956,7 +65972,7 @@
         "gameUrlName": "parma-vs-fiorentina",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "31'",
+        "minuto": "41'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
