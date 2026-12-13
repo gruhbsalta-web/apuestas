@@ -65787,7 +65787,7 @@
       "visitante": "Osasuna",
       "fechaHora": "2026-12-13T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 5,
@@ -65802,12 +65802,12 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 9,
+          "l": 10,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 4
+          "v": 5
         }
       },
       "source": {
@@ -65816,31 +65816,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "real-madrid-vs-osasuna",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "88'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 16",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": " , DSports",
         "estadio": "Santiago Bernabéu",
         "arbitro": "Alejandro Quintero"
-      },
-      "foto2T": {
-        "minuto": "88'",
-        "enPausa": false,
-        "corners": {
-          "l": 10,
-          "v": 0
-        },
-        "tirosArco": {
-          "l": 9,
-          "v": 0
-        },
-        "atajadas": {
-          "l": 0,
-          "v": 4
-        }
       }
     },
     {
