@@ -65557,11 +65557,11 @@
       "visitante": "Aston Villa",
       "fechaHora": "2026-12-13T13:30",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
-          "v": 5
+          "v": 6
         },
         "tarjetas": {
           "l": 2,
@@ -65569,11 +65569,11 @@
         },
         "corners": {
           "l": 4,
-          "v": 5
+          "v": 6
         },
         "tirosArco": {
           "l": 0,
-          "v": 7
+          "v": 8
         },
         "atajadas": {
           "l": 2,
@@ -65586,31 +65586,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "coventry-vs-aston-villa",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "87'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 15",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Coventry Building Society Arena",
         "arbitro": "Jarred Gillett"
-      },
-      "foto2T": {
-        "minuto": "87'",
-        "enPausa": false,
-        "corners": {
-          "l": 4,
-          "v": 5
-        },
-        "tirosArco": {
-          "l": 0,
-          "v": 7
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 0
-        }
       }
     },
     {
@@ -65756,7 +65740,7 @@
       "local": "Real Sociedad",
       "visitante": "Getafe CF",
       "fechaHora": "2026-12-13T14:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -65765,10 +65749,10 @@
         },
         "tarjetas": {
           "l": 3,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 7,
+          "l": 8,
           "v": 0
         },
         "tirosArco": {
@@ -65786,9 +65770,9 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "real-sociedad-vs-getafe",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+1'",
+        "minuto": "45'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65948,12 +65932,12 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "corners": {
           "l": 3,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 1,
@@ -65972,7 +65956,7 @@
         "gameUrlName": "parma-vs-fiorentina",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "63'",
+        "minuto": "73'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -65981,11 +65965,11 @@
         "arbitro": "Davide Massa"
       },
       "foto2T": {
-        "minuto": "63'",
+        "minuto": "73'",
         "enPausa": false,
         "corners": {
           "l": 3,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 1,
