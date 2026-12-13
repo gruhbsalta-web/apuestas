@@ -64708,7 +64708,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "corners": {
@@ -64730,9 +64730,9 @@
         "leagueName": "Liga Profesional",
         "country": "Argentina",
         "gameUrlName": "rosario-central-vs-river-plate",
-        "statusShort": "2°",
+        "statusShort": "Antes de TE",
         "statusEnum": 2,
-        "minuto": "90+2'",
+        "minuto": "90'",
         "ronda": "Final",
         "ganador": null,
         "alargue": false,
@@ -64741,8 +64741,8 @@
         "arbitro": "Yael Falcón"
       },
       "foto2T": {
-        "minuto": "90+2'",
-        "enPausa": false,
+        "minuto": "90'",
+        "enPausa": true,
         "corners": {
           "l": 1,
           "v": 4
