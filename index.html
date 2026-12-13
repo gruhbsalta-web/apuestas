@@ -466,6 +466,12 @@
 
   /* ---------- Apuestas ---------- */
   .bet-card{position:relative;}
+  .prog{margin-top:10px;}
+  .prog-track{height:8px;border-radius:999px;background:#0C1A15;overflow:hidden;}
+  .prog-fill{height:100%;border-radius:999px;background:var(--accent);transition:width .4s ease;}
+  .prog-fill.ok{background:var(--good);} .prog-fill.mal{background:var(--red);} .prog-fill.cerca{background:#F2994A;}
+  .prog-txt{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted);margin-top:4px;}
+  .prog-txt b{color:var(--text);font-family:var(--ff-num);}
   .bet-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;}
   .bet-teams{font-size:16px;font-weight:700;}
   .bet-cond{font-size:14px;color:var(--muted);margin-top:3px;}
@@ -2592,6 +2598,42 @@ function evalBet(bet){
   return {estado: decidido ? "G" : "P", total, ganancia, match:m};
 }
 
+// ---------- Barra de cumplimiento ----------
+// "Más de X": cuánto lleva contra lo que necesita (X redondeado hacia arriba). "Menos de X",
+// ganador, ambos "No": avanza con el reloj (hay que llegar al 90' sin pasarse), con el color
+// según cómo viene. Combinada: selecciones ganadas sobre el total.
+function barraCumplimiento(bet, r, m){
+  const barra = (pct, cls, izq, der)=>`<div class="prog"><div class="prog-track"><div class="prog-fill ${cls}" style="width:${Math.max(0, Math.min(100, pct*100)).toFixed(0)}%"></div></div><div class="prog-txt"><span>${izq}</span><span>${der || ""}</span></div></div>`;
+  if(r.estado === "G") return barra(1, "ok", "<b>Cumplida</b>", bet.tipo === "combinada" ? r.total : "");
+  if(r.estado === "P") return barra(1, "mal", "<b>No se cumplió</b>", bet.tipo === "combinada" ? r.total : "");
+  if(bet.tipo === "combinada"){
+    const sels = bet.selecciones || [], n = sels.length || 1;
+    const g = (r.partes || []).filter(x=>x.estado === "G").length;
+    return barra(g / n, "", `<b>${g} de ${sels.length}</b> selecciones`, g < sels.length ? `faltan ${sels.length - g}` : "");
+  }
+  if(!m) return "";
+  const st = matchStatus(m), reloj = st.frac || 0;
+  const minTxt = reloj > 0 ? `${Math.round(reloj * 90)}' de 90'` : "sin empezar";
+  if(bet.tipo === "ganador"){
+    const {l, v} = rango90(m, "goles").bajo;
+    const actual = l > v ? "local" : v > l ? "visitante" : "empate";
+    const ok = pickCumple(bet.pick, actual);
+    return barra(reloj, reloj <= 0 ? "" : ok ? "ok" : "mal", reloj <= 0 ? "Sin empezar" : `<b>${ok ? "Hoy se cumple" : "Hoy no se cumple"}</b> (${l}-${v})`, minTxt);
+  }
+  if(bet.tipo === "ambos"){
+    const {l, v} = rango90(m, "goles").bajo, marcaron = (l > 0 ? 1 : 0) + (v > 0 ? 1 : 0);
+    if(bet.pick !== "no") return barra(marcaron / 2, "", `<b>${marcaron} de 2</b> equipos marcaron`, minTxt);
+    return barra(reloj, reloj <= 0 ? "" : marcaron ? "cerca" : "ok", `<b>${marcaron} de 2</b> marcaron (sirve hasta 1)`, minTxt);
+  }
+  const total = betTotal(bet, rango90(m, bet.tipo).bajo);
+  if(bet.comparador === "mas"){
+    const meta = Math.floor(bet.linea) + 1;
+    return barra(total / meta, "", `<b>${total} de ${meta}</b>`, `faltan ${meta - total} · ${minTxt}`);
+  }
+  const maximo = Math.ceil(bet.linea) - 1, margen = maximo - total;
+  return barra(reloj, reloj <= 0 && margen > 1 ? "" : margen <= 0 ? "cerca" : margen === 1 ? "" : "ok", `<b>Va ${total}</b> (máx. ${maximo}) · ${margen <= 0 ? "uno más y se pierde" : `margen ${margen}`}`, minTxt);
+}
+
 // ---------- Render apuestas (solo las de partidos activos; las de partidos terminados viven en Terminados) ----------
 function renderBets(){
   const wrap = document.getElementById("bets-list");
@@ -2655,6 +2697,7 @@ function renderBets(){
         <div>${totalLabel}<b>${totalVal}</b></div>
         <div>Ganancia<b class="bet-ganancia ${r.ganancia>0?'pos':'neu'}">$${r.ganancia.toFixed(2)}</b></div>
       </div>
+      ${barraCumplimiento(bet, r, m)}
       ${subTxt ? `<div class="bet-sub">${subTxt}</div>` : ""}
       ${bet.probCarga != null && r.estado !== "G" && r.estado !== "P" ? `<div class="bet-sub">Al cargarla: La Fija ${pctTxt(bet.probCarga)}${bet.probCasa != null ? ` · BetWarrior ${pctTxt(bet.probCasa)} → ${comparaTxt(bet.probCarga, bet.probCasa)}` : ""}</div>` : ""}
     `;
