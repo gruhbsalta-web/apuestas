@@ -65606,7 +65606,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -65618,7 +65618,7 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "atajadas": {
@@ -65634,7 +65634,7 @@
         "gameUrlName": "crystal-palace-vs-manchester-united",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "29'",
+        "minuto": "39'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
