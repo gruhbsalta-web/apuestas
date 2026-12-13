@@ -64783,11 +64783,11 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 1,
-          "v": 0
+          "v": 2
         },
         "tirosArco": {
           "l": 2,
@@ -64806,7 +64806,7 @@
         "gameUrlName": "colon-vs-dep.-madryn",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "32'",
+        "minuto": "42'",
         "ronda": "Reducido - Final",
         "ganador": null,
         "alargue": false,
