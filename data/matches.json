@@ -65615,7 +65615,7 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -65632,15 +65632,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "crystal-palace-vs-manchester-united",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "9'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Selhurst Park",
-        "arbitro": "Simon Hooper",
-        "infoDia": "2026-12-13"
+        "arbitro": "Simon Hooper"
       }
     },
     {
@@ -65756,12 +65756,12 @@
           "v": 3
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 3
         },
         "atajadas": {
           "l": 3,
-          "v": 2
+          "v": 3
         }
       },
       "source": {
@@ -65772,7 +65772,7 @@
         "gameUrlName": "real-sociedad-vs-getafe",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "65'",
+        "minuto": "75'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -65781,19 +65781,19 @@
         "arbitro": "Lluís Bestard"
       },
       "foto2T": {
-        "minuto": "65'",
+        "minuto": "75'",
         "enPausa": false,
         "corners": {
           "l": 8,
           "v": 3
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 3
         },
         "atajadas": {
           "l": 3,
-          "v": 2
+          "v": 3
         }
       }
     },
