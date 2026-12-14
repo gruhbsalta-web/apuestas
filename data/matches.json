@@ -66084,15 +66084,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "hull-city-vs-tottenham",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "4'",
         "ronda": "Fecha 15",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
-        "estadio": "MKM Stadium",
-        "arbitro": "Tony Harrington",
-        "infoDia": "2026-12-14"
+        "estadio": "The MKM Stadium",
+        "arbitro": "Tony Harrington"
       }
     },
     {
@@ -66130,15 +66130,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "espanyol-vs-celta-vigo",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "2'",
         "ronda": "Fecha 16",
         "ganador": null,
+        "alargue": false,
         "tv": " , DSports",
         "estadio": "RCDE Stadium",
-        "arbitro": "César Soto",
-        "infoDia": "2026-12-14"
+        "arbitro": "César Soto"
       }
     },
     {
@@ -66201,19 +66201,19 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 0,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -66224,7 +66224,7 @@
         "gameUrlName": "juventus-vs-monza",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "9'",
+        "minuto": "19'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
