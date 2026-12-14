@@ -66163,10 +66163,10 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -66178,7 +66178,7 @@
         "gameUrlName": "atalanta-vs-genoa",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "4'",
+        "minuto": "14'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
