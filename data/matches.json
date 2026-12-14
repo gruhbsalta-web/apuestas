@@ -66058,19 +66058,19 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "corners": {
-          "l": 0,
-          "v": 1
+          "l": 1,
+          "v": 2
         },
         "tirosArco": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "atajadas": {
@@ -66086,7 +66086,7 @@
         "gameUrlName": "hull-city-vs-tottenham",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "14'",
+        "minuto": "24'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -66104,7 +66104,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -66116,12 +66116,12 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         }
       },
       "source": {
@@ -66132,7 +66132,7 @@
         "gameUrlName": "espanyol-vs-celta-vigo",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "12'",
+        "minuto": "22'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66196,7 +66196,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -66204,16 +66204,16 @@
           "v": 1
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
+          "l": 3,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -66224,7 +66224,7 @@
         "gameUrlName": "juventus-vs-monza",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "29'",
+        "minuto": "39'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
