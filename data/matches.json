@@ -66055,7 +66055,7 @@
       "visitante": "Tottenham",
       "fechaHora": "2026-12-14T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
@@ -66063,18 +66063,18 @@
         },
         "tarjetas": {
           "l": 4,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 5,
-          "v": 11
+          "v": 12
         },
         "tirosArco": {
           "l": 5,
-          "v": 5
+          "v": 6
         },
         "atajadas": {
-          "l": 5,
+          "l": 6,
           "v": 3
         }
       },
@@ -66084,31 +66084,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "hull-city-vs-tottenham",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+4'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 15",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "The MKM Stadium",
         "arbitro": "Tony Harrington"
-      },
-      "foto2T": {
-        "minuto": "90+4'",
-        "enPausa": false,
-        "corners": {
-          "l": 5,
-          "v": 11
-        },
-        "tirosArco": {
-          "l": 5,
-          "v": 5
-        },
-        "atajadas": {
-          "l": 5,
-          "v": 3
-        }
       }
     },
     {
@@ -66117,7 +66101,7 @@
       "visitante": "Celta de Vigo",
       "fechaHora": "2026-12-14T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
@@ -66125,7 +66109,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 3
+          "v": 4
         },
         "corners": {
           "l": 11,
@@ -66146,31 +66130,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "espanyol-vs-celta-vigo",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+5'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": " , DSports",
         "estadio": "RCDE Stadium",
         "arbitro": "César Soto"
-      },
-      "foto2T": {
-        "minuto": "90+5'",
-        "enPausa": false,
-        "corners": {
-          "l": 11,
-          "v": 7
-        },
-        "tirosArco": {
-          "l": 6,
-          "v": 4
-        },
-        "atajadas": {
-          "l": 3,
-          "v": 5
-        }
       }
     },
     {
