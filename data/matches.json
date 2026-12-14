@@ -64804,15 +64804,31 @@
         "leagueName": "Primera Nacional",
         "country": "Argentina",
         "gameUrlName": "colon-vs-dep.-madryn",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "50'",
         "ronda": "Reducido - Final",
         "ganador": null,
         "alargue": false,
         "tv": "LPF Premium",
         "estadio": "Estadio Brigadier General Estanislao López",
         "arbitro": "Darío Herrera"
+      },
+      "foto2T": {
+        "minuto": "50'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 2
+        }
       }
     },
     {
