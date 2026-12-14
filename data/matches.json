@@ -66063,11 +66063,11 @@
         },
         "tarjetas": {
           "l": 4,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 5,
-          "v": 3
+          "v": 5
         },
         "tirosArco": {
           "l": 2,
@@ -66086,7 +66086,7 @@
         "gameUrlName": "hull-city-vs-tottenham",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "54'",
+        "minuto": "64'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -66095,11 +66095,11 @@
         "arbitro": "Tony Harrington"
       },
       "foto2T": {
-        "minuto": "54'",
+        "minuto": "64'",
         "enPausa": false,
         "corners": {
           "l": 5,
-          "v": 3
+          "v": 5
         },
         "tirosArco": {
           "l": 2,
@@ -66128,8 +66128,8 @@
           "v": 1
         },
         "corners": {
-          "l": 6,
-          "v": 5
+          "l": 7,
+          "v": 6
         },
         "tirosArco": {
           "l": 4,
@@ -66148,7 +66148,7 @@
         "gameUrlName": "espanyol-vs-celta-vigo",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "55'",
+        "minuto": "65'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66157,11 +66157,11 @@
         "arbitro": "César Soto"
       },
       "foto2T": {
-        "minuto": "55'",
+        "minuto": "65'",
         "enPausa": false,
         "corners": {
-          "l": 6,
-          "v": 5
+          "l": 7,
+          "v": 6
         },
         "tirosArco": {
           "l": 4,
@@ -66229,19 +66229,19 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 1,
           "v": 2
         },
         "corners": {
-          "l": 2,
-          "v": 0
+          "l": 3,
+          "v": 1
         },
         "tirosArco": {
           "l": 3,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
           "l": 1,
@@ -66256,7 +66256,7 @@
         "gameUrlName": "juventus-vs-monza",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "72'",
+        "minuto": "82'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -66265,15 +66265,15 @@
         "arbitro": "Matteo Marchetti"
       },
       "foto2T": {
-        "minuto": "72'",
+        "minuto": "82'",
         "enPausa": false,
         "corners": {
-          "l": 2,
-          "v": 0
+          "l": 3,
+          "v": 1
         },
         "tirosArco": {
           "l": 3,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
           "l": 1,
