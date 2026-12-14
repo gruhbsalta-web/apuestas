@@ -66044,8 +66044,9 @@
         "minuto": "",
         "ronda": "Reducido - Final",
         "ganador": null,
+        "tv": "LPF Premium",
         "estadio": "Estadio Abel Sastre",
-        "infoDia": "2026-12-13"
+        "infoDia": "2026-12-14"
       }
     },
     {
@@ -66091,7 +66092,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "MKM Stadium",
         "arbitro": "Tony Harrington",
-        "infoDia": "2026-12-13"
+        "infoDia": "2026-12-14"
       }
     },
     {
@@ -66136,7 +66137,8 @@
         "ganador": null,
         "tv": " , DSports",
         "estadio": "RCDE Stadium",
-        "infoDia": "2026-12-13"
+        "arbitro": "César Soto",
+        "infoDia": "2026-12-14"
       }
     },
     {
@@ -66182,7 +66184,7 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "New Balance Arena",
         "arbitro": "L. Pairetto",
-        "infoDia": "2026-12-13"
+        "infoDia": "2026-12-14"
       }
     },
     {
@@ -66228,17 +66230,17 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Allianz Stadium",
         "arbitro": "Matteo Marchetti",
-        "infoDia": "2026-12-13"
+        "infoDia": "2026-12-14"
       }
     }
   ],
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-13",
-    "h": "2026-12-13",
-    "bb": "2026-12-13",
-    "bh": "2026-12-13"
+    "fhc": "2026-12-14",
+    "h": "2026-12-14",
+    "bb": "2026-12-14",
+    "bh": "2026-12-14"
   },
   "apuestasCargar": [
     {
