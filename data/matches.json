@@ -66058,16 +66058,16 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -66086,7 +66086,7 @@
         "gameUrlName": "hull-city-vs-tottenham",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "4'",
+        "minuto": "14'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -66112,8 +66112,8 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -66132,7 +66132,7 @@
         "gameUrlName": "espanyol-vs-celta-vigo",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "2'",
+        "minuto": "12'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66224,7 +66224,7 @@
         "gameUrlName": "juventus-vs-monza",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "19'",
+        "minuto": "29'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
