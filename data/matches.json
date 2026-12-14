@@ -66159,7 +66159,7 @@
         },
         "corners": {
           "l": 3,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
           "l": 4,
@@ -66178,7 +66178,7 @@
         "gameUrlName": "atalanta-vs-genoa",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "66'",
+        "minuto": "77'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -66187,11 +66187,11 @@
         "arbitro": "L. Pairetto"
       },
       "foto2T": {
-        "minuto": "66'",
+        "minuto": "77'",
         "enPausa": false,
         "corners": {
           "l": 3,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
           "l": 4,
