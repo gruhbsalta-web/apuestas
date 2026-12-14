@@ -66086,7 +66086,7 @@
         "gameUrlName": "hull-city-vs-tottenham",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "34'",
+        "minuto": "44'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -66113,7 +66113,7 @@
         },
         "corners": {
           "l": 3,
-          "v": 2
+          "v": 4
         },
         "tirosArco": {
           "l": 3,
@@ -66132,7 +66132,7 @@
         "gameUrlName": "espanyol-vs-celta-vigo",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "32'",
+        "minuto": "42'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
