@@ -64779,11 +64779,11 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 1,
-          "v": 4
+          "v": 5
         },
         "corners": {
           "l": 2,
@@ -64791,7 +64791,7 @@
         },
         "tirosArco": {
           "l": 6,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
@@ -64806,7 +64806,7 @@
         "gameUrlName": "colon-vs-dep.-madryn",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "70'",
+        "minuto": "81'",
         "ronda": "Reducido - Final",
         "ganador": null,
         "alargue": false,
@@ -64815,7 +64815,7 @@
         "arbitro": "Darío Herrera"
       },
       "foto2T": {
-        "minuto": "70'",
+        "minuto": "81'",
         "enPausa": false,
         "corners": {
           "l": 2,
@@ -64823,7 +64823,7 @@
         },
         "tirosArco": {
           "l": 6,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
