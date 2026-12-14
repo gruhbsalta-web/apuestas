@@ -66054,7 +66054,7 @@
       "local": "Hull City",
       "visitante": "Tottenham",
       "fechaHora": "2026-12-14T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -66066,7 +66066,7 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "tirosArco": {
@@ -66084,9 +66084,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "hull-city-vs-tottenham",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "44'",
+        "minuto": "45'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -66100,7 +66100,7 @@
       "local": "RCD Espanyol",
       "visitante": "Celta de Vigo",
       "fechaHora": "2026-12-14T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -66112,16 +66112,16 @@
           "v": 1
         },
         "corners": {
-          "l": 3,
-          "v": 4
+          "l": 6,
+          "v": 5
         },
         "tirosArco": {
-          "l": 3,
-          "v": 0
+          "l": 4,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 2
+          "l": 1,
+          "v": 3
         }
       },
       "source": {
@@ -66130,9 +66130,9 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "espanyol-vs-celta-vigo",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "42'",
+        "minuto": "45'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66222,15 +66222,31 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "juventus-vs-monza",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "52'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Allianz Stadium",
         "arbitro": "Matteo Marchetti"
+      },
+      "foto2T": {
+        "minuto": "52'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 1
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 2
+        }
       }
     }
   ],
