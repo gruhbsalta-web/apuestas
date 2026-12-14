@@ -64790,12 +64790,12 @@
           "v": 2
         },
         "tirosArco": {
-          "l": 5,
+          "l": 6,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 4
+          "v": 5
         }
       },
       "source": {
@@ -64806,7 +64806,7 @@
         "gameUrlName": "colon-vs-dep.-madryn",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "61'",
+        "minuto": "70'",
         "ronda": "Reducido - Final",
         "ganador": null,
         "alargue": false,
@@ -64815,19 +64815,19 @@
         "arbitro": "Darío Herrera"
       },
       "foto2T": {
-        "minuto": "61'",
+        "minuto": "70'",
         "enPausa": false,
         "corners": {
           "l": 2,
           "v": 2
         },
         "tirosArco": {
-          "l": 5,
+          "l": 6,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 4
+          "v": 5
         }
       }
     },
