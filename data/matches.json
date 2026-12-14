@@ -66062,7 +66062,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "corners": {
@@ -66086,7 +66086,7 @@
         "gameUrlName": "hull-city-vs-tottenham",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "24'",
+        "minuto": "34'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -66109,19 +66109,19 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 1,
-          "v": 1
+          "l": 3,
+          "v": 2
         },
         "tirosArco": {
-          "l": 2,
-          "v": 1
+          "l": 3,
+          "v": 0
         },
         "atajadas": {
-          "l": 1,
-          "v": 1
+          "l": 0,
+          "v": 2
         }
       },
       "source": {
@@ -66132,7 +66132,7 @@
         "gameUrlName": "espanyol-vs-celta-vigo",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "22'",
+        "minuto": "32'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66192,7 +66192,7 @@
       "local": "Juventus",
       "visitante": "Monza",
       "fechaHora": "2026-12-14T16:45",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -66201,7 +66201,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 1,
@@ -66209,10 +66209,10 @@
         },
         "tirosArco": {
           "l": 3,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         }
       },
@@ -66222,9 +66222,9 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "juventus-vs-monza",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "39'",
+        "minuto": "45'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
