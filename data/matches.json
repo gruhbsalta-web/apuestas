@@ -66063,19 +66063,19 @@
         },
         "tarjetas": {
           "l": 4,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 5,
-          "v": 10
+          "v": 11
         },
         "tirosArco": {
-          "l": 3,
-          "v": 4
+          "l": 5,
+          "v": 5
         },
         "atajadas": {
-          "l": 4,
-          "v": 1
+          "l": 5,
+          "v": 3
         }
       },
       "source": {
@@ -66086,7 +66086,7 @@
         "gameUrlName": "hull-city-vs-tottenham",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "84'",
+        "minuto": "90+4'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -66095,19 +66095,19 @@
         "arbitro": "Tony Harrington"
       },
       "foto2T": {
-        "minuto": "84'",
+        "minuto": "90+4'",
         "enPausa": false,
         "corners": {
           "l": 5,
-          "v": 10
+          "v": 11
         },
         "tirosArco": {
-          "l": 3,
-          "v": 4
+          "l": 5,
+          "v": 5
         },
         "atajadas": {
-          "l": 4,
-          "v": 1
+          "l": 5,
+          "v": 3
         }
       }
     },
@@ -66125,18 +66125,18 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 3
         },
         "corners": {
-          "l": 9,
+          "l": 11,
           "v": 7
         },
         "tirosArco": {
           "l": 6,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 5
         }
       },
@@ -66148,7 +66148,7 @@
         "gameUrlName": "espanyol-vs-celta-vigo",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "85'",
+        "minuto": "90+5'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66157,18 +66157,18 @@
         "arbitro": "César Soto"
       },
       "foto2T": {
-        "minuto": "85'",
+        "minuto": "90+5'",
         "enPausa": false,
         "corners": {
-          "l": 9,
+          "l": 11,
           "v": 7
         },
         "tirosArco": {
           "l": 6,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 5
         }
       }
