@@ -66150,7 +66150,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
@@ -66158,11 +66158,11 @@
           "v": 1
         },
         "corners": {
-          "l": 1,
+          "l": 3,
           "v": 2
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "atajadas": {
@@ -66178,7 +66178,7 @@
         "gameUrlName": "atalanta-vs-genoa",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "46'",
+        "minuto": "56'",
         "ronda": "Fecha 15",
         "ganador": null,
         "alargue": false,
@@ -66187,14 +66187,14 @@
         "arbitro": "L. Pairetto"
       },
       "foto2T": {
-        "minuto": "46'",
+        "minuto": "56'",
         "enPausa": false,
         "corners": {
-          "l": 1,
+          "l": 3,
           "v": 2
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "atajadas": {
