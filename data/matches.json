@@ -66046,7 +66046,7 @@
         "ganador": null,
         "tv": "LPF Premium",
         "estadio": "Estadio Abel Sastre",
-        "infoDia": "2026-12-15"
+        "infoDia": "2026-12-16"
       }
     },
     {
@@ -66232,15 +66232,105 @@
         "estadio": "Allianz Stadium",
         "arbitro": "Matteo Marchetti"
       }
+    },
+    {
+      "id": "promiedos_ehdcfii",
+      "local": "Frosinone",
+      "visitante": "Lazio",
+      "fechaHora": "2026-12-18T14:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bh",
+        "leagueName": "Serie A",
+        "country": "Italia",
+        "gameUrlName": "frosinone-vs-lazio",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 16",
+        "ganador": null,
+        "tv": "ESPN, ESPN 2, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Stadio Benito Stirpe",
+        "infoDia": "2026-12-16"
+      }
+    },
+    {
+      "id": "promiedos_ehdcfig",
+      "local": "Lecce",
+      "visitante": "Inter Milan",
+      "fechaHora": "2026-12-18T16:45",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bh",
+        "leagueName": "Serie A",
+        "country": "Italia",
+        "gameUrlName": "lecce-vs-inter-milan",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 16",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Stadio Ettore Giardiniero - Via del Mare",
+        "infoDia": "2026-12-16"
+      }
     }
   ],
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-15",
-    "h": "2026-12-15",
-    "bb": "2026-12-15",
-    "bh": "2026-12-15"
+    "fhc": "2026-12-16",
+    "h": "2026-12-16",
+    "bb": "2026-12-16",
+    "bh": "2026-12-16"
   },
   "apuestasCargar": [
     {
