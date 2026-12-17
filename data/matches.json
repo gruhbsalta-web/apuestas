@@ -66046,7 +66046,7 @@
         "ganador": null,
         "tv": "LPF Premium",
         "estadio": "Estadio Abel Sastre",
-        "infoDia": "2026-12-16"
+        "infoDia": "2026-12-17"
       }
     },
     {
@@ -66275,7 +66275,8 @@
         "ganador": null,
         "tv": "ESPN, ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Benito Stirpe",
-        "infoDia": "2026-12-16"
+        "arbitro": "Simone Sozza",
+        "infoDia": "2026-12-17"
       }
     },
     {
@@ -66320,17 +66321,563 @@
         "ganador": null,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Ettore Giardiniero - Via del Mare",
-        "infoDia": "2026-12-16"
+        "arbitro": "Juan Luca Sacchi",
+        "infoDia": "2026-12-17"
+      }
+    },
+    {
+      "id": "promiedos_ehebjej",
+      "local": "Brentford",
+      "visitante": "Newcastle United",
+      "fechaHora": "2026-12-19T09:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "brentford-vs-newcastle-united",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 16",
+        "ganador": null,
+        "tv": "Disney+ Premium, Disney+ Estándar",
+        "estadio": "Gtech Community Stadium",
+        "arbitro": "Thomas Bramall",
+        "infoDia": "2026-12-17"
+      }
+    },
+    {
+      "id": "promiedos_ehebjee",
+      "local": "Manchester City",
+      "visitante": "Hull City",
+      "fechaHora": "2026-12-19T12:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "manchester-city-vs-hull-city",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 16",
+        "ganador": null,
+        "tv": "Disney+ Premium, Disney+ Estándar",
+        "estadio": "Etihad Stadium",
+        "arbitro": "Simon Hooper",
+        "infoDia": "2026-12-17"
+      }
+    },
+    {
+      "id": "promiedos_ehebjeg",
+      "local": "Leeds United",
+      "visitante": "Fulham",
+      "fechaHora": "2026-12-19T12:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "leeds-united-vs-fulham",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 16",
+        "ganador": null,
+        "tv": "Disney+ Premium, Disney+ Estándar",
+        "estadio": "Elland Road",
+        "arbitro": "P. Bankes",
+        "infoDia": "2026-12-17"
+      }
+    },
+    {
+      "id": "promiedos_ehebjfb",
+      "local": "Bournemouth",
+      "visitante": "Coventry",
+      "fechaHora": "2026-12-19T12:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "bournemouth-vs-coventry",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 16",
+        "ganador": null,
+        "tv": "Disney+ Estándar",
+        "estadio": "Vitality Stadium",
+        "arbitro": "Craig Pawson",
+        "infoDia": "2026-12-17"
+      }
+    },
+    {
+      "id": "promiedos_ehebjef",
+      "local": "Liverpool",
+      "visitante": "Tottenham",
+      "fechaHora": "2026-12-19T14:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "liverpool-vs-tottenham",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 16",
+        "ganador": null,
+        "tv": "Disney+ Estándar",
+        "estadio": "Anfield",
+        "arbitro": "Chris Kavanagh",
+        "infoDia": "2026-12-17"
+      }
+    },
+    {
+      "id": "promiedos_ehfahed",
+      "local": "Sevilla FC",
+      "visitante": "Racing de Santander",
+      "fechaHora": "2026-12-19T10:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bb",
+        "leagueName": "La Liga",
+        "country": "España",
+        "gameUrlName": "sevilla-vs-racing-santander",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "tv": " , DSports",
+        "estadio": "Estadio Ramón Sánchez Pizjuán",
+        "infoDia": "2026-12-17"
+      }
+    },
+    {
+      "id": "promiedos_ehfahec",
+      "local": "Valencia CF",
+      "visitante": "RCD Espanyol",
+      "fechaHora": "2026-12-19T12:15",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bb",
+        "leagueName": "La Liga",
+        "country": "España",
+        "gameUrlName": "valencia-vs-espanyol",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "estadio": "Estadio de Mestalla",
+        "infoDia": "2026-12-17"
+      }
+    },
+    {
+      "id": "promiedos_ehfahef",
+      "local": "Osasuna",
+      "visitante": "Villarreal CF",
+      "fechaHora": "2026-12-19T14:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bb",
+        "leagueName": "La Liga",
+        "country": "España",
+        "gameUrlName": "osasuna-vs-villarreal",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "estadio": "Estadio El Sadar",
+        "infoDia": "2026-12-17"
+      }
+    },
+    {
+      "id": "promiedos_ehfaheh",
+      "local": "FC Barcelona",
+      "visitante": "Real Sociedad",
+      "fechaHora": "2026-12-19T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bb",
+        "leagueName": "La Liga",
+        "country": "España",
+        "gameUrlName": "barcelona-vs-real-sociedad",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "estadio": "Spotify Camp Nou",
+        "infoDia": "2026-12-17"
+      }
+    },
+    {
+      "id": "promiedos_ehdcfid",
+      "local": "Sassuolo",
+      "visitante": "Parma",
+      "fechaHora": "2026-12-19T11:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bh",
+        "leagueName": "Serie A",
+        "country": "Italia",
+        "gameUrlName": "sassuolo-vs-parma",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 16",
+        "ganador": null,
+        "tv": "Disney+ Premium",
+        "estadio": "MAPEI Stadium - Città del Tricolore",
+        "arbitro": "Rosario Abisso",
+        "infoDia": "2026-12-17"
+      }
+    },
+    {
+      "id": "promiedos_ehdcfif",
+      "local": "AC Milan",
+      "visitante": "Como",
+      "fechaHora": "2026-12-19T14:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bh",
+        "leagueName": "Serie A",
+        "country": "Italia",
+        "gameUrlName": "ac-milan-vs-como",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 16",
+        "ganador": null,
+        "tv": "Disney+ Premium, Disney+ Estándar",
+        "estadio": "San Siro Stadium",
+        "arbitro": "Livio Marinelli",
+        "infoDia": "2026-12-17"
+      }
+    },
+    {
+      "id": "promiedos_ehdcfie",
+      "local": "AS Roma",
+      "visitante": "Juventus",
+      "fechaHora": "2026-12-19T16:45",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bh",
+        "leagueName": "Serie A",
+        "country": "Italia",
+        "gameUrlName": "as-roma-vs-juventus",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 16",
+        "ganador": null,
+        "tv": "Disney+ Premium, Disney+ Estándar",
+        "estadio": "Stadio Olimpico (Rome)",
+        "arbitro": "Andrea Colombo",
+        "infoDia": "2026-12-17"
       }
     }
   ],
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-16",
-    "h": "2026-12-16",
-    "bb": "2026-12-16",
-    "bh": "2026-12-16"
+    "fhc": "2026-12-17",
+    "h": "2026-12-17",
+    "bb": "2026-12-17",
+    "bh": "2026-12-17"
   },
   "apuestasCargar": [
     {
