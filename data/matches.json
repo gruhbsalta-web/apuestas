@@ -66240,7 +66240,7 @@
       "visitante": "Lazio",
       "fechaHora": "2026-12-18T14:30",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
@@ -66269,31 +66269,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "frosinone-vs-lazio",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+1'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 16",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "ESPN, ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Benito Stirpe",
         "arbitro": "Simone Sozza"
-      },
-      "foto2T": {
-        "minuto": "90+1'",
-        "enPausa": false,
-        "corners": {
-          "l": 5,
-          "v": 4
-        },
-        "tirosArco": {
-          "l": 8,
-          "v": 10
-        },
-        "atajadas": {
-          "l": 4,
-          "v": 6
-        }
       }
     },
     {
