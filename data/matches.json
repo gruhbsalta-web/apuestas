@@ -66244,7 +66244,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "tarjetas": {
           "l": 1,
@@ -66256,10 +66256,10 @@
         },
         "tirosArco": {
           "l": 5,
-          "v": 4
+          "v": 6
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 5
         }
       },
@@ -66269,15 +66269,31 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "frosinone-vs-lazio",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "50'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Benito Stirpe",
         "arbitro": "Simone Sozza"
+      },
+      "foto2T": {
+        "minuto": "50'",
+        "enPausa": false,
+        "corners": {
+          "l": 4,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 5,
+          "v": 6
+        },
+        "atajadas": {
+          "l": 3,
+          "v": 5
+        }
       }
     },
     {
