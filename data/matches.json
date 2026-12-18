@@ -66285,7 +66285,7 @@
       "local": "Lecce",
       "visitante": "Inter Milan",
       "fechaHora": "2026-12-18T16:45",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -66315,9 +66315,9 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "lecce-vs-inter-milan",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+1'",
+        "minuto": "45'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
