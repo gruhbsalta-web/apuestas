@@ -66244,7 +66244,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 4
+          "v": 6
         },
         "tarjetas": {
           "l": 2,
@@ -66255,12 +66255,12 @@
           "v": 3
         },
         "tirosArco": {
-          "l": 5,
-          "v": 7
+          "l": 6,
+          "v": 10
         },
         "atajadas": {
-          "l": 3,
-          "v": 5
+          "l": 4,
+          "v": 6
         }
       },
       "source": {
@@ -66271,7 +66271,7 @@
         "gameUrlName": "frosinone-vs-lazio",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "60'",
+        "minuto": "70'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66280,19 +66280,19 @@
         "arbitro": "Simone Sozza"
       },
       "foto2T": {
-        "minuto": "60'",
+        "minuto": "70'",
         "enPausa": false,
         "corners": {
           "l": 4,
           "v": 3
         },
         "tirosArco": {
-          "l": 5,
-          "v": 7
+          "l": 6,
+          "v": 10
         },
         "atajadas": {
-          "l": 3,
-          "v": 5
+          "l": 4,
+          "v": 6
         }
       }
     },
