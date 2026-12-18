@@ -66251,7 +66251,7 @@
           "v": 3
         },
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 3
         },
         "tirosArco": {
@@ -66271,7 +66271,7 @@
         "gameUrlName": "frosinone-vs-lazio",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "70'",
+        "minuto": "80'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66280,10 +66280,10 @@
         "arbitro": "Simone Sozza"
       },
       "foto2T": {
-        "minuto": "70'",
+        "minuto": "80'",
         "enPausa": false,
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 3
         },
         "tirosArco": {
