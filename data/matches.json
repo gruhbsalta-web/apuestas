@@ -66289,7 +66289,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 3
         },
         "tarjetas": {
@@ -66297,11 +66297,11 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
+          "l": 4,
           "v": 1
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 5
         },
         "atajadas": {
@@ -66317,7 +66317,7 @@
         "gameUrlName": "lecce-vs-inter-milan",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "48'",
+        "minuto": "58'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66326,14 +66326,14 @@
         "arbitro": "Juan Luca Sacchi"
       },
       "foto2T": {
-        "minuto": "48'",
+        "minuto": "58'",
         "enPausa": false,
         "corners": {
-          "l": 2,
+          "l": 4,
           "v": 1
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 5
         },
         "atajadas": {
