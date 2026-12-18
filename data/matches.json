@@ -66244,7 +66244,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 1,
@@ -66252,11 +66252,11 @@
         },
         "corners": {
           "l": 3,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 4,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
           "l": 2,
@@ -66271,7 +66271,7 @@
         "gameUrlName": "frosinone-vs-lazio",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "28'",
+        "minuto": "38'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
