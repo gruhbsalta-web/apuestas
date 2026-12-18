@@ -66301,12 +66301,12 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 6
         },
         "atajadas": {
           "l": 2,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -66317,7 +66317,7 @@
         "gameUrlName": "lecce-vs-inter-milan",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "68'",
+        "minuto": "78'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66326,19 +66326,19 @@
         "arbitro": "Juan Luca Sacchi"
       },
       "foto2T": {
-        "minuto": "68'",
+        "minuto": "78'",
         "enPausa": false,
         "corners": {
           "l": 5,
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 6
         },
         "atajadas": {
           "l": 2,
-          "v": 3
+          "v": 4
         }
       }
     },
