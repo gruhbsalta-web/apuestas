@@ -66290,7 +66290,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "tarjetas": {
           "l": 0,
@@ -66302,7 +66302,7 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 4
+          "v": 5
         },
         "atajadas": {
           "l": 2,
@@ -66317,7 +66317,7 @@
         "gameUrlName": "lecce-vs-inter-milan",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "36'",
+        "minuto": "45+1'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
