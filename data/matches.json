@@ -66239,28 +66239,28 @@
       "local": "Frosinone",
       "visitante": "Lazio",
       "fechaHora": "2026-12-18T14:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "tirosArco": {
-          "l": 4,
-          "v": 3
+          "l": 5,
+          "v": 4
         },
         "atajadas": {
           "l": 2,
-          "v": 4
+          "v": 5
         }
       },
       "source": {
@@ -66269,9 +66269,9 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "frosinone-vs-lazio",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "38'",
+        "minuto": "45'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
