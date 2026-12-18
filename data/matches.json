@@ -66297,16 +66297,16 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "tirosArco": {
-          "l": 1,
-          "v": 3
+          "l": 2,
+          "v": 4
         },
         "atajadas": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 2
         }
       },
       "source": {
@@ -66317,7 +66317,7 @@
         "gameUrlName": "lecce-vs-inter-milan",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "26'",
+        "minuto": "36'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
