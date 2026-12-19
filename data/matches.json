@@ -66042,7 +66042,7 @@
         "statusShort": "Prog.",
         "statusEnum": 1,
         "minuto": "",
-        "ronda": null,
+        "ronda": "Reducido - Final",
         "ganador": null,
         "tv": "LPF Premium",
         "estadio": "Estadio Abel Sastre",
@@ -66424,7 +66424,7 @@
       "visitante": "Fulham",
       "fechaHora": "2026-12-19T12:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 3,
@@ -66435,7 +66435,7 @@
           "v": 3
         },
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 1
         },
         "tirosArco": {
@@ -66453,31 +66453,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "leeds-united-vs-fulham",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+8'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 16",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Elland Road",
         "arbitro": "P. Bankes"
-      },
-      "foto2T": {
-        "minuto": "90+8'",
-        "enPausa": false,
-        "corners": {
-          "l": 4,
-          "v": 1
-        },
-        "tirosArco": {
-          "l": 7,
-          "v": 2
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 4
-        }
       }
     },
     {
@@ -66624,7 +66608,7 @@
       "visitante": "RCD Espanyol",
       "fechaHora": "2026-12-19T12:15",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
@@ -66635,15 +66619,15 @@
           "v": 1
         },
         "corners": {
-          "l": 3,
+          "l": 7,
           "v": 7
         },
         "tirosArco": {
           "l": 4,
-          "v": 5
+          "v": 6
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 4
         }
       },
@@ -66653,31 +66637,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "valencia-vs-espanyol",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "76'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 17",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio de Mestalla",
         "arbitro": "Ricardo De Burgos Bengoetxea"
-      },
-      "foto2T": {
-        "minuto": "76'",
-        "enPausa": false,
-        "corners": {
-          "l": 3,
-          "v": 7
-        },
-        "tirosArco": {
-          "l": 4,
-          "v": 5
-        },
-        "atajadas": {
-          "l": 3,
-          "v": 4
-        }
       }
     },
     {
@@ -66835,15 +66803,15 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 3
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -66853,15 +66821,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "ac-milan-vs-como",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "29'",
         "ronda": "Fecha 16",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "San Siro Stadium",
-        "arbitro": "Livio Marinelli",
-        "infoDia": "2026-12-19"
+        "arbitro": "Livio Marinelli"
       }
     },
     {
