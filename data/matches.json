@@ -66519,7 +66519,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "tarjetas": {
@@ -66528,10 +66528,10 @@
         },
         "corners": {
           "l": 7,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 5
         },
         "atajadas": {
@@ -66547,7 +66547,7 @@
         "gameUrlName": "liverpool-vs-tottenham",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "79'",
+        "minuto": "89'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66556,14 +66556,14 @@
         "arbitro": "Chris Kavanagh"
       },
       "foto2T": {
-        "minuto": "79'",
+        "minuto": "89'",
         "enPausa": false,
         "corners": {
           "l": 7,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 5
         },
         "atajadas": {
@@ -66685,12 +66685,12 @@
           "v": 5
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 6
         },
         "atajadas": {
           "l": 3,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -66701,7 +66701,7 @@
         "gameUrlName": "osasuna-vs-villarreal",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "72'",
+        "minuto": "82'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -66710,19 +66710,19 @@
         "arbitro": "Manuel Orellana"
       },
       "foto2T": {
-        "minuto": "72'",
+        "minuto": "82'",
         "enPausa": false,
         "corners": {
           "l": 2,
           "v": 5
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 6
         },
         "atajadas": {
           "l": 3,
-          "v": 3
+          "v": 4
         }
       }
     },
