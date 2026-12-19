@@ -66523,11 +66523,11 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 2,
-          "v": 2
+          "l": 4,
+          "v": 3
         },
         "corners": {
-          "l": 6,
+          "l": 7,
           "v": 3
         },
         "tirosArco": {
@@ -66547,7 +66547,7 @@
         "gameUrlName": "liverpool-vs-tottenham",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "70'",
+        "minuto": "79'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66556,10 +66556,10 @@
         "arbitro": "Chris Kavanagh"
       },
       "foto2T": {
-        "minuto": "70'",
+        "minuto": "79'",
         "enPausa": false,
         "corners": {
-          "l": 6,
+          "l": 7,
           "v": 3
         },
         "tirosArco": {
@@ -66677,20 +66677,20 @@
           "v": 3
         },
         "tarjetas": {
-          "l": 4,
-          "v": 3
+          "l": 5,
+          "v": 4
         },
         "corners": {
           "l": 2,
           "v": 5
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 6
         },
         "atajadas": {
           "l": 3,
-          "v": 2
+          "v": 3
         }
       },
       "source": {
@@ -66701,7 +66701,7 @@
         "gameUrlName": "osasuna-vs-villarreal",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "62'",
+        "minuto": "72'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -66710,19 +66710,19 @@
         "arbitro": "Manuel Orellana"
       },
       "foto2T": {
-        "minuto": "62'",
+        "minuto": "72'",
         "enPausa": false,
         "corners": {
           "l": 2,
           "v": 5
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 6
         },
         "atajadas": {
           "l": 3,
-          "v": 2
+          "v": 3
         }
       }
     },
@@ -66824,7 +66824,7 @@
       "visitante": "Como",
       "fechaHora": "2026-12-19T14:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
@@ -66853,31 +66853,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "ac-milan-vs-como",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+3'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "San Siro Stadium",
         "arbitro": "Livio Marinelli"
-      },
-      "foto2T": {
-        "minuto": "90+3'",
-        "enPausa": false,
-        "corners": {
-          "l": 7,
-          "v": 5
-        },
-        "tirosArco": {
-          "l": 4,
-          "v": 3
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 3
-        }
       }
     },
     {
@@ -67653,6 +67637,52 @@
         "ganador": null,
         "tv": " , DSports",
         "estadio": "Estadio de San Mamés",
+        "infoDia": "2026-12-19"
+      }
+    },
+    {
+      "id": "promiedos_ejcbefb",
+      "local": "River Plate",
+      "visitante": "Belgrano",
+      "fechaHora": "2026-12-19T19:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "hcif",
+        "leagueName": "Trofeo de Campeones",
+        "country": "Argentina",
+        "gameUrlName": "river-plate-vs-belgrano",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": null,
+        "ganador": null,
+        "tv": "ESPN, ESPN Premium, Disney+ Estándar, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol), Como TV, Sportdigital, Sportdigital",
+        "estadio": "Estadio Mario Alberto Kempes",
+        "arbitro": "Sebastían Zunino",
         "infoDia": "2026-12-19"
       }
     }
