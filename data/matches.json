@@ -66708,7 +66708,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 5,
@@ -66716,10 +66716,10 @@
         },
         "tirosArco": {
           "l": 7,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 4
         }
       },
@@ -66731,7 +66731,7 @@
         "gameUrlName": "barcelona-vs-real-sociedad",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "59'",
+        "minuto": "69'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -66740,7 +66740,7 @@
         "arbitro": "Francisco Hernández"
       },
       "foto2T": {
-        "minuto": "59'",
+        "minuto": "69'",
         "enPausa": false,
         "corners": {
           "l": 5,
@@ -66748,10 +66748,10 @@
         },
         "tirosArco": {
           "l": 7,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 4
         }
       }
@@ -66865,7 +66865,7 @@
           "v": 1
         },
         "corners": {
-          "l": 6,
+          "l": 7,
           "v": 2
         },
         "tirosArco": {
@@ -66885,7 +66885,7 @@
         "gameUrlName": "as-roma-vs-juventus",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "81'",
+        "minuto": "90+1'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66894,10 +66894,10 @@
         "arbitro": "Andrea Colombo"
       },
       "foto2T": {
-        "minuto": "81'",
+        "minuto": "90+1'",
         "enPausa": false,
         "corners": {
-          "l": 6,
+          "l": 7,
           "v": 2
         },
         "tirosArco": {
