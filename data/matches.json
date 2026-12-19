@@ -66377,7 +66377,7 @@
       "local": "Manchester City",
       "visitante": "Hull City",
       "fechaHora": "2026-12-19T12:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -66394,10 +66394,10 @@
         },
         "tirosArco": {
           "l": 4,
-          "v": 2
+          "v": 1
         },
         "atajadas": {
-          "l": 2,
+          "l": 1,
           "v": 3
         }
       },
@@ -66407,9 +66407,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "manchester-city-vs-hull-city",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+4'",
+        "minuto": "45'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66423,7 +66423,7 @@
       "local": "Leeds United",
       "visitante": "Fulham",
       "fechaHora": "2026-12-19T12:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -66453,9 +66453,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "leeds-united-vs-fulham",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+5'",
+        "minuto": "45'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66615,19 +66615,19 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "corners": {
           "l": 0,
-          "v": 1
+          "v": 4
         },
         "tirosArco": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         }
       },
@@ -66639,7 +66639,7 @@
         "gameUrlName": "valencia-vs-espanyol",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "32'",
+        "minuto": "42'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -66746,10 +66746,10 @@
       "visitante": "Parma",
       "fechaHora": "2026-12-19T11:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "tarjetas": {
@@ -66761,7 +66761,7 @@
           "v": 3
         },
         "tirosArco": {
-          "l": 7,
+          "l": 8,
           "v": 2
         },
         "atajadas": {
@@ -66775,31 +66775,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "sassuolo-vs-parma",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+3'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 16",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "MAPEI Stadium - Città del Tricolore",
         "arbitro": "Rosario Abisso"
-      },
-      "foto2T": {
-        "minuto": "90+3'",
-        "enPausa": false,
-        "corners": {
-          "l": 10,
-          "v": 3
-        },
-        "tirosArco": {
-          "l": 7,
-          "v": 2
-        },
-        "atajadas": {
-          "l": 1,
-          "v": 4
-        }
       }
     },
     {
