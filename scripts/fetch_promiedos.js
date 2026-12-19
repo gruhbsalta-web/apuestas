@@ -21,18 +21,21 @@ const LEAGUE_OVERRIDE = (process.env.PROMIEDOS_LEAGUES || '').split(',').map((v)
 const COUNTRY_WHITELIST = ['Argentina', 'Inglaterra', 'España', 'Italia', 'Internacional'];
 // Ligas que se siguen, agrupadas por pais. Para sumar otra liga o pais basta
 // con agregar su id de Promiedos aca (y el pais en COUNTRY_BY_LEAGUE).
-// Argentina: Liga Profesional, Primera Nacional y Copa Argentina.
+// Argentina: Liga Profesional, Primera Nacional, Copa Argentina y Trofeo de Campeones.
 // Europa (solo partidos, sin planteles): Premier League, La Liga y Serie A.
 // Internacional: Champions League y Copa Sudamericana.
-const LEAGUE_ID_INCLUDE = new Set(['hc', 'ebj', 'gea', 'h', 'bb', 'bh', 'fhc', 'dij']);
+const LEAGUE_ID_INCLUDE = new Set(['hc', 'ebj', 'gea', 'h', 'bb', 'bh', 'fhc', 'dij', 'hcif']);
 const COUNTRY_BY_LEAGUE = {
-  hc: 'Argentina', ebj: 'Argentina', gea: 'Argentina',
+  hc: 'Argentina', ebj: 'Argentina', gea: 'Argentina', hcif: 'Argentina',
   h: 'Inglaterra', bb: 'España', bh: 'Italia',
   fhc: 'Internacional', dij: 'Internacional'
 };
 // Si una liga no aparece en el menú de Promiedos (pasa con algunas copas), se agrega igual
 // con su dirección conocida.
-const LIGA_FIJA = { dij: { url_name: 'conmebol-sudamericana', name: 'Copa Sudamericana' } };
+const LIGA_FIJA = {
+  dij: { url_name: 'conmebol-sudamericana', name: 'Copa Sudamericana' },
+  hcif: { url_name: 'trofeo-de-campeones', name: 'Trofeo de Campeones' } // final única de fin de año (desde 19/12/2026)
+};
 // Ligas puntuales que no queremos aunque su pais/categoria este en la
 // whitelist: reserva/amateur argentino (no estan en las listas de equipos
 // de la app) y las copas domesticas de Inglaterra/España/Italia (de las

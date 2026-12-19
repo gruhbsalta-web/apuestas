@@ -11,7 +11,7 @@ const path = require('path');
 
 const DATA = path.join(__dirname, '..', 'data');
 const BASE = path.join(DATA, 'archivo', 'argentina');
-const LIGAS = ['hc', 'ebj', 'gea'];
+const LIGAS = ['hc', 'ebj', 'gea', 'hcif'];
 
 const leer = (f) => { try { return JSON.parse(fs.readFileSync(path.join(DATA, f), 'utf8')); } catch (e) { return null; } };
 
