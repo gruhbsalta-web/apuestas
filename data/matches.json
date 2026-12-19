@@ -66382,22 +66382,22 @@
       "stats": {
         "goles": {
           "l": 2,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 1,
           "v": 4
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 3
         },
         "tirosArco": {
           "l": 5,
-          "v": 2
+          "v": 4
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 3
         }
       },
@@ -66409,7 +66409,7 @@
         "gameUrlName": "manchester-city-vs-hull-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "77'",
+        "minuto": "89'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66418,18 +66418,18 @@
         "arbitro": "Simon Hooper"
       },
       "foto2T": {
-        "minuto": "77'",
+        "minuto": "89'",
         "enPausa": false,
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 3
         },
         "tirosArco": {
           "l": 5,
-          "v": 2
+          "v": 4
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 3
         }
       }
@@ -66443,7 +66443,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
@@ -66455,12 +66455,12 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 3,
+          "l": 6,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -66471,7 +66471,7 @@
         "gameUrlName": "leeds-united-vs-fulham",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "77'",
+        "minuto": "88'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66480,19 +66480,19 @@
         "arbitro": "P. Bankes"
       },
       "foto2T": {
-        "minuto": "77'",
+        "minuto": "88'",
         "enPausa": false,
         "corners": {
           "l": 4,
           "v": 1
         },
         "tirosArco": {
-          "l": 3,
+          "l": 6,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 3
+          "v": 4
         }
       }
     },
@@ -66506,22 +66506,22 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "corners": {
-          "l": 11,
-          "v": 1
+          "l": 14,
+          "v": 3
         },
         "tirosArco": {
           "l": 8,
-          "v": 1
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 7
         }
       },
@@ -66533,7 +66533,7 @@
         "gameUrlName": "bournemouth-vs-coventry",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "83'",
+        "minuto": "90+4'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66542,18 +66542,18 @@
         "arbitro": "Craig Pawson"
       },
       "foto2T": {
-        "minuto": "83'",
+        "minuto": "90+4'",
         "enPausa": false,
         "corners": {
-          "l": 11,
-          "v": 1
+          "l": 14,
+          "v": 3
         },
         "tirosArco": {
           "l": 8,
-          "v": 1
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 7
         }
       }
@@ -66663,20 +66663,20 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 4,
+          "l": 5,
           "v": 1
         },
         "corners": {
-          "l": 2,
-          "v": 6
+          "l": 3,
+          "v": 7
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 5
         },
         "atajadas": {
           "l": 3,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -66687,7 +66687,7 @@
         "gameUrlName": "valencia-vs-espanyol",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "63'",
+        "minuto": "75'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -66696,19 +66696,19 @@
         "arbitro": "Ricardo De Burgos Bengoetxea"
       },
       "foto2T": {
-        "minuto": "63'",
+        "minuto": "75'",
         "enPausa": false,
         "corners": {
-          "l": 2,
-          "v": 6
+          "l": 3,
+          "v": 7
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 5
         },
         "atajadas": {
           "l": 3,
-          "v": 3
+          "v": 4
         }
       }
     },
