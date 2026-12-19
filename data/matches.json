@@ -66344,14 +66344,14 @@
         },
         "corners": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -66363,7 +66363,7 @@
         "gameUrlName": "brentford-vs-newcastle-united",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "6'",
+        "minuto": "16'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
