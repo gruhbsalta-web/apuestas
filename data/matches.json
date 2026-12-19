@@ -66047,7 +66047,7 @@
         "tv": "LPF Premium",
         "estadio": "Estadio Abel Sastre",
         "arbitro": "Nazareno Arasa",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -66369,7 +66369,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Gtech Community Stadium",
         "arbitro": "Thomas Bramall",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -66415,7 +66415,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Etihad Stadium",
         "arbitro": "Simon Hooper",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -66461,7 +66461,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Elland Road",
         "arbitro": "P. Bankes",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -66507,7 +66507,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Vitality Stadium",
         "arbitro": "Craig Pawson",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -66553,7 +66553,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Anfield",
         "arbitro": "Chris Kavanagh",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -66598,7 +66598,8 @@
         "ganador": null,
         "tv": " , DSports",
         "estadio": "Estadio Ramón Sánchez Pizjuán",
-        "infoDia": "2026-12-18"
+        "arbitro": "César Soto",
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -66643,7 +66644,8 @@
         "ganador": null,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio de Mestalla",
-        "infoDia": "2026-12-18"
+        "arbitro": "Ricardo De Burgos Bengoetxea",
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -66688,7 +66690,8 @@
         "ganador": null,
         "tv": " , DSports",
         "estadio": "Estadio El Sadar",
-        "infoDia": "2026-12-18"
+        "arbitro": "Manuel Orellana",
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -66733,7 +66736,8 @@
         "ganador": null,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Spotify Camp Nou",
-        "infoDia": "2026-12-18"
+        "arbitro": "Francisco Hernández",
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -66776,10 +66780,10 @@
         "minuto": "",
         "ronda": "Fecha 16",
         "ganador": null,
-        "tv": "ESPN 2, Disney+ Premium",
+        "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "MAPEI Stadium - Città del Tricolore",
         "arbitro": "Rosario Abisso",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -66825,7 +66829,7 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "San Siro Stadium",
         "arbitro": "Livio Marinelli",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -66871,7 +66875,7 @@
         "tv": "ESPN, ESPN 3, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico (Rome)",
         "arbitro": "Andrea Colombo",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -66917,7 +66921,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadium of Light",
         "arbitro": "Andrew Madley",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -66960,10 +66964,10 @@
         "minuto": "",
         "ronda": "Fecha 16",
         "ganador": null,
-        "tv": "Disney+ Estándar",
+        "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "The City Ground",
         "arbitro": "Samuel Barrott",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -67006,10 +67010,10 @@
         "minuto": "",
         "ronda": "Fecha 16",
         "ganador": null,
-        "tv": "ESPN, Disney+ Estándar",
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "American Express Community Stadium",
         "arbitro": "Adam Herczeg",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -67055,7 +67059,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Emirates Stadium",
         "arbitro": "Jarred Gillett",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -67100,7 +67104,7 @@
         "ganador": null,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Estadio de Vallecas",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -67145,7 +67149,7 @@
         "ganador": null,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Estadio Abanca-Balaídos",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -67188,8 +67192,9 @@
         "minuto": "",
         "ronda": "Fecha 17",
         "ganador": null,
+        "tv": " , DSports",
         "estadio": "Estadio Coliseum",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -67234,7 +67239,7 @@
         "ganador": null,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio de Mendizorroza",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -67277,8 +67282,9 @@
         "minuto": "",
         "ronda": "Fecha 17",
         "ganador": null,
+        "tv": " , DSports",
         "estadio": "Estadio Abanca-Riazor",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -67324,7 +67330,7 @@
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Stadio Artemio Franchi",
         "arbitro": "Daniele Chiffi",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -67367,10 +67373,10 @@
         "minuto": "",
         "ronda": "Fecha 16",
         "ganador": null,
-        "tv": "ESPN 3, Disney+ Premium",
+        "tv": "ESPN 3, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Pierluigi Penzo",
         "arbitro": "Michael Fabbri",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -67413,10 +67419,10 @@
         "minuto": "",
         "ronda": "Fecha 16",
         "ganador": null,
-        "tv": "Disney+ Premium",
+        "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico Grande Torino",
         "arbitro": "Davide Di Marco",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -67459,10 +67465,10 @@
         "minuto": "",
         "ronda": "Fecha 16",
         "ganador": null,
-        "tv": "Disney+ Premium",
+        "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Comunale Luigi Ferraris",
         "arbitro": "D. Doveri",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
       }
     },
     {
@@ -67505,20 +67511,111 @@
         "minuto": "",
         "ronda": "Fecha 16",
         "ganador": null,
-        "tv": "Disney+ Estándar",
+        "tv": "ESPN 3, Disney+ Premium, Disney+ Estándar",
         "estadio": "New Balance Arena",
         "arbitro": "Maurizio Mariani",
-        "infoDia": "2026-12-18"
+        "infoDia": "2026-12-19"
+      }
+    },
+    {
+      "id": "promiedos_ehebjeh",
+      "local": "Chelsea",
+      "visitante": "Aston Villa",
+      "fechaHora": "2026-12-21T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "chelsea-vs-aston-villa",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 16",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Stamford Bridge",
+        "arbitro": "John Brooks",
+        "infoDia": "2026-12-19"
+      }
+    },
+    {
+      "id": "promiedos_ehfahfa",
+      "local": "Athletic Club",
+      "visitante": "Real Betis",
+      "fechaHora": "2026-12-21T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bb",
+        "leagueName": "La Liga",
+        "country": "España",
+        "gameUrlName": "athletic-bilbao-vs-real-betis",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "tv": " , DSports",
+        "estadio": "Estadio de San Mamés",
+        "infoDia": "2026-12-19"
       }
     }
   ],
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-18",
-    "h": "2026-12-18",
-    "bb": "2026-12-18",
-    "bh": "2026-12-18"
+    "fhc": "2026-12-19",
+    "h": "2026-12-19",
+    "bb": "2026-12-19",
+    "bh": "2026-12-19"
   },
   "apuestasCargar": [
     {
