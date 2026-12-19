@@ -66041,7 +66041,7 @@
         "gameUrlName": "dep.-madryn-vs-colon",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "11'",
+        "minuto": "21'",
         "ronda": "Reducido - Final",
         "ganador": null,
         "alargue": false,
@@ -66699,7 +66699,7 @@
       "local": "FC Barcelona",
       "visitante": "Real Sociedad",
       "fechaHora": "2026-12-19T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -66711,16 +66711,16 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
-          "v": 0
+          "l": 4,
+          "v": 1
         },
         "tirosArco": {
-          "l": 3,
+          "l": 6,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 4
         }
       },
       "source": {
@@ -66729,9 +66729,9 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "barcelona-vs-real-sociedad",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "42'",
+        "minuto": "45'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -66867,15 +66867,31 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "as-roma-vs-juventus",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "51'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, ESPN 3, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico (Rome)",
         "arbitro": "Andrea Colombo"
+      },
+      "foto2T": {
+        "minuto": "51'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 5
+        },
+        "atajadas": {
+          "l": 3,
+          "v": 1
+        }
       }
     },
     {
