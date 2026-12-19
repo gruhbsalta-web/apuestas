@@ -66381,19 +66381,19 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
           "l": 1,
-          "v": 3
+          "v": 4
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "atajadas": {
@@ -66409,7 +66409,7 @@
         "gameUrlName": "manchester-city-vs-hull-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "67'",
+        "minuto": "77'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66418,14 +66418,14 @@
         "arbitro": "Simon Hooper"
       },
       "foto2T": {
-        "minuto": "67'",
+        "minuto": "77'",
         "enPausa": false,
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "atajadas": {
@@ -66447,20 +66447,20 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 3
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "tirosArco": {
-          "l": 2,
-          "v": 0
+          "l": 3,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 2
+          "l": 1,
+          "v": 3
         }
       },
       "source": {
@@ -66471,7 +66471,7 @@
         "gameUrlName": "leeds-united-vs-fulham",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "67'",
+        "minuto": "77'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66480,19 +66480,19 @@
         "arbitro": "P. Bankes"
       },
       "foto2T": {
-        "minuto": "67'",
+        "minuto": "77'",
         "enPausa": false,
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "tirosArco": {
-          "l": 2,
-          "v": 0
+          "l": 3,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 2
+          "l": 1,
+          "v": 3
         }
       }
     },
@@ -66517,12 +66517,12 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 6,
+          "l": 8,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 5
+          "v": 7
         }
       },
       "source": {
@@ -66533,7 +66533,7 @@
         "gameUrlName": "bournemouth-vs-coventry",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "73'",
+        "minuto": "83'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66542,19 +66542,19 @@
         "arbitro": "Craig Pawson"
       },
       "foto2T": {
-        "minuto": "73'",
+        "minuto": "83'",
         "enPausa": false,
         "corners": {
           "l": 11,
           "v": 1
         },
         "tirosArco": {
-          "l": 6,
+          "l": 8,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 5
+          "v": 7
         }
       }
     },
@@ -66667,15 +66667,15 @@
           "v": 1
         },
         "corners": {
-          "l": 1,
-          "v": 4
+          "l": 2,
+          "v": 6
         },
         "tirosArco": {
           "l": 3,
-          "v": 3
+          "v": 5
         },
         "atajadas": {
-          "l": 1,
+          "l": 3,
           "v": 3
         }
       },
@@ -66687,7 +66687,7 @@
         "gameUrlName": "valencia-vs-espanyol",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "54'",
+        "minuto": "63'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -66696,18 +66696,18 @@
         "arbitro": "Ricardo De Burgos Bengoetxea"
       },
       "foto2T": {
-        "minuto": "54'",
+        "minuto": "63'",
         "enPausa": false,
         "corners": {
-          "l": 1,
-          "v": 4
+          "l": 2,
+          "v": 6
         },
         "tirosArco": {
           "l": 3,
-          "v": 3
+          "v": 5
         },
         "atajadas": {
-          "l": 1,
+          "l": 3,
           "v": 3
         }
       }
