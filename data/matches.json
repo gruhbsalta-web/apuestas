@@ -66336,23 +66336,23 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 1
+          "v": 3
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 0,
           "v": 4
         },
         "tirosArco": {
-          "l": 2,
-          "v": 2
+          "l": 3,
+          "v": 4
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -66363,7 +66363,7 @@
         "gameUrlName": "brentford-vs-newcastle-united",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "46'",
+        "minuto": "56'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66372,19 +66372,19 @@
         "arbitro": "Thomas Bramall"
       },
       "foto2T": {
-        "minuto": "46'",
+        "minuto": "56'",
         "enPausa": false,
         "corners": {
           "l": 0,
           "v": 4
         },
         "tirosArco": {
-          "l": 2,
-          "v": 2
+          "l": 3,
+          "v": 4
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 2
         }
       }
     },
@@ -66586,7 +66586,7 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 4,
@@ -66609,7 +66609,7 @@
         "gameUrlName": "sevilla-vs-racing-santander",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "35'",
+        "minuto": "45'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
