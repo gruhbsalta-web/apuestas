@@ -66516,7 +66516,7 @@
       "visitante": "Tottenham",
       "fechaHora": "2026-12-19T14:30",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
@@ -66528,14 +66528,14 @@
         },
         "corners": {
           "l": 7,
-          "v": 4
+          "v": 5
         },
         "tirosArco": {
           "l": 7,
-          "v": 5
+          "v": 6
         },
         "atajadas": {
-          "l": 4,
+          "l": 5,
           "v": 5
         }
       },
@@ -66545,31 +66545,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "liverpool-vs-tottenham",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "89'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 16",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Anfield",
         "arbitro": "Chris Kavanagh"
-      },
-      "foto2T": {
-        "minuto": "89'",
-        "enPausa": false,
-        "corners": {
-          "l": 7,
-          "v": 4
-        },
-        "tirosArco": {
-          "l": 7,
-          "v": 5
-        },
-        "atajadas": {
-          "l": 4,
-          "v": 5
-        }
       }
     },
     {
@@ -66701,7 +66685,7 @@
         "gameUrlName": "osasuna-vs-villarreal",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "82'",
+        "minuto": "90+2'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -66710,7 +66694,7 @@
         "arbitro": "Manuel Orellana"
       },
       "foto2T": {
-        "minuto": "82'",
+        "minuto": "90+2'",
         "enPausa": false,
         "corners": {
           "l": 2,
