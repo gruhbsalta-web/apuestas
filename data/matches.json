@@ -66527,16 +66527,16 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -66547,7 +66547,7 @@
         "gameUrlName": "liverpool-vs-tottenham",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "1'",
+        "minuto": "23'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66657,24 +66657,24 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "tarjetas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -66683,15 +66683,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "osasuna-vs-villarreal",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "22'",
         "ronda": "Fecha 17",
         "ganador": null,
+        "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio El Sadar",
-        "arbitro": "Manuel Orellana",
-        "infoDia": "2026-12-19"
+        "arbitro": "Manuel Orellana"
       }
     },
     {
@@ -66791,11 +66791,11 @@
       "local": "AC Milan",
       "visitante": "Como",
       "fechaHora": "2026-12-19T14:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -66803,16 +66803,16 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
-          "v": 3
+          "l": 3,
+          "v": 4
         },
         "tirosArco": {
-          "l": 0,
+          "l": 2,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -66821,9 +66821,9 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "ac-milan-vs-como",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "29'",
+        "minuto": "45'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
