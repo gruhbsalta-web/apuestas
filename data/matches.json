@@ -66009,7 +66009,7 @@
       "local": "Deportivo Madryn",
       "visitante": "Colón",
       "fechaHora": "2026-12-19T17:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -66039,9 +66039,9 @@
         "leagueName": "Primera Nacional",
         "country": "Argentina",
         "gameUrlName": "dep.-madryn-vs-colon",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "41'",
+        "minuto": "45'",
         "ronda": "Reducido - Final",
         "ganador": null,
         "alargue": false,
@@ -66703,7 +66703,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "tarjetas": {
@@ -66711,11 +66711,11 @@
           "v": 0
         },
         "corners": {
-          "l": 4,
-          "v": 2
+          "l": 5,
+          "v": 3
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 1
         },
         "atajadas": {
@@ -66731,7 +66731,7 @@
         "gameUrlName": "barcelona-vs-real-sociedad",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "49'",
+        "minuto": "59'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -66740,14 +66740,14 @@
         "arbitro": "Francisco Hernández"
       },
       "foto2T": {
-        "minuto": "49'",
+        "minuto": "59'",
         "enPausa": false,
         "corners": {
-          "l": 4,
-          "v": 2
+          "l": 5,
+          "v": 3
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 1
         },
         "atajadas": {
@@ -66858,7 +66858,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "tarjetas": {
           "l": 3,
@@ -66866,15 +66866,15 @@
         },
         "corners": {
           "l": 6,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
-          "l": 3,
-          "v": 7
+          "l": 4,
+          "v": 9
         },
         "atajadas": {
-          "l": 5,
-          "v": 3
+          "l": 6,
+          "v": 4
         }
       },
       "source": {
@@ -66885,7 +66885,7 @@
         "gameUrlName": "as-roma-vs-juventus",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "71'",
+        "minuto": "81'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66894,19 +66894,19 @@
         "arbitro": "Andrea Colombo"
       },
       "foto2T": {
-        "minuto": "71'",
+        "minuto": "81'",
         "enPausa": false,
         "corners": {
           "l": 6,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
-          "l": 3,
-          "v": 7
+          "l": 4,
+          "v": 9
         },
         "atajadas": {
-          "l": 5,
-          "v": 3
+          "l": 6,
+          "v": 4
         }
       }
     },
