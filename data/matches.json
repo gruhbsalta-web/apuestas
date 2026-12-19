@@ -66340,18 +66340,18 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 3
+          "v": 4
         },
         "corners": {
           "l": 3,
-          "v": 5
+          "v": 7
         },
         "tirosArco": {
           "l": 2,
-          "v": 7
+          "v": 10
         },
         "atajadas": {
-          "l": 3,
+          "l": 6,
           "v": 1
         }
       },
@@ -66363,7 +66363,7 @@
         "gameUrlName": "brentford-vs-newcastle-united",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "80'",
+        "minuto": "90'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66372,18 +66372,18 @@
         "arbitro": "Thomas Bramall"
       },
       "foto2T": {
-        "minuto": "80'",
+        "minuto": "90'",
         "enPausa": false,
         "corners": {
           "l": 3,
-          "v": 5
+          "v": 7
         },
         "tirosArco": {
           "l": 2,
-          "v": 7
+          "v": 10
         },
         "atajadas": {
-          "l": 3,
+          "l": 6,
           "v": 1
         }
       }
@@ -66590,15 +66590,15 @@
         },
         "corners": {
           "l": 4,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
-          "l": 3,
-          "v": 2
+          "l": 4,
+          "v": 3
         },
         "atajadas": {
-          "l": 2,
-          "v": 1
+          "l": 3,
+          "v": 2
         }
       },
       "source": {
@@ -66609,7 +66609,7 @@
         "gameUrlName": "sevilla-vs-racing-santander",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "49'",
+        "minuto": "59'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -66618,19 +66618,19 @@
         "arbitro": "César Soto"
       },
       "foto2T": {
-        "minuto": "49'",
+        "minuto": "59'",
         "enPausa": false,
         "corners": {
           "l": 4,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
-          "l": 3,
-          "v": 2
+          "l": 4,
+          "v": 3
         },
         "atajadas": {
-          "l": 2,
-          "v": 1
+          "l": 3,
+          "v": 2
         }
       }
     },
@@ -66789,8 +66789,8 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "tirosArco": {
           "l": 1,
@@ -66809,7 +66809,7 @@
         "gameUrlName": "sassuolo-vs-parma",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "10'",
+        "minuto": "20'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
