@@ -66041,7 +66041,7 @@
         "gameUrlName": "dep.-madryn-vs-colon",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "21'",
+        "minuto": "31'",
         "ronda": "Reducido - Final",
         "ganador": null,
         "alargue": false,
@@ -66712,7 +66712,7 @@
         },
         "corners": {
           "l": 4,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 6,
@@ -66849,16 +66849,16 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 5
         },
         "atajadas": {
           "l": 3,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -66869,7 +66869,7 @@
         "gameUrlName": "as-roma-vs-juventus",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "51'",
+        "minuto": "61'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66878,19 +66878,19 @@
         "arbitro": "Andrea Colombo"
       },
       "foto2T": {
-        "minuto": "51'",
+        "minuto": "61'",
         "enPausa": false,
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 5
         },
         "atajadas": {
           "l": 3,
-          "v": 1
+          "v": 2
         }
       }
     },
