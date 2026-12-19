@@ -66499,15 +66499,31 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "bournemouth-vs-coventry",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "49'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Vitality Stadium",
         "arbitro": "Craig Pawson"
+      },
+      "foto2T": {
+        "minuto": "49'",
+        "enPausa": false,
+        "corners": {
+          "l": 6,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 4,
+          "v": 1
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 3
+        }
       }
     },
     {
@@ -66612,10 +66628,10 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "corners": {
@@ -66627,7 +66643,7 @@
           "v": 3
         },
         "atajadas": {
-          "l": 2,
+          "l": 1,
           "v": 2
         }
       },
@@ -66639,7 +66655,7 @@
         "gameUrlName": "valencia-vs-espanyol",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "42'",
+        "minuto": "45+4'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
