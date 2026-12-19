@@ -66343,15 +66343,15 @@
           "v": 3
         },
         "corners": {
-          "l": 2,
-          "v": 4
+          "l": 3,
+          "v": 5
         },
         "tirosArco": {
           "l": 2,
-          "v": 6
+          "v": 7
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 1
         }
       },
@@ -66363,7 +66363,7 @@
         "gameUrlName": "brentford-vs-newcastle-united",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "69'",
+        "minuto": "80'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66372,18 +66372,18 @@
         "arbitro": "Thomas Bramall"
       },
       "foto2T": {
-        "minuto": "69'",
+        "minuto": "80'",
         "enPausa": false,
         "corners": {
-          "l": 2,
-          "v": 4
+          "l": 3,
+          "v": 5
         },
         "tirosArco": {
           "l": 2,
-          "v": 6
+          "v": 7
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 1
         }
       }
@@ -66586,7 +66586,7 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 4,
@@ -66607,15 +66607,31 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "sevilla-vs-racing-santander",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "49'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio Ramón Sánchez Pizjuán",
         "arbitro": "César Soto"
+      },
+      "foto2T": {
+        "minuto": "49'",
+        "enPausa": false,
+        "corners": {
+          "l": 4,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 1
+        }
       }
     },
     {
@@ -66773,16 +66789,16 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         }
       },
       "source": {
@@ -66791,15 +66807,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "sassuolo-vs-parma",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 16",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "MAPEI Stadium - Città del Tricolore",
-        "arbitro": "Rosario Abisso",
-        "infoDia": "2026-12-19"
+        "arbitro": "Rosario Abisso"
       }
     },
     {
