@@ -66386,7 +66386,7 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 1,
@@ -66409,7 +66409,7 @@
         "gameUrlName": "manchester-city-vs-hull-city",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "29'",
+        "minuto": "39'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66432,11 +66432,11 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "tirosArco": {
           "l": 1,
@@ -66455,7 +66455,7 @@
         "gameUrlName": "leeds-united-vs-fulham",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "30'",
+        "minuto": "40'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66481,7 +66481,7 @@
           "v": 1
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 0
         },
         "tirosArco": {
@@ -66501,7 +66501,7 @@
         "gameUrlName": "bournemouth-vs-coventry",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "30'",
+        "minuto": "40'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66639,7 +66639,7 @@
         "gameUrlName": "valencia-vs-espanyol",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "12'",
+        "minuto": "22'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -66753,8 +66753,8 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 1,
-          "v": 3
+          "l": 2,
+          "v": 5
         },
         "corners": {
           "l": 8,
@@ -66777,7 +66777,7 @@
         "gameUrlName": "sassuolo-vs-parma",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "72'",
+        "minuto": "82'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66786,7 +66786,7 @@
         "arbitro": "Rosario Abisso"
       },
       "foto2T": {
-        "minuto": "72'",
+        "minuto": "82'",
         "enPausa": false,
         "corners": {
           "l": 8,
