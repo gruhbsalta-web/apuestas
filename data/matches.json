@@ -66527,16 +66527,16 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -66547,7 +66547,7 @@
         "gameUrlName": "liverpool-vs-tottenham",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "33'",
+        "minuto": "36'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66670,7 +66670,7 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
           "l": 0,
@@ -66685,7 +66685,7 @@
         "gameUrlName": "osasuna-vs-villarreal",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "32'",
+        "minuto": "35'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
