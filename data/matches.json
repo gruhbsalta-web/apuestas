@@ -66545,15 +66545,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "liverpool-vs-tottenham",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "1'",
         "ronda": "Fecha 16",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Anfield",
-        "arbitro": "Chris Kavanagh",
-        "infoDia": "2026-12-19"
+        "arbitro": "Chris Kavanagh"
       }
     },
     {
