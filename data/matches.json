@@ -66336,23 +66336,23 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 3
+          "v": 4
         },
         "tarjetas": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "corners": {
-          "l": 0,
+          "l": 2,
           "v": 4
         },
         "tirosArco": {
-          "l": 3,
-          "v": 4
+          "l": 2,
+          "v": 6
         },
         "atajadas": {
-          "l": 1,
-          "v": 2
+          "l": 2,
+          "v": 1
         }
       },
       "source": {
@@ -66363,7 +66363,7 @@
         "gameUrlName": "brentford-vs-newcastle-united",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "56'",
+        "minuto": "69'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66372,19 +66372,19 @@
         "arbitro": "Thomas Bramall"
       },
       "foto2T": {
-        "minuto": "56'",
+        "minuto": "69'",
         "enPausa": false,
         "corners": {
-          "l": 0,
+          "l": 2,
           "v": 4
         },
         "tirosArco": {
-          "l": 3,
-          "v": 4
+          "l": 2,
+          "v": 6
         },
         "atajadas": {
-          "l": 1,
-          "v": 2
+          "l": 2,
+          "v": 1
         }
       }
     },
@@ -66577,7 +66577,7 @@
       "local": "Sevilla FC",
       "visitante": "Racing de Santander",
       "fechaHora": "2026-12-19T10:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -66607,7 +66607,7 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "sevilla-vs-racing-santander",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
         "minuto": "45'",
         "ronda": "Fecha 17",
