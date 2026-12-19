@@ -66014,7 +66014,7 @@
       "stats": {
         "goles": {
           "l": 3,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 0,
@@ -66041,7 +66041,7 @@
         "gameUrlName": "dep.-madryn-vs-colon",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "69'",
+        "minuto": "79'",
         "ronda": "Reducido - Final",
         "ganador": null,
         "alargue": false,
@@ -66050,7 +66050,7 @@
         "arbitro": "Nazareno Arasa"
       },
       "foto2T": {
-        "minuto": "69'",
+        "minuto": "79'",
         "enPausa": false,
         "corners": {
           "l": 0,
