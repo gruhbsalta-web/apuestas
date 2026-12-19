@@ -67606,7 +67606,7 @@
       "local": "River Plate",
       "visitante": "Belgrano",
       "fechaHora": "2026-12-19T19:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -67618,16 +67618,16 @@
           "v": 2
         },
         "corners": {
-          "l": 4,
+          "l": 6,
           "v": 2
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "atajadas": {
           "l": 2,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -67636,7 +67636,7 @@
         "leagueName": "Trofeo de Campeones",
         "country": "Argentina",
         "gameUrlName": "river-plate-vs-belgrano",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
         "minuto": "45'",
         "ronda": null,
