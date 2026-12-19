@@ -66515,7 +66515,7 @@
       "local": "Liverpool",
       "visitante": "Tottenham",
       "fechaHora": "2026-12-19T14:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -66531,12 +66531,12 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -66545,9 +66545,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "liverpool-vs-tottenham",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+1'",
+        "minuto": "45'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66653,7 +66653,7 @@
       "local": "Osasuna",
       "visitante": "Villarreal CF",
       "fechaHora": "2026-12-19T14:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -66661,8 +66661,8 @@
           "v": 3
         },
         "tarjetas": {
-          "l": 1,
-          "v": 2
+          "l": 4,
+          "v": 3
         },
         "corners": {
           "l": 2,
@@ -66670,10 +66670,10 @@
         },
         "tirosArco": {
           "l": 3,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         }
       },
@@ -66683,7 +66683,7 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "osasuna-vs-villarreal",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
         "minuto": "45'",
         "ronda": "Fecha 17",
@@ -66796,7 +66796,7 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -66808,10 +66808,10 @@
         },
         "tirosArco": {
           "l": 3,
-          "v": 1
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         }
       },
@@ -66823,7 +66823,7 @@
         "gameUrlName": "ac-milan-vs-como",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "53'",
+        "minuto": "63'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66832,7 +66832,7 @@
         "arbitro": "Livio Marinelli"
       },
       "foto2T": {
-        "minuto": "53'",
+        "minuto": "63'",
         "enPausa": false,
         "corners": {
           "l": 4,
@@ -66840,10 +66840,10 @@
         },
         "tirosArco": {
           "l": 3,
-          "v": 1
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         }
       }
