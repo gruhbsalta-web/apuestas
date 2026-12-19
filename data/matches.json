@@ -66336,10 +66336,10 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
@@ -66348,7 +66348,7 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
           "l": 1,
@@ -66363,7 +66363,7 @@
         "gameUrlName": "brentford-vs-newcastle-united",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "27'",
+        "minuto": "37'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66573,7 +66573,7 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
@@ -66591,15 +66591,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "sevilla-vs-racing-santander",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "5'",
         "ronda": "Fecha 17",
         "ganador": null,
+        "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio Ramón Sánchez Pizjuán",
-        "arbitro": "César Soto",
-        "infoDia": "2026-12-19"
+        "arbitro": "César Soto"
       }
     },
     {
