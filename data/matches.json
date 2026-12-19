@@ -66386,18 +66386,18 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 3
         },
         "tirosArco": {
           "l": 4,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 3
         }
       },
@@ -66407,15 +66407,31 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "manchester-city-vs-hull-city",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "57'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Etihad Stadium",
         "arbitro": "Simon Hooper"
+      },
+      "foto2T": {
+        "minuto": "57'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 3
+        },
+        "tirosArco": {
+          "l": 4,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 3
+        }
       }
     },
     {
@@ -66439,12 +66455,12 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -66453,15 +66469,31 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "leeds-united-vs-fulham",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "57'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Elland Road",
         "arbitro": "P. Bankes"
+      },
+      "foto2T": {
+        "minuto": "57'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 2
+        }
       }
     },
     {
@@ -66481,16 +66513,16 @@
           "v": 1
         },
         "corners": {
-          "l": 6,
-          "v": 0
+          "l": 7,
+          "v": 1
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -66501,7 +66533,7 @@
         "gameUrlName": "bournemouth-vs-coventry",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "49'",
+        "minuto": "63'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66510,19 +66542,19 @@
         "arbitro": "Craig Pawson"
       },
       "foto2T": {
-        "minuto": "49'",
+        "minuto": "63'",
         "enPausa": false,
         "corners": {
-          "l": 6,
-          "v": 0
+          "l": 7,
+          "v": 1
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 3
+          "v": 4
         }
       }
     },
@@ -66623,7 +66655,7 @@
       "local": "Valencia CF",
       "visitante": "RCD Espanyol",
       "fechaHora": "2026-12-19T12:15",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -66653,9 +66685,9 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "valencia-vs-espanyol",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+4'",
+        "minuto": "45'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
