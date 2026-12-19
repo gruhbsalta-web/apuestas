@@ -66039,15 +66039,31 @@
         "leagueName": "Primera Nacional",
         "country": "Argentina",
         "gameUrlName": "dep.-madryn-vs-colon",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "49'",
         "ronda": "Reducido - Final",
         "ganador": null,
         "alargue": false,
         "tv": "LPF Premium",
         "estadio": "Estadio Abel Sastre",
         "arbitro": "Nazareno Arasa"
+      },
+      "foto2T": {
+        "minuto": "49'",
+        "enPausa": false,
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        }
       }
     },
     {
@@ -66711,15 +66727,15 @@
           "v": 1
         },
         "corners": {
-          "l": 5,
-          "v": 3
+          "l": 6,
+          "v": 4
         },
         "tirosArco": {
           "l": 7,
-          "v": 2
+          "v": 4
         },
         "atajadas": {
-          "l": 2,
+          "l": 4,
           "v": 4
         }
       },
@@ -66731,7 +66747,7 @@
         "gameUrlName": "barcelona-vs-real-sociedad",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "69'",
+        "minuto": "79'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -66740,18 +66756,18 @@
         "arbitro": "Francisco Hernández"
       },
       "foto2T": {
-        "minuto": "69'",
+        "minuto": "79'",
         "enPausa": false,
         "corners": {
-          "l": 5,
-          "v": 3
+          "l": 6,
+          "v": 4
         },
         "tirosArco": {
           "l": 7,
-          "v": 2
+          "v": 4
         },
         "atajadas": {
-          "l": 2,
+          "l": 4,
           "v": 4
         }
       }
@@ -66854,7 +66870,7 @@
       "visitante": "Juventus",
       "fechaHora": "2026-12-19T16:45",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
@@ -66865,16 +66881,16 @@
           "v": 1
         },
         "corners": {
-          "l": 7,
-          "v": 2
+          "l": 8,
+          "v": 3
         },
         "tirosArco": {
-          "l": 4,
-          "v": 9
+          "l": 5,
+          "v": 10
         },
         "atajadas": {
-          "l": 6,
-          "v": 4
+          "l": 7,
+          "v": 5
         }
       },
       "source": {
@@ -66883,31 +66899,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "as-roma-vs-juventus",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+1'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 16",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "ESPN, ESPN 3, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico (Rome)",
         "arbitro": "Andrea Colombo"
-      },
-      "foto2T": {
-        "minuto": "90+1'",
-        "enPausa": false,
-        "corners": {
-          "l": 7,
-          "v": 2
-        },
-        "tirosArco": {
-          "l": 4,
-          "v": 9
-        },
-        "atajadas": {
-          "l": 6,
-          "v": 4
-        }
       }
     },
     {
