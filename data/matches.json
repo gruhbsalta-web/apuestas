@@ -66013,7 +66013,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "tarjetas": {
@@ -66041,7 +66041,7 @@
         "gameUrlName": "dep.-madryn-vs-colon",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "59'",
+        "minuto": "69'",
         "ronda": "Reducido - Final",
         "ganador": null,
         "alargue": false,
@@ -66050,7 +66050,7 @@
         "arbitro": "Nazareno Arasa"
       },
       "foto2T": {
-        "minuto": "59'",
+        "minuto": "69'",
         "enPausa": false,
         "corners": {
           "l": 0,
@@ -66716,7 +66716,7 @@
       "visitante": "Real Sociedad",
       "fechaHora": "2026-12-19T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 3,
@@ -66745,31 +66745,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "barcelona-vs-real-sociedad",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "89'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 17",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Spotify Camp Nou",
         "arbitro": "Francisco Hernández"
-      },
-      "foto2T": {
-        "minuto": "89'",
-        "enPausa": false,
-        "corners": {
-          "l": 6,
-          "v": 4
-        },
-        "tirosArco": {
-          "l": 7,
-          "v": 4
-        },
-        "atajadas": {
-          "l": 4,
-          "v": 4
-        }
       }
     },
     {
