@@ -66409,7 +66409,7 @@
         "gameUrlName": "manchester-city-vs-hull-city",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "19'",
+        "minuto": "29'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66439,12 +66439,12 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -66455,7 +66455,7 @@
         "gameUrlName": "leeds-united-vs-fulham",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "20'",
+        "minuto": "30'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66478,19 +66478,19 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 5,
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 1
+          "l": 1,
+          "v": 2
         }
       },
       "source": {
@@ -66501,7 +66501,7 @@
         "gameUrlName": "bournemouth-vs-coventry",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "20'",
+        "minuto": "30'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66612,7 +66612,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -66624,7 +66624,7 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
@@ -66639,7 +66639,7 @@
         "gameUrlName": "valencia-vs-espanyol",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "2'",
+        "minuto": "12'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -66749,7 +66749,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tarjetas": {
@@ -66758,10 +66758,10 @@
         },
         "corners": {
           "l": 8,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "atajadas": {
@@ -66777,7 +66777,7 @@
         "gameUrlName": "sassuolo-vs-parma",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "62'",
+        "minuto": "72'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66786,14 +66786,14 @@
         "arbitro": "Rosario Abisso"
       },
       "foto2T": {
-        "minuto": "62'",
+        "minuto": "72'",
         "enPausa": false,
         "corners": {
           "l": 8,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "atajadas": {
