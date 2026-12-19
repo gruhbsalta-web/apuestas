@@ -66716,10 +66716,10 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -66731,7 +66731,7 @@
         "gameUrlName": "barcelona-vs-real-sociedad",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "11'",
+        "minuto": "22'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -66869,7 +66869,7 @@
         "gameUrlName": "as-roma-vs-juventus",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "30'",
+        "minuto": "40'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
