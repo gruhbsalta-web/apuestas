@@ -66703,7 +66703,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
@@ -66715,7 +66715,7 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "atajadas": {
@@ -66731,7 +66731,7 @@
         "gameUrlName": "barcelona-vs-real-sociedad",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "1'",
+        "minuto": "11'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -66849,8 +66849,8 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -66869,7 +66869,7 @@
         "gameUrlName": "as-roma-vs-juventus",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "20'",
+        "minuto": "30'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
