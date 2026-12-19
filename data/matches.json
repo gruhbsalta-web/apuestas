@@ -66565,19 +66565,19 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 3
         },
         "corners": {
           "l": 6,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
-          "l": 8,
+          "l": 9,
           "v": 3
         },
         "atajadas": {
@@ -66593,7 +66593,7 @@
         "gameUrlName": "sevilla-vs-racing-santander",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "79'",
+        "minuto": "89'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -66602,14 +66602,14 @@
         "arbitro": "César Soto"
       },
       "foto2T": {
-        "minuto": "79'",
+        "minuto": "89'",
         "enPausa": false,
         "corners": {
           "l": 6,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
-          "l": 8,
+          "l": 9,
           "v": 3
         },
         "atajadas": {
@@ -66761,7 +66761,7 @@
       "local": "Sassuolo",
       "visitante": "Parma",
       "fechaHora": "2026-12-19T11:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -66773,15 +66773,15 @@
           "v": 1
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "tirosArco": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         }
       },
@@ -66791,9 +66791,9 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "sassuolo-vs-parma",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "40'",
+        "minuto": "45'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
