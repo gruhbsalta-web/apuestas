@@ -66523,7 +66523,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "corners": {
@@ -66532,10 +66532,10 @@
         },
         "tirosArco": {
           "l": 5,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 4
         }
       },
@@ -66545,15 +66545,31 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "liverpool-vs-tottenham",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "49'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Anfield",
         "arbitro": "Chris Kavanagh"
+      },
+      "foto2T": {
+        "minuto": "49'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 5,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 4
+        }
       }
     },
     {
@@ -66803,16 +66819,16 @@
           "v": 0
         },
         "corners": {
-          "l": 4,
+          "l": 6,
           "v": 4
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 3
         },
         "atajadas": {
           "l": 2,
-          "v": 2
+          "v": 3
         }
       },
       "source": {
@@ -66823,7 +66839,7 @@
         "gameUrlName": "ac-milan-vs-como",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "63'",
+        "minuto": "73'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66832,19 +66848,19 @@
         "arbitro": "Livio Marinelli"
       },
       "foto2T": {
-        "minuto": "63'",
+        "minuto": "73'",
         "enPausa": false,
         "corners": {
-          "l": 4,
+          "l": 6,
           "v": 4
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 3
         },
         "atajadas": {
           "l": 2,
-          "v": 2
+          "v": 3
         }
       }
     },
