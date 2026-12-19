@@ -66389,16 +66389,16 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 2
         }
       },
       "source": {
@@ -66409,7 +66409,7 @@
         "gameUrlName": "manchester-city-vs-hull-city",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "10'",
+        "minuto": "19'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66455,7 +66455,7 @@
         "gameUrlName": "leeds-united-vs-fulham",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "11'",
+        "minuto": "20'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66481,16 +66481,16 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
+          "l": 5,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -66501,7 +66501,7 @@
         "gameUrlName": "bournemouth-vs-coventry",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "11'",
+        "minuto": "20'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66637,15 +66637,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "valencia-vs-espanyol",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "2'",
         "ronda": "Fecha 17",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio de Mestalla",
-        "arbitro": "Ricardo De Burgos Bengoetxea",
-        "infoDia": "2026-12-19"
+        "arbitro": "Ricardo De Burgos Bengoetxea"
       }
     },
     {
@@ -66754,10 +66754,10 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 3
         },
         "corners": {
-          "l": 7,
+          "l": 8,
           "v": 2
         },
         "tirosArco": {
@@ -66777,7 +66777,7 @@
         "gameUrlName": "sassuolo-vs-parma",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "54'",
+        "minuto": "62'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -66786,10 +66786,10 @@
         "arbitro": "Rosario Abisso"
       },
       "foto2T": {
-        "minuto": "54'",
+        "minuto": "62'",
         "enPausa": false,
         "corners": {
-          "l": 7,
+          "l": 8,
           "v": 2
         },
         "tirosArco": {
