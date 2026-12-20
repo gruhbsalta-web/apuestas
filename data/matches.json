@@ -75357,23 +75357,23 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 0,
           "v": 1
         },
         "tirosArco": {
-          "l": 1,
+          "l": 3,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 3
         },
         "faltas": {
-          "l": 2,
-          "v": 0
+          "l": 4,
+          "v": 2
         }
       },
       "source": {
@@ -75384,7 +75384,7 @@
         "gameUrlName": "deportivo-la-coruna-vs-real-madrid",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "10'",
+        "minuto": "20'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75615,19 +75615,19 @@
         },
         "corners": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "faltas": {
-          "l": 2,
-          "v": 0
+          "l": 3,
+          "v": 1
         }
       },
       "source": {
@@ -75638,7 +75638,7 @@
         "gameUrlName": "atalanta-vs-napoli",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "25'",
+        "minuto": "35'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
