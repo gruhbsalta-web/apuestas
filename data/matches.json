@@ -74941,10 +74941,10 @@
       "visitante": "Crystal Palace",
       "fechaHora": "2026-12-20T11:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "tarjetas": {
@@ -74956,7 +74956,7 @@
           "v": 2
         },
         "tirosArco": {
-          "l": 4,
+          "l": 5,
           "v": 4
         },
         "atajadas": {
@@ -74964,8 +74964,8 @@
           "v": 3
         },
         "faltas": {
-          "l": 13,
-          "v": 13
+          "l": 14,
+          "v": 14
         }
       },
       "source": {
@@ -74974,9 +74974,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "sunderland-vs-crystal-palace",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "89'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -74984,26 +74984,7 @@
         "estadio": "Stadium of Light",
         "arbitro": "Andrew Madley"
       },
-      "foto2T": {
-        "minuto": "89'",
-        "enPausa": false,
-        "corners": {
-          "l": 7,
-          "v": 2
-        },
-        "tirosArco": {
-          "l": 4,
-          "v": 4
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 3
-        },
-        "faltas": {
-          "l": 13,
-          "v": 13
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehebjed",
@@ -75011,31 +74992,31 @@
       "visitante": "Everton",
       "fechaHora": "2026-12-20T11:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
           "v": 1
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 3
         },
         "corners": {
           "l": 4,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
           "l": 5,
-          "v": 1
+          "v": 3
         },
         "atajadas": {
-          "l": 0,
+          "l": 2,
           "v": 3
         },
         "faltas": {
-          "l": 12,
-          "v": 9
+          "l": 15,
+          "v": 11
         }
       },
       "source": {
@@ -75044,36 +75025,17 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "nottingham-forest-vs-everton",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "85'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 16",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "The City Ground",
         "arbitro": "Samuel Barrott"
       },
-      "foto2T": {
-        "minuto": "85'",
-        "enPausa": false,
-        "corners": {
-          "l": 4,
-          "v": 2
-        },
-        "tirosArco": {
-          "l": 5,
-          "v": 1
-        },
-        "atajadas": {
-          "l": 0,
-          "v": 3
-        },
-        "faltas": {
-          "l": 12,
-          "v": 9
-        }
-      }
+      "faltasChequeo": "2026-12-20T15:58:51.269Z"
     },
     {
       "id": "promiedos_ehebjei",
@@ -75081,7 +75043,7 @@
       "visitante": "Ipswich",
       "fechaHora": "2026-12-20T11:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 4,
@@ -75114,36 +75076,17 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "brighton-vs-ipswich",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 16",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "American Express Community Stadium",
         "arbitro": "Adam Herczeg"
       },
-      "foto2T": {
-        "minuto": "90'",
-        "enPausa": false,
-        "corners": {
-          "l": 13,
-          "v": 1
-        },
-        "tirosArco": {
-          "l": 10,
-          "v": 4
-        },
-        "atajadas": {
-          "l": 4,
-          "v": 6
-        },
-        "faltas": {
-          "l": 4,
-          "v": 6
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehebjfa",
@@ -75259,24 +75202,24 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "corners": {
           "l": 2,
-          "v": 2
+          "v": 5
         },
         "tirosArco": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "faltas": {
-          "l": 4,
-          "v": 2
+          "l": 6,
+          "v": 3
         }
       },
       "source": {
@@ -75287,7 +75230,7 @@
         "gameUrlName": "celta-vigo-vs-atletico-madrid",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "34'",
+        "minuto": "44'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75503,7 +75446,7 @@
       "visitante": "Monza",
       "fechaHora": "2026-12-20T11:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
@@ -75518,16 +75461,16 @@
           "v": 3
         },
         "tirosArco": {
-          "l": 2,
-          "v": 3
+          "l": 3,
+          "v": 4
         },
         "atajadas": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 2
         },
         "faltas": {
-          "l": 2,
-          "v": 6
+          "l": 4,
+          "v": 7
         }
       },
       "source": {
@@ -75536,36 +75479,17 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "venezia-vs-monza",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 16",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "ESPN 3, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Pierluigi Penzo",
         "arbitro": "Michael Fabbri"
       },
-      "foto2T": {
-        "minuto": "90'",
-        "enPausa": false,
-        "corners": {
-          "l": 2,
-          "v": 3
-        },
-        "tirosArco": {
-          "l": 2,
-          "v": 3
-        },
-        "atajadas": {
-          "l": 1,
-          "v": 1
-        },
-        "faltas": {
-          "l": 2,
-          "v": 6
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehdcfic",
@@ -75573,26 +75497,26 @@
       "visitante": "Cagliari",
       "fechaHora": "2026-12-20T11:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
           "v": 0
         },
         "tarjetas": {
-          "l": 4,
+          "l": 5,
           "v": 1
         },
         "corners": {
           "l": 6,
-          "v": 5
+          "v": 6
         },
         "tirosArco": {
           "l": 5,
-          "v": 2
+          "v": 5
         },
         "atajadas": {
-          "l": 2,
+          "l": 5,
           "v": 4
         },
         "faltas": {
@@ -75606,36 +75530,17 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "torino-vs-cagliari",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "89'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 16",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico Grande Torino",
         "arbitro": "Davide Di Marco"
       },
-      "foto2T": {
-        "minuto": "89'",
-        "enPausa": false,
-        "corners": {
-          "l": 6,
-          "v": 5
-        },
-        "tirosArco": {
-          "l": 5,
-          "v": 2
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 4
-        },
-        "faltas": {
-          "l": 14,
-          "v": 11
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehdcfih",
