@@ -75615,7 +75615,7 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -75636,15 +75636,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "atalanta-vs-napoli",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "5'",
         "ronda": "Fecha 16",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 3, Disney+ Premium, Disney+ Estándar",
         "estadio": "New Balance Arena",
-        "arbitro": "Maurizio Mariani",
-        "infoDia": "2026-12-20"
+        "arbitro": "Maurizio Mariani"
       }
     },
     {
