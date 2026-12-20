@@ -75097,7 +75097,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "tarjetas": {
@@ -75109,7 +75109,7 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 5,
+          "l": 6,
           "v": 3
         },
         "atajadas": {
@@ -75117,8 +75117,8 @@
           "v": 3
         },
         "faltas": {
-          "l": 4,
-          "v": 4
+          "l": 5,
+          "v": 5
         }
       },
       "source": {
@@ -75127,15 +75127,35 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "arsenal-vs-manchester-united",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "51'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Emirates Stadium",
         "arbitro": "Jarred Gillett"
+      },
+      "foto2T": {
+        "minuto": "51'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 6,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 3
+        },
+        "faltas": {
+          "l": 5,
+          "v": 5
+        }
       }
     },
     {
@@ -75253,7 +75273,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
@@ -75269,7 +75289,7 @@
           "v": 0
         },
         "faltas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -75279,15 +75299,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "getafe-vs-levante",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "9'",
         "ronda": "Fecha 17",
         "ganador": null,
+        "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio Coliseum",
-        "arbitro": "José Luis Munuera Montero",
-        "infoDia": "2026-12-20"
+        "arbitro": "José Luis Munuera Montero"
       }
     },
     {
@@ -75307,20 +75327,20 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "faltas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         }
       },
       "source": {
@@ -75329,15 +75349,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "alaves-vs-elche",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "9'",
         "ronda": "Fecha 17",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio de Mendizorroza",
-        "arbitro": "José Sánchez",
-        "infoDia": "2026-12-20"
+        "arbitro": "José Sánchez"
       }
     },
     {
@@ -75560,7 +75580,7 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "tirosArco": {
@@ -75572,8 +75592,8 @@
           "v": 1
         },
         "faltas": {
-          "l": 4,
-          "v": 2
+          "l": 7,
+          "v": 3
         }
       },
       "source": {
@@ -75584,7 +75604,7 @@
         "gameUrlName": "genoa-vs-udinese",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "29'",
+        "minuto": "40'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
