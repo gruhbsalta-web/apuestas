@@ -75556,24 +75556,24 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "faltas": {
           "l": 4,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -75584,7 +75584,7 @@
         "gameUrlName": "genoa-vs-udinese",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "19'",
+        "minuto": "29'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
