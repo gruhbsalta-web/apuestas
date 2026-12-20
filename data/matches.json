@@ -74949,23 +74949,23 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 6,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 4
         },
         "atajadas": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "faltas": {
-          "l": 11,
-          "v": 11
+          "l": 12,
+          "v": 12
         }
       },
       "source": {
@@ -74976,7 +74976,7 @@
         "gameUrlName": "sunderland-vs-crystal-palace",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "68'",
+        "minuto": "79'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -74985,23 +74985,23 @@
         "arbitro": "Andrew Madley"
       },
       "foto2T": {
-        "minuto": "68'",
+        "minuto": "79'",
         "enPausa": false,
         "corners": {
           "l": 6,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 4
         },
         "atajadas": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "faltas": {
-          "l": 11,
-          "v": 11
+          "l": 12,
+          "v": 12
         }
       }
     },
@@ -75015,10 +75015,10 @@
       "stats": {
         "goles": {
           "l": 2,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 3
         },
         "corners": {
@@ -75034,7 +75034,7 @@
           "v": 3
         },
         "faltas": {
-          "l": 9,
+          "l": 10,
           "v": 8
         }
       },
@@ -75046,7 +75046,7 @@
         "gameUrlName": "nottingham-forest-vs-everton",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "65'",
+        "minuto": "75'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75055,7 +75055,7 @@
         "arbitro": "Samuel Barrott"
       },
       "foto2T": {
-        "minuto": "65'",
+        "minuto": "75'",
         "enPausa": false,
         "corners": {
           "l": 4,
@@ -75070,7 +75070,7 @@
           "v": 3
         },
         "faltas": {
-          "l": 9,
+          "l": 10,
           "v": 8
         }
       }
@@ -75093,15 +75093,15 @@
         },
         "corners": {
           "l": 9,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
-          "l": 7,
-          "v": 3
+          "l": 8,
+          "v": 4
         },
         "atajadas": {
-          "l": 3,
-          "v": 4
+          "l": 4,
+          "v": 5
         },
         "faltas": {
           "l": 3,
@@ -75116,7 +75116,7 @@
         "gameUrlName": "brighton-vs-ipswich",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "69'",
+        "minuto": "79'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75125,19 +75125,19 @@
         "arbitro": "Adam Herczeg"
       },
       "foto2T": {
-        "minuto": "69'",
+        "minuto": "79'",
         "enPausa": false,
         "corners": {
           "l": 9,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
-          "l": 7,
-          "v": 3
+          "l": 8,
+          "v": 4
         },
         "atajadas": {
-          "l": 3,
-          "v": 4
+          "l": 4,
+          "v": 5
         },
         "faltas": {
           "l": 3,
@@ -75263,20 +75263,20 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 2
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "faltas": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 1
         }
       },
       "source": {
@@ -75287,7 +75287,7 @@
         "gameUrlName": "celta-vigo-vs-atletico-madrid",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "14'",
+        "minuto": "24'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75514,20 +75514,20 @@
           "v": 2
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 3
         },
         "tirosArco": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "faltas": {
           "l": 1,
-          "v": 3
+          "v": 5
         }
       },
       "source": {
@@ -75538,7 +75538,7 @@
         "gameUrlName": "venezia-vs-monza",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "70'",
+        "minuto": "80'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75547,23 +75547,23 @@
         "arbitro": "Michael Fabbri"
       },
       "foto2T": {
-        "minuto": "70'",
+        "minuto": "80'",
         "enPausa": false,
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 3
         },
         "tirosArco": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "faltas": {
           "l": 1,
-          "v": 3
+          "v": 5
         }
       }
     },
@@ -75585,7 +75585,7 @@
         },
         "corners": {
           "l": 6,
-          "v": 4
+          "v": 5
         },
         "tirosArco": {
           "l": 5,
@@ -75596,8 +75596,8 @@
           "v": 4
         },
         "faltas": {
-          "l": 7,
-          "v": 6
+          "l": 10,
+          "v": 7
         }
       },
       "source": {
@@ -75608,7 +75608,7 @@
         "gameUrlName": "torino-vs-cagliari",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "68'",
+        "minuto": "79'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75617,11 +75617,11 @@
         "arbitro": "Davide Di Marco"
       },
       "foto2T": {
-        "minuto": "68'",
+        "minuto": "79'",
         "enPausa": false,
         "corners": {
           "l": 6,
-          "v": 4
+          "v": 5
         },
         "tirosArco": {
           "l": 5,
@@ -75632,8 +75632,8 @@
           "v": 4
         },
         "faltas": {
-          "l": 7,
-          "v": 6
+          "l": 10,
+          "v": 7
         }
       }
     },
