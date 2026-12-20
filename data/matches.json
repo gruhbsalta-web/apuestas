@@ -75360,7 +75360,7 @@
           "v": 1
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 3
         },
         "tirosArco": {
@@ -75372,8 +75372,8 @@
           "v": 5
         },
         "faltas": {
-          "l": 4,
-          "v": 2
+          "l": 7,
+          "v": 3
         }
       },
       "source": {
@@ -75384,7 +75384,7 @@
         "gameUrlName": "deportivo-la-coruna-vs-real-madrid",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "30'",
+        "minuto": "40'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75602,12 +75602,12 @@
       "local": "Atalanta",
       "visitante": "Napoli",
       "fechaHora": "2026-12-20T16:45",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 0,
@@ -75615,19 +75615,19 @@
         },
         "corners": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
           "l": 3,
-          "v": 2
+          "v": 4
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "faltas": {
           "l": 4,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -75636,7 +75636,7 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "atalanta-vs-napoli",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
         "minuto": "45'",
         "ronda": "Fecha 16",
