@@ -67610,19 +67610,19 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 3,
+          "l": 4,
           "v": 0
         },
         "tarjetas": {
           "l": 2,
-          "v": 4
+          "v": 5
         },
         "corners": {
           "l": 6,
-          "v": 4
+          "v": 5
         },
         "tirosArco": {
-          "l": 8,
+          "l": 9,
           "v": 4
         },
         "atajadas": {
@@ -67638,7 +67638,7 @@
         "gameUrlName": "river-plate-vs-belgrano",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "76'",
+        "minuto": "85'",
         "ronda": null,
         "ganador": null,
         "alargue": false,
@@ -67647,14 +67647,14 @@
         "arbitro": "Sebastían Zunino"
       },
       "foto2T": {
-        "minuto": "76'",
+        "minuto": "85'",
         "enPausa": false,
         "corners": {
           "l": 6,
-          "v": 4
+          "v": 5
         },
         "tirosArco": {
-          "l": 8,
+          "l": 9,
           "v": 4
         },
         "atajadas": {
