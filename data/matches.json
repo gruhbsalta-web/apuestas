@@ -75097,7 +75097,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -75109,7 +75109,7 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
@@ -75118,7 +75118,7 @@
         },
         "faltas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -75127,15 +75127,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "arsenal-vs-manchester-united",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 16",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Emirates Stadium",
-        "arbitro": "Jarred Gillett",
-        "infoDia": "2026-12-20"
+        "arbitro": "Jarred Gillett"
       }
     },
     {
@@ -75206,7 +75206,7 @@
           "v": 0
         },
         "corners": {
-          "l": 2,
+          "l": 4,
           "v": 6
         },
         "tirosArco": {
@@ -75218,8 +75218,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 6,
-          "v": 4
+          "l": 10,
+          "v": 5
         }
       },
       "source": {
@@ -75230,7 +75230,7 @@
         "gameUrlName": "celta-vigo-vs-atletico-madrid",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "55'",
+        "minuto": "66'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75239,10 +75239,10 @@
         "arbitro": "Juan Martínez"
       },
       "foto2T": {
-        "minuto": "55'",
+        "minuto": "66'",
         "enPausa": false,
         "corners": {
-          "l": 2,
+          "l": 4,
           "v": 6
         },
         "tirosArco": {
@@ -75254,8 +75254,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 6,
-          "v": 4
+          "l": 10,
+          "v": 5
         }
       }
     },
