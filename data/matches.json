@@ -75356,24 +75356,24 @@
           "v": 3
         },
         "tarjetas": {
-          "l": 0,
-          "v": 1
+          "l": 3,
+          "v": 2
         },
         "corners": {
           "l": 4,
-          "v": 5
+          "v": 6
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 6
         },
         "atajadas": {
           "l": 3,
-          "v": 6
+          "v": 7
         },
         "faltas": {
-          "l": 11,
-          "v": 8
+          "l": 16,
+          "v": 9
         }
       },
       "source": {
@@ -75384,7 +75384,7 @@
         "gameUrlName": "deportivo-la-coruna-vs-real-madrid",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "82'",
+        "minuto": "90+2'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75393,23 +75393,23 @@
         "arbitro": "Javier Alberola"
       },
       "foto2T": {
-        "minuto": "82'",
+        "minuto": "90+2'",
         "enPausa": false,
         "corners": {
           "l": 4,
-          "v": 5
+          "v": 6
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 6
         },
         "atajadas": {
           "l": 3,
-          "v": 6
+          "v": 7
         },
         "faltas": {
-          "l": 11,
-          "v": 8
+          "l": 16,
+          "v": 9
         }
       }
     },
