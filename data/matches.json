@@ -73084,12 +73084,12 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 2
         },
         "corners": {
-          "l": 2,
-          "v": 1
+          "l": 4,
+          "v": 2
         },
         "tirosArco": {
           "l": 2,
@@ -73100,8 +73100,8 @@
           "v": 1
         },
         "faltas": {
-          "l": 2,
-          "v": 1
+          "l": 4,
+          "v": 2
         }
       },
       "source": {
@@ -73112,7 +73112,7 @@
         "gameUrlName": "rayo-vallecano-vs-malaga",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "31'",
+        "minuto": "43'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
