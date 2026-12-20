@@ -74949,7 +74949,7 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "corners": {
           "l": 0,
@@ -74964,8 +74964,8 @@
           "v": 0
         },
         "faltas": {
-          "l": 4,
-          "v": 7
+          "l": 5,
+          "v": 9
         }
       },
       "source": {
@@ -74976,7 +74976,7 @@
         "gameUrlName": "sunderland-vs-crystal-palace",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "34'",
+        "minuto": "45'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -74994,19 +74994,19 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "corners": {
           "l": 3,
           "v": 1
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "atajadas": {
@@ -75015,7 +75015,7 @@
         },
         "faltas": {
           "l": 5,
-          "v": 2
+          "v": 5
         }
       },
       "source": {
@@ -75026,7 +75026,7 @@
         "gameUrlName": "nottingham-forest-vs-everton",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "34'",
+        "minuto": "45'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75044,28 +75044,28 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
           "l": 0,
-          "v": 1
+          "v": 0
         },
         "corners": {
-          "l": 5,
+          "l": 0,
           "v": 0
         },
         "tirosArco": {
-          "l": 3,
-          "v": 1
+          "l": 0,
+          "v": 0
         },
         "atajadas": {
-          "l": 1,
-          "v": 3
+          "l": 0,
+          "v": 0
         },
         "faltas": {
           "l": 0,
-          "v": 2
+          "v": 0
         }
       },
       "source": {
@@ -75076,13 +75076,10 @@
         "gameUrlName": "brighton-vs-ipswich",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "33'",
+        "minuto": "40'",
         "ronda": "Fecha 16",
         "ganador": null,
-        "alargue": false,
-        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
-        "estadio": "American Express Community Stadium",
-        "arbitro": "Adam Herczeg"
+        "alargue": false
       }
     },
     {
@@ -75145,27 +75142,27 @@
       "stats": {
         "goles": {
           "l": 3,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 2,
           "v": 2
         },
         "corners": {
-          "l": 7,
-          "v": 5
+          "l": 12,
+          "v": 6
         },
         "tirosArco": {
-          "l": 7,
-          "v": 3
+          "l": 8,
+          "v": 4
         },
         "atajadas": {
           "l": 2,
-          "v": 4
+          "v": 5
         },
         "faltas": {
           "l": 5,
-          "v": 2
+          "v": 5
         }
       },
       "source": {
@@ -75176,7 +75173,7 @@
         "gameUrlName": "rayo-vallecano-vs-malaga",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "74'",
+        "minuto": "87'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75185,23 +75182,23 @@
         "arbitro": "Adrián Cordero"
       },
       "foto2T": {
-        "minuto": "74'",
+        "minuto": "87'",
         "enPausa": false,
         "corners": {
-          "l": 7,
-          "v": 5
+          "l": 12,
+          "v": 6
         },
         "tirosArco": {
-          "l": 7,
-          "v": 3
+          "l": 8,
+          "v": 4
         },
         "atajadas": {
           "l": 2,
-          "v": 4
+          "v": 5
         },
         "faltas": {
           "l": 5,
-          "v": 2
+          "v": 5
         }
       }
     },
@@ -75461,7 +75458,7 @@
       "local": "Venezia",
       "visitante": "Monza",
       "fechaHora": "2026-12-20T11:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -75469,8 +75466,8 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "corners": {
           "l": 0,
@@ -75486,7 +75483,7 @@
         },
         "faltas": {
           "l": 1,
-          "v": 1
+          "v": 3
         }
       },
       "source": {
@@ -75495,9 +75492,9 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "venezia-vs-monza",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "32'",
+        "minuto": "45'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75523,19 +75520,19 @@
           "v": 1
         },
         "corners": {
-          "l": 1,
+          "l": 3,
           "v": 1
         },
         "tirosArco": {
-          "l": 2,
+          "l": 4,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 3
         },
         "faltas": {
-          "l": 3,
+          "l": 4,
           "v": 4
         }
       },
@@ -75547,7 +75544,7 @@
         "gameUrlName": "torino-vs-cagliari",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "32'",
+        "minuto": "45+2'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
