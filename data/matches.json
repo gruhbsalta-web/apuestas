@@ -70857,7 +70857,7 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 3,
@@ -70865,19 +70865,19 @@
         },
         "corners": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 5,
-          "v": 1
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 4
         },
         "faltas": {
-          "l": 7,
-          "v": 5
+          "l": 9,
+          "v": 6
         }
       },
       "source": {
@@ -70886,15 +70886,35 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "fiorentina-vs-bologna",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "51'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Stadio Artemio Franchi",
         "arbitro": "Daniele Chiffi"
+      },
+      "foto2T": {
+        "minuto": "51'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 5,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 4
+        },
+        "faltas": {
+          "l": 9,
+          "v": 6
+        }
       }
     },
     {
