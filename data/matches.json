@@ -75102,23 +75102,23 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "tirosArco": {
           "l": 6,
-          "v": 4
+          "v": 5
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "faltas": {
-          "l": 6,
-          "v": 8
+          "l": 8,
+          "v": 10
         }
       },
       "source": {
@@ -75129,7 +75129,7 @@
         "gameUrlName": "arsenal-vs-manchester-united",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "61'",
+        "minuto": "70'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75138,23 +75138,23 @@
         "arbitro": "Jarred Gillett"
       },
       "foto2T": {
-        "minuto": "61'",
+        "minuto": "70'",
         "enPausa": false,
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "tirosArco": {
           "l": 6,
-          "v": 4
+          "v": 5
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "faltas": {
-          "l": 6,
-          "v": 8
+          "l": 8,
+          "v": 10
         }
       }
     },
@@ -75273,11 +75273,11 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
@@ -75289,8 +75289,8 @@
           "v": 0
         },
         "faltas": {
-          "l": 2,
-          "v": 1
+          "l": 5,
+          "v": 2
         }
       },
       "source": {
@@ -75301,7 +75301,7 @@
         "gameUrlName": "getafe-vs-levante",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "19'",
+        "minuto": "29'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75331,16 +75331,16 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 2,
+          "l": 4,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 2
+          "v": 4
         },
         "faltas": {
           "l": 5,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -75351,7 +75351,7 @@
         "gameUrlName": "alaves-vs-elche",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "19'",
+        "minuto": "29'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
