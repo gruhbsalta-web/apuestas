@@ -1639,6 +1639,10 @@
         "atajadas": {
           "l": 9,
           "v": 6
+        },
+        "faltas": {
+          "l": 13,
+          "v": 8
         }
       },
       "source": {
@@ -1650,7 +1654,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": null
+        "ronda": null,
+        "tv": "TyC Sports, TyC Sports Play",
+        "estadio": "Estadio Florencio Sola",
+        "arbitro": "C. Gareano"
       }
     },
     {
@@ -1680,6 +1687,10 @@
         "atajadas": {
           "l": 3,
           "v": 0
+        },
+        "faltas": {
+          "l": 17,
+          "v": 12
         }
       },
       "source": {
@@ -1691,7 +1702,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": null
+        "ronda": null,
+        "tv": "TyC Sports, TyC Sports Play",
+        "estadio": "Estadio Norberto Tito Tomaghello",
+        "arbitro": "Maximiliano Ramírez"
       }
     },
     {
@@ -1721,6 +1735,10 @@
         "atajadas": {
           "l": 2,
           "v": 3
+        },
+        "faltas": {
+          "l": 13,
+          "v": 4
         }
       },
       "source": {
@@ -1753,7 +1771,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "corners": {
@@ -1767,6 +1785,10 @@
         "atajadas": {
           "l": 3,
           "v": 1
+        },
+        "faltas": {
+          "l": 7,
+          "v": 13
         }
       },
       "source": {
@@ -1813,6 +1835,10 @@
         "atajadas": {
           "l": 6,
           "v": 3
+        },
+        "faltas": {
+          "l": 14,
+          "v": 16
         }
       },
       "source": {
@@ -10639,6 +10665,10 @@
         "atajadas": {
           "l": 2,
           "v": 5
+        },
+        "faltas": {
+          "l": 6,
+          "v": 14
         }
       },
       "source": {
@@ -10648,7 +10678,10 @@
         "country": "Argentina",
         "gameUrlName": "belgrano-vs-defensa-y-justicia",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Julio César Villagra",
+        "arbitro": "Fernando Espinoza"
       }
     },
     {
@@ -10678,6 +10711,10 @@
         "atajadas": {
           "l": 2,
           "v": 1
+        },
+        "faltas": {
+          "l": 13,
+          "v": 13
         }
       },
       "source": {
@@ -10687,7 +10724,10 @@
         "country": "Argentina",
         "gameUrlName": "river-plate-vs-velez-sarsfield",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Monumental",
+        "arbitro": "Darío Herrera"
       }
     },
     {
@@ -10717,6 +10757,10 @@
         "atajadas": {
           "l": 1,
           "v": 4
+        },
+        "faltas": {
+          "l": 11,
+          "v": 9
         }
       },
       "source": {
@@ -10726,7 +10770,10 @@
         "country": "Argentina",
         "gameUrlName": "racing-club-vs-boca-juniors",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Presidente Juan Domingo Perón",
+        "arbitro": "Nicolás Ramírez"
       }
     },
     {
@@ -10756,6 +10803,10 @@
         "atajadas": {
           "l": 1,
           "v": 0
+        },
+        "faltas": {
+          "l": 12,
+          "v": 14
         }
       },
       "source": {
@@ -10765,7 +10816,10 @@
         "country": "Argentina",
         "gameUrlName": "tigre-vs-central-cordoba-sde",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Jose Dellagiovanna",
+        "arbitro": "Pablo Echavarría"
       }
     },
     {
@@ -10795,6 +10849,10 @@
         "atajadas": {
           "l": 3,
           "v": 7
+        },
+        "faltas": {
+          "l": 8,
+          "v": 7
         }
       },
       "source": {
@@ -10804,7 +10862,10 @@
         "country": "Argentina",
         "gameUrlName": "lanus-vs-argentinos-juniors",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Ciudad de Lanús",
+        "arbitro": "Sebastían Zunino"
       }
     },
     {
@@ -10820,8 +10881,8 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 3,
-          "v": 6
+          "l": 4,
+          "v": 7
         },
         "corners": {
           "l": 1,
@@ -10834,6 +10895,10 @@
         "atajadas": {
           "l": 9,
           "v": 1
+        },
+        "faltas": {
+          "l": 15,
+          "v": 14
         }
       },
       "source": {
@@ -10843,7 +10908,10 @@
         "country": "Argentina",
         "gameUrlName": "talleres-cordoba-vs-rosario-central",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Mario Alberto Kempes",
+        "arbitro": "Sebastián Nicolás Martínez"
       }
     },
     {
@@ -10873,6 +10941,10 @@
         "atajadas": {
           "l": 5,
           "v": 1
+        },
+        "faltas": {
+          "l": 10,
+          "v": 11
         }
       },
       "source": {
@@ -10882,7 +10954,10 @@
         "country": "Argentina",
         "gameUrlName": "union-santa-fe-vs-sarmiento-junin",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "tv": "ESPN Premium",
+        "estadio": "15 de Abril",
+        "arbitro": "Pablo Echavarría"
       }
     },
     {
@@ -10912,6 +10987,10 @@
         "atajadas": {
           "l": 2,
           "v": 3
+        },
+        "faltas": {
+          "l": 8,
+          "v": 15
         }
       },
       "source": {
@@ -10921,7 +11000,10 @@
         "country": "Argentina",
         "gameUrlName": "boca-juniors-vs-lanus",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Alberto José Armando",
+        "arbitro": "Pablo Dóvalo"
       }
     },
     {
@@ -10938,7 +11020,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 2,
@@ -10951,6 +11033,10 @@
         "atajadas": {
           "l": 4,
           "v": 2
+        },
+        "faltas": {
+          "l": 14,
+          "v": 9
         }
       },
       "source": {
@@ -10960,7 +11046,10 @@
         "country": "Argentina",
         "gameUrlName": "riestra-vs-velez-sarsfield",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Guillermo Laza",
+        "arbitro": "Nazareno Arasa"
       }
     },
     {
@@ -10977,7 +11066,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 3
+          "v": 4
         },
         "corners": {
           "l": 10,
@@ -10990,6 +11079,10 @@
         "atajadas": {
           "l": 1,
           "v": 6
+        },
+        "faltas": {
+          "l": 13,
+          "v": 12
         }
       },
       "source": {
@@ -10999,7 +11092,10 @@
         "country": "Argentina",
         "gameUrlName": "rosario-central-vs-gimnasia-la-plata",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Gigante de Arroyito",
+        "arbitro": "Darío Herrera"
       }
     },
     {
@@ -11029,6 +11125,10 @@
         "atajadas": {
           "l": 0,
           "v": 1
+        },
+        "faltas": {
+          "l": 12,
+          "v": 17
         }
       },
       "source": {
@@ -11038,7 +11138,10 @@
         "country": "Argentina",
         "gameUrlName": "huracan-vs-estudiantes-rio-cuarto",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Tomás Adolfo Ducó",
+        "arbitro": "Yael Falcón Pérez"
       }
     },
     {
@@ -11068,6 +11171,10 @@
         "atajadas": {
           "l": 3,
           "v": 2
+        },
+        "faltas": {
+          "l": 12,
+          "v": 8
         }
       },
       "source": {
@@ -11077,7 +11184,10 @@
         "country": "Argentina",
         "gameUrlName": "atletico-tucuman-vs-belgrano",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Monumental Presidente José Fierro",
+        "arbitro": "Sebastián Nicolás Martínez"
       }
     },
     {
@@ -11107,6 +11217,10 @@
         "atajadas": {
           "l": 4,
           "v": 5
+        },
+        "faltas": {
+          "l": 9,
+          "v": 11
         }
       },
       "source": {
@@ -11116,7 +11230,10 @@
         "country": "Argentina",
         "gameUrlName": "talleres-cordoba-vs-central-cordoba-sde",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "tv": "ESPN, ESPN Premium",
+        "estadio": "Estadio Mario Alberto Kempes",
+        "arbitro": "Nicolás Ramírez"
       }
     },
     {
@@ -11146,6 +11263,10 @@
         "atajadas": {
           "l": 5,
           "v": 3
+        },
+        "faltas": {
+          "l": 9,
+          "v": 13
         }
       },
       "source": {
@@ -11155,7 +11276,10 @@
         "country": "Argentina",
         "gameUrlName": "banfield-vs-river-plate",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Florencio Sola",
+        "arbitro": "Leandro Rey Hilfer"
       }
     },
     {
@@ -11185,6 +11309,10 @@
         "atajadas": {
           "l": 1,
           "v": 5
+        },
+        "faltas": {
+          "l": 7,
+          "v": 13
         }
       },
       "source": {
@@ -11194,7 +11322,10 @@
         "country": "Argentina",
         "gameUrlName": "argentinos-juniors-vs-aldosivi",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Diego Armando Maradona",
+        "arbitro": "Luis Lobo Medina"
       }
     },
     {
@@ -11224,6 +11355,10 @@
         "atajadas": {
           "l": 1,
           "v": 4
+        },
+        "faltas": {
+          "l": 7,
+          "v": 15
         }
       },
       "source": {
@@ -11233,7 +11368,10 @@
         "country": "Argentina",
         "gameUrlName": "independiente-vs-gimnasia-mendoza",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Libertadores de América",
+        "arbitro": "Sebastían Zunino"
       }
     },
     {
@@ -11249,7 +11387,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "corners": {
@@ -11263,6 +11401,10 @@
         "atajadas": {
           "l": 3,
           "v": 6
+        },
+        "faltas": {
+          "l": 15,
+          "v": 12
         }
       },
       "source": {
@@ -11272,7 +11414,10 @@
         "country": "Argentina",
         "gameUrlName": "independiente-rivadavia-vs-racing-club",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Bautista Gargantini",
+        "arbitro": "Álvaro Carranza"
       }
     },
     {
@@ -11302,6 +11447,10 @@
         "atajadas": {
           "l": 2,
           "v": 9
+        },
+        "faltas": {
+          "l": 10,
+          "v": 15
         }
       },
       "source": {
@@ -11311,7 +11460,10 @@
         "country": "Argentina",
         "gameUrlName": "estudiantes-de-la-plata-vs-newell's-old-boys",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Jorge Luis Hirschi",
+        "arbitro": "Juan Pafundi"
       }
     },
     {
@@ -11341,6 +11493,10 @@
         "atajadas": {
           "l": 3,
           "v": 2
+        },
+        "faltas": {
+          "l": 11,
+          "v": 15
         }
       },
       "source": {
@@ -11350,7 +11506,10 @@
         "country": "Argentina",
         "gameUrlName": "defensa-y-justicia-vs-platense",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Norberto Tito Tomaghello",
+        "arbitro": "Juan Pablo Loustau"
       }
     },
     {
@@ -11380,6 +11539,10 @@
         "atajadas": {
           "l": 2,
           "v": 1
+        },
+        "faltas": {
+          "l": 11,
+          "v": 13
         }
       },
       "source": {
@@ -11389,7 +11552,10 @@
         "country": "Argentina",
         "gameUrlName": "tigre-vs-barracas-central",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "tv": "ESPN, ESPN Premium",
+        "estadio": "Estadio Jose Dellagiovanna",
+        "arbitro": "Facundo Tello Figueroa"
       }
     },
     {
@@ -11419,6 +11585,10 @@
         "atajadas": {
           "l": 1,
           "v": 2
+        },
+        "faltas": {
+          "l": 8,
+          "v": 11
         }
       },
       "source": {
@@ -11428,7 +11598,10 @@
         "country": "Argentina",
         "gameUrlName": "instituto-ac-cordoba-vs-san-lorenzo",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Juan Domingo Perón",
+        "arbitro": "C. Gareano"
       }
     },
     {
@@ -11458,6 +11631,10 @@
         "atajadas": {
           "l": 2,
           "v": 3
+        },
+        "faltas": {
+          "l": 9,
+          "v": 6
         }
       },
       "source": {
@@ -11467,7 +11644,10 @@
         "country": "Argentina",
         "gameUrlName": "estudiantes-rio-cuarto-vs-sarmiento-junin",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Ciudad de Río Cuarto",
+        "arbitro": "Bryan Gustavo Ferreyra"
       }
     },
     {
@@ -11483,7 +11663,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "corners": {
@@ -11497,6 +11677,10 @@
         "atajadas": {
           "l": 2,
           "v": 7
+        },
+        "faltas": {
+          "l": 10,
+          "v": 9
         }
       },
       "source": {
@@ -11506,7 +11690,10 @@
         "country": "Argentina",
         "gameUrlName": "belgrano-vs-huracan",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN, ESPN Premium",
+        "estadio": "Estadio Julio César Villagra",
+        "arbitro": "Luis Lobo Medina"
       }
     },
     {
@@ -11523,7 +11710,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 4
+          "v": 5
         },
         "corners": {
           "l": 3,
@@ -11536,6 +11723,10 @@
         "atajadas": {
           "l": 3,
           "v": 2
+        },
+        "faltas": {
+          "l": 7,
+          "v": 21
         }
       },
       "source": {
@@ -11545,7 +11736,10 @@
         "country": "Argentina",
         "gameUrlName": "platense-vs-riestra",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Ciudad de Vicente Lopez",
+        "arbitro": "Álvaro Carranza"
       }
     },
     {
@@ -11575,6 +11769,10 @@
         "atajadas": {
           "l": 2,
           "v": 6
+        },
+        "faltas": {
+          "l": 18,
+          "v": 13
         }
       },
       "source": {
@@ -11584,7 +11782,10 @@
         "country": "Argentina",
         "gameUrlName": "aldosivi-vs-banfield",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio José María Minella",
+        "arbitro": "Sebastián Nicolás Martínez"
       }
     },
     {
@@ -11600,7 +11801,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 3,
+          "l": 4,
           "v": 4
         },
         "corners": {
@@ -11614,6 +11815,10 @@
         "atajadas": {
           "l": 2,
           "v": 5
+        },
+        "faltas": {
+          "l": 15,
+          "v": 14
         }
       },
       "source": {
@@ -11623,7 +11828,10 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-la-plata-vs-tigre",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Juan Carmelo Zerillo",
+        "arbitro": "Daniel Alberto Zamora"
       }
     },
     {
@@ -11639,7 +11847,7 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 4
         },
         "corners": {
@@ -11653,6 +11861,10 @@
         "atajadas": {
           "l": 4,
           "v": 5
+        },
+        "faltas": {
+          "l": 6,
+          "v": 8
         }
       },
       "source": {
@@ -11662,7 +11874,10 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-mendoza-vs-boca-juniors",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Víctor Antonio Legrotaglie",
+        "arbitro": "Darío Herrera"
       }
     },
     {
@@ -11692,6 +11907,10 @@
         "atajadas": {
           "l": 6,
           "v": 3
+        },
+        "faltas": {
+          "l": 12,
+          "v": 15
         }
       },
       "source": {
@@ -11701,7 +11920,10 @@
         "country": "Argentina",
         "gameUrlName": "san-lorenzo-vs-talleres-cordoba",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Pedro Bidegain",
+        "arbitro": "F. Echenique"
       }
     },
     {
@@ -11731,6 +11953,10 @@
         "atajadas": {
           "l": 2,
           "v": 2
+        },
+        "faltas": {
+          "l": 16,
+          "v": 19
         }
       },
       "source": {
@@ -11740,7 +11966,10 @@
         "country": "Argentina",
         "gameUrlName": "velez-sarsfield-vs-estudiantes-de-la-plata",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN Premium",
+        "estadio": "Jose Amalfitani",
+        "arbitro": "Pablo Dóvalo"
       }
     },
     {
@@ -11770,6 +11999,10 @@
         "atajadas": {
           "l": 1,
           "v": 1
+        },
+        "faltas": {
+          "l": 20,
+          "v": 21
         }
       },
       "source": {
@@ -11779,7 +12012,10 @@
         "country": "Argentina",
         "gameUrlName": "rosario-central-vs-newell's-old-boys",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Gigante de Arroyito",
+        "arbitro": "Yael Falcón Pérez"
       }
     },
     {
@@ -11809,6 +12045,10 @@
         "atajadas": {
           "l": 4,
           "v": 5
+        },
+        "faltas": {
+          "l": 11,
+          "v": 9
         }
       },
       "source": {
@@ -11818,7 +12058,10 @@
         "country": "Argentina",
         "gameUrlName": "central-cordoba-sde-vs-independiente",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Alfredo Terrera",
+        "arbitro": "C. Gareano"
       }
     },
     {
@@ -11848,6 +12091,10 @@
         "atajadas": {
           "l": 4,
           "v": 4
+        },
+        "faltas": {
+          "l": 14,
+          "v": 11
         }
       },
       "source": {
@@ -11857,7 +12104,10 @@
         "country": "Argentina",
         "gameUrlName": "lanus-vs-defensa-y-justicia",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Ciudad de Lanús",
+        "arbitro": "Andrés Merlos"
       }
     },
     {
@@ -11887,6 +12137,10 @@
         "atajadas": {
           "l": 4,
           "v": 7
+        },
+        "faltas": {
+          "l": 11,
+          "v": 16
         }
       },
       "source": {
@@ -11896,7 +12150,10 @@
         "country": "Argentina",
         "gameUrlName": "river-plate-vs-independiente-rivadavia",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Monumental",
+        "arbitro": "Nicolás Ramírez"
       }
     },
     {
@@ -11913,7 +12170,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 3,
@@ -11926,6 +12183,10 @@
         "atajadas": {
           "l": 4,
           "v": 3
+        },
+        "faltas": {
+          "l": 8,
+          "v": 12
         }
       },
       "source": {
@@ -11935,7 +12196,10 @@
         "country": "Argentina",
         "gameUrlName": "racing-club-vs-atletico-tucuman",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Presidente Juan Domingo Perón",
+        "arbitro": "Pablo Echavarría"
       }
     },
     {
@@ -11965,6 +12229,10 @@
         "atajadas": {
           "l": 3,
           "v": 1
+        },
+        "faltas": {
+          "l": 25,
+          "v": 12
         }
       },
       "source": {
@@ -11974,7 +12242,10 @@
         "country": "Argentina",
         "gameUrlName": "barracas-central-vs-argentinos-juniors",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN, ESPN Premium",
+        "estadio": "Estadio Claudio Fabián Tapia",
+        "arbitro": "Leandro Rey Hilfer"
       }
     },
     {
@@ -12004,6 +12275,10 @@
         "atajadas": {
           "l": 0,
           "v": 1
+        },
+        "faltas": {
+          "l": 6,
+          "v": 12
         }
       },
       "source": {
@@ -12013,7 +12288,10 @@
         "country": "Argentina",
         "gameUrlName": "union-santa-fe-vs-instituto-ac-cordoba",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "15 de Abril",
+        "arbitro": "N. Lamolina"
       }
     },
     {
@@ -12029,8 +12307,8 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 0,
-          "v": 1
+          "l": 1,
+          "v": 0
         },
         "corners": {
           "l": 8,
@@ -12043,6 +12321,10 @@
         "atajadas": {
           "l": 0,
           "v": 5
+        },
+        "faltas": {
+          "l": 13,
+          "v": 14
         }
       },
       "source": {
@@ -12052,7 +12334,10 @@
         "country": "Argentina",
         "gameUrlName": "newell's-old-boys-vs-velez-sarsfield",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "ESPN, ESPN Premium",
+        "estadio": "Estadio Marcelo Alberto Bielsa",
+        "arbitro": "Nicolás Ramírez"
       }
     },
     {
@@ -12082,6 +12367,10 @@
         "atajadas": {
           "l": 1,
           "v": 4
+        },
+        "faltas": {
+          "l": 18,
+          "v": 9
         }
       },
       "source": {
@@ -12091,7 +12380,10 @@
         "country": "Argentina",
         "gameUrlName": "defensa-y-justicia-vs-gimnasia-mendoza",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Norberto Tito Tomaghello",
+        "arbitro": "Jorge Ignacio Baliño"
       }
     },
     {
@@ -12121,6 +12413,10 @@
         "atajadas": {
           "l": 0,
           "v": 3
+        },
+        "faltas": {
+          "l": 15,
+          "v": 10
         }
       },
       "source": {
@@ -12130,7 +12426,10 @@
         "country": "Argentina",
         "gameUrlName": "boca-juniors-vs-central-cordoba-sde",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Alberto José Armando",
+        "arbitro": "Yael Falcón Pérez"
       }
     },
     {
@@ -12160,6 +12459,10 @@
         "atajadas": {
           "l": 6,
           "v": 4
+        },
+        "faltas": {
+          "l": 13,
+          "v": 10
         }
       },
       "source": {
@@ -12169,7 +12472,10 @@
         "country": "Argentina",
         "gameUrlName": "independiente-rivadavia-vs-aldosivi",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Bautista Gargantini",
+        "arbitro": "Darío Herrera"
       }
     },
     {
@@ -12199,6 +12505,10 @@
         "atajadas": {
           "l": 1,
           "v": 8
+        },
+        "faltas": {
+          "l": 15,
+          "v": 19
         }
       },
       "source": {
@@ -12208,7 +12518,10 @@
         "country": "Argentina",
         "gameUrlName": "estudiantes-de-la-plata-vs-platense",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "ESPN Premium",
+        "estadio": "Jorge Luis Hirschi",
+        "arbitro": "M. Macheroni"
       }
     },
     {
@@ -12224,7 +12537,7 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "corners": {
@@ -12238,6 +12551,10 @@
         "atajadas": {
           "l": 3,
           "v": 0
+        },
+        "faltas": {
+          "l": 7,
+          "v": 7
         }
       },
       "source": {
@@ -12247,7 +12564,10 @@
         "country": "Argentina",
         "gameUrlName": "atletico-tucuman-vs-river-plate",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Monumental Presidente José Fierro",
+        "arbitro": "C. Gareano"
       }
     },
     {
@@ -12277,6 +12597,10 @@
         "atajadas": {
           "l": 3,
           "v": 6
+        },
+        "faltas": {
+          "l": 12,
+          "v": 10
         }
       },
       "source": {
@@ -12286,7 +12610,10 @@
         "country": "Argentina",
         "gameUrlName": "talleres-cordoba-vs-union-santa-fe",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Mario Alberto Kempes",
+        "arbitro": "Nazareno Arasa"
       }
     },
     {
@@ -12316,6 +12643,10 @@
         "atajadas": {
           "l": 5,
           "v": 3
+        },
+        "faltas": {
+          "l": 13,
+          "v": 8
         }
       },
       "source": {
@@ -12325,7 +12656,10 @@
         "country": "Argentina",
         "gameUrlName": "tigre-vs-rosario-central",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Jose Dellagiovanna",
+        "arbitro": "Andrés Merlos"
       }
     },
     {
@@ -12341,7 +12675,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 4,
+          "l": 5,
           "v": 1
         },
         "corners": {
@@ -12355,6 +12689,10 @@
         "atajadas": {
           "l": 6,
           "v": 3
+        },
+        "faltas": {
+          "l": 13,
+          "v": 10
         }
       },
       "source": {
@@ -12364,7 +12702,10 @@
         "country": "Argentina",
         "gameUrlName": "sarmiento-junin-vs-belgrano",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Eva Perón de Junín",
+        "arbitro": "Felipe Viola"
       }
     },
     {
@@ -12394,6 +12735,10 @@
         "atajadas": {
           "l": 1,
           "v": 1
+        },
+        "faltas": {
+          "l": 6,
+          "v": 16
         }
       },
       "source": {
@@ -12403,7 +12748,10 @@
         "country": "Argentina",
         "gameUrlName": "argentinos-juniors-vs-gimnasia-la-plata",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Diego Armando Maradona",
+        "arbitro": "Sebastián Nicolás Martínez"
       }
     },
     {
@@ -12420,7 +12768,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 3
+          "v": 4
         },
         "corners": {
           "l": 8,
@@ -12433,6 +12781,10 @@
         "atajadas": {
           "l": 2,
           "v": 4
+        },
+        "faltas": {
+          "l": 12,
+          "v": 17
         }
       },
       "source": {
@@ -12442,7 +12794,10 @@
         "country": "Argentina",
         "gameUrlName": "independiente-vs-san-lorenzo",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Libertadores de América",
+        "arbitro": "Facundo Tello Figueroa"
       }
     },
     {
@@ -12472,6 +12827,10 @@
         "atajadas": {
           "l": 8,
           "v": 4
+        },
+        "faltas": {
+          "l": 11,
+          "v": 10
         }
       },
       "source": {
@@ -12481,7 +12840,10 @@
         "country": "Argentina",
         "gameUrlName": "huracan-vs-racing-club",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Tomás Adolfo Ducó",
+        "arbitro": "Pablo Dóvalo"
       }
     },
     {
@@ -12497,7 +12859,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "corners": {
@@ -12511,6 +12873,10 @@
         "atajadas": {
           "l": 2,
           "v": 3
+        },
+        "faltas": {
+          "l": 17,
+          "v": 5
         }
       },
       "source": {
@@ -12520,7 +12886,10 @@
         "country": "Argentina",
         "gameUrlName": "banfield-vs-barracas-central",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Florencio Sola",
+        "arbitro": "Sebastían Zunino"
       }
     },
     {
@@ -12550,6 +12919,10 @@
         "atajadas": {
           "l": 3,
           "v": 6
+        },
+        "faltas": {
+          "l": 18,
+          "v": 8
         }
       },
       "source": {
@@ -12559,7 +12932,10 @@
         "country": "Argentina",
         "gameUrlName": "riestra-vs-lanus",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "ESPN, ESPN Premium",
+        "estadio": "Estadio Guillermo Laza",
+        "arbitro": "Leandro Rey Hilfer"
       }
     },
     {
@@ -25220,7 +25596,8 @@
         "atajadas": {
           "l": 0,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -25229,7 +25606,11 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-vs-nueva-chicago",
         "statusShort": "Final",
-        "ronda": "Fecha 17"
+        "ronda": "Fecha 17",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ingeniero Hilario Sánchez",
+        "arbitro": "Federico Benítez"
       }
     },
     {
@@ -27742,7 +28123,7 @@
         },
         "tarjetas": {
           "l": 4,
-          "v": 3
+          "v": 4
         },
         "corners": {
           "l": 2,
@@ -27755,7 +28136,8 @@
         "atajadas": {
           "l": 1,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -27764,7 +28146,11 @@
         "country": "Argentina",
         "gameUrlName": "dep.-madryn-vs-godoy-cruz",
         "statusShort": "Final",
-        "ronda": "Fecha 21"
+        "ronda": "Fecha 21",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Abel Sastre",
+        "arbitro": "Nahuel Viñas"
       }
     },
     {
@@ -27794,7 +28180,8 @@
         "atajadas": {
           "l": 2,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -27803,7 +28190,11 @@
         "country": "Argentina",
         "gameUrlName": "acassuso-vs-san-telmo",
         "statusShort": "Final",
-        "ronda": "Fecha 21"
+        "ronda": "Fecha 21",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio La Quema",
+        "arbitro": "Bruno Amiconi"
       }
     },
     {
@@ -27833,7 +28224,8 @@
         "atajadas": {
           "l": 3,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -27842,7 +28234,11 @@
         "country": "Argentina",
         "gameUrlName": "chaco-for-ever-vs-ca-san-miguel",
         "statusShort": "Final",
-        "ronda": "Fecha 21"
+        "ronda": "Fecha 21",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Juan Alberto García",
+        "arbitro": "Fabricio Llobet"
       }
     },
     {
@@ -27872,7 +28268,8 @@
         "atajadas": {
           "l": 2,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -27881,7 +28278,11 @@
         "country": "Argentina",
         "gameUrlName": "patronato-vs-atlanta",
         "statusShort": "Final",
-        "ronda": "Fecha 21"
+        "ronda": "Fecha 21",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Presbítero Bartolomé Grella",
+        "arbitro": "Brian Ferreyra"
       }
     },
     {
@@ -27911,7 +28312,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -27920,7 +28322,11 @@
         "country": "Argentina",
         "gameUrlName": "central-norte-vs-deportivo-moron",
         "statusShort": "Final",
-        "ronda": "Fecha 21"
+        "ronda": "Fecha 21",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Padre Ernesto Martearena",
+        "arbitro": "Pablo Giménez"
       }
     },
     {
@@ -27950,7 +28356,8 @@
         "atajadas": {
           "l": 1,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -27959,7 +28366,11 @@
         "country": "Argentina",
         "gameUrlName": "colegiales-vs-ferrocarril-midland",
         "statusShort": "Final",
-        "ronda": "Fecha 21"
+        "ronda": "Fecha 21",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio de Colegiales",
+        "arbitro": "Daniel Alberto Zamora"
       }
     },
     {
@@ -27989,7 +28400,8 @@
         "atajadas": {
           "l": 3,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -27998,7 +28410,11 @@
         "country": "Argentina",
         "gameUrlName": "defensores-de-belgrano-vs-los-andes",
         "statusShort": "Final",
-        "ronda": "Fecha 21"
+        "ronda": "Fecha 21",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Juan Pasquale",
+        "arbitro": "Fabricio Llobet"
       }
     },
     {
@@ -31348,7 +31764,8 @@
         "atajadas": {
           "l": 3,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -31357,7 +31774,11 @@
         "country": "Argentina",
         "gameUrlName": "chacarita-juniors-vs-san-martin-de-tucuman",
         "statusShort": "Final",
-        "ronda": "Fecha 26"
+        "ronda": "Fecha 26",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio de Chacarita Juniors",
+        "arbitro": "Gonzalo Pereira"
       }
     },
     {
@@ -31387,7 +31808,8 @@
         "atajadas": {
           "l": 2,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -31396,7 +31818,11 @@
         "country": "Argentina",
         "gameUrlName": "deportivo-maipu-vs-quilmes",
         "statusShort": "Final",
-        "ronda": "Fecha 26"
+        "ronda": "Fecha 26",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Omar Higinio Sperdutti",
+        "arbitro": "Maximiliano Manduca"
       }
     },
     {
@@ -31413,7 +31839,7 @@
         },
         "tarjetas": {
           "l": 5,
-          "v": 3
+          "v": 4
         },
         "corners": {
           "l": 5,
@@ -31426,7 +31852,8 @@
         "atajadas": {
           "l": 5,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -31435,7 +31862,11 @@
         "country": "Argentina",
         "gameUrlName": "ciudad-de-bolivar-vs-racing-cordoba",
         "statusShort": "Final",
-        "ronda": "Fecha 26"
+        "ronda": "Fecha 26",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Municipal Eva Perón",
+        "arbitro": "Nicolás Agustín Mastroieni"
       }
     },
     {
@@ -31451,7 +31882,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "corners": {
@@ -31465,7 +31896,8 @@
         "atajadas": {
           "l": 3,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -31474,7 +31906,11 @@
         "country": "Argentina",
         "gameUrlName": "temperley-vs-ferrocarril-midland",
         "statusShort": "Final",
-        "ronda": "Fecha 26"
+        "ronda": "Fecha 26",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Alfredo Martín Beranger",
+        "arbitro": "Wenceslao Meneses"
       }
     },
     {
@@ -31504,7 +31940,8 @@
         "atajadas": {
           "l": 8,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -31513,7 +31950,11 @@
         "country": "Argentina",
         "gameUrlName": "club-atletico-guemes-vs-atletico-rafaela",
         "statusShort": "Final",
-        "ronda": "Fecha 26"
+        "ronda": "Fecha 26",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Arturo Jiya Miranda",
+        "arbitro": "Brian Ferreyra"
       }
     },
     {
@@ -31543,7 +31984,8 @@
         "atajadas": {
           "l": 1,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -31552,7 +31994,11 @@
         "country": "Argentina",
         "gameUrlName": "ferro-carril-oeste-vs-all-boys",
         "statusShort": "Final",
-        "ronda": "Fecha 26"
+        "ronda": "Fecha 26",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Arq. Ricardo Etcheverry (Buenos Aires)",
+        "arbitro": "Daniel Alberto Zamora"
       }
     },
     {
@@ -31582,7 +32028,8 @@
         "atajadas": {
           "l": 5,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -31591,7 +32038,11 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-y-tiro-vs-chacarita-juniors",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio El Gigante del Norte",
+        "arbitro": "Bruno Amiconi"
       }
     },
     {
@@ -31621,7 +32072,8 @@
         "atajadas": {
           "l": 1,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -31630,7 +32082,11 @@
         "country": "Argentina",
         "gameUrlName": "colegiales-vs-deportivo-maipu",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio de Colegiales",
+        "arbitro": "C. Córdoba"
       }
     },
     {
@@ -31660,7 +32116,8 @@
         "atajadas": {
           "l": 1,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -31669,7 +32126,11 @@
         "country": "Argentina",
         "gameUrlName": "atletico-rafaela-vs-tristan-suarez",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Nuevo Monumental",
+        "arbitro": "Gonzalo Pereira"
       }
     },
     {
@@ -31699,7 +32160,8 @@
         "atajadas": {
           "l": 0,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -31708,7 +32170,11 @@
         "country": "Argentina",
         "gameUrlName": "ciudad-de-bolivar-vs-defensores-de-belgrano",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Municipal Eva Perón",
+        "arbitro": "M. Billone"
       }
     },
     {
@@ -31738,7 +32204,8 @@
         "atajadas": {
           "l": 3,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -31747,7 +32214,11 @@
         "country": "Argentina",
         "gameUrlName": "ferrocarril-midland-vs-nueva-chicago",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ferrocarril Midland",
+        "arbitro": "Julián Jerez"
       }
     },
     {
@@ -31764,7 +32235,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 3,
@@ -31777,7 +32248,8 @@
         "atajadas": {
           "l": 3,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -31786,7 +32258,11 @@
         "country": "Argentina",
         "gameUrlName": "almirante-brown-vs-dep.-madryn",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Fragata Presidente Sarmiento",
+        "arbitro": "Juan Cruz Robledo"
       }
     },
     {
@@ -31816,7 +32292,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -31825,7 +32302,11 @@
         "country": "Argentina",
         "gameUrlName": "mitre-sde-vs-central-norte",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Aurinegro",
+        "arbitro": "Joaquín Gil"
       }
     },
     {
@@ -31855,7 +32336,8 @@
         "atajadas": {
           "l": 1,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -31864,7 +32346,11 @@
         "country": "Argentina",
         "gameUrlName": "all-boys-vs-chaco-for-ever",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Islas Malvinas",
+        "arbitro": "F. Acita"
       }
     },
     {
@@ -31894,7 +32380,8 @@
         "atajadas": {
           "l": 2,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -31903,7 +32390,11 @@
         "country": "Argentina",
         "gameUrlName": "atlanta-vs-san-martin",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Don León Kolbovski",
+        "arbitro": "Maximiliano Manduca"
       }
     },
     {
@@ -31933,7 +32424,8 @@
         "atajadas": {
           "l": 0,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -31942,7 +32434,11 @@
         "country": "Argentina",
         "gameUrlName": "estudiantes-buenos-aires-vs-ferro-carril-oeste",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ciudad de Caseros",
+        "arbitro": "Yamil Possi"
       }
     },
     {
@@ -31972,7 +32468,8 @@
         "atajadas": {
           "l": 2,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -31981,7 +32478,11 @@
         "country": "Argentina",
         "gameUrlName": "deportivo-moron-vs-ca-san-miguel",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Nuevo Francisco Urbano",
+        "arbitro": "Felipe Viola"
       }
     },
     {
@@ -31997,8 +32498,8 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 3,
-          "v": 4
+          "l": 4,
+          "v": 5
         },
         "corners": {
           "l": 5,
@@ -32011,7 +32512,8 @@
         "atajadas": {
           "l": 0,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32020,7 +32522,11 @@
         "country": "Argentina",
         "gameUrlName": "patronato-vs-almagro",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Presbítero Bartolomé Grella",
+        "arbitro": "M. Macheroni"
       }
     },
     {
@@ -32036,7 +32542,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
+          "l": 3,
           "v": 3
         },
         "corners": {
@@ -32050,7 +32556,8 @@
         "atajadas": {
           "l": 1,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32059,7 +32566,11 @@
         "country": "Argentina",
         "gameUrlName": "racing-cordoba-vs-colon",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Miguel Sancho",
+        "arbitro": "Pablo Giménez"
       }
     },
     {
@@ -32089,7 +32600,8 @@
         "atajadas": {
           "l": 0,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32098,7 +32610,11 @@
         "country": "Argentina",
         "gameUrlName": "godoy-cruz-vs-san-telmo",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Feliciano Gambarte",
+        "arbitro": "Federico Benítez"
       }
     },
     {
@@ -32128,7 +32644,8 @@
         "atajadas": {
           "l": 4,
           "v": 7
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32137,7 +32654,11 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-de-tucuman-vs-club-atletico-guemes",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio La Ciudadela",
+        "arbitro": "Lucas Cavallero"
       }
     },
     {
@@ -32167,7 +32688,8 @@
         "atajadas": {
           "l": 2,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32176,7 +32698,11 @@
         "country": "Argentina",
         "gameUrlName": "quilmes-vs-temperley",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Centenario Ciudad de Quilmes",
+        "arbitro": "Javier Alberto Delbarba"
       }
     },
     {
@@ -32206,7 +32732,8 @@
         "atajadas": {
           "l": 2,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32215,7 +32742,11 @@
         "country": "Argentina",
         "gameUrlName": "los-andes-vs-acassuso",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Eduardo Gallardón",
+        "arbitro": "Jorge Broggi"
       }
     },
     {
@@ -32245,7 +32776,8 @@
         "atajadas": {
           "l": 1,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32254,7 +32786,11 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-jujuy-vs-agropecuario",
         "statusShort": "Final",
-        "ronda": "Fecha 27"
+        "ronda": "Fecha 27",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "23 de Agosto (San Salvador de Jujuy)",
+        "arbitro": "Bryan Gustavo Ferreyra"
       }
     },
     {
@@ -32284,7 +32820,8 @@
         "atajadas": {
           "l": 3,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32293,7 +32830,11 @@
         "country": "Argentina",
         "gameUrlName": "defensores-de-belgrano-vs-racing-cordoba",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Juan Pasquale",
+        "arbitro": "Lucas Comesaña"
       }
     },
     {
@@ -32309,7 +32850,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "corners": {
@@ -32323,7 +32864,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32332,7 +32874,11 @@
         "country": "Argentina",
         "gameUrlName": "ferro-carril-oeste-vs-mitre-sde",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Arq. Ricardo Etcheverry (Buenos Aires)",
+        "arbitro": "Juan Pablo Loustau"
       }
     },
     {
@@ -32362,7 +32908,8 @@
         "atajadas": {
           "l": 1,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32371,7 +32918,11 @@
         "country": "Argentina",
         "gameUrlName": "san-telmo-vs-los-andes",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Dr. Osvaldo Francisco Baletto",
+        "arbitro": "Gonzalo Pereira"
       }
     },
     {
@@ -32401,7 +32952,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32410,7 +32962,11 @@
         "country": "Argentina",
         "gameUrlName": "tristan-suarez-vs-san-martin-de-tucuman",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio 20 de Octubre",
+        "arbitro": "Adrián Franklin"
       }
     },
     {
@@ -32426,7 +32982,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "corners": {
@@ -32440,7 +32996,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32449,7 +33006,11 @@
         "country": "Argentina",
         "gameUrlName": "chacarita-juniors-vs-atlanta",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio de Chacarita Juniors",
+        "arbitro": "Sebastían Zunino"
       }
     },
     {
@@ -32479,7 +33040,8 @@
         "atajadas": {
           "l": 1,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32488,7 +33050,11 @@
         "country": "Argentina",
         "gameUrlName": "acassuso-vs-all-boys",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio La Quema",
+        "arbitro": "Joaquín Gil"
       }
     },
     {
@@ -32518,7 +33084,8 @@
         "atajadas": {
           "l": 2,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32527,7 +33094,11 @@
         "country": "Argentina",
         "gameUrlName": "colon-vs-deportivo-moron",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Brigadier General Estanislao López",
+        "arbitro": "Javier Alberto Delbarba"
       }
     },
     {
@@ -32557,7 +33128,8 @@
         "atajadas": {
           "l": 1,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32566,7 +33138,11 @@
         "country": "Argentina",
         "gameUrlName": "agropecuario-vs-atletico-rafaela",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ofelia Rosenzuaig",
+        "arbitro": "Federico Benítez"
       }
     },
     {
@@ -32596,7 +33172,8 @@
         "atajadas": {
           "l": 0,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32605,7 +33182,11 @@
         "country": "Argentina",
         "gameUrlName": "ca-san-miguel-vs-godoy-cruz",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Malvinas Argentinas",
+        "arbitro": "M. Macheroni"
       }
     },
     {
@@ -32621,7 +33202,7 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "corners": {
@@ -32635,7 +33216,8 @@
         "atajadas": {
           "l": 7,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32644,7 +33226,11 @@
         "country": "Argentina",
         "gameUrlName": "almagro-vs-gimnasia-jujuy",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Tres de Febrero",
+        "arbitro": "Felipe Viola"
       }
     },
     {
@@ -32674,7 +33260,8 @@
         "atajadas": {
           "l": 5,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32683,7 +33270,11 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-vs-ferrocarril-midland",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ingeniero Hilario Sánchez",
+        "arbitro": "C. Córdoba"
       }
     },
     {
@@ -32713,7 +33304,8 @@
         "atajadas": {
           "l": 2,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32722,7 +33314,11 @@
         "country": "Argentina",
         "gameUrlName": "temperley-vs-colegiales",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Alfredo Martín Beranger",
+        "arbitro": "Fabricio Llobet"
       }
     },
     {
@@ -32752,7 +33348,8 @@
         "atajadas": {
           "l": 2,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32761,7 +33358,11 @@
         "country": "Argentina",
         "gameUrlName": "chaco-for-ever-vs-estudiantes-buenos-aires",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Juan Alberto García",
+        "arbitro": "Pablo Giménez"
       }
     },
     {
@@ -32791,7 +33392,8 @@
         "atajadas": {
           "l": 6,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32800,7 +33402,11 @@
         "country": "Argentina",
         "gameUrlName": "dep.-madryn-vs-ciudad-de-bolivar",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Abel Sastre",
+        "arbitro": "Maximiliano Manduca"
       }
     },
     {
@@ -32830,7 +33436,8 @@
         "atajadas": {
           "l": 2,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32839,7 +33446,11 @@
         "country": "Argentina",
         "gameUrlName": "deportivo-maipu-vs-patronato",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Omar Higinio Sperdutti",
+        "arbitro": "M. Billone"
       }
     },
     {
@@ -32855,7 +33466,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 3,
+          "l": 4,
           "v": 4
         },
         "corners": {
@@ -32869,7 +33480,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32878,7 +33490,11 @@
         "country": "Argentina",
         "gameUrlName": "central-norte-vs-almirante-brown",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Padre Ernesto Martearena",
+        "arbitro": "Lucas Cavallero"
       }
     },
     {
@@ -32908,7 +33524,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32917,7 +33534,11 @@
         "country": "Argentina",
         "gameUrlName": "club-atletico-guemes-vs-gimnasia-y-tiro",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Arturo Jiya Miranda",
+        "arbitro": "Nahuel Viñas"
       }
     },
     {
@@ -32947,7 +33568,8 @@
         "atajadas": {
           "l": 1,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32956,7 +33578,11 @@
         "country": "Argentina",
         "gameUrlName": "nueva-chicago-vs-quilmes",
         "statusShort": "Final",
-        "ronda": "Fecha 28"
+        "ronda": "Fecha 28",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio República de Mataderos",
+        "arbitro": "Juan Pafundi"
       }
     },
     {
@@ -32973,7 +33599,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 0
+          "v": 2
         },
         "corners": {
           "l": 3,
@@ -32986,7 +33612,8 @@
         "atajadas": {
           "l": 1,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -32995,7 +33622,11 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-y-tiro-vs-tristan-suarez",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio El Gigante del Norte",
+        "arbitro": "Javier Alberto Delbarba"
       }
     },
     {
@@ -33025,7 +33656,8 @@
         "atajadas": {
           "l": 2,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -33034,7 +33666,11 @@
         "country": "Argentina",
         "gameUrlName": "atlanta-vs-club-atletico-guemes",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Don León Kolbovski",
+        "arbitro": "Juan Pablo Loustau"
       }
     },
     {
@@ -33064,7 +33700,8 @@
         "atajadas": {
           "l": 2,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -33073,7 +33710,11 @@
         "country": "Argentina",
         "gameUrlName": "colegiales-vs-nueva-chicago",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio de Colegiales",
+        "arbitro": "F. Acita"
       }
     },
     {
@@ -33103,7 +33744,8 @@
         "atajadas": {
           "l": 1,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -33112,7 +33754,11 @@
         "country": "Argentina",
         "gameUrlName": "all-boys-vs-san-telmo",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Islas Malvinas",
+        "arbitro": "Brian Ferreyra"
       }
     },
     {
@@ -33142,7 +33788,8 @@
         "atajadas": {
           "l": 4,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -33151,7 +33798,11 @@
         "country": "Argentina",
         "gameUrlName": "almagro-vs-deportivo-maipu",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Tres de Febrero",
+        "arbitro": "Wenceslao Meneses"
       }
     },
     {
@@ -33181,7 +33832,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -33190,7 +33842,11 @@
         "country": "Argentina",
         "gameUrlName": "ciudad-de-bolivar-vs-central-norte",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Municipal Eva Perón",
+        "arbitro": "Gastón Monzón Brizuela"
       }
     },
     {
@@ -33220,7 +33876,8 @@
         "atajadas": {
           "l": 4,
           "v": 7
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -33229,7 +33886,11 @@
         "country": "Argentina",
         "gameUrlName": "quilmes-vs-san-martin",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Centenario Ciudad de Quilmes",
+        "arbitro": "Adrián Franklin"
       }
     },
     {
@@ -33259,7 +33920,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -33268,7 +33930,11 @@
         "country": "Argentina",
         "gameUrlName": "los-andes-vs-ca-san-miguel",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Eduardo Gallardón",
+        "arbitro": "Pablo Giménez"
       }
     },
     {
@@ -33285,7 +33951,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 3,
@@ -33298,7 +33964,8 @@
         "atajadas": {
           "l": 1,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -33307,7 +33974,11 @@
         "country": "Argentina",
         "gameUrlName": "almirante-brown-vs-ferro-carril-oeste",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Fragata Presidente Sarmiento",
+        "arbitro": "Federico Benítez"
       }
     },
     {
@@ -33337,7 +34008,8 @@
         "atajadas": {
           "l": 0,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -33346,7 +34018,11 @@
         "country": "Argentina",
         "gameUrlName": "estudiantes-buenos-aires-vs-acassuso",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ciudad de Caseros",
+        "arbitro": "Daniel Alberto Zamora"
       }
     },
     {
@@ -33376,7 +34052,8 @@
         "atajadas": {
           "l": 1,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -33385,7 +34062,11 @@
         "country": "Argentina",
         "gameUrlName": "patronato-vs-temperley",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Presbítero Bartolomé Grella",
+        "arbitro": "Bruno Amiconi"
       }
     },
     {
@@ -33415,7 +34096,8 @@
         "atajadas": {
           "l": 4,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -33424,7 +34106,11 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-jujuy-vs-atletico-rafaela",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "23 de Agosto (San Salvador de Jujuy)",
+        "arbitro": "Lucas Cavallero"
       }
     },
     {
@@ -33454,7 +34140,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -33463,7 +34150,11 @@
         "country": "Argentina",
         "gameUrlName": "mitre-sde-vs-chaco-for-ever",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Aurinegro",
+        "arbitro": "Matías Ezequiel Billone Carpio"
       }
     },
     {
@@ -33493,7 +34184,8 @@
         "atajadas": {
           "l": 0,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -33502,7 +34194,11 @@
         "country": "Argentina",
         "gameUrlName": "racing-cordoba-vs-deportivo-moron",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Miguel Sancho",
+        "arbitro": "Maximiliano Manduca"
       }
     },
     {
@@ -33532,7 +34228,8 @@
         "atajadas": {
           "l": 3,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -33541,7 +34238,11 @@
         "country": "Argentina",
         "gameUrlName": "ferrocarril-midland-vs-chacarita-juniors",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ferrocarril Midland",
+        "arbitro": "Juan Cruz Robledo"
       }
     },
     {
@@ -33571,7 +34272,8 @@
         "atajadas": {
           "l": 4,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -33580,7 +34282,11 @@
         "country": "Argentina",
         "gameUrlName": "godoy-cruz-vs-colon",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Feliciano Gambarte",
+        "arbitro": "F. Echenique"
       }
     },
     {
@@ -33610,7 +34316,8 @@
         "atajadas": {
           "l": 0,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -33619,7 +34326,11 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-de-tucuman-vs-agropecuario",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio La Ciudadela",
+        "arbitro": "Fabricio Llobet"
       }
     },
     {
@@ -33649,7 +34360,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -33658,7 +34370,11 @@
         "country": "Argentina",
         "gameUrlName": "defensores-de-belgrano-vs-dep.-madryn",
         "statusShort": "Final",
-        "ronda": "Fecha 29"
+        "ronda": "Fecha 29",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Juan Pasquale",
+        "arbitro": "Gonzalo Pereira"
       }
     },
     {
@@ -43926,6 +44642,10 @@
         "atajadas": {
           "l": 6,
           "v": 5
+        },
+        "faltas": {
+          "l": 17,
+          "v": 14
         }
       },
       "source": {
@@ -43956,7 +44676,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "corners": {
@@ -43970,6 +44690,10 @@
         "atajadas": {
           "l": 3,
           "v": 3
+        },
+        "faltas": {
+          "l": 7,
+          "v": 15
         }
       },
       "source": {
@@ -44000,7 +44724,7 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 3
         },
         "corners": {
@@ -44014,6 +44738,10 @@
         "atajadas": {
           "l": 8,
           "v": 0
+        },
+        "faltas": {
+          "l": 10,
+          "v": 17
         }
       },
       "source": {
@@ -44058,6 +44786,10 @@
         "atajadas": {
           "l": 4,
           "v": 3
+        },
+        "faltas": {
+          "l": 15,
+          "v": 10
         }
       },
       "source": {
@@ -44102,6 +44834,10 @@
         "atajadas": {
           "l": 2,
           "v": 0
+        },
+        "faltas": {
+          "l": 11,
+          "v": 13
         }
       },
       "source": {
@@ -44146,6 +44882,10 @@
         "atajadas": {
           "l": 6,
           "v": 6
+        },
+        "faltas": {
+          "l": 12,
+          "v": 10
         }
       },
       "source": {
@@ -44190,6 +44930,10 @@
         "atajadas": {
           "l": 2,
           "v": 0
+        },
+        "faltas": {
+          "l": 13,
+          "v": 13
         }
       },
       "source": {
@@ -44234,6 +44978,10 @@
         "atajadas": {
           "l": 1,
           "v": 4
+        },
+        "faltas": {
+          "l": 10,
+          "v": 12
         }
       },
       "source": {
@@ -44278,6 +45026,10 @@
         "atajadas": {
           "l": 3,
           "v": 8
+        },
+        "faltas": {
+          "l": 8,
+          "v": 6
         }
       },
       "source": {
@@ -44322,6 +45074,10 @@
         "atajadas": {
           "l": 7,
           "v": 3
+        },
+        "faltas": {
+          "l": 12,
+          "v": 11
         }
       },
       "source": {
@@ -44366,6 +45122,10 @@
         "atajadas": {
           "l": 3,
           "v": 3
+        },
+        "faltas": {
+          "l": 11,
+          "v": 10
         }
       },
       "source": {
@@ -44397,7 +45157,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 3
+          "v": 4
         },
         "corners": {
           "l": 1,
@@ -44410,6 +45170,10 @@
         "atajadas": {
           "l": 2,
           "v": 2
+        },
+        "faltas": {
+          "l": 13,
+          "v": 11
         }
       },
       "source": {
@@ -44454,6 +45218,10 @@
         "atajadas": {
           "l": 2,
           "v": 4
+        },
+        "faltas": {
+          "l": 12,
+          "v": 19
         }
       },
       "source": {
@@ -44485,7 +45253,7 @@
         },
         "tarjetas": {
           "l": 3,
-          "v": 6
+          "v": 7
         },
         "corners": {
           "l": 3,
@@ -44498,6 +45266,10 @@
         "atajadas": {
           "l": 1,
           "v": 1
+        },
+        "faltas": {
+          "l": 14,
+          "v": 15
         }
       },
       "source": {
@@ -44542,6 +45314,10 @@
         "atajadas": {
           "l": 5,
           "v": 3
+        },
+        "faltas": {
+          "l": 8,
+          "v": 8
         }
       },
       "source": {
@@ -44586,6 +45362,10 @@
         "atajadas": {
           "l": 3,
           "v": 2
+        },
+        "faltas": {
+          "l": 9,
+          "v": 10
         }
       },
       "source": {
@@ -44630,6 +45410,10 @@
         "atajadas": {
           "l": 0,
           "v": 6
+        },
+        "faltas": {
+          "l": 12,
+          "v": 13
         }
       },
       "source": {
@@ -44674,6 +45458,10 @@
         "atajadas": {
           "l": 0,
           "v": 7
+        },
+        "faltas": {
+          "l": 5,
+          "v": 8
         }
       },
       "source": {
@@ -46842,6 +47630,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 12,
+          "v": 7
         }
       },
       "source": {
@@ -46886,6 +47678,10 @@
         "atajadas": {
           "l": 5,
           "v": 0
+        },
+        "faltas": {
+          "l": 8,
+          "v": 11
         }
       },
       "source": {
@@ -46930,6 +47726,10 @@
         "atajadas": {
           "l": 1,
           "v": 2
+        },
+        "faltas": {
+          "l": 13,
+          "v": 10
         }
       },
       "source": {
@@ -46974,6 +47774,10 @@
         "atajadas": {
           "l": 1,
           "v": 3
+        },
+        "faltas": {
+          "l": 11,
+          "v": 8
         }
       },
       "source": {
@@ -47018,6 +47822,10 @@
         "atajadas": {
           "l": 6,
           "v": 4
+        },
+        "faltas": {
+          "l": 11,
+          "v": 14
         }
       },
       "source": {
@@ -47062,6 +47870,10 @@
         "atajadas": {
           "l": 0,
           "v": 6
+        },
+        "faltas": {
+          "l": 15,
+          "v": 9
         }
       },
       "source": {
@@ -47106,6 +47918,10 @@
         "atajadas": {
           "l": 0,
           "v": 3
+        },
+        "faltas": {
+          "l": 10,
+          "v": 15
         }
       },
       "source": {
@@ -47150,6 +47966,10 @@
         "atajadas": {
           "l": 4,
           "v": 1
+        },
+        "faltas": {
+          "l": 5,
+          "v": 13
         }
       },
       "source": {
@@ -47194,6 +48014,10 @@
         "atajadas": {
           "l": 3,
           "v": 2
+        },
+        "faltas": {
+          "l": 6,
+          "v": 12
         }
       },
       "source": {
@@ -47238,6 +48062,10 @@
         "atajadas": {
           "l": 3,
           "v": 6
+        },
+        "faltas": {
+          "l": 7,
+          "v": 12
         }
       },
       "source": {
@@ -47282,6 +48110,10 @@
         "atajadas": {
           "l": 1,
           "v": 0
+        },
+        "faltas": {
+          "l": 17,
+          "v": 6
         }
       },
       "source": {
@@ -47326,6 +48158,10 @@
         "atajadas": {
           "l": 5,
           "v": 5
+        },
+        "faltas": {
+          "l": 6,
+          "v": 13
         }
       },
       "source": {
@@ -47356,7 +48192,7 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "corners": {
@@ -47370,6 +48206,10 @@
         "atajadas": {
           "l": 3,
           "v": 0
+        },
+        "faltas": {
+          "l": 19,
+          "v": 17
         }
       },
       "source": {
@@ -47414,6 +48254,10 @@
         "atajadas": {
           "l": 0,
           "v": 2
+        },
+        "faltas": {
+          "l": 22,
+          "v": 14
         }
       },
       "source": {
@@ -47458,6 +48302,10 @@
         "atajadas": {
           "l": 3,
           "v": 3
+        },
+        "faltas": {
+          "l": 7,
+          "v": 17
         }
       },
       "source": {
@@ -47502,6 +48350,10 @@
         "atajadas": {
           "l": 2,
           "v": 4
+        },
+        "faltas": {
+          "l": 6,
+          "v": 7
         }
       },
       "source": {
@@ -47546,6 +48398,10 @@
         "atajadas": {
           "l": 4,
           "v": 4
+        },
+        "faltas": {
+          "l": 13,
+          "v": 16
         }
       },
       "source": {
@@ -47590,6 +48446,10 @@
         "atajadas": {
           "l": 4,
           "v": 1
+        },
+        "faltas": {
+          "l": 19,
+          "v": 9
         }
       },
       "source": {
@@ -47634,6 +48494,10 @@
         "atajadas": {
           "l": 1,
           "v": 4
+        },
+        "faltas": {
+          "l": 10,
+          "v": 5
         }
       },
       "source": {
@@ -47678,6 +48542,10 @@
         "atajadas": {
           "l": 1,
           "v": 4
+        },
+        "faltas": {
+          "l": 7,
+          "v": 11
         }
       },
       "source": {
@@ -47722,6 +48590,10 @@
         "atajadas": {
           "l": 4,
           "v": 7
+        },
+        "faltas": {
+          "l": 13,
+          "v": 16
         }
       },
       "source": {
@@ -47766,6 +48638,10 @@
         "atajadas": {
           "l": 4,
           "v": 3
+        },
+        "faltas": {
+          "l": 11,
+          "v": 8
         }
       },
       "source": {
@@ -47810,6 +48686,10 @@
         "atajadas": {
           "l": 3,
           "v": 2
+        },
+        "faltas": {
+          "l": 6,
+          "v": 16
         }
       },
       "source": {
@@ -47854,6 +48734,10 @@
         "atajadas": {
           "l": 3,
           "v": 5
+        },
+        "faltas": {
+          "l": 7,
+          "v": 12
         }
       },
       "source": {
@@ -47898,6 +48782,10 @@
         "atajadas": {
           "l": 5,
           "v": 4
+        },
+        "faltas": {
+          "l": 11,
+          "v": 16
         }
       },
       "source": {
@@ -47942,6 +48830,10 @@
         "atajadas": {
           "l": 0,
           "v": 8
+        },
+        "faltas": {
+          "l": 10,
+          "v": 13
         }
       },
       "source": {
@@ -47972,7 +48864,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "corners": {
@@ -47986,6 +48878,10 @@
         "atajadas": {
           "l": 3,
           "v": 2
+        },
+        "faltas": {
+          "l": 14,
+          "v": 8
         }
       },
       "source": {
@@ -48017,7 +48913,7 @@
         },
         "tarjetas": {
           "l": 6,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 4,
@@ -48030,6 +48926,10 @@
         "atajadas": {
           "l": 3,
           "v": 3
+        },
+        "faltas": {
+          "l": 18,
+          "v": 11
         }
       },
       "source": {
@@ -48074,6 +48974,10 @@
         "atajadas": {
           "l": 2,
           "v": 6
+        },
+        "faltas": {
+          "l": 9,
+          "v": 15
         }
       },
       "source": {
@@ -48105,7 +49009,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 3
+          "v": 4
         },
         "corners": {
           "l": 6,
@@ -48118,6 +49022,10 @@
         "atajadas": {
           "l": 1,
           "v": 3
+        },
+        "faltas": {
+          "l": 17,
+          "v": 10
         }
       },
       "source": {
@@ -48162,6 +49070,10 @@
         "atajadas": {
           "l": 4,
           "v": 2
+        },
+        "faltas": {
+          "l": 8,
+          "v": 13
         }
       },
       "source": {
@@ -49428,6 +50340,10 @@
         "atajadas": {
           "l": 2,
           "v": 3
+        },
+        "faltas": {
+          "l": 10,
+          "v": 11
         }
       },
       "source": {
@@ -49472,6 +50388,10 @@
         "atajadas": {
           "l": 2,
           "v": 7
+        },
+        "faltas": {
+          "l": 10,
+          "v": 8
         }
       },
       "source": {
@@ -49516,6 +50436,10 @@
         "atajadas": {
           "l": 3,
           "v": 1
+        },
+        "faltas": {
+          "l": 7,
+          "v": 16
         }
       },
       "source": {
@@ -49560,6 +50484,10 @@
         "atajadas": {
           "l": 0,
           "v": 8
+        },
+        "faltas": {
+          "l": 13,
+          "v": 6
         }
       },
       "source": {
@@ -49912,6 +50840,10 @@
         "atajadas": {
           "l": 2,
           "v": 2
+        },
+        "faltas": {
+          "l": 13,
+          "v": 12
         }
       },
       "source": {
@@ -49956,6 +50888,10 @@
         "atajadas": {
           "l": 1,
           "v": 7
+        },
+        "faltas": {
+          "l": 9,
+          "v": 12
         }
       },
       "source": {
@@ -50000,6 +50936,10 @@
         "atajadas": {
           "l": 3,
           "v": 1
+        },
+        "faltas": {
+          "l": 12,
+          "v": 12
         }
       },
       "source": {
@@ -50044,6 +50984,10 @@
         "atajadas": {
           "l": 5,
           "v": 3
+        },
+        "faltas": {
+          "l": 17,
+          "v": 19
         }
       },
       "source": {
@@ -50074,8 +51018,8 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 3,
-          "v": 1
+          "l": 4,
+          "v": 2
         },
         "corners": {
           "l": 5,
@@ -50088,6 +51032,10 @@
         "atajadas": {
           "l": 6,
           "v": 1
+        },
+        "faltas": {
+          "l": 15,
+          "v": 8
         }
       },
       "source": {
@@ -50132,6 +51080,10 @@
         "atajadas": {
           "l": 4,
           "v": 5
+        },
+        "faltas": {
+          "l": 9,
+          "v": 7
         }
       },
       "source": {
@@ -50162,7 +51114,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 4
         },
         "corners": {
@@ -50176,6 +51128,10 @@
         "atajadas": {
           "l": 2,
           "v": 8
+        },
+        "faltas": {
+          "l": 19,
+          "v": 14
         }
       },
       "source": {
@@ -50220,6 +51176,10 @@
         "atajadas": {
           "l": 2,
           "v": 4
+        },
+        "faltas": {
+          "l": 20,
+          "v": 16
         }
       },
       "source": {
@@ -50264,6 +51224,10 @@
         "atajadas": {
           "l": 1,
           "v": 4
+        },
+        "faltas": {
+          "l": 6,
+          "v": 9
         }
       },
       "source": {
@@ -50308,6 +51272,10 @@
         "atajadas": {
           "l": 3,
           "v": 1
+        },
+        "faltas": {
+          "l": 14,
+          "v": 5
         }
       },
       "source": {
@@ -50339,7 +51307,7 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 4,
@@ -50352,6 +51320,10 @@
         "atajadas": {
           "l": 5,
           "v": 2
+        },
+        "faltas": {
+          "l": 8,
+          "v": 17
         }
       },
       "source": {
@@ -50396,6 +51368,10 @@
         "atajadas": {
           "l": 1,
           "v": 1
+        },
+        "faltas": {
+          "l": 17,
+          "v": 14
         }
       },
       "source": {
@@ -50440,6 +51416,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 4,
+          "v": 11
         }
       },
       "source": {
@@ -50471,7 +51451,7 @@
         },
         "tarjetas": {
           "l": 3,
-          "v": 4
+          "v": 6
         },
         "corners": {
           "l": 6,
@@ -50484,6 +51464,10 @@
         "atajadas": {
           "l": 8,
           "v": 4
+        },
+        "faltas": {
+          "l": 11,
+          "v": 13
         }
       },
       "source": {
@@ -50528,6 +51512,10 @@
         "atajadas": {
           "l": 5,
           "v": 1
+        },
+        "faltas": {
+          "l": 8,
+          "v": 6
         }
       },
       "source": {
@@ -50572,6 +51560,10 @@
         "atajadas": {
           "l": 2,
           "v": 7
+        },
+        "faltas": {
+          "l": 15,
+          "v": 12
         }
       },
       "source": {
@@ -50616,6 +51608,10 @@
         "atajadas": {
           "l": 0,
           "v": 3
+        },
+        "faltas": {
+          "l": 14,
+          "v": 14
         }
       },
       "source": {
@@ -50660,6 +51656,10 @@
         "atajadas": {
           "l": 5,
           "v": 2
+        },
+        "faltas": {
+          "l": 7,
+          "v": 6
         }
       },
       "source": {
@@ -50690,8 +51690,8 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 4,
-          "v": 2
+          "l": 5,
+          "v": 3
         },
         "corners": {
           "l": 6,
@@ -50704,6 +51704,10 @@
         "atajadas": {
           "l": 3,
           "v": 3
+        },
+        "faltas": {
+          "l": 15,
+          "v": 11
         }
       },
       "source": {
@@ -50748,6 +51752,10 @@
         "atajadas": {
           "l": 3,
           "v": 2
+        },
+        "faltas": {
+          "l": 14,
+          "v": 13
         }
       },
       "source": {
@@ -50779,7 +51787,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 4
+          "v": 5
         },
         "corners": {
           "l": 0,
@@ -50792,6 +51800,10 @@
         "atajadas": {
           "l": 2,
           "v": 2
+        },
+        "faltas": {
+          "l": 17,
+          "v": 13
         }
       },
       "source": {
@@ -50836,6 +51848,10 @@
         "atajadas": {
           "l": 2,
           "v": 1
+        },
+        "faltas": {
+          "l": 8,
+          "v": 9
         }
       },
       "source": {
@@ -50879,6 +51895,10 @@
         },
         "atajadas": {
           "l": 3,
+          "v": 8
+        },
+        "faltas": {
+          "l": 9,
           "v": 8
         }
       },
@@ -50924,6 +51944,10 @@
         "atajadas": {
           "l": 0,
           "v": 3
+        },
+        "faltas": {
+          "l": 8,
+          "v": 12
         }
       },
       "source": {
@@ -50968,6 +51992,10 @@
         "atajadas": {
           "l": 7,
           "v": 2
+        },
+        "faltas": {
+          "l": 16,
+          "v": 17
         }
       },
       "source": {
@@ -51012,6 +52040,10 @@
         "atajadas": {
           "l": 1,
           "v": 4
+        },
+        "faltas": {
+          "l": 10,
+          "v": 24
         }
       },
       "source": {
@@ -51056,6 +52088,10 @@
         "atajadas": {
           "l": 0,
           "v": 1
+        },
+        "faltas": {
+          "l": 11,
+          "v": 12
         }
       },
       "source": {
@@ -51100,6 +52136,10 @@
         "atajadas": {
           "l": 6,
           "v": 7
+        },
+        "faltas": {
+          "l": 9,
+          "v": 13
         }
       },
       "source": {
@@ -51144,6 +52184,10 @@
         "atajadas": {
           "l": 1,
           "v": 4
+        },
+        "faltas": {
+          "l": 10,
+          "v": 10
         }
       },
       "source": {
@@ -51188,6 +52232,10 @@
         "atajadas": {
           "l": 2,
           "v": 5
+        },
+        "faltas": {
+          "l": 11,
+          "v": 11
         }
       },
       "source": {
@@ -51232,6 +52280,10 @@
         "atajadas": {
           "l": 2,
           "v": 3
+        },
+        "faltas": {
+          "l": 14,
+          "v": 9
         }
       },
       "source": {
@@ -51262,7 +52314,7 @@
           "v": 3
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "corners": {
@@ -51276,6 +52328,10 @@
         "atajadas": {
           "l": 2,
           "v": 3
+        },
+        "faltas": {
+          "l": 13,
+          "v": 9
         }
       },
       "source": {
@@ -51320,6 +52376,10 @@
         "atajadas": {
           "l": 10,
           "v": 7
+        },
+        "faltas": {
+          "l": 7,
+          "v": 8
         }
       },
       "source": {
@@ -51364,6 +52424,10 @@
         "atajadas": {
           "l": 2,
           "v": 5
+        },
+        "faltas": {
+          "l": 15,
+          "v": 11
         }
       },
       "source": {
@@ -53208,6 +54272,10 @@
         "atajadas": {
           "l": 7,
           "v": 5
+        },
+        "faltas": {
+          "l": 9,
+          "v": 10
         }
       },
       "source": {
@@ -53252,6 +54320,10 @@
         "atajadas": {
           "l": 2,
           "v": 0
+        },
+        "faltas": {
+          "l": 10,
+          "v": 9
         }
       },
       "source": {
@@ -53296,6 +54368,10 @@
         "atajadas": {
           "l": 2,
           "v": 5
+        },
+        "faltas": {
+          "l": 18,
+          "v": 19
         }
       },
       "source": {
@@ -53340,6 +54416,10 @@
         "atajadas": {
           "l": 4,
           "v": 4
+        },
+        "faltas": {
+          "l": 15,
+          "v": 11
         }
       },
       "source": {
@@ -53384,6 +54464,10 @@
         "atajadas": {
           "l": 2,
           "v": 3
+        },
+        "faltas": {
+          "l": 8,
+          "v": 11
         }
       },
       "source": {
@@ -53428,6 +54512,10 @@
         "atajadas": {
           "l": 3,
           "v": 5
+        },
+        "faltas": {
+          "l": 12,
+          "v": 9
         }
       },
       "source": {
@@ -53472,6 +54560,10 @@
         "atajadas": {
           "l": 2,
           "v": 3
+        },
+        "faltas": {
+          "l": 10,
+          "v": 12
         }
       },
       "source": {
@@ -53502,7 +54594,7 @@
           "v": 3
         },
         "tarjetas": {
-          "l": 3,
+          "l": 4,
           "v": 3
         },
         "corners": {
@@ -53516,6 +54608,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 14,
+          "v": 21
         }
       },
       "source": {
@@ -53560,6 +54656,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 23,
+          "v": 12
         }
       },
       "source": {
@@ -53604,6 +54704,10 @@
         "atajadas": {
           "l": 4,
           "v": 1
+        },
+        "faltas": {
+          "l": 9,
+          "v": 5
         }
       },
       "source": {
@@ -53635,7 +54739,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 4,
@@ -53648,6 +54752,10 @@
         "atajadas": {
           "l": 1,
           "v": 1
+        },
+        "faltas": {
+          "l": 18,
+          "v": 6
         }
       },
       "source": {
@@ -53692,6 +54800,10 @@
         "atajadas": {
           "l": 6,
           "v": 0
+        },
+        "faltas": {
+          "l": 6,
+          "v": 5
         }
       },
       "source": {
@@ -53736,6 +54848,10 @@
         "atajadas": {
           "l": 4,
           "v": 3
+        },
+        "faltas": {
+          "l": 9,
+          "v": 8
         }
       },
       "source": {
@@ -53767,7 +54883,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 1,
@@ -53780,6 +54896,10 @@
         "atajadas": {
           "l": 3,
           "v": 1
+        },
+        "faltas": {
+          "l": 10,
+          "v": 13
         }
       },
       "source": {
@@ -53824,6 +54944,10 @@
         "atajadas": {
           "l": 5,
           "v": 1
+        },
+        "faltas": {
+          "l": 8,
+          "v": 7
         }
       },
       "source": {
@@ -53868,6 +54992,10 @@
         "atajadas": {
           "l": 2,
           "v": 5
+        },
+        "faltas": {
+          "l": 13,
+          "v": 9
         }
       },
       "source": {
@@ -53898,7 +55026,7 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "corners": {
@@ -53912,6 +55040,10 @@
         "atajadas": {
           "l": 5,
           "v": 5
+        },
+        "faltas": {
+          "l": 7,
+          "v": 7
         }
       },
       "source": {
@@ -53942,8 +55074,8 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 0,
-          "v": 2
+          "l": 1,
+          "v": 3
         },
         "corners": {
           "l": 14,
@@ -53956,6 +55088,10 @@
         "atajadas": {
           "l": 1,
           "v": 8
+        },
+        "faltas": {
+          "l": 9,
+          "v": 10
         }
       },
       "source": {
@@ -54000,6 +55136,10 @@
         "atajadas": {
           "l": 4,
           "v": 2
+        },
+        "faltas": {
+          "l": 16,
+          "v": 16
         }
       },
       "source": {
@@ -54031,7 +55171,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 4
+          "v": 5
         },
         "corners": {
           "l": 5,
@@ -54044,6 +55184,10 @@
         "atajadas": {
           "l": 2,
           "v": 5
+        },
+        "faltas": {
+          "l": 18,
+          "v": 14
         }
       },
       "source": {
@@ -54074,7 +55218,7 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "corners": {
@@ -54088,6 +55232,10 @@
         "atajadas": {
           "l": 4,
           "v": 3
+        },
+        "faltas": {
+          "l": 14,
+          "v": 8
         }
       },
       "source": {
@@ -54132,6 +55280,10 @@
         "atajadas": {
           "l": 0,
           "v": 4
+        },
+        "faltas": {
+          "l": 10,
+          "v": 11
         }
       },
       "source": {
@@ -54176,6 +55328,10 @@
         "atajadas": {
           "l": 3,
           "v": 8
+        },
+        "faltas": {
+          "l": 9,
+          "v": 13
         }
       },
       "source": {
@@ -54220,6 +55376,10 @@
         "atajadas": {
           "l": 4,
           "v": 5
+        },
+        "faltas": {
+          "l": 13,
+          "v": 9
         }
       },
       "source": {
@@ -54264,6 +55424,10 @@
         "atajadas": {
           "l": 6,
           "v": 1
+        },
+        "faltas": {
+          "l": 11,
+          "v": 6
         }
       },
       "source": {
@@ -54308,6 +55472,10 @@
         "atajadas": {
           "l": 5,
           "v": 4
+        },
+        "faltas": {
+          "l": 12,
+          "v": 12
         }
       },
       "source": {
@@ -54352,6 +55520,10 @@
         "atajadas": {
           "l": 5,
           "v": 4
+        },
+        "faltas": {
+          "l": 15,
+          "v": 14
         }
       },
       "source": {
@@ -54396,6 +55568,10 @@
         "atajadas": {
           "l": 3,
           "v": 3
+        },
+        "faltas": {
+          "l": 9,
+          "v": 8
         }
       },
       "source": {
@@ -54440,6 +55616,10 @@
         "atajadas": {
           "l": 9,
           "v": 0
+        },
+        "faltas": {
+          "l": 14,
+          "v": 13
         }
       },
       "source": {
@@ -54484,6 +55664,10 @@
         "atajadas": {
           "l": 2,
           "v": 2
+        },
+        "faltas": {
+          "l": 15,
+          "v": 10
         }
       },
       "source": {
@@ -54528,6 +55712,10 @@
         "atajadas": {
           "l": 6,
           "v": 3
+        },
+        "faltas": {
+          "l": 8,
+          "v": 13
         }
       },
       "source": {
@@ -54572,6 +55760,10 @@
         "atajadas": {
           "l": 3,
           "v": 3
+        },
+        "faltas": {
+          "l": 7,
+          "v": 20
         }
       },
       "source": {
@@ -54616,6 +55808,10 @@
         "atajadas": {
           "l": 3,
           "v": 5
+        },
+        "faltas": {
+          "l": 8,
+          "v": 4
         }
       },
       "source": {
@@ -54660,6 +55856,10 @@
         "atajadas": {
           "l": 2,
           "v": 7
+        },
+        "faltas": {
+          "l": 9,
+          "v": 9
         }
       },
       "source": {
@@ -61247,6 +62447,10 @@
         "atajadas": {
           "l": 3,
           "v": 10
+        },
+        "faltas": {
+          "l": 15,
+          "v": 10
         }
       },
       "source": {
@@ -61293,6 +62497,10 @@
         "atajadas": {
           "l": 4,
           "v": 2
+        },
+        "faltas": {
+          "l": 8,
+          "v": 5
         }
       },
       "source": {
@@ -61326,7 +62534,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 4,
@@ -61339,6 +62547,10 @@
         "atajadas": {
           "l": 3,
           "v": 1
+        },
+        "faltas": {
+          "l": 6,
+          "v": 8
         }
       },
       "source": {
@@ -61385,6 +62597,10 @@
         "atajadas": {
           "l": 3,
           "v": 5
+        },
+        "faltas": {
+          "l": 9,
+          "v": 8
         }
       },
       "source": {
@@ -61431,6 +62647,10 @@
         "atajadas": {
           "l": 1,
           "v": 10
+        },
+        "faltas": {
+          "l": 13,
+          "v": 8
         }
       },
       "source": {
@@ -70625,10 +71845,7 @@
           "l": 0,
           "v": 0
         },
-        "faltas": {
-          "l": 0,
-          "v": 0
-        }
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -70636,15 +71853,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "rayo-vallecano-vs-malaga",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "1'",
         "ronda": "Fecha 17",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Estadio de Vallecas",
-        "arbitro": "Adrián Cordero",
-        "infoDia": "2026-12-20"
+        "arbitro": "Adrián Cordero"
       }
     },
     {
@@ -70857,7 +72074,7 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 4,
@@ -70865,19 +72082,19 @@
         },
         "corners": {
           "l": 1,
-          "v": 4
+          "v": 5
         },
         "tirosArco": {
           "l": 6,
-          "v": 4
+          "v": 6
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 5
         },
         "faltas": {
-          "l": 10,
-          "v": 8
+          "l": 11,
+          "v": 9
         }
       },
       "source": {
@@ -70888,7 +72105,7 @@
         "gameUrlName": "fiorentina-vs-bologna",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "61'",
+        "minuto": "69'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -70897,23 +72114,23 @@
         "arbitro": "Daniele Chiffi"
       },
       "foto2T": {
-        "minuto": "61'",
+        "minuto": "69'",
         "enPausa": false,
         "corners": {
           "l": 1,
-          "v": 4
+          "v": 5
         },
         "tirosArco": {
           "l": 6,
-          "v": 4
+          "v": 6
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 5
         },
         "faltas": {
-          "l": 10,
-          "v": 8
+          "l": 11,
+          "v": 9
         }
       }
     },
