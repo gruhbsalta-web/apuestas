@@ -74940,15 +74940,15 @@
       "local": "Sunderland",
       "visitante": "Crystal Palace",
       "fechaHora": "2026-12-20T11:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "corners": {
@@ -74957,14 +74957,14 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
           "l": 2,
           "v": 0
         },
         "faltas": {
-          "l": 5,
+          "l": 6,
           "v": 9
         }
       },
@@ -74974,7 +74974,7 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "sunderland-vs-crystal-palace",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
         "minuto": "45'",
         "ronda": "Fecha 16",
@@ -74990,7 +74990,7 @@
       "local": "Nottingham Forest",
       "visitante": "Everton",
       "fechaHora": "2026-12-20T11:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -75014,7 +75014,7 @@
           "v": 2
         },
         "faltas": {
-          "l": 5,
+          "l": 6,
           "v": 5
         }
       },
@@ -75024,7 +75024,7 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "nottingham-forest-vs-everton",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
         "minuto": "45'",
         "ronda": "Fecha 16",
@@ -75040,7 +75040,7 @@
       "local": "Brighton",
       "visitante": "Ipswich",
       "fechaHora": "2026-12-20T11:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -75049,23 +75049,23 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 0,
+          "l": 7,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 4,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 3
         },
         "faltas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 5
         }
       },
       "source": {
@@ -75074,12 +75074,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "brighton-vs-ipswich",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "40'",
+        "minuto": "45'",
         "ronda": "Fecha 16",
         "ganador": null,
-        "alargue": false
+        "alargue": false,
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "American Express Community Stadium",
+        "arbitro": "Adam Herczeg"
       }
     },
     {
@@ -75138,19 +75141,19 @@
       "visitante": "Málaga CF",
       "fechaHora": "2026-12-20T10:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 3,
           "v": 2
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "corners": {
           "l": 12,
-          "v": 6
+          "v": 7
         },
         "tirosArco": {
           "l": 8,
@@ -75161,8 +75164,8 @@
           "v": 5
         },
         "faltas": {
-          "l": 5,
-          "v": 5
+          "l": 6,
+          "v": 7
         }
       },
       "source": {
@@ -75171,36 +75174,17 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "rayo-vallecano-vs-malaga",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "87'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 17",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Estadio de Vallecas",
         "arbitro": "Adrián Cordero"
       },
-      "foto2T": {
-        "minuto": "87'",
-        "enPausa": false,
-        "corners": {
-          "l": 12,
-          "v": 6
-        },
-        "tirosArco": {
-          "l": 8,
-          "v": 4
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 5
-        },
-        "faltas": {
-          "l": 5,
-          "v": 5
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehfahej",
@@ -75508,7 +75492,7 @@
       "local": "Torino",
       "visitante": "Cagliari",
       "fechaHora": "2026-12-20T11:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -75520,7 +75504,7 @@
           "v": 1
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "tirosArco": {
@@ -75542,9 +75526,9 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "torino-vs-cagliari",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+2'",
+        "minuto": "45'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
