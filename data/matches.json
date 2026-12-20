@@ -66914,7 +66914,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadium of Light",
         "arbitro": "Andrew Madley",
-        "infoDia": "2026-12-19"
+        "infoDia": "2026-12-20"
       }
     },
     {
@@ -66960,7 +66960,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "The City Ground",
         "arbitro": "Samuel Barrott",
-        "infoDia": "2026-12-19"
+        "infoDia": "2026-12-20"
       }
     },
     {
@@ -67006,7 +67006,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "American Express Community Stadium",
         "arbitro": "Adam Herczeg",
-        "infoDia": "2026-12-19"
+        "infoDia": "2026-12-20"
       }
     },
     {
@@ -67052,7 +67052,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Emirates Stadium",
         "arbitro": "Jarred Gillett",
-        "infoDia": "2026-12-19"
+        "infoDia": "2026-12-20"
       }
     },
     {
@@ -67097,7 +67097,8 @@
         "ganador": null,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Estadio de Vallecas",
-        "infoDia": "2026-12-19"
+        "arbitro": "Adrián Cordero",
+        "infoDia": "2026-12-20"
       }
     },
     {
@@ -67142,7 +67143,8 @@
         "ganador": null,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Estadio Abanca-Balaídos",
-        "infoDia": "2026-12-19"
+        "arbitro": "Juan Martínez",
+        "infoDia": "2026-12-20"
       }
     },
     {
@@ -67187,7 +67189,8 @@
         "ganador": null,
         "tv": " , DSports",
         "estadio": "Estadio Coliseum",
-        "infoDia": "2026-12-19"
+        "arbitro": "José Luis Munuera Montero",
+        "infoDia": "2026-12-20"
       }
     },
     {
@@ -67232,7 +67235,8 @@
         "ganador": null,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio de Mendizorroza",
-        "infoDia": "2026-12-19"
+        "arbitro": "José Sánchez",
+        "infoDia": "2026-12-20"
       }
     },
     {
@@ -67277,7 +67281,8 @@
         "ganador": null,
         "tv": " , DSports",
         "estadio": "Estadio Abanca-Riazor",
-        "infoDia": "2026-12-19"
+        "arbitro": "Javier Alberola",
+        "infoDia": "2026-12-20"
       }
     },
     {
@@ -67323,7 +67328,7 @@
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Stadio Artemio Franchi",
         "arbitro": "Daniele Chiffi",
-        "infoDia": "2026-12-19"
+        "infoDia": "2026-12-20"
       }
     },
     {
@@ -67369,7 +67374,7 @@
         "tv": "ESPN 3, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Pierluigi Penzo",
         "arbitro": "Michael Fabbri",
-        "infoDia": "2026-12-19"
+        "infoDia": "2026-12-20"
       }
     },
     {
@@ -67415,7 +67420,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico Grande Torino",
         "arbitro": "Davide Di Marco",
-        "infoDia": "2026-12-19"
+        "infoDia": "2026-12-20"
       }
     },
     {
@@ -67461,7 +67466,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Comunale Luigi Ferraris",
         "arbitro": "D. Doveri",
-        "infoDia": "2026-12-19"
+        "infoDia": "2026-12-20"
       }
     },
     {
@@ -67507,7 +67512,7 @@
         "tv": "ESPN 3, Disney+ Premium, Disney+ Estándar",
         "estadio": "New Balance Arena",
         "arbitro": "Maurizio Mariani",
-        "infoDia": "2026-12-19"
+        "infoDia": "2026-12-20"
       }
     },
     {
@@ -67553,7 +67558,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stamford Bridge",
         "arbitro": "John Brooks",
-        "infoDia": "2026-12-19"
+        "infoDia": "2026-12-20"
       }
     },
     {
@@ -67598,7 +67603,7 @@
         "ganador": null,
         "tv": " , DSports",
         "estadio": "Estadio de San Mamés",
-        "infoDia": "2026-12-19"
+        "infoDia": "2026-12-20"
       }
     },
     {
@@ -67651,10 +67656,10 @@
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-19",
-    "h": "2026-12-19",
-    "bb": "2026-12-19",
-    "bh": "2026-12-19"
+    "fhc": "2026-12-20",
+    "h": "2026-12-20",
+    "bb": "2026-12-20",
+    "bh": "2026-12-20"
   },
   "apuestasCargar": [
     {
