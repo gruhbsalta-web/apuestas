@@ -75110,15 +75110,15 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "faltas": {
-          "l": 0,
-          "v": 2
+          "l": 1,
+          "v": 3
         }
       },
       "source": {
@@ -75129,7 +75129,7 @@
         "gameUrlName": "arsenal-vs-manchester-united",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "10'",
+        "minuto": "20'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75203,23 +75203,23 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 0
+          "v": 2
         },
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 6
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "atajadas": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "faltas": {
-          "l": 11,
-          "v": 5
+          "l": 12,
+          "v": 7
         }
       },
       "source": {
@@ -75230,7 +75230,7 @@
         "gameUrlName": "celta-vigo-vs-atletico-madrid",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "67'",
+        "minuto": "77'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75239,23 +75239,23 @@
         "arbitro": "Juan Martínez"
       },
       "foto2T": {
-        "minuto": "67'",
+        "minuto": "77'",
         "enPausa": false,
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 6
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "atajadas": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "faltas": {
-          "l": 11,
-          "v": 5
+          "l": 12,
+          "v": 7
         }
       }
     },
