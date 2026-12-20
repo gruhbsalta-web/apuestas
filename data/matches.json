@@ -75361,18 +75361,18 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "faltas": {
-          "l": 0,
+          "l": 2,
           "v": 0
         }
       },
@@ -75382,15 +75382,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "deportivo-la-coruna-vs-real-madrid",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 17",
         "ganador": null,
+        "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio Abanca-Riazor",
-        "arbitro": "Javier Alberola",
-        "infoDia": "2026-12-20"
+        "arbitro": "Javier Alberola"
       }
     },
     {
@@ -75618,15 +75618,15 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "faltas": {
-          "l": 0,
+          "l": 2,
           "v": 0
         }
       },
@@ -75638,7 +75638,7 @@
         "gameUrlName": "atalanta-vs-napoli",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "15'",
+        "minuto": "25'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
