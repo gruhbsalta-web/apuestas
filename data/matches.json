@@ -75118,7 +75118,7 @@
         },
         "faltas": {
           "l": 0,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -75218,7 +75218,7 @@
           "v": 2
         },
         "faltas": {
-          "l": 10,
+          "l": 11,
           "v": 5
         }
       },
@@ -75230,7 +75230,7 @@
         "gameUrlName": "celta-vigo-vs-atletico-madrid",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "66'",
+        "minuto": "67'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75239,7 +75239,7 @@
         "arbitro": "Juan Martínez"
       },
       "foto2T": {
-        "minuto": "66'",
+        "minuto": "67'",
         "enPausa": false,
         "corners": {
           "l": 4,
@@ -75254,7 +75254,7 @@
           "v": 2
         },
         "faltas": {
-          "l": 10,
+          "l": 11,
           "v": 5
         }
       }
