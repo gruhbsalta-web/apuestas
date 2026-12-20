@@ -75360,7 +75360,7 @@
           "v": 1
         },
         "corners": {
-          "l": 1,
+          "l": 3,
           "v": 4
         },
         "tirosArco": {
@@ -75373,7 +75373,7 @@
         },
         "faltas": {
           "l": 7,
-          "v": 3
+          "v": 5
         }
       },
       "source": {
@@ -75384,7 +75384,7 @@
         "gameUrlName": "deportivo-la-coruna-vs-real-madrid",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "52'",
+        "minuto": "62'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75393,10 +75393,10 @@
         "arbitro": "Javier Alberola"
       },
       "foto2T": {
-        "minuto": "52'",
+        "minuto": "62'",
         "enPausa": false,
         "corners": {
-          "l": 1,
+          "l": 3,
           "v": 4
         },
         "tirosArco": {
@@ -75409,7 +75409,7 @@
         },
         "faltas": {
           "l": 7,
-          "v": 3
+          "v": 5
         }
       }
     },
@@ -75626,7 +75626,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "tarjetas": {
@@ -75635,10 +75635,10 @@
         },
         "corners": {
           "l": 0,
-          "v": 5
+          "v": 6
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 4
         },
         "atajadas": {
@@ -75658,7 +75658,7 @@
         "gameUrlName": "atalanta-vs-napoli",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "65'",
+        "minuto": "75'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75667,14 +75667,14 @@
         "arbitro": "Maurizio Mariani"
       },
       "foto2T": {
-        "minuto": "65'",
+        "minuto": "75'",
         "enPausa": false,
         "corners": {
           "l": 0,
-          "v": 5
+          "v": 6
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 4
         },
         "atajadas": {
