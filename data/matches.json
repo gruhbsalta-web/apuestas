@@ -71826,7 +71826,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tarjetas": {
@@ -71834,11 +71834,11 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "atajadas": {
@@ -71858,7 +71858,7 @@
         "gameUrlName": "rayo-vallecano-vs-malaga",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "13'",
+        "minuto": "24'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -72077,7 +72077,7 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "tarjetas": {
           "l": 4,
@@ -72089,15 +72089,15 @@
         },
         "tirosArco": {
           "l": 6,
-          "v": 6
+          "v": 7
         },
         "atajadas": {
           "l": 4,
           "v": 5
         },
         "faltas": {
-          "l": 11,
-          "v": 10
+          "l": 12,
+          "v": 12
         }
       },
       "source": {
@@ -72108,7 +72108,7 @@
         "gameUrlName": "fiorentina-vs-bologna",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "81'",
+        "minuto": "90+2'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -72117,7 +72117,7 @@
         "arbitro": "Daniele Chiffi"
       },
       "foto2T": {
-        "minuto": "81'",
+        "minuto": "90+2'",
         "enPausa": false,
         "corners": {
           "l": 4,
@@ -72125,15 +72125,15 @@
         },
         "tirosArco": {
           "l": 6,
-          "v": 6
+          "v": 7
         },
         "atajadas": {
           "l": 4,
           "v": 5
         },
         "faltas": {
-          "l": 11,
-          "v": 10
+          "l": 12,
+          "v": 12
         }
       }
     },
