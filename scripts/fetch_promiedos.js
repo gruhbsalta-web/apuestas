@@ -392,6 +392,7 @@ async function completarTemporada(leagues, buildId, byId, existing, today) {
 
 // Tiempo máximo por vuelta para las cargas históricas (no deben frenar la actualización en vivo)
 const HIST_SEGUNDOS = Number(process.env.HIST_SEGUNDOS || 120);
+const FALTAS_SEGUNDOS = Number(process.env.FALTAS_SEGUNDOS || 90);
 let HIST_FIN = 0;
 const sinTiempo = () => Date.now() > HIST_FIN;
 
@@ -491,6 +492,37 @@ async function run() {
       byId.set(m.id, nuevo);
       console.log(`Revisado alargue: ${m.local} - ${m.visitante}: ${nuevo.source.alargue ? 'con alargue' : 'sin alargue'}`);
     } catch (e) { console.warn(`No se pudo revisar el alargue de ${m.id}:`, e.message || e); }
+  }
+
+  // Faltas (desde 20/12/2026): los partidos ya terminados no las tenían guardadas. Se baja
+  // otra vez su ficha solo para sumarlas, de a tandas en las vueltas completas, hasta
+  // completar la temporada. Si la ficha no las publica se marca para no volver a pedirla.
+  if (process.env.RAPIDO !== '1' && process.env.UNA_VEZ !== 'true') {
+    const FALTAS_FIN = Date.now() + FALTAS_SEGUNDOS * 1000;
+    const sinFaltas = [...byId.values()].filter((m) => m.finPartido && m.stats && m.stats.faltas === undefined && !m.source?.sinFaltas && m.source?.gameUrlName)
+      .sort((a, b) => String(b.fechaHora || '').localeCompare(String(a.fechaHora || '')));
+    let hechas = 0;
+    for (const m of sinFaltas) {
+      if (Date.now() > FALTAS_FIN) break;
+      try {
+        const gameId = m.id.replace(/^promiedos_/, '');
+        const data = await getJson(`${SITE}/_next/data/${buildId}/game/${encodeURIComponent(m.source.gameUrlName)}/${gameId}.json`);
+        const game = data?.pageProps?.initialData?.game;
+        if (!game) continue;
+        const s = statsFromStatistics(game.statistics, m.stats.goles);
+        if (s.faltas) m.stats.faltas = s.faltas;
+        else { m.stats.faltas = null; m.source = Object.assign({}, m.source, { sinFaltas: true }); }
+        if (m.stats90 && m.source?.alargue) {
+          // sin foto del 2do tiempo con faltas: a los 90' no hay dato exacto
+          m.stats90.faltas = { l: 0, v: 0 };
+          m.stats90.aprox = [...new Set([...(m.stats90.aprox || []), 'faltas'])];
+        }
+        if (!m.source?.arbitro) ponerInfo(m, infoDeFicha(game));
+        hechas++;
+        if (DELAY_MS > 0) await sleep(DELAY_MS);
+      } catch (e) { /* se reintenta en la próxima vuelta */ }
+    }
+    if (sinFaltas.length) console.log(`Faltas completadas: ${hechas} de ${sinFaltas.length} partidos terminados que no las tenían.`);
   }
 
   let historico = existing.historico;

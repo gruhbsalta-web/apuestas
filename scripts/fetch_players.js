@@ -54,7 +54,9 @@ function matchRecord(ficha, league, country, fechaHora, ronda) {
       country,
       gameUrlName: ficha.url_name,
       statusShort: ficha?.status?.short_name || 'Final',
-      ronda: ronda || null
+      ronda: ronda || null,
+      // árbitro: para el ajuste de faltas en la app
+      arbitro: ((Array.isArray(ficha?.game_info) ? ficha.game_info : []).find((x) => /rbitro/i.test(String(x?.name || ''))) || {}).value || undefined
     }
   };
 }

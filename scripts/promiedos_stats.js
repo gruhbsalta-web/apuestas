@@ -8,7 +8,8 @@ function emptyStats() {
     tarjetas: { l: 0, v: 0 },
     corners: { l: 0, v: 0 },
     tirosArco: { l: 0, v: 0 },
-    atajadas: { l: 0, v: 0 }
+    atajadas: { l: 0, v: 0 },
+    faltas: { l: 0, v: 0 }
   };
 }
 
@@ -18,7 +19,7 @@ function emptyStats() {
 function statsFromStatistics(statistics, goles) {
   const stats = emptyStats();
   stats.goles = goles;
-  if (!Array.isArray(statistics)) return stats;
+  if (!Array.isArray(statistics)) { stats.faltas = null; return stats; }
 
   const byName = new Map(statistics.map((entry) => [entry?.name || '', entry]));
   const getPair = (name) => {
@@ -43,6 +44,9 @@ function statsFromStatistics(statistics, goles) {
   };
   stats.corners = { l: cornersL, v: cornersV };
   stats.tarjetas = { l: yellowL + redL, v: yellowV + redV };
+  // Faltas cometidas por cada equipo (desde 20/12/2026). Si la ficha no las trae, quedan
+  // sin dato (null) para que no cuenten como 0 en los promedios.
+  stats.faltas = byName.has('Faltas') ? (([l, v]) => ({ l, v }))(getPair('Faltas')) : null;
   return stats;
 }
 
@@ -53,7 +57,7 @@ module.exports = { emptyStats, statsFromStatistics };
 // Promiedos sigue sumando goles, tarjetas y corners en sus estadísticas, así que se
 // guarda aparte match.stats90:
 // - goles y tarjetas: exactos (totales menos lo que pasó en el alargue, según el minuto a minuto)
-// - corners, tiros al arco y atajadas: Promiedos no da el minuto de cada uno; se toman
+// - corners, tiros al arco, atajadas y faltas: Promiedos no da el minuto de cada uno; se toman
 //   de la última foto antes del alargue (match.foto2T, se guarda en cada vuelta del 2do tiempo).
 //   Si la foto no llega al 90' esos valores son un piso y van en stats90.aprox; la app
 //   usa el total final como techo.
@@ -102,7 +106,8 @@ function tiempoReglamentario(match, game, previo) {
     enPausa: m.source?.statusShort !== '2°',
     corners: Object.assign({}, m.stats.corners),
     tirosArco: Object.assign({}, m.stats.tirosArco),
-    atajadas: Object.assign({}, m.stats.atajadas)
+    atajadas: Object.assign({}, m.stats.atajadas),
+    faltas: m.stats.faltas ? Object.assign({}, m.stats.faltas) : null
   });
   if (!alargue) {
     delete match.stats90;
@@ -122,8 +127,9 @@ function tiempoReglamentario(match, game, previo) {
     corners: f ? f.corners : { l: 0, v: 0 },
     tirosArco: f ? f.tirosArco : { l: 0, v: 0 },
     atajadas: f ? f.atajadas : { l: 0, v: 0 },
+    faltas: f && f.faltas ? f.faltas : { l: 0, v: 0 },
     foto: f ? f.minuto : null,
-    aprox: exacta ? [] : ['corners', 'tirosArco', 'atajadas']
+    aprox: exacta && f.faltas ? [] : exacta ? ['faltas'] : ['corners', 'tirosArco', 'atajadas', 'faltas']
   };
   return match;
 }

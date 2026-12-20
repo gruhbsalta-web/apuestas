@@ -631,7 +631,7 @@
         <summary>Pegar texto o CSV</summary>
         <textarea id="in-bets-csv" rows="6" style="width:100%;box-sizing:border-box;background:#0f1420;color:#e8ecf4;border:1px solid #2a3142;border-radius:8px;padding:10px;font-family:monospace;font-size:13px;margin-top:8px" placeholder="Pegá acá el texto de BetWarrior o tu CSV"></textarea>
         <button class="btn-save" id="btn-preview-bets" style="margin-top:10px;width:100%">Previsualizar</button>
-        <div class="bet-sub" style="margin-top:8px"><b>CSV:</b> <code>local,visitante,tipo,comparador,linea,monto,cuota,alcance</code> · tipo: goles | tarjetas | corners | tirosArco | atajadas | ganador · comparador: mas | menos · alcance: combinado | cualquiera | local | visitante</div>
+        <div class="bet-sub" style="margin-top:8px"><b>CSV:</b> <code>local,visitante,tipo,comparador,linea,monto,cuota,alcance</code> · tipo: goles | tarjetas | corners | tirosArco | atajadas | faltas | ganador · comparador: mas | menos · alcance: combinado | cualquiera | local | visitante</div>
       </details>
     </div>
     <div class="card">
@@ -651,6 +651,7 @@
             <option value="corners">Corners</option>
             <option value="tirosArco">Tiros al arco</option>
             <option value="atajadas">Atajadas</option>
+            <option value="faltas">Faltas</option>
             <option value="ganador">Ganador del partido</option>
             <option value="ambos">Ambos equipos marcan</option>
           </select>
@@ -806,7 +807,18 @@ const PAISES = [
 const LIGA_INFO = {};
 PAISES.forEach(p => p.ligas.forEach(l => { LIGA_INFO[l.id] = { id: l.id, nombre: l.nombre, pais: p.id }; }));
 
-const TIPO_LABEL = {goles:"Goles",tarjetas:"Tarjetas",corners:"Corners",tirosArco:"Tiros al arco",atajadas:"Atajadas"};
+const TIPO_LABEL = {goles:"Goles",tarjetas:"Tarjetas",corners:"Corners",tirosArco:"Tiros al arco",atajadas:"Atajadas",faltas:"Faltas"};
+// Faltas (desde 20/12/2026): los partidos viejos se van completando de a tandas y algunas
+// fichas no las publican. Esos partidos quedan marcados (sinFaltas) y no cuentan en los
+// promedios ni en el modelo; en pantalla se ven con "—".
+function normFaltas(m){
+  if(!m || !m.stats) return m;
+  if(m.stats.faltas && typeof m.stats.faltas === "object"){ delete m.sinFaltas; }
+  else { m.stats.faltas = {l:0, v:0}; m.sinFaltas = true; }
+  return m;
+}
+function conDato(m, k){ return k !== "faltas" || !m.sinFaltas; }
+function statTxt(m, k, lado){ return conDato(m, k) ? ((m.stats[k] && m.stats[k][lado]) || 0) : "—"; }
 // Mercado ganador: pick simple (local/empate/visitante) o doble oportunidad (1X, 12, X2).
 const DOBLE_OP = {"1X":["local","empate"], "12":["local","visitante"], "X2":["empate","visitante"]};
 function pickCumple(pick, resultado){ return DOBLE_OP[pick] ? DOBLE_OP[pick].includes(resultado) : pick === resultado; }
@@ -831,6 +843,7 @@ function load(){
     if(raw){
       const data = JSON.parse(raw);
       if(typeof data.capitalInicial !== "number") data.capitalInicial = 0;
+      (data.matches || []).forEach(m=>{ if(m.stats && m.stats.faltas === undefined) normFaltas(m); });
       return data;
     }
   }catch(e){}
@@ -949,10 +962,10 @@ function baseLiga(liga){
   const key = state.matches.length + ":" + state.matches.reduce((a,m)=>a + (m.finPartido ? 1 : 0), 0) + ":" + PROB_K;
   if(_probBase.key !== key) _probBase = {key, ligas:{}};
   if(_probBase.ligas[liga]) return _probBase.ligas[liga];
-  let fin = state.matches.filter(m=>m.finPartido && m.stats && ligaDe(m) === liga);
-  if(fin.length < 10) fin = state.matches.filter(m=>m.finPartido && m.stats);
   const out = {};
   Object.keys(TIPO_LABEL).forEach(k=>{
+    let fin = state.matches.filter(m=>m.finPartido && m.stats && conDato(m, k) && ligaDe(m) === liga);
+    if(fin.length < 10) fin = state.matches.filter(m=>m.finPartido && m.stats && conDato(m, k));
     const ls = fin.map(m=>(stats90De(m)[k] && stats90De(m)[k].l) || 0), vs = fin.map(m=>(stats90De(m)[k] && stats90De(m)[k].v) || 0);
     const prom = xs=> xs.length ? xs.reduce((a,b)=>a+b, 0) / xs.length : 0;
     const ml = prom(ls), mv = prom(vs);
@@ -969,7 +982,7 @@ function baseLiga(liga){
 function fuerza(equipo, k, antesDe, b){
   let n = 0, f = 0, c = 0;
   state.matches.forEach(m=>{
-    if(!m.finPartido || !m.stats || (m.local !== equipo && m.visitante !== equipo)) return;
+    if(!m.finPartido || !m.stats || !conDato(m, k) || (m.local !== equipo && m.visitante !== equipo)) return;
     if(antesDe && m.fechaHora && m.fechaHora >= antesDe) return;
     const s = stats90De(m)[k] || {}, l = s.l || 0, v = s.v || 0;
     n++;
@@ -978,10 +991,36 @@ function fuerza(equipo, k, antesDe, b){
   });
   return {n, at: (f + PROB_K) / (n + PROB_K), de: (c + PROB_K) / (n + PROB_K)};
 }
+// Árbitro (faltas): cuánto cobra en sus partidos guardados (de cualquier liga) contra lo
+// esperable en cada uno (media de esa liga), suavizado con ARB_K partidos "virtuales"
+// (con pocos partidos queda cerca de 1). Se compara cada partido contra su liga para no
+// confundir al árbitro con el estilo de la liga.
+const ARB_K = 8, ARB_TIPOS = ["faltas"];
+let _arbCache = {key:"", f:{}};
+function normArb(s){ return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z ]/g, " ").replace(/\s+/g, " ").trim(); }
+function factorArbitro(m, k){
+  const nombre = normArb(m && m.source && m.source.arbitro);
+  if(!nombre || !ARB_TIPOS.includes(k)) return {f: 1, n: 0};
+  const key = state.matches.length + ":" + state.matches.reduce((a,x)=>a + (x.finPartido ? 1 : 0), 0);
+  if(_arbCache.key !== key) _arbCache = {key, f:{}};
+  const ck = nombre + "|" + k + "|" + (m.fechaHora || "");
+  if(_arbCache.f[ck]) return _arbCache.f[ck];
+  let n = 0, rel = 0;
+  state.matches.forEach(x=>{
+    if(!x.finPartido || !x.stats || !conDato(x, k) || normArb(x.source && x.source.arbitro) !== nombre) return;
+    if(m.fechaHora && x.fechaHora && x.fechaHora >= m.fechaHora) return;
+    const b = baseLiga(ligaDe(x))[k], esp = (b.ml + b.mv) || 0;
+    if(!(esp > 0)) return;
+    const s = stats90De(x)[k] || {};
+    rel += ((s.l || 0) + (s.v || 0)) / esp; n++;
+  });
+  return _arbCache.f[ck] = {f: (rel + ARB_K) / (n + ARB_K), n, nombre: m.source.arbitro};
+}
 function esperados(m, k){
   const b = baseLiga(ligaDe(m))[k];
   const L = fuerza(m.local, k, m.fechaHora, b), V = fuerza(m.visitante, k, m.fechaHora, b);
-  return {l: b.ml * L.at * V.de, v: b.mv * V.at * L.de, r: b.r, nl: L.n, nv: V.n};
+  const A = factorArbitro(m, k);
+  return {l: b.ml * L.at * V.de * A.f, v: b.mv * V.at * L.de * A.f, r: b.r, nl: L.n, nv: V.n, arb: A};
 }
 function distrib(lam, r, max){
   const p = new Array(max + 1).fill(0);
@@ -1085,7 +1124,7 @@ function probEstadistica(bet, m, previo){
   else if(bet.alcance === "cualquiera") pMas = 1 - (1 - masDe(sl, pl)) * (1 - masDe(sv, pv));
   else { pMas = 0; pl.forEach((a,i)=>pv.forEach((b,j)=>{ if(sl+i+sv+j > lin) pMas += a*b; })); }
   const p = bet.comparador === "menos" ? 1 - pMas : pMas;
-  return {p: Math.min(1, Math.max(0, p)), nl: x.nl, nv: x.nv};
+  return {p: Math.min(1, Math.max(0, p)), nl: x.nl, nv: x.nv, arb: x.arb, esp: x.l + x.v};
 }
 function pctTxt(p){ const v = Math.round(p * 100); return (v >= 100 && p < 1 ? 99 : v <= 0 && p > 0 ? 1 : v) + "%"; }
 // Guarda en cada apuesta el % que tenía al cargarla (para comparar después).
@@ -1107,7 +1146,7 @@ function asegurarProbCarga(){
 // La cuota trae la ganancia de la casa: 1/cuota de todos los resultados suma más de 100%.
 // Si está la cuota del lado contrario, el margen se calcula exacto; si no, se usa el
 // promedio medido en tus apuestas que la tienen (con 3 o más) o uno estimado por mercado.
-const MARGEN_EST = {ganador:0.07, goles:0.06, corners:0.09, tarjetas:0.09, tirosArco:0.10, atajadas:0.10};
+const MARGEN_EST = {ganador:0.07, goles:0.06, corners:0.09, tarjetas:0.09, tirosArco:0.10, atajadas:0.10, faltas:0.09};
 function margenMedido(tipo){
   const xs = state.bets.filter(b=>b.tipo === tipo && b.cuota > 1 && b.cuotaContra > 1).map(b=>1/b.cuota + 1/b.cuotaContra - 1).filter(x=>x > 0 && x < 0.3);
   return xs.length >= 3 ? {m: xs.reduce((a,b)=>a+b, 0) / xs.length, n: xs.length} : null;
@@ -1150,7 +1189,8 @@ function renderProbForm(){
   box.hidden = false;
   box.innerHTML = `<b class="pct">${pctTxt(r.p)}</b> La Fija (estadísticas${empezo ? " + lo que va del partido" : ""}) · cuota justa ${(1/Math.max(r.p, 0.001)).toFixed(2)}
     ${casa ? `<br><b class="pct">${pctTxt(casa.p)}</b> BetWarrior sin su margen (${Math.round(casa.margen*100)}% ${casa.como})<br>${comparaTxt(r.p, casa.p)}` : ""}
-    <br><small>Base: ${r.nl} partidos de ${escH(m.local)} y ${r.nv} de ${escH(m.visitante)} esta temporada${Math.min(r.nl, r.nv) < 5 ? " (pocos datos, tomalo con cuidado)" : ""}.</small>`;
+    <br><small>Base: ${r.nl} partidos de ${escH(m.local)} y ${r.nv} de ${escH(m.visitante)} esta temporada${Math.min(r.nl, r.nv) < 5 ? " (pocos datos, tomalo con cuidado)" : ""}.</small>
+    ${tipo === "faltas" ? `<br><small>Proyección: ${r.esp.toFixed(1)} faltas en el partido.${r.arb && r.arb.nombre ? ` Árbitro ${escH(r.arb.nombre)}: ${r.arb.n ? `${r.arb.f >= 1 ? "+" : ""}${Math.round((r.arb.f - 1) * 100)}% (${r.arb.n} ${r.arb.n === 1 ? "partido" : "partidos"} suyos guardados)` : "sin partidos suyos guardados, no ajusta"}.` : " Sin árbitro designado todavía."}</small>` : ""}`;
 }
 ["sel-tipo","sel-comp","sel-alcance","sel-match"].forEach(id=>document.getElementById(id).addEventListener("change", ()=>setTimeout(renderProbForm, 0)));
 ["in-linea","in-cuota","in-cuota2"].forEach(id=>document.getElementById(id).addEventListener("input", renderProbForm));
@@ -1158,7 +1198,7 @@ function renderProbForm(){
 function emptyStats(){
   return {
     goles:{l:0,v:0}, tarjetas:{l:0,v:0}, corners:{l:0,v:0},
-    tirosArco:{l:0,v:0}, atajadas:{l:0,v:0}
+    tirosArco:{l:0,v:0}, atajadas:{l:0,v:0}, faltas:{l:0,v:0}
   };
 }
 
@@ -1367,7 +1407,7 @@ function buildMatchCard(m){
       ${empezo ? `<div class="stat-grid">
         <div class="stat-row"><span></span><span style="text-align:center">${initials(m.local)}</span><span style="text-align:center">${initials(m.visitante)}</span></div>
         ${statKeys.filter(k=>k !== "goles").map(k=>`
-          <div class="stat-row"><span>${TIPO_LABEL[k]}</span><b>${m.stats[k].l}</b><b>${m.stats[k].v}</b></div>`).join("")}
+          <div class="stat-row"><span>${TIPO_LABEL[k]}</span><b>${statTxt(m,k,"l")}</b><b>${statTxt(m,k,"v")}</b></div>`).join("")}
       </div>` : `<p class="bet-sub">Las estadísticas aparecen solas cuando empieza el partido.</p>`}
       <div class="btn-row">
         <button class="btn-save" data-apostar="${m.id}">${MODO_STATS ? "Ver análisis del partido" : "Apostar a este partido"}</button>
@@ -1622,7 +1662,8 @@ function teamAverages(teamName){
   const n = partidos.length;
   const prom = {};
   Object.keys(TIPO_LABEL).forEach(k=>{
-    prom[k] = n ? partidos.reduce((acc,m)=> acc + (m.stats[k].l||0) + (m.stats[k].v||0), 0) / n : null;
+    const ps = partidos.filter(m=>conDato(m, k));
+    prom[k] = ps.length ? ps.reduce((acc,m)=> acc + ((m.stats[k]||{}).l||0) + ((m.stats[k]||{}).v||0), 0) / ps.length : null;
   });
   return {n, prom};
 }
@@ -1697,6 +1738,7 @@ function htmlCaraACara(m){
   if(!L.n && !V.n) return head + '<div class="bet-sub">Todavía no hay partidos terminados de estos equipos.</div>';
   const filas = Object.keys(TIPO_LABEL).map(k=>{
     const l = L.n ? L.prom[k] : null, v = V.n ? V.prom[k] : null;
+    if(k === "faltas" && l == null && v == null) return "";
     const max = Math.max(l || 0, v || 0) || 1;
     const fmt = x => x == null ? "—" : x.toFixed(1);
     return `<div class="h2h-row">
@@ -2580,6 +2622,8 @@ function evalBet(bet){
   if(!m) return {estado:"pendiente", total:0, ganancia:0};
   if(bet.tipo === "ganador") return evalGanadorBet(bet, m);
   if(bet.tipo === "ambos") return evalAmbosBet(bet, m);
+  // partido terminado cuya ficha no publica faltas: no se puede resolver
+  if(!conDato(m, bet.tipo) && m.finPartido) return {estado:"pendiente", total:"—", ganancia:0, match:m, sinDato:true};
   // en el alargue ya no suma nada: se resuelve con los 90' (piso y techo si no hay dato exacto)
   const fin90 = m.finPartido || fueAlargue(m);
   const r90 = rango90(m, bet.tipo);
@@ -2654,6 +2698,7 @@ function renderBets(){
     let badgeCls, badgeTxt, subTxt = "", totalLabel = "Total real", totalVal = r.total;
     if(r.estado === "G"){ badgeCls="G"; badgeTxt="Ganada"; }
     else if(r.estado === "P"){ badgeCls="P"; badgeTxt="Perdida"; }
+    else if(r.sinDato){ badgeCls="neutral"; badgeTxt="Sin dato"; subTxt = "Promiedos no publicó las faltas de este partido"; }
     else if(r.sin90){ badgeCls="neutral"; badgeTxt="Sin dato del 90'"; totalLabel = "Al 90'"; subTxt = "Fue al alargue: se resuelve con los 90'"; }
     else if(bet.tipo === "combinada"){
       badgeCls = "neutral"; badgeTxt = "Pendiente"; totalLabel = "Selecciones ganadas";
@@ -2822,7 +2867,7 @@ function renderTerminados(){
         <div class="stat-grid">
           <div class="stat-row"><span></span><span style="text-align:center">${initials(m.local)}</span><span style="text-align:center">${initials(m.visitante)}</span></div>
           ${Object.keys(TIPO_LABEL).filter(k=>k !== "goles").map(k=>`
-            <div class="stat-row"><span>${TIPO_LABEL[k]}</span><b>${m.stats[k].l}</b><b>${m.stats[k].v}</b></div>`).join("")}
+            <div class="stat-row"><span>${TIPO_LABEL[k]}</span><b>${statTxt(m,k,"l")}</b><b>${statTxt(m,k,"v")}</b></div>`).join("")}
         </div>
         ${fueAlargue(m) ? `<div class="bet-sub">Fue al alargue: las apuestas se resuelven con los 90'${(()=>{ const g = rango90(m,"goles"); return g.bajo === g.alto ? ` (${g.bajo.l}-${g.bajo.v})` : ""; })()}. Las estadísticas de arriba incluyen el alargue.</div>` : ""}
         ${betsDelPartido.map(bet=>{
@@ -3115,6 +3160,7 @@ const TIPO_ALIASES = {
   corners:"corners", corner:"corners", "córners":"corners", "córner":"corners",
   tirosarco:"tirosArco", "tirosalarco":"tirosArco", "tiros al arco":"tirosArco",
   atajadas:"atajadas", atajada:"atajadas",
+  faltas:"faltas", falta:"faltas",
   ganador:"ganador", ambos:"ambos", btts:"ambos"
 };
 function normTipo(raw){
@@ -3202,6 +3248,7 @@ function parseBetsCSV(text){
 // aparecen "Local - Visitante").
 function detectTipoFromLabel(label){
   const l = (label||"").toLowerCase();
+  if(l.includes("falta")) return "faltas";
   if(l.includes("esquina") || l.includes("corner")) return "corners";
   if(l.includes("tarjeta")) return "tarjetas";
   if(l.includes("gol")) return "goles";
@@ -3484,7 +3531,7 @@ function describeBetForPreview(bet){
   };
 }
 
-const TIPO_OPCIONES = [["goles","Goles"],["tarjetas","Tarjetas"],["corners","Corners"],["tirosArco","Tiros al arco"],["atajadas","Atajadas"]];
+const TIPO_OPCIONES = [["goles","Goles"],["tarjetas","Tarjetas"],["corners","Corners"],["tirosArco","Tiros al arco"],["atajadas","Atajadas"],["faltas","Faltas"]];
 
 // El OCR no siempre pierde lo mismo: a veces es el tipo de mercado, a veces
 // la cuota, a veces el monto -- nunca todo junto. En vez de un camino separado
@@ -3789,6 +3836,7 @@ function mergeData(dataMatches){
     if(!LIGA_INFO[dm && dm.source && dm.source.leagueId]) return;
     const cur = byId.get(dm.id);
     if(!cur){
+      normFaltas(dm);
       state.matches.push(dm);
       byId.set(dm.id, dm);
       nuevos++;
@@ -3803,6 +3851,7 @@ function mergeData(dataMatches){
     cur.finPartido = dm.finPartido;
     // todo sale de los datos automáticos (las atajadas se recalculan en cada vuelta)
     cur.stats = Object.assign({}, dm.stats);
+    normFaltas(cur);
     if(dm.stats90) cur.stats90 = dm.stats90; else delete cur.stats90;
     if(dm.correccion) cur.correccion = dm.correccion; else delete cur.correccion;
   });
