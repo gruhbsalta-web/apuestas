@@ -75348,7 +75348,7 @@
       "local": "RC Deportivo",
       "visitante": "Real Madrid",
       "fechaHora": "2026-12-20T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -75361,14 +75361,14 @@
         },
         "corners": {
           "l": 1,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
           "l": 5,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 5
         },
         "faltas": {
@@ -75382,9 +75382,9 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "deportivo-la-coruna-vs-real-madrid",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "40'",
+        "minuto": "45'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
