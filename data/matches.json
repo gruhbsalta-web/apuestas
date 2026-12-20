@@ -75364,12 +75364,12 @@
           "v": 4
         },
         "tirosArco": {
-          "l": 5,
+          "l": 6,
           "v": 3
         },
         "atajadas": {
           "l": 2,
-          "v": 5
+          "v": 6
         },
         "faltas": {
           "l": 7,
@@ -75382,15 +75382,35 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "deportivo-la-coruna-vs-real-madrid",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "52'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio Abanca-Riazor",
         "arbitro": "Javier Alberola"
+      },
+      "foto2T": {
+        "minuto": "52'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 4
+        },
+        "tirosArco": {
+          "l": 6,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 6
+        },
+        "faltas": {
+          "l": 7,
+          "v": 3
+        }
       }
     },
     {
@@ -75626,8 +75646,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 4,
-          "v": 6
+          "l": 6,
+          "v": 7
         }
       },
       "source": {
@@ -75638,7 +75658,7 @@
         "gameUrlName": "atalanta-vs-napoli",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "55'",
+        "minuto": "65'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75647,7 +75667,7 @@
         "arbitro": "Maurizio Mariani"
       },
       "foto2T": {
-        "minuto": "55'",
+        "minuto": "65'",
         "enPausa": false,
         "corners": {
           "l": 0,
@@ -75662,8 +75682,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 4,
-          "v": 6
+          "l": 6,
+          "v": 7
         }
       }
     },
