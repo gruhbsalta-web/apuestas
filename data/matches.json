@@ -4640,6 +4640,10 @@
         "atajadas": {
           "l": 3,
           "v": 3
+        },
+        "faltas": {
+          "l": 14,
+          "v": 12
         }
       },
       "source": {
@@ -4649,7 +4653,10 @@
         "country": "Argentina",
         "gameUrlName": "estudiantes-rio-cuarto-vs-aldosivi",
         "statusShort": "Final",
-        "ronda": "Fecha 13"
+        "ronda": "Fecha 13",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Ciudad de Río Cuarto",
+        "arbitro": "C. Gareano"
       }
     },
     {
@@ -4679,6 +4686,10 @@
         "atajadas": {
           "l": 4,
           "v": 1
+        },
+        "faltas": {
+          "l": 13,
+          "v": 18
         }
       },
       "source": {
@@ -4688,7 +4699,10 @@
         "country": "Argentina",
         "gameUrlName": "estudiantes-de-la-plata-vs-san-lorenzo",
         "statusShort": "Final",
-        "ronda": "Fecha 13"
+        "ronda": "Fecha 13",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Jorge Luis Hirschi",
+        "arbitro": "Sebastián Nicolás Martínez"
       }
     },
     {
@@ -4718,6 +4732,10 @@
         "atajadas": {
           "l": 4,
           "v": 4
+        },
+        "faltas": {
+          "l": 11,
+          "v": 19
         }
       },
       "source": {
@@ -4727,7 +4745,10 @@
         "country": "Argentina",
         "gameUrlName": "belgrano-vs-river-plate",
         "statusShort": "Final",
-        "ronda": "Fecha 13"
+        "ronda": "Fecha 13",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Mario Alberto Kempes",
+        "arbitro": "Pablo Dóvalo"
       }
     },
     {
@@ -4796,7 +4817,8 @@
         "atajadas": {
           "l": 1,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -4805,7 +4827,10 @@
         "country": "Argentina",
         "gameUrlName": "los-andes-vs-all-boys",
         "statusShort": "Final",
-        "ronda": "Fecha 34"
+        "ronda": "Fecha 34",
+        "sinFaltas": true,
+        "estadio": "Estadio Eduardo Gallardón",
+        "arbitro": "Yamil Possi"
       }
     },
     {
@@ -4874,7 +4899,8 @@
         "atajadas": {
           "l": 1,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -4883,7 +4909,10 @@
         "country": "Argentina",
         "gameUrlName": "ferro-carril-oeste-vs-racing-cordoba",
         "statusShort": "Final",
-        "ronda": "Fecha 34"
+        "ronda": "Fecha 34",
+        "sinFaltas": true,
+        "estadio": "Arq. Ricardo Etcheverry (Buenos Aires)",
+        "arbitro": "Bruno Amiconi"
       }
     },
     {
@@ -4913,7 +4942,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -4922,7 +4952,10 @@
         "country": "Argentina",
         "gameUrlName": "chaco-for-ever-vs-central-norte",
         "statusShort": "Final",
-        "ronda": "Fecha 34"
+        "ronda": "Fecha 34",
+        "sinFaltas": true,
+        "estadio": "Estadio Juan Alberto García",
+        "arbitro": "Fernando Espinoza"
       }
     },
     {
@@ -4952,7 +4985,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -4961,7 +4995,10 @@
         "country": "Argentina",
         "gameUrlName": "club-atletico-guemes-vs-almagro",
         "statusShort": "Final",
-        "ronda": "Fecha 34"
+        "ronda": "Fecha 34",
+        "sinFaltas": true,
+        "estadio": "Estadio Arturo Jiya Miranda",
+        "arbitro": "Joaquín Gil"
       }
     },
     {
@@ -4991,7 +5028,8 @@
         "atajadas": {
           "l": 5,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -5000,7 +5038,10 @@
         "country": "Argentina",
         "gameUrlName": "godoy-cruz-vs-estudiantes-buenos-aires",
         "statusShort": "Final",
-        "ronda": "Fecha 34"
+        "ronda": "Fecha 34",
+        "sinFaltas": true,
+        "estadio": "Estadio Feliciano Gambarte",
+        "arbitro": "Fabricio Llobet"
       }
     },
     {
@@ -5030,7 +5071,8 @@
         "atajadas": {
           "l": 5,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -5039,7 +5081,10 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-vs-temperley",
         "statusShort": "Final",
-        "ronda": "Fecha 34"
+        "ronda": "Fecha 34",
+        "sinFaltas": true,
+        "estadio": "Estadio Ingeniero Hilario Sánchez",
+        "arbitro": "Felipe Viola"
       }
     },
     {
@@ -5069,7 +5114,8 @@
         "atajadas": {
           "l": 5,
           "v": 8
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -5078,7 +5124,10 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-de-tucuman-vs-ferrocarril-midland",
         "statusShort": "Final",
-        "ronda": "Fecha 34"
+        "ronda": "Fecha 34",
+        "sinFaltas": true,
+        "estadio": "Estadio La Ciudadela",
+        "arbitro": "Jorge Nelson Sosa"
       }
     },
     {
@@ -5108,6 +5157,10 @@
         "atajadas": {
           "l": 5,
           "v": 1
+        },
+        "faltas": {
+          "l": 17,
+          "v": 12
         }
       },
       "source": {
@@ -5117,7 +5170,10 @@
         "country": "Argentina",
         "gameUrlName": "sarmiento-junin-vs-barracas-central",
         "statusShort": "Final",
-        "ronda": "Fecha 13"
+        "ronda": "Fecha 13",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Eva Perón de Junín",
+        "arbitro": "Daniel Alberto Zamora"
       }
     },
     {
@@ -5147,6 +5203,10 @@
         "atajadas": {
           "l": 1,
           "v": 5
+        },
+        "faltas": {
+          "l": 15,
+          "v": 13
         }
       },
       "source": {
@@ -5156,7 +5216,10 @@
         "country": "Argentina",
         "gameUrlName": "newell's-old-boys-vs-central-cordoba-sde",
         "statusShort": "Final",
-        "ronda": "Fecha 13"
+        "ronda": "Fecha 13",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Marcelo Alberto Bielsa",
+        "arbitro": "Hernán Mastrángelo"
       }
     },
     {
@@ -5186,6 +5249,10 @@
         "atajadas": {
           "l": 4,
           "v": 2
+        },
+        "faltas": {
+          "l": 13,
+          "v": 13
         }
       },
       "source": {
@@ -5195,7 +5262,10 @@
         "country": "Argentina",
         "gameUrlName": "riestra-vs-union-santa-fe",
         "statusShort": "Final",
-        "ronda": "Fecha 13"
+        "ronda": "Fecha 13",
+        "tv": "ESPN, ESPN Premium",
+        "estadio": "Estadio Guillermo Laza",
+        "arbitro": "Pablo Echavarría"
       }
     },
     {
@@ -5225,7 +5295,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -5234,7 +5305,10 @@
         "country": "Argentina",
         "gameUrlName": "san-telmo-vs-defensores-de-belgrano",
         "statusShort": "Final",
-        "ronda": "Fecha 34"
+        "ronda": "Fecha 34",
+        "sinFaltas": true,
+        "estadio": "Estadio Dr. Osvaldo Francisco Baletto",
+        "arbitro": "Juan Pafundi"
       }
     },
     {
@@ -5264,6 +5338,10 @@
         "atajadas": {
           "l": 5,
           "v": 4
+        },
+        "faltas": {
+          "l": 18,
+          "v": 8
         }
       },
       "source": {
@@ -5275,7 +5353,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 14"
+        "ronda": "Fecha 14",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio José María Minella",
+        "arbitro": "Sebastían Zunino"
       }
     },
     {
@@ -5305,6 +5386,10 @@
         "atajadas": {
           "l": 3,
           "v": 5
+        },
+        "faltas": {
+          "l": 14,
+          "v": 17
         }
       },
       "source": {
@@ -5314,7 +5399,10 @@
         "country": "Argentina",
         "gameUrlName": "independiente-vs-boca-juniors",
         "statusShort": "Final",
-        "ronda": "Fecha 14"
+        "ronda": "Fecha 14",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Libertadores de América",
+        "arbitro": "Nazareno Arasa"
       }
     },
     {
@@ -5344,6 +5432,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 9,
+          "v": 14
         }
       },
       "source": {
@@ -5353,7 +5445,10 @@
         "country": "Argentina",
         "gameUrlName": "river-plate-vs-racing-club",
         "statusShort": "Final",
-        "ronda": "Fecha 14"
+        "ronda": "Fecha 14",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Monumental",
+        "arbitro": "Leandro Rey Hilfer"
       }
     },
     {
@@ -5383,6 +5478,10 @@
         "atajadas": {
           "l": 2,
           "v": 10
+        },
+        "faltas": {
+          "l": 4,
+          "v": 11
         }
       },
       "source": {
@@ -5392,7 +5491,10 @@
         "country": "Argentina",
         "gameUrlName": "barracas-central-vs-estudiantes-rio-cuarto",
         "statusShort": "Final",
-        "ronda": "Fecha 14"
+        "ronda": "Fecha 14",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Claudio Fabián Tapia",
+        "arbitro": "Andrés Merlos"
       }
     },
     {
@@ -5422,6 +5524,10 @@
         "atajadas": {
           "l": 4,
           "v": 2
+        },
+        "faltas": {
+          "l": 8,
+          "v": 7
         }
       },
       "source": {
@@ -5431,7 +5537,10 @@
         "country": "Argentina",
         "gameUrlName": "central-cordoba-sde-vs-velez-sarsfield",
         "statusShort": "Final",
-        "ronda": "Fecha 14"
+        "ronda": "Fecha 14",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Único Madre de Ciudades",
+        "arbitro": "Pablo Echavarría"
       }
     },
     {
@@ -5461,7 +5570,8 @@
         "atajadas": {
           "l": 2,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -5472,7 +5582,11 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Fragata Presidente Sarmiento",
+        "arbitro": "Bruno Amiconi"
       }
     },
     {
@@ -5502,7 +5616,8 @@
         "atajadas": {
           "l": 1,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -5513,7 +5628,11 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Ciudad de Caseros",
+        "arbitro": "C. Córdoba"
       }
     },
     {
@@ -5543,7 +5662,8 @@
         "atajadas": {
           "l": 7,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -5552,7 +5672,11 @@
         "country": "Argentina",
         "gameUrlName": "racing-cordoba-vs-all-boys",
         "statusShort": "Final",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Miguel Sancho",
+        "arbitro": "F. Echenique"
       }
     },
     {
@@ -5582,7 +5706,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -5591,7 +5716,11 @@
         "country": "Argentina",
         "gameUrlName": "temperley-vs-chacarita-juniors",
         "statusShort": "Final",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Alfredo Martín Beranger",
+        "arbitro": "Juan Cruz Robledo"
       }
     },
     {
@@ -5621,7 +5750,8 @@
         "atajadas": {
           "l": 4,
           "v": 9
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -5630,7 +5760,11 @@
         "country": "Argentina",
         "gameUrlName": "patronato-vs-agropecuario",
         "statusShort": "Final",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Presbítero Bartolomé Grella",
+        "arbitro": "Álvaro Carranza"
       }
     },
     {
@@ -5660,7 +5794,8 @@
         "atajadas": {
           "l": 0,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -5669,7 +5804,11 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-jujuy-vs-atlanta",
         "statusShort": "Final",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "23 de Agosto (San Salvador de Jujuy)",
+        "arbitro": "Gonzalo Pereira"
       }
     },
     {
@@ -5699,7 +5838,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -5708,7 +5848,11 @@
         "country": "Argentina",
         "gameUrlName": "central-norte-vs-acassuso",
         "statusShort": "Final",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Padre Ernesto Martearena",
+        "arbitro": "Daniel Alberto Zamora"
       }
     },
     {
@@ -5738,7 +5882,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -5747,7 +5892,11 @@
         "country": "Argentina",
         "gameUrlName": "mitre-sde-vs-godoy-cruz",
         "statusShort": "Final",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Aurinegro",
+        "arbitro": "Federico Benítez"
       }
     },
     {
@@ -5777,7 +5926,8 @@
         "atajadas": {
           "l": 1,
           "v": 8
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -5786,7 +5936,11 @@
         "country": "Argentina",
         "gameUrlName": "deportivo-maipu-vs-club-atletico-guemes",
         "statusShort": "Final",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Omar Higinio Sperdutti",
+        "arbitro": "Juan Nebbietti"
       }
     },
     {
@@ -5816,7 +5970,8 @@
         "atajadas": {
           "l": 0,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -5825,7 +5980,11 @@
         "country": "Argentina",
         "gameUrlName": "ferrocarril-midland-vs-gimnasia-y-tiro",
         "statusShort": "Final",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Ferrocarril Midland",
+        "arbitro": "F. Acita"
       }
     },
     {
@@ -5855,6 +6014,10 @@
         "atajadas": {
           "l": 3,
           "v": 3
+        },
+        "faltas": {
+          "l": 7,
+          "v": 20
         }
       },
       "source": {
@@ -5866,7 +6029,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 14"
+        "ronda": "Fecha 14",
+        "tv": "ESPN, ESPN Premium",
+        "estadio": "Estadio Juan Carmelo Zerillo",
+        "arbitro": "Sebastián Nicolás Martínez"
       }
     },
     {
@@ -5896,6 +6062,10 @@
         "atajadas": {
           "l": 8,
           "v": 1
+        },
+        "faltas": {
+          "l": 12,
+          "v": 10
         }
       },
       "source": {
@@ -5907,7 +6077,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 14"
+        "ronda": "Fecha 14",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Víctor Antonio Legrotaglie",
+        "arbitro": "Hernán Mastrángelo"
       }
     },
     {
@@ -5937,6 +6110,10 @@
         "atajadas": {
           "l": 2,
           "v": 5
+        },
+        "faltas": {
+          "l": 8,
+          "v": 16
         }
       },
       "source": {
@@ -5948,7 +6125,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 14"
+        "ronda": "Fecha 14",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Jose Dellagiovanna",
+        "arbitro": "Bryan Gustavo Ferreyra"
       }
     },
     {
@@ -5978,6 +6158,10 @@
         "atajadas": {
           "l": 3,
           "v": 3
+        },
+        "faltas": {
+          "l": 15,
+          "v": 9
         }
       },
       "source": {
@@ -5987,7 +6171,10 @@
         "country": "Argentina",
         "gameUrlName": "union-santa-fe-vs-estudiantes-de-la-plata",
         "statusShort": "Final",
-        "ronda": "Fecha 14"
+        "ronda": "Fecha 14",
+        "tv": "ESPN, ESPN Premium",
+        "estadio": "15 de Abril",
+        "arbitro": "Pablo Dóvalo"
       }
     },
     {
@@ -6017,6 +6204,10 @@
         "atajadas": {
           "l": 2,
           "v": 3
+        },
+        "faltas": {
+          "l": 9,
+          "v": 17
         }
       },
       "source": {
@@ -6026,7 +6217,10 @@
         "country": "Argentina",
         "gameUrlName": "instituto-ac-cordoba-vs-riestra",
         "statusShort": "Final",
-        "ronda": "Fecha 14"
+        "ronda": "Fecha 14",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Juan Domingo Perón",
+        "arbitro": "C. Gareano"
       }
     },
     {
@@ -6056,7 +6250,8 @@
         "atajadas": {
           "l": 4,
           "v": 11
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -6065,7 +6260,11 @@
         "country": "Argentina",
         "gameUrlName": "nueva-chicago-vs-san-martin",
         "statusShort": "Final",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio República de Mataderos",
+        "arbitro": "Pablo Giménez"
       }
     },
     {
@@ -6095,7 +6294,8 @@
         "atajadas": {
           "l": 1,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -6104,7 +6304,11 @@
         "country": "Argentina",
         "gameUrlName": "defensores-de-belgrano-vs-ca-san-miguel",
         "statusShort": "Final",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Juan Pasquale",
+        "arbitro": "Yamil Possi"
       }
     },
     {
@@ -6134,6 +6338,10 @@
         "atajadas": {
           "l": 2,
           "v": 0
+        },
+        "faltas": {
+          "l": 15,
+          "v": 13
         }
       },
       "source": {
@@ -6145,7 +6353,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 14"
+        "ronda": "Fecha 14",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Florencio Sola",
+        "arbitro": "Facundo Tello Figueroa"
       }
     },
     {
@@ -6175,6 +6386,10 @@
         "atajadas": {
           "l": 4,
           "v": 6
+        },
+        "faltas": {
+          "l": 11,
+          "v": 12
         }
       },
       "source": {
@@ -6186,7 +6401,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 14"
+        "ronda": "Fecha 14",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Mario Alberto Kempes",
+        "arbitro": "Juan Pafundi"
       }
     },
     {
@@ -6216,6 +6434,10 @@
         "atajadas": {
           "l": 4,
           "v": 4
+        },
+        "faltas": {
+          "l": 17,
+          "v": 13
         }
       },
       "source": {
@@ -6227,7 +6449,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 14"
+        "ronda": "Fecha 14",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Pedro Bidegain",
+        "arbitro": "Luis Lobo Medina"
       }
     },
     {
@@ -6257,6 +6482,10 @@
         "atajadas": {
           "l": 4,
           "v": 4
+        },
+        "faltas": {
+          "l": 15,
+          "v": 15
         }
       },
       "source": {
@@ -6268,7 +6497,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 14"
+        "ronda": "Fecha 14",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Gigante de Arroyito",
+        "arbitro": "Yael Falcón Pérez"
       }
     },
     {
@@ -6298,6 +6530,10 @@
         "atajadas": {
           "l": 3,
           "v": 5
+        },
+        "faltas": {
+          "l": 11,
+          "v": 16
         }
       },
       "source": {
@@ -6307,7 +6543,10 @@
         "country": "Argentina",
         "gameUrlName": "argentinos-juniors-vs-independiente-rivadavia",
         "statusShort": "Final",
-        "ronda": "Fecha 14"
+        "ronda": "Fecha 14",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Diego Armando Maradona",
+        "arbitro": "Darío Herrera"
       }
     },
     {
@@ -6337,7 +6576,8 @@
         "atajadas": {
           "l": 5,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -6348,7 +6588,11 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Tres de Febrero",
+        "arbitro": "Nahuel Viñas"
       }
     },
     {
@@ -6378,7 +6622,8 @@
         "atajadas": {
           "l": 3,
           "v": 10
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -6389,7 +6634,11 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Arq. Ricardo Etcheverry (Buenos Aires)",
+        "arbitro": "Javier Alberto Delbarba"
       }
     },
     {
@@ -6419,7 +6668,8 @@
         "atajadas": {
           "l": 1,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -6430,7 +6680,11 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Centenario Ciudad de Quilmes",
+        "arbitro": "Adrián Franklin"
       }
     },
     {
@@ -6460,7 +6714,8 @@
         "atajadas": {
           "l": 5,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -6471,7 +6726,11 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Abel Sastre",
+        "arbitro": "Fabricio Llobet"
       }
     },
     {
@@ -6501,7 +6760,8 @@
         "atajadas": {
           "l": 3,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -6512,7 +6772,11 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio de Colegiales",
+        "arbitro": "Juan Pablo Loustau"
       }
     },
     {
@@ -6542,7 +6806,8 @@
         "atajadas": {
           "l": 5,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -6553,7 +6818,11 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 35"
+        "ronda": "Fecha 35",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Municipal Eva Perón",
+        "arbitro": "Lucas Cavallero"
       }
     },
     {
@@ -34320,6 +34589,10 @@
         "atajadas": {
           "l": 0,
           "v": 2
+        },
+        "faltas": {
+          "l": 15,
+          "v": 14
         }
       },
       "source": {
@@ -34331,7 +34604,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "tv": "ESPN, Disney+ Premium",
+        "estadio": "Tottenham Hotspur Stadium",
+        "arbitro": "Andrew Madley"
       }
     },
     {
@@ -34361,6 +34637,10 @@
         "atajadas": {
           "l": 4,
           "v": 2
+        },
+        "faltas": {
+          "l": 9,
+          "v": 11
         }
       },
       "source": {
@@ -34372,7 +34652,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN 2, Disney+ Premium",
+        "estadio": "Portman Road",
+        "arbitro": "Thomas Bramall"
       }
     },
     {
@@ -34402,6 +34685,10 @@
         "atajadas": {
           "l": 6,
           "v": 0
+        },
+        "faltas": {
+          "l": 21,
+          "v": 17
         }
       },
       "source": {
@@ -34413,7 +34700,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN, Disney+ Premium",
+        "estadio": "Villa Park",
+        "arbitro": "P. Bankes"
       }
     },
     {
@@ -34443,6 +34733,10 @@
         "atajadas": {
           "l": 2,
           "v": 2
+        },
+        "faltas": {
+          "l": 9,
+          "v": 11
         }
       },
       "source": {
@@ -34454,7 +34748,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "Disney+ Premium",
+        "estadio": "Coventry Building Society Arena",
+        "arbitro": "Adam Herczeg"
       }
     },
     {
@@ -34484,6 +34781,10 @@
         "atajadas": {
           "l": 3,
           "v": 2
+        },
+        "faltas": {
+          "l": 11,
+          "v": 13
         }
       },
       "source": {
@@ -34495,7 +34796,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN, Disney+ Premium",
+        "estadio": "Emirates Stadium",
+        "arbitro": "Tony Harrington"
       }
     },
     {
@@ -34525,6 +34829,10 @@
         "atajadas": {
           "l": 2,
           "v": 4
+        },
+        "faltas": {
+          "l": 14,
+          "v": 14
         }
       },
       "source": {
@@ -34536,7 +34844,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN, Disney+ Premium",
+        "estadio": "Stamford Bridge",
+        "arbitro": "Chris Kavanagh"
       }
     },
     {
@@ -34566,6 +34877,10 @@
         "atajadas": {
           "l": 1,
           "v": 5
+        },
+        "faltas": {
+          "l": 13,
+          "v": 17
         }
       },
       "source": {
@@ -34577,7 +34892,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN, Disney+ Premium",
+        "estadio": "Old Trafford",
+        "arbitro": "Jarred Gillett"
       }
     },
     {
@@ -34607,6 +34925,10 @@
         "atajadas": {
           "l": 1,
           "v": 2
+        },
+        "faltas": {
+          "l": 13,
+          "v": 9
         }
       },
       "source": {
@@ -34618,7 +34940,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "Disney+ Premium",
+        "estadio": "Anfield",
+        "arbitro": "Samuel Barrott"
       }
     },
     {
@@ -34648,6 +34973,10 @@
         "atajadas": {
           "l": 5,
           "v": 1
+        },
+        "faltas": {
+          "l": 10,
+          "v": 9
         }
       },
       "source": {
@@ -34659,7 +34988,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "Disney+ Premium",
+        "estadio": "MKM Stadium",
+        "arbitro": "Robert Jones"
       }
     },
     {
@@ -34689,6 +35021,10 @@
         "atajadas": {
           "l": 0,
           "v": 4
+        },
+        "faltas": {
+          "l": 12,
+          "v": 10
         }
       },
       "source": {
@@ -34700,7 +35036,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "Disney+ Premium",
+        "estadio": "Selhurst Park",
+        "arbitro": "P. Tierney"
       }
     },
     {
@@ -34730,6 +35069,10 @@
         "atajadas": {
           "l": 4,
           "v": 4
+        },
+        "faltas": {
+          "l": 10,
+          "v": 14
         }
       },
       "source": {
@@ -34741,7 +35084,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "Disney+ Premium",
+        "estadio": "Stadium of Light",
+        "arbitro": "Stuart Attwell"
       }
     },
     {
@@ -34894,6 +35240,10 @@
         "atajadas": {
           "l": 4,
           "v": 4
+        },
+        "faltas": {
+          "l": 10,
+          "v": 14
         }
       },
       "source": {
@@ -34905,7 +35255,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "ESPN 2, Disney+ Premium",
+        "estadio": "Santiago Bernabéu",
+        "arbitro": "Mateo Busquets"
       }
     },
     {
@@ -34935,6 +35288,10 @@
         "atajadas": {
           "l": 4,
           "v": 3
+        },
+        "faltas": {
+          "l": 12,
+          "v": 9
         }
       },
       "source": {
@@ -34946,7 +35303,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "DSports",
+        "estadio": "Estadio Coliseum",
+        "arbitro": "Jon González"
       }
     },
     {
@@ -34976,6 +35336,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 13,
+          "v": 12
         }
       },
       "source": {
@@ -34987,7 +35351,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "tv": "DSports",
+        "estadio": "Estadio Ciudad de Valencia",
+        "arbitro": "Alejandro Quintero"
       }
     },
     {
@@ -35017,6 +35384,10 @@
         "atajadas": {
           "l": 2,
           "v": 3
+        },
+        "faltas": {
+          "l": 14,
+          "v": 12
         }
       },
       "source": {
@@ -35028,7 +35399,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "tv": "ESPN 3, ESPN 4, Disney+ Premium",
+        "estadio": "Estadio de Mendizorroza",
+        "arbitro": "Carlos Muñiz"
       }
     },
     {
@@ -35058,6 +35432,10 @@
         "atajadas": {
           "l": 6,
           "v": 5
+        },
+        "faltas": {
+          "l": 15,
+          "v": 11
         }
       },
       "source": {
@@ -35069,7 +35447,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "tv": "ESPN 3, Disney+ Premium",
+        "estadio": "Estadio de Vallecas",
+        "arbitro": "Miguel Sesma"
       }
     },
     {
@@ -35099,6 +35480,10 @@
         "atajadas": {
           "l": 0,
           "v": 7
+        },
+        "faltas": {
+          "l": 10,
+          "v": 17
         }
       },
       "source": {
@@ -35110,7 +35495,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "tv": "ESPN 3, Disney+ Premium",
+        "estadio": "Campos de Sport de El Sardinero",
+        "arbitro": "Gil Manzano"
       }
     },
     {
@@ -35140,6 +35528,10 @@
         "atajadas": {
           "l": 1,
           "v": 4
+        },
+        "faltas": {
+          "l": 18,
+          "v": 9
         }
       },
       "source": {
@@ -35151,7 +35543,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "tv": "DSports",
+        "estadio": "Estadio de Mestalla",
+        "arbitro": "Alejandro Quintero"
       }
     },
     {
@@ -35181,6 +35576,10 @@
         "atajadas": {
           "l": 5,
           "v": 3
+        },
+        "faltas": {
+          "l": 11,
+          "v": 6
         }
       },
       "source": {
@@ -35192,7 +35591,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "tv": "ESPN, Disney+ Premium",
+        "estadio": "Riyadh Air Metropolitano",
+        "arbitro": "José Sánchez"
       }
     },
     {
@@ -35222,6 +35624,10 @@
         "atajadas": {
           "l": 1,
           "v": 0
+        },
+        "faltas": {
+          "l": 11,
+          "v": 15
         }
       },
       "source": {
@@ -35233,7 +35639,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "tv": "DSports",
+        "estadio": "Estadio de San Mamés",
+        "arbitro": "Francisco Hernández"
       }
     },
     {
@@ -35263,6 +35672,10 @@
         "atajadas": {
           "l": 2,
           "v": 4
+        },
+        "faltas": {
+          "l": 9,
+          "v": 12
         }
       },
       "source": {
@@ -35274,7 +35687,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "tv": "DSports",
+        "estadio": "Estadio Abanca-Balaídos",
+        "arbitro": "Isidro Díaz de Mera Escuderos"
       }
     },
     {
@@ -35304,6 +35720,10 @@
         "atajadas": {
           "l": 1,
           "v": 1
+        },
+        "faltas": {
+          "l": 14,
+          "v": 13
         }
       },
       "source": {
@@ -35315,7 +35735,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "tv": "DSports",
+        "estadio": "Estadio Municipal de Anoeta",
+        "arbitro": "Javier Alberola"
       }
     },
     {
@@ -35345,6 +35768,10 @@
         "atajadas": {
           "l": 3,
           "v": 5
+        },
+        "faltas": {
+          "l": 15,
+          "v": 11
         }
       },
       "source": {
@@ -35356,7 +35783,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "tv": "DSports",
+        "estadio": "Spotify Camp Nou",
+        "arbitro": "Juan Martínez"
       }
     },
     {
@@ -35386,6 +35816,10 @@
         "atajadas": {
           "l": 2,
           "v": 5
+        },
+        "faltas": {
+          "l": 11,
+          "v": 8
         }
       },
       "source": {
@@ -35397,7 +35831,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "tv": "ESPN 3, Disney+ Premium",
+        "estadio": "Estadio Ramón Sánchez Pizjuán",
+        "arbitro": "Miguel Ortiz"
       }
     },
     {
@@ -35427,6 +35864,10 @@
         "atajadas": {
           "l": 1,
           "v": 4
+        },
+        "faltas": {
+          "l": 8,
+          "v": 4
         }
       },
       "source": {
@@ -35438,7 +35879,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN 4, Disney+ Premium",
+        "estadio": "Stadio Olimpico Grande Torino",
+        "arbitro": "Matteo Marchetti"
       }
     },
     {
@@ -35468,6 +35912,10 @@
         "atajadas": {
           "l": 0,
           "v": 4
+        },
+        "faltas": {
+          "l": 14,
+          "v": 10
         }
       },
       "source": {
@@ -35479,7 +35927,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN 2, Disney+ Premium",
+        "estadio": "Stadio Giuseppe Sinigaglia",
+        "arbitro": "Davide Di Marco"
       }
     },
     {
@@ -35509,6 +35960,10 @@
         "atajadas": {
           "l": 3,
           "v": 1
+        },
+        "faltas": {
+          "l": 25,
+          "v": 13
         }
       },
       "source": {
@@ -35520,7 +35975,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "Disney+ Premium",
+        "estadio": "Unipol Domus",
+        "arbitro": "Kevin Bonacina"
       }
     },
     {
@@ -35550,6 +36008,10 @@
         "atajadas": {
           "l": 1,
           "v": 6
+        },
+        "faltas": {
+          "l": 6,
+          "v": 11
         }
       },
       "source": {
@@ -35561,7 +36023,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN 2, Disney+ Premium",
+        "estadio": "Stadio Diego Armando Maradona",
+        "arbitro": "Andrea Colombo"
       }
     },
     {
@@ -35591,6 +36056,10 @@
         "atajadas": {
           "l": 3,
           "v": 3
+        },
+        "faltas": {
+          "l": 5,
+          "v": 12
         }
       },
       "source": {
@@ -35602,7 +36071,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN 3, Disney+ Premium",
+        "estadio": "Stadio Olimpico (Rome)",
+        "arbitro": "Marco Croce"
       }
     },
     {
@@ -35632,6 +36104,10 @@
         "atajadas": {
           "l": 1,
           "v": 9
+        },
+        "faltas": {
+          "l": 13,
+          "v": 14
         }
       },
       "source": {
@@ -35643,7 +36119,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN, Disney+ Premium",
+        "estadio": "San Siro Stadium",
+        "arbitro": "Maurizio Mariani"
       }
     },
     {
@@ -35673,6 +36152,10 @@
         "atajadas": {
           "l": 5,
           "v": 3
+        },
+        "faltas": {
+          "l": 12,
+          "v": 11
         }
       },
       "source": {
@@ -35684,7 +36167,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "Disney+ Premium",
+        "estadio": "Stadio Comunale Luigi Ferraris",
+        "arbitro": "Simone Sozza"
       }
     },
     {
@@ -35714,6 +36200,10 @@
         "atajadas": {
           "l": 6,
           "v": 5
+        },
+        "faltas": {
+          "l": 7,
+          "v": 13
         }
       },
       "source": {
@@ -35725,7 +36215,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "Disney+ Premium",
+        "estadio": "New Balance Arena",
+        "arbitro": "Livio Marinelli"
       }
     },
     {
@@ -35755,6 +36248,10 @@
         "atajadas": {
           "l": 0,
           "v": 4
+        },
+        "faltas": {
+          "l": 10,
+          "v": 12
         }
       },
       "source": {
@@ -35766,7 +36263,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "Disney+ Premium",
+        "estadio": "Stadio Ettore Giardiniero - Via del Mare",
+        "arbitro": "F. Maresca"
       }
     },
     {
@@ -35796,6 +36296,10 @@
         "atajadas": {
           "l": 5,
           "v": 5
+        },
+        "faltas": {
+          "l": 11,
+          "v": 13
         }
       },
       "source": {
@@ -35807,7 +36311,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "tv": "ESPN 2, Disney+ Premium",
+        "estadio": "Bluenergy Stadium",
+        "arbitro": "Matteo Marcenaro"
       }
     },
     {
@@ -35837,6 +36344,10 @@
         "atajadas": {
           "l": 2,
           "v": 0
+        },
+        "faltas": {
+          "l": 7,
+          "v": 13
         }
       },
       "source": {
@@ -35848,7 +36359,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "ESPN 3, Disney+ Premium",
+        "estadio": "MAPEI Stadium - Città del Tricolore",
+        "arbitro": "Luca Zufferli"
       }
     },
     {
@@ -35878,6 +36392,10 @@
         "atajadas": {
           "l": 2,
           "v": 4
+        },
+        "faltas": {
+          "l": 10,
+          "v": 3
         }
       },
       "source": {
@@ -35889,7 +36407,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "Disney+ Premium",
+        "estadio": "Stadio Olimpico Grande Torino",
+        "arbitro": "Giuseppe Collu"
       }
     },
     {
@@ -35919,6 +36440,10 @@
         "atajadas": {
           "l": 6,
           "v": 4
+        },
+        "faltas": {
+          "l": 8,
+          "v": 8
         }
       },
       "source": {
@@ -35930,7 +36455,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "ESPN 3, Disney+ Premium",
+        "estadio": "Stadio Olimpico (Rome)",
+        "arbitro": "Ermanno Feliciani"
       }
     },
     {
@@ -35999,6 +36527,10 @@
         "atajadas": {
           "l": 1,
           "v": 0
+        },
+        "faltas": {
+          "l": 11,
+          "v": 6
         }
       },
       "source": {
@@ -36045,6 +36577,10 @@
         "atajadas": {
           "l": 0,
           "v": 4
+        },
+        "faltas": {
+          "l": 5,
+          "v": 9
         }
       },
       "source": {
@@ -36056,7 +36592,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "ESPN, Disney+ Premium",
+        "estadio": "Stadio Pierluigi Penzo",
+        "arbitro": "L. Pairetto"
       }
     },
     {
@@ -36086,6 +36625,10 @@
         "atajadas": {
           "l": 5,
           "v": 2
+        },
+        "faltas": {
+          "l": 12,
+          "v": 14
         }
       },
       "source": {
@@ -36097,7 +36640,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "Disney+ Premium",
+        "estadio": "Stadio Ennio Tardini",
+        "arbitro": "Davide Massa"
       }
     },
     {
@@ -36127,6 +36673,10 @@
         "atajadas": {
           "l": 1,
           "v": 1
+        },
+        "faltas": {
+          "l": 10,
+          "v": 16
         }
       },
       "source": {
@@ -36138,7 +36688,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "ESPN3 Sudamérica, Disney+ Premium",
+        "estadio": "San Siro Stadium",
+        "arbitro": "Juan Luca Sacchi"
       }
     },
     {
@@ -36168,6 +36721,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 14,
+          "v": 6
         }
       },
       "source": {
@@ -36179,7 +36736,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "Disney+ Premium",
+        "estadio": "U-Power Stadium",
+        "arbitro": "G. Ayroldi"
       }
     },
     {
@@ -36209,6 +36769,10 @@
         "atajadas": {
           "l": 4,
           "v": 0
+        },
+        "faltas": {
+          "l": 5,
+          "v": 8
         }
       },
       "source": {
@@ -36220,7 +36784,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "ESPN3 Sudamérica, Disney+ Premium",
+        "estadio": "Stadio Comunale Luigi Ferraris",
+        "arbitro": "D. Doveri"
       }
     },
     {
@@ -36250,6 +36817,10 @@
         "atajadas": {
           "l": 5,
           "v": 4
+        },
+        "faltas": {
+          "l": 10,
+          "v": 17
         }
       },
       "source": {
@@ -36261,7 +36832,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "ESPN 2, Disney+ Premium",
+        "estadio": "Stadio Benito Stirpe",
+        "arbitro": "Rosario Abisso"
       }
     },
     {
@@ -36291,6 +36865,10 @@
         "atajadas": {
           "l": 3,
           "v": 2
+        },
+        "faltas": {
+          "l": 10,
+          "v": 13
         }
       },
       "source": {
@@ -36302,7 +36880,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "ESPN 2, Disney+ Premium",
+        "estadio": "Stadio Artemio Franchi",
+        "arbitro": "Federico La Penna"
       }
     },
     {
@@ -36332,6 +36913,10 @@
         "atajadas": {
           "l": 2,
           "v": 2
+        },
+        "faltas": {
+          "l": 15,
+          "v": 11
         }
       },
       "source": {
@@ -36341,7 +36926,10 @@
         "country": "Argentina",
         "gameUrlName": "huracan-vs-tigre",
         "statusShort": "Final",
-        "ronda": "Fecha 15"
+        "ronda": "Fecha 15",
+        "tv": "ESPN, ESPN Premium",
+        "estadio": "Estadio Tomás Adolfo Ducó",
+        "arbitro": "Leandro Rey Hilfer"
       }
     },
     {
@@ -36371,6 +36959,10 @@
         "atajadas": {
           "l": 1,
           "v": 1
+        },
+        "faltas": {
+          "l": 15,
+          "v": 12
         }
       },
       "source": {
@@ -36380,7 +36972,10 @@
         "country": "Argentina",
         "gameUrlName": "estudiantes-rio-cuarto-vs-gimnasia-la-plata",
         "statusShort": "Final",
-        "ronda": "Fecha 15"
+        "ronda": "Fecha 15",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Ciudad de Río Cuarto",
+        "arbitro": "Juan Pablo Loustau"
       }
     },
     {
@@ -36410,6 +37005,10 @@
         "atajadas": {
           "l": 4,
           "v": 1
+        },
+        "faltas": {
+          "l": 11,
+          "v": 8
         }
       },
       "source": {
@@ -36419,7 +37018,10 @@
         "country": "Argentina",
         "gameUrlName": "sarmiento-junin-vs-rosario-central",
         "statusShort": "Final",
-        "ronda": "Fecha 15"
+        "ronda": "Fecha 15",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Eva Perón de Junín",
+        "arbitro": "Andrés Merlos"
       }
     },
     {
@@ -36449,6 +37051,10 @@
         "atajadas": {
           "l": 1,
           "v": 4
+        },
+        "faltas": {
+          "l": 10,
+          "v": 8
         }
       },
       "source": {
@@ -36458,7 +37064,10 @@
         "country": "Argentina",
         "gameUrlName": "racing-club-vs-aldosivi",
         "statusShort": "Final",
-        "ronda": "Fecha 15"
+        "ronda": "Fecha 15",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Presidente Juan Domingo Perón",
+        "arbitro": "Nazareno Arasa"
       }
     },
     {
@@ -36488,6 +37097,10 @@
         "atajadas": {
           "l": 2,
           "v": 4
+        },
+        "faltas": {
+          "l": 15,
+          "v": 13
         }
       },
       "source": {
@@ -36499,7 +37112,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 11"
+        "ronda": "Fecha 11",
+        "tv": "DSports",
+        "estadio": "Estadio de la Cerámica",
+        "arbitro": "José Sánchez"
       }
     },
     {
@@ -36529,6 +37145,10 @@
         "atajadas": {
           "l": 2,
           "v": 5
+        },
+        "faltas": {
+          "l": 12,
+          "v": 9
         }
       },
       "source": {
@@ -36538,7 +37158,10 @@
         "country": "Argentina",
         "gameUrlName": "riestra-vs-talleres-cordoba",
         "statusShort": "Final",
-        "ronda": "Fecha 15"
+        "ronda": "Fecha 15",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Guillermo Laza",
+        "arbitro": "Darío Herrera"
       }
     },
     {
@@ -36568,6 +37191,10 @@
         "atajadas": {
           "l": 1,
           "v": 4
+        },
+        "faltas": {
+          "l": 13,
+          "v": 16
         }
       },
       "source": {
@@ -36577,7 +37204,10 @@
         "country": "Argentina",
         "gameUrlName": "velez-sarsfield-vs-san-lorenzo",
         "statusShort": "Final",
-        "ronda": "Fecha 15"
+        "ronda": "Fecha 15",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Jose Amalfitani",
+        "arbitro": "Facundo Tello Figueroa"
       }
     },
     {
@@ -36607,6 +37237,10 @@
         "atajadas": {
           "l": 2,
           "v": 5
+        },
+        "faltas": {
+          "l": 15,
+          "v": 15
         }
       },
       "source": {
@@ -36616,7 +37250,10 @@
         "country": "Argentina",
         "gameUrlName": "estudiantes-de-la-plata-vs-instituto-ac-cordoba",
         "statusShort": "Final",
-        "ronda": "Fecha 15"
+        "ronda": "Fecha 15",
+        "tv": "ESPN Premium",
+        "estadio": "Jorge Luis Hirschi",
+        "arbitro": "Hernán Mastrángelo"
       }
     },
     {
@@ -36646,7 +37283,8 @@
         "atajadas": {
           "l": 1,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -36655,7 +37293,11 @@
         "country": "Argentina",
         "gameUrlName": "godoy-cruz-vs-almirante-brown",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Feliciano Gambarte",
+        "arbitro": "Maximiliano Manduca"
       }
     },
     {
@@ -36685,7 +37327,8 @@
         "atajadas": {
           "l": 2,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -36694,7 +37337,11 @@
         "country": "Argentina",
         "gameUrlName": "ca-san-miguel-vs-dep.-madryn",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Malvinas Argentinas",
+        "arbitro": "Lucas Cavallero"
       }
     },
     {
@@ -36724,7 +37371,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -36733,7 +37381,11 @@
         "country": "Argentina",
         "gameUrlName": "san-telmo-vs-central-norte",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Dr. Osvaldo Francisco Baletto",
+        "arbitro": "Lucas Comesaña"
       }
     },
     {
@@ -36763,7 +37415,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -36772,7 +37425,11 @@
         "country": "Argentina",
         "gameUrlName": "atlanta-vs-ferrocarril-midland",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Don León Kolbovski",
+        "arbitro": "Felipe Viola"
       }
     },
     {
@@ -36802,7 +37459,8 @@
         "atajadas": {
           "l": 4,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -36811,7 +37469,11 @@
         "country": "Argentina",
         "gameUrlName": "acassuso-vs-ferro-carril-oeste",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio La Quema",
+        "arbitro": "Pablo Giménez"
       }
     },
     {
@@ -36841,7 +37503,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -36850,7 +37513,11 @@
         "country": "Argentina",
         "gameUrlName": "agropecuario-vs-almagro",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Ofelia Rosenzuaig",
+        "arbitro": "A. Penel"
       }
     },
     {
@@ -36880,7 +37547,8 @@
         "atajadas": {
           "l": 1,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -36889,7 +37557,11 @@
         "country": "Argentina",
         "gameUrlName": "tristan-suarez-vs-deportivo-maipu",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio 20 de Octubre",
+        "arbitro": "M. Macheroni"
       }
     },
     {
@@ -36919,7 +37591,8 @@
         "atajadas": {
           "l": 1,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -36928,7 +37601,11 @@
         "country": "Argentina",
         "gameUrlName": "club-atletico-guemes-vs-temperley",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Arturo Jiya Miranda",
+        "arbitro": "Gonzalo Pereira"
       }
     },
     {
@@ -36958,7 +37635,8 @@
         "atajadas": {
           "l": 4,
           "v": 8
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -36967,7 +37645,11 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-vs-gimnasia-jujuy",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Ingeniero Hilario Sánchez",
+        "arbitro": "Juan Cruz Robledo"
       }
     },
     {
@@ -36997,7 +37679,8 @@
         "atajadas": {
           "l": 1,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -37006,7 +37689,11 @@
         "country": "Argentina",
         "gameUrlName": "deportivo-moron-vs-ciudad-de-bolivar",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Nuevo Francisco Urbano",
+        "arbitro": "F. Acita"
       }
     },
     {
@@ -37036,7 +37723,8 @@
         "atajadas": {
           "l": 5,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -37045,7 +37733,11 @@
         "country": "Argentina",
         "gameUrlName": "los-andes-vs-mitre-sde",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Eduardo Gallardón",
+        "arbitro": "Nicolás Agustín Mastroieni"
       }
     },
     {
@@ -37075,7 +37767,8 @@
         "atajadas": {
           "l": 4,
           "v": 9
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -37084,7 +37777,11 @@
         "country": "Argentina",
         "gameUrlName": "chaco-for-ever-vs-racing-cordoba",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Juan Alberto García",
+        "arbitro": "Juan Nebbietti"
       }
     },
     {
@@ -37114,7 +37811,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -37123,7 +37821,11 @@
         "country": "Argentina",
         "gameUrlName": "colon-vs-defensores-de-belgrano",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Brigadier General Estanislao López",
+        "arbitro": "Bruno Amiconi"
       }
     },
     {
@@ -37153,6 +37855,10 @@
         "atajadas": {
           "l": 5,
           "v": 7
+        },
+        "faltas": {
+          "l": 8,
+          "v": 20
         }
       },
       "source": {
@@ -37164,7 +37870,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "tv": "ESPN, Disney+ Premium",
+        "estadio": "Stamford Bridge",
+        "arbitro": "P. Bankes"
       }
     },
     {
@@ -37194,6 +37903,10 @@
         "atajadas": {
           "l": 2,
           "v": 6
+        },
+        "faltas": {
+          "l": 9,
+          "v": 13
         }
       },
       "source": {
@@ -37238,6 +37951,10 @@
         "atajadas": {
           "l": 1,
           "v": 1
+        },
+        "faltas": {
+          "l": 13,
+          "v": 12
         }
       },
       "source": {
@@ -37282,6 +37999,10 @@
         "atajadas": {
           "l": 1,
           "v": 1
+        },
+        "faltas": {
+          "l": 16,
+          "v": 9
         }
       },
       "source": {
@@ -37326,6 +38047,10 @@
         "atajadas": {
           "l": 1,
           "v": 0
+        },
+        "faltas": {
+          "l": 6,
+          "v": 17
         }
       },
       "source": {
@@ -37370,6 +38095,10 @@
         "atajadas": {
           "l": 1,
           "v": 3
+        },
+        "faltas": {
+          "l": 12,
+          "v": 15
         }
       },
       "source": {
@@ -37414,6 +38143,10 @@
         "atajadas": {
           "l": 1,
           "v": 7
+        },
+        "faltas": {
+          "l": 8,
+          "v": 10
         }
       },
       "source": {
@@ -37458,6 +38191,10 @@
         "atajadas": {
           "l": 4,
           "v": 2
+        },
+        "faltas": {
+          "l": 7,
+          "v": 12
         }
       },
       "source": {
@@ -37502,6 +38239,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 7,
+          "v": 7
         }
       },
       "source": {
@@ -37513,7 +38254,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 11"
+        "ronda": "Fecha 11",
+        "tv": "DSports",
+        "estadio": "Estadio Ciudad de Valencia",
+        "arbitro": "Ricardo De Burgos Bengoetxea"
       }
     },
     {
@@ -37543,6 +38287,10 @@
         "atajadas": {
           "l": 0,
           "v": 5
+        },
+        "faltas": {
+          "l": 11,
+          "v": 16
         }
       },
       "source": {
@@ -37587,6 +38335,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 10,
+          "v": 15
         }
       },
       "source": {
@@ -37631,6 +38383,10 @@
         "atajadas": {
           "l": 2,
           "v": 1
+        },
+        "faltas": {
+          "l": 14,
+          "v": 11
         }
       },
       "source": {
@@ -37675,6 +38431,10 @@
         "atajadas": {
           "l": 3,
           "v": 3
+        },
+        "faltas": {
+          "l": 13,
+          "v": 19
         }
       },
       "source": {
@@ -37686,7 +38446,10 @@
         "statusShort": "Final",
         "statusEnum": 3,
         "minuto": "",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "tv": "ESPN 2, Disney+ Premium",
+        "estadio": "Stadio Renato Dall'Ara",
+        "arbitro": "Andrea Zanotti"
       }
     },
     {
@@ -37716,6 +38479,10 @@
         "atajadas": {
           "l": 4,
           "v": 5
+        },
+        "faltas": {
+          "l": 11,
+          "v": 9
         }
       },
       "source": {
@@ -37760,6 +38527,10 @@
         "atajadas": {
           "l": 7,
           "v": 1
+        },
+        "faltas": {
+          "l": 8,
+          "v": 14
         }
       },
       "source": {
@@ -37804,6 +38575,10 @@
         "atajadas": {
           "l": 0,
           "v": 5
+        },
+        "faltas": {
+          "l": 17,
+          "v": 8
         }
       },
       "source": {
@@ -37813,7 +38588,10 @@
         "country": "Argentina",
         "gameUrlName": "boca-juniors-vs-river-plate",
         "statusShort": "Final",
-        "ronda": "Fecha 15"
+        "ronda": "Fecha 15",
+        "tv": "ESPN Premium, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Alberto José Armando",
+        "arbitro": "Nicolás Ramírez"
       }
     },
     {
@@ -37843,6 +38621,10 @@
         "atajadas": {
           "l": 7,
           "v": 4
+        },
+        "faltas": {
+          "l": 12,
+          "v": 7
         }
       },
       "source": {
@@ -37852,7 +38634,10 @@
         "country": "Argentina",
         "gameUrlName": "belgrano-vs-barracas-central",
         "statusShort": "Final",
-        "ronda": "Fecha 15"
+        "ronda": "Fecha 15",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Julio César Villagra",
+        "arbitro": "Bryan Gustavo Ferreyra"
       }
     },
     {
@@ -37882,6 +38667,10 @@
         "atajadas": {
           "l": 4,
           "v": 1
+        },
+        "faltas": {
+          "l": 12,
+          "v": 15
         }
       },
       "source": {
@@ -37891,7 +38680,10 @@
         "country": "Argentina",
         "gameUrlName": "newell's-old-boys-vs-union-santa-fe",
         "statusShort": "Final",
-        "ronda": "Fecha 15"
+        "ronda": "Fecha 15",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Marcelo Alberto Bielsa",
+        "arbitro": "Edgardo Daniel Zamora"
       }
     },
     {
@@ -37921,6 +38713,10 @@
         "atajadas": {
           "l": 5,
           "v": 3
+        },
+        "faltas": {
+          "l": 7,
+          "v": 9
         }
       },
       "source": {
@@ -37930,7 +38726,10 @@
         "country": "Argentina",
         "gameUrlName": "lanus-vs-gimnasia-mendoza",
         "statusShort": "Final",
-        "ronda": "Fecha 15"
+        "ronda": "Fecha 15",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Ciudad de Lanús",
+        "arbitro": "Pablo Echavarría"
       }
     },
     {
@@ -37960,7 +38759,8 @@
         "atajadas": {
           "l": 3,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -37969,7 +38769,11 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-de-tucuman-vs-colegiales",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio La Ciudadela",
+        "arbitro": "Federico Benítez"
       }
     },
     {
@@ -37999,7 +38803,8 @@
         "atajadas": {
           "l": 2,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -38008,7 +38813,11 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-y-tiro-vs-quilmes",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio El Gigante del Norte",
+        "arbitro": "M. Billone"
       }
     },
     {
@@ -38038,6 +38847,10 @@
         "atajadas": {
           "l": 2,
           "v": 0
+        },
+        "faltas": {
+          "l": 18,
+          "v": 10
         }
       },
       "source": {
@@ -38082,6 +38895,10 @@
         "atajadas": {
           "l": 3,
           "v": 2
+        },
+        "faltas": {
+          "l": 18,
+          "v": 18
         }
       },
       "source": {
@@ -38126,6 +38943,10 @@
         "atajadas": {
           "l": 4,
           "v": 1
+        },
+        "faltas": {
+          "l": 10,
+          "v": 8
         }
       },
       "source": {
@@ -38170,6 +38991,10 @@
         "atajadas": {
           "l": 2,
           "v": 3
+        },
+        "faltas": {
+          "l": 9,
+          "v": 15
         }
       },
       "source": {
@@ -38214,6 +39039,10 @@
         "atajadas": {
           "l": 4,
           "v": 1
+        },
+        "faltas": {
+          "l": 11,
+          "v": 13
         }
       },
       "source": {
@@ -38258,6 +39087,10 @@
         "atajadas": {
           "l": 1,
           "v": 3
+        },
+        "faltas": {
+          "l": 5,
+          "v": 9
         }
       },
       "source": {
@@ -38302,6 +39135,10 @@
         "atajadas": {
           "l": 2,
           "v": 2
+        },
+        "faltas": {
+          "l": 7,
+          "v": 18
         }
       },
       "source": {
@@ -38346,6 +39183,10 @@
         "atajadas": {
           "l": 3,
           "v": 6
+        },
+        "faltas": {
+          "l": 14,
+          "v": 13
         }
       },
       "source": {
@@ -38390,6 +39231,10 @@
         "atajadas": {
           "l": 1,
           "v": 6
+        },
+        "faltas": {
+          "l": 19,
+          "v": 9
         }
       },
       "source": {
@@ -38434,6 +39279,10 @@
         "atajadas": {
           "l": 1,
           "v": 2
+        },
+        "faltas": {
+          "l": 9,
+          "v": 12
         }
       },
       "source": {
@@ -38478,6 +39327,10 @@
         "atajadas": {
           "l": 2,
           "v": 4
+        },
+        "faltas": {
+          "l": 13,
+          "v": 12
         }
       },
       "source": {
@@ -38487,7 +39340,10 @@
         "country": "Argentina",
         "gameUrlName": "platense-vs-central-cordoba-sde",
         "statusShort": "Final",
-        "ronda": "Fecha 15"
+        "ronda": "Fecha 15",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Ciudad de Vicente Lopez",
+        "arbitro": "Pablo Dóvalo"
       }
     },
     {
@@ -38517,6 +39373,10 @@
         "atajadas": {
           "l": 5,
           "v": 7
+        },
+        "faltas": {
+          "l": 7,
+          "v": 14
         }
       },
       "source": {
@@ -38526,7 +39386,10 @@
         "country": "Argentina",
         "gameUrlName": "defensa-y-justicia-vs-independiente",
         "statusShort": "Final",
-        "ronda": "Fecha 15"
+        "ronda": "Fecha 15",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Norberto Tito Tomaghello",
+        "arbitro": "Sebastián Nicolás Martínez"
       }
     },
     {
@@ -38556,6 +39419,10 @@
         "atajadas": {
           "l": 1,
           "v": 0
+        },
+        "faltas": {
+          "l": 10,
+          "v": 7
         }
       },
       "source": {
@@ -38565,7 +39432,10 @@
         "country": "Argentina",
         "gameUrlName": "independiente-rivadavia-vs-banfield",
         "statusShort": "Final",
-        "ronda": "Fecha 15"
+        "ronda": "Fecha 15",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Bautista Gargantini",
+        "arbitro": "Álvaro Carranza"
       }
     },
     {
@@ -38595,6 +39465,10 @@
         "atajadas": {
           "l": 0,
           "v": 2
+        },
+        "faltas": {
+          "l": 15,
+          "v": 12
         }
       },
       "source": {
@@ -38604,7 +39478,10 @@
         "country": "Argentina",
         "gameUrlName": "atletico-tucuman-vs-argentinos-juniors",
         "statusShort": "Final",
-        "ronda": "Fecha 15"
+        "ronda": "Fecha 15",
+        "tv": "ESPN, ESPN Premium",
+        "estadio": "Estadio Monumental Presidente José Fierro",
+        "arbitro": "Yael Falcón Pérez"
       }
     },
     {
@@ -38634,7 +39511,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -38643,7 +39521,11 @@
         "country": "Argentina",
         "gameUrlName": "all-boys-vs-estudiantes-buenos-aires",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Islas Malvinas",
+        "arbitro": "Wenceslao Meneses"
       }
     },
     {
@@ -38673,7 +39555,8 @@
         "atajadas": {
           "l": 3,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -38682,7 +39565,11 @@
         "country": "Argentina",
         "gameUrlName": "atletico-rafaela-vs-patronato",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio Nuevo Monumental",
+        "arbitro": "Luis Lobo Medina"
       }
     },
     {
@@ -38712,7 +39599,8 @@
         "atajadas": {
           "l": 0,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -38721,7 +39609,11 @@
         "country": "Argentina",
         "gameUrlName": "chacarita-juniors-vs-nueva-chicago",
         "statusShort": "Final",
-        "ronda": "Fecha 36"
+        "ronda": "Fecha 36",
+        "sinFaltas": true,
+        "tv": "LPF Premium",
+        "estadio": "Estadio de Chacarita Juniors",
+        "arbitro": "Sebastían Zunino"
       }
     },
     {
@@ -38751,6 +39643,10 @@
         "atajadas": {
           "l": 4,
           "v": 2
+        },
+        "faltas": {
+          "l": 13,
+          "v": 9
         }
       },
       "source": {
@@ -38795,6 +39691,10 @@
         "atajadas": {
           "l": 1,
           "v": 5
+        },
+        "faltas": {
+          "l": 5,
+          "v": 13
         }
       },
       "source": {
@@ -38839,6 +39739,10 @@
         "atajadas": {
           "l": 2,
           "v": 0
+        },
+        "faltas": {
+          "l": 12,
+          "v": 15
         }
       },
       "source": {
@@ -38883,6 +39787,10 @@
         "atajadas": {
           "l": 0,
           "v": 6
+        },
+        "faltas": {
+          "l": 8,
+          "v": 10
         }
       },
       "source": {
@@ -39147,6 +40055,10 @@
         "atajadas": {
           "l": 2,
           "v": 4
+        },
+        "faltas": {
+          "l": 10,
+          "v": 18
         }
       },
       "source": {
@@ -39191,6 +40103,10 @@
         "atajadas": {
           "l": 5,
           "v": 2
+        },
+        "faltas": {
+          "l": 13,
+          "v": 16
         }
       },
       "source": {
@@ -39235,6 +40151,10 @@
         "atajadas": {
           "l": 3,
           "v": 2
+        },
+        "faltas": {
+          "l": 7,
+          "v": 13
         }
       },
       "source": {
@@ -39279,6 +40199,10 @@
         "atajadas": {
           "l": 2,
           "v": 3
+        },
+        "faltas": {
+          "l": 11,
+          "v": 14
         }
       },
       "source": {
@@ -39323,6 +40247,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 12,
+          "v": 8
         }
       },
       "source": {
@@ -39367,6 +40295,10 @@
         "atajadas": {
           "l": 5,
           "v": 6
+        },
+        "faltas": {
+          "l": 5,
+          "v": 9
         }
       },
       "source": {
@@ -39410,6 +40342,10 @@
         },
         "atajadas": {
           "l": 3,
+          "v": 3
+        },
+        "faltas": {
+          "l": 13,
           "v": 3
         }
       },
@@ -39455,6 +40391,10 @@
         "atajadas": {
           "l": 1,
           "v": 5
+        },
+        "faltas": {
+          "l": 14,
+          "v": 9
         }
       },
       "source": {
@@ -39499,6 +40439,10 @@
         "atajadas": {
           "l": 6,
           "v": 2
+        },
+        "faltas": {
+          "l": 19,
+          "v": 4
         }
       },
       "source": {
@@ -39543,6 +40487,10 @@
         "atajadas": {
           "l": 4,
           "v": 3
+        },
+        "faltas": {
+          "l": 13,
+          "v": 12
         }
       },
       "source": {
@@ -39587,6 +40535,10 @@
         "atajadas": {
           "l": 5,
           "v": 3
+        },
+        "faltas": {
+          "l": 9,
+          "v": 16
         }
       },
       "source": {
@@ -39631,6 +40583,10 @@
         "atajadas": {
           "l": 5,
           "v": 4
+        },
+        "faltas": {
+          "l": 8,
+          "v": 11
         }
       },
       "source": {
@@ -39675,6 +40631,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 5,
+          "v": 9
         }
       },
       "source": {
@@ -39719,6 +40679,10 @@
         "atajadas": {
           "l": 1,
           "v": 8
+        },
+        "faltas": {
+          "l": 8,
+          "v": 10
         }
       },
       "source": {
@@ -39763,6 +40727,10 @@
         "atajadas": {
           "l": 3,
           "v": 5
+        },
+        "faltas": {
+          "l": 15,
+          "v": 10
         }
       },
       "source": {
@@ -39807,6 +40775,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 15,
+          "v": 13
         }
       },
       "source": {
@@ -39851,6 +40823,10 @@
         "atajadas": {
           "l": 3,
           "v": 2
+        },
+        "faltas": {
+          "l": 12,
+          "v": 11
         }
       },
       "source": {
@@ -39895,6 +40871,10 @@
         "atajadas": {
           "l": 2,
           "v": 4
+        },
+        "faltas": {
+          "l": 20,
+          "v": 7
         }
       },
       "source": {
@@ -39939,6 +40919,10 @@
         "atajadas": {
           "l": 7,
           "v": 0
+        },
+        "faltas": {
+          "l": 18,
+          "v": 4
         }
       },
       "source": {
@@ -39948,7 +40932,10 @@
         "country": "Argentina",
         "gameUrlName": "aldosivi-vs-river-plate",
         "statusShort": "Final",
-        "ronda": "Fecha 16"
+        "ronda": "Fecha 16",
+        "tv": "ESPN Premium, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio José María Minella",
+        "arbitro": "Bryan Gustavo Ferreyra"
       }
     },
     {
@@ -39978,6 +40965,10 @@
         "atajadas": {
           "l": 5,
           "v": 2
+        },
+        "faltas": {
+          "l": 10,
+          "v": 18
         }
       },
       "source": {
@@ -39987,7 +40978,10 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-la-plata-vs-belgrano",
         "statusShort": "Final",
-        "ronda": "Fecha 16"
+        "ronda": "Fecha 16",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Juan Carmelo Zerillo",
+        "arbitro": "Luis Lobo Medina"
       }
     },
     {
@@ -40017,6 +41011,10 @@
         "atajadas": {
           "l": 2,
           "v": 2
+        },
+        "faltas": {
+          "l": 8,
+          "v": 11
         }
       },
       "source": {
@@ -40026,7 +41024,10 @@
         "country": "Argentina",
         "gameUrlName": "barracas-central-vs-racing-club",
         "statusShort": "Final",
-        "ronda": "Fecha 16"
+        "ronda": "Fecha 16",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Claudio Fabián Tapia",
+        "arbitro": "Darío Herrera"
       }
     },
     {
@@ -40056,6 +41057,10 @@
         "atajadas": {
           "l": 3,
           "v": 1
+        },
+        "faltas": {
+          "l": 12,
+          "v": 17
         }
       },
       "source": {
@@ -40065,7 +41070,10 @@
         "country": "Argentina",
         "gameUrlName": "independiente-vs-riestra",
         "statusShort": "Final",
-        "ronda": "Fecha 16"
+        "ronda": "Fecha 16",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Libertadores de América",
+        "arbitro": "Juan Pafundi"
       }
     },
     {
@@ -40095,6 +41103,10 @@
         "atajadas": {
           "l": 1,
           "v": 2
+        },
+        "faltas": {
+          "l": 16,
+          "v": 10
         }
       },
       "source": {
@@ -40104,7 +41116,10 @@
         "country": "Argentina",
         "gameUrlName": "union-santa-fe-vs-velez-sarsfield",
         "statusShort": "Final",
-        "ronda": "Fecha 16"
+        "ronda": "Fecha 16",
+        "tv": "ESPN",
+        "estadio": "15 de Abril",
+        "arbitro": "C. Gareano"
       }
     },
     {
@@ -40134,6 +41149,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 15,
+          "v": 14
         }
       },
       "source": {
@@ -40143,7 +41162,10 @@
         "country": "Argentina",
         "gameUrlName": "san-lorenzo-vs-platense",
         "statusShort": "Final",
-        "ronda": "Fecha 16"
+        "ronda": "Fecha 16",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Pedro Bidegain",
+        "arbitro": "Felipe Viola"
       }
     },
     {
@@ -40173,6 +41195,10 @@
         "atajadas": {
           "l": 3,
           "v": 2
+        },
+        "faltas": {
+          "l": 12,
+          "v": 11
         }
       },
       "source": {
@@ -40182,7 +41208,10 @@
         "country": "Argentina",
         "gameUrlName": "tigre-vs-sarmiento-junin",
         "statusShort": "Final",
-        "ronda": "Fecha 16"
+        "ronda": "Fecha 16",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Jose Dellagiovanna",
+        "arbitro": "Gonzalo Pereira"
       }
     },
     {
@@ -40212,6 +41241,10 @@
         "atajadas": {
           "l": 2,
           "v": 2
+        },
+        "faltas": {
+          "l": 9,
+          "v": 8
         }
       },
       "source": {
@@ -40221,7 +41254,10 @@
         "country": "Argentina",
         "gameUrlName": "banfield-vs-atletico-tucuman",
         "statusShort": "Final",
-        "ronda": "Fecha 16"
+        "ronda": "Fecha 16",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Florencio Sola",
+        "arbitro": "Maximiliano Manduca"
       }
     },
     {
@@ -40251,6 +41287,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 10,
+          "v": 6
         }
       },
       "source": {
@@ -40295,6 +41335,10 @@
         "atajadas": {
           "l": 2,
           "v": 3
+        },
+        "faltas": {
+          "l": 14,
+          "v": 19
         }
       },
       "source": {
@@ -40339,6 +41383,10 @@
         "atajadas": {
           "l": 4,
           "v": 2
+        },
+        "faltas": {
+          "l": 11,
+          "v": 6
         }
       },
       "source": {
@@ -40383,6 +41431,10 @@
         "atajadas": {
           "l": 1,
           "v": 5
+        },
+        "faltas": {
+          "l": 10,
+          "v": 7
         }
       },
       "source": {
@@ -40392,7 +41444,10 @@
         "country": "Argentina",
         "gameUrlName": "talleres-cordoba-vs-estudiantes-de-la-plata",
         "statusShort": "Final",
-        "ronda": "Fecha 16"
+        "ronda": "Fecha 16",
+        "tv": "ESPN Premium",
+        "estadio": "Estadio Mario Alberto Kempes",
+        "arbitro": "M. Macheroni"
       }
     },
     {
@@ -40422,6 +41477,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 17,
+          "v": 10
         }
       },
       "source": {
@@ -40431,7 +41490,10 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-mendoza-vs-independiente-rivadavia",
         "statusShort": "Final",
-        "ronda": "Fecha 16"
+        "ronda": "Fecha 16",
+        "tv": "TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
+        "estadio": "Estadio Víctor Antonio Legrotaglie",
+        "arbitro": "Facundo Tello Figueroa"
       }
     },
     {
@@ -40645,6 +41707,10 @@
         "atajadas": {
           "l": 4,
           "v": 3
+        },
+        "faltas": {
+          "l": 11,
+          "v": 16
         }
       },
       "source": {
@@ -40689,6 +41755,10 @@
         "atajadas": {
           "l": 4,
           "v": 4
+        },
+        "faltas": {
+          "l": 9,
+          "v": 13
         }
       },
       "source": {
@@ -40733,6 +41803,10 @@
         "atajadas": {
           "l": 2,
           "v": 9
+        },
+        "faltas": {
+          "l": 6,
+          "v": 15
         }
       },
       "source": {
@@ -40777,6 +41851,10 @@
         "atajadas": {
           "l": 3,
           "v": 2
+        },
+        "faltas": {
+          "l": 13,
+          "v": 7
         }
       },
       "source": {
@@ -40821,6 +41899,10 @@
         "atajadas": {
           "l": 5,
           "v": 7
+        },
+        "faltas": {
+          "l": 11,
+          "v": 5
         }
       },
       "source": {
@@ -40865,6 +41947,10 @@
         "atajadas": {
           "l": 1,
           "v": 4
+        },
+        "faltas": {
+          "l": 17,
+          "v": 10
         }
       },
       "source": {
@@ -40909,6 +41995,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 19,
+          "v": 10
         }
       },
       "source": {
@@ -41001,6 +42091,10 @@
         "atajadas": {
           "l": 1,
           "v": 2
+        },
+        "faltas": {
+          "l": 11,
+          "v": 16
         }
       },
       "source": {
@@ -41045,6 +42139,10 @@
         "atajadas": {
           "l": 9,
           "v": 3
+        },
+        "faltas": {
+          "l": 14,
+          "v": 12
         }
       },
       "source": {
@@ -41089,6 +42187,10 @@
         "atajadas": {
           "l": 8,
           "v": 1
+        },
+        "faltas": {
+          "l": 11,
+          "v": 13
         }
       },
       "source": {
@@ -41133,6 +42235,10 @@
         "atajadas": {
           "l": 1,
           "v": 6
+        },
+        "faltas": {
+          "l": 8,
+          "v": 13
         }
       },
       "source": {
@@ -43527,6 +44633,10 @@
         "atajadas": {
           "l": 2,
           "v": 2
+        },
+        "faltas": {
+          "l": 12,
+          "v": 15
         }
       },
       "source": {
@@ -43571,6 +44681,10 @@
         "atajadas": {
           "l": 7,
           "v": 3
+        },
+        "faltas": {
+          "l": 8,
+          "v": 12
         }
       },
       "source": {
@@ -43615,6 +44729,10 @@
         "atajadas": {
           "l": 2,
           "v": 3
+        },
+        "faltas": {
+          "l": 12,
+          "v": 10
         }
       },
       "source": {
@@ -43659,6 +44777,10 @@
         "atajadas": {
           "l": 2,
           "v": 4
+        },
+        "faltas": {
+          "l": 7,
+          "v": 9
         }
       },
       "source": {
@@ -43703,6 +44825,10 @@
         "atajadas": {
           "l": 2,
           "v": 4
+        },
+        "faltas": {
+          "l": 15,
+          "v": 7
         }
       },
       "source": {
@@ -43746,6 +44872,10 @@
         },
         "atajadas": {
           "l": 3,
+          "v": 10
+        },
+        "faltas": {
+          "l": 11,
           "v": 10
         }
       },
@@ -43791,6 +44921,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 7,
+          "v": 5
         }
       },
       "source": {
@@ -43835,6 +44969,10 @@
         "atajadas": {
           "l": 2,
           "v": 2
+        },
+        "faltas": {
+          "l": 6,
+          "v": 10
         }
       },
       "source": {
@@ -43879,6 +45017,10 @@
         "atajadas": {
           "l": 0,
           "v": 6
+        },
+        "faltas": {
+          "l": 10,
+          "v": 10
         }
       },
       "source": {
@@ -43923,6 +45065,10 @@
         "atajadas": {
           "l": 3,
           "v": 4
+        },
+        "faltas": {
+          "l": 10,
+          "v": 11
         }
       },
       "source": {
@@ -43967,6 +45113,10 @@
         "atajadas": {
           "l": 0,
           "v": 3
+        },
+        "faltas": {
+          "l": 9,
+          "v": 10
         }
       },
       "source": {
@@ -44011,6 +45161,10 @@
         "atajadas": {
           "l": 7,
           "v": 2
+        },
+        "faltas": {
+          "l": 6,
+          "v": 10
         }
       },
       "source": {
@@ -44055,6 +45209,10 @@
         "atajadas": {
           "l": 3,
           "v": 3
+        },
+        "faltas": {
+          "l": 15,
+          "v": 6
         }
       },
       "source": {
@@ -44099,6 +45257,10 @@
         "atajadas": {
           "l": 5,
           "v": 7
+        },
+        "faltas": {
+          "l": 13,
+          "v": 12
         }
       },
       "source": {
@@ -44143,6 +45305,10 @@
         "atajadas": {
           "l": 2,
           "v": 9
+        },
+        "faltas": {
+          "l": 8,
+          "v": 10
         }
       },
       "source": {
@@ -44187,6 +45353,10 @@
         "atajadas": {
           "l": 4,
           "v": 4
+        },
+        "faltas": {
+          "l": 9,
+          "v": 10
         }
       },
       "source": {
@@ -44231,6 +45401,10 @@
         "atajadas": {
           "l": 2,
           "v": 7
+        },
+        "faltas": {
+          "l": 7,
+          "v": 14
         }
       },
       "source": {
@@ -44275,6 +45449,10 @@
         "atajadas": {
           "l": 4,
           "v": 2
+        },
+        "faltas": {
+          "l": 10,
+          "v": 22
         }
       },
       "source": {
@@ -53557,6 +54735,10 @@
         "atajadas": {
           "l": 0,
           "v": 2
+        },
+        "faltas": {
+          "l": 8,
+          "v": 7
         }
       },
       "source": {
@@ -53601,6 +54783,10 @@
         "atajadas": {
           "l": 5,
           "v": 2
+        },
+        "faltas": {
+          "l": 10,
+          "v": 14
         }
       },
       "source": {
@@ -53645,6 +54831,10 @@
         "atajadas": {
           "l": 0,
           "v": 8
+        },
+        "faltas": {
+          "l": 7,
+          "v": 16
         }
       },
       "source": {
@@ -59298,6 +60488,10 @@
         "atajadas": {
           "l": 0,
           "v": 1
+        },
+        "faltas": {
+          "l": 8,
+          "v": 14
         }
       },
       "source": {
@@ -59344,6 +60538,10 @@
         "atajadas": {
           "l": 2,
           "v": 5
+        },
+        "faltas": {
+          "l": 13,
+          "v": 11
         }
       },
       "source": {
@@ -68381,16 +69579,16 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "faltas": {
           "l": 1,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -68401,7 +69599,7 @@
         "gameUrlName": "fiorentina-vs-bologna",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "22'",
+        "minuto": "30'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
