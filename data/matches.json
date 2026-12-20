@@ -75098,7 +75098,7 @@
       "stats": {
         "goles": {
           "l": 3,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 2,
@@ -75110,15 +75110,15 @@
         },
         "tirosArco": {
           "l": 6,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
           "l": 2,
           "v": 3
         },
         "faltas": {
-          "l": 5,
-          "v": 5
+          "l": 6,
+          "v": 8
         }
       },
       "source": {
@@ -75129,7 +75129,7 @@
         "gameUrlName": "arsenal-vs-manchester-united",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "51'",
+        "minuto": "61'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75138,7 +75138,7 @@
         "arbitro": "Jarred Gillett"
       },
       "foto2T": {
-        "minuto": "51'",
+        "minuto": "61'",
         "enPausa": false,
         "corners": {
           "l": 2,
@@ -75146,15 +75146,15 @@
         },
         "tirosArco": {
           "l": 6,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
           "l": 2,
           "v": 3
         },
         "faltas": {
-          "l": 5,
-          "v": 5
+          "l": 6,
+          "v": 8
         }
       }
     },
@@ -75289,8 +75289,8 @@
           "v": 0
         },
         "faltas": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 1
         }
       },
       "source": {
@@ -75301,7 +75301,7 @@
         "gameUrlName": "getafe-vs-levante",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "9'",
+        "minuto": "19'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75339,8 +75339,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 2,
-          "v": 1
+          "l": 5,
+          "v": 3
         }
       },
       "source": {
@@ -75351,7 +75351,7 @@
         "gameUrlName": "alaves-vs-elche",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "9'",
+        "minuto": "19'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75568,7 +75568,7 @@
       "local": "Genoa",
       "visitante": "Udinese",
       "fechaHora": "2026-12-20T14:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -75592,8 +75592,8 @@
           "v": 1
         },
         "faltas": {
-          "l": 7,
-          "v": 3
+          "l": 8,
+          "v": 4
         }
       },
       "source": {
@@ -75602,9 +75602,9 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "genoa-vs-udinese",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "40'",
+        "minuto": "45'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
