@@ -465,7 +465,10 @@
   .forma{display:flex;gap:4px;}
 
   /* ---------- Apuestas ---------- */
-  .bet-card{position:relative;}
+  .mr-apuestas{margin:14px 0 4px}
+.mr-apuestas-tit{font-weight:700;margin-bottom:8px;opacity:.85}
+.card.bet-card-partido{margin:0 0 10px;background:rgba(0,0,0,.18)}
+.bet-card{position:relative;}
   .prog{margin-top:10px;}
   .prog-track{height:8px;border-radius:999px;background:#0C1A15;overflow:hidden;}
   .prog-fill{height:100%;border-radius:999px;background:var(--accent);transition:width .4s ease;}
@@ -1383,7 +1386,8 @@ function buildMatchCard(m){
   const empezo = m.finPartido || st.cls === "live" || st.cls === "ht";
   const gl = m.stats.goles.l, gv = m.stats.goles.v;
   const pierdeL = m.finPartido && gl < gv, pierdeV = m.finPartido && gv < gl;
-  const nBets = state.bets.filter(b=>b.matchId === m.id).length;
+  const betsPartido = state.bets.filter(b=>partidosDeBet(b).includes(m.id));
+  const nBets = betsPartido.length;
   const tiempo = m.finPartido ? `<div class="mr-time">Final</div>`
     : st.cls === "live" || st.cls === "ht" ? `<div class="mr-time live">${st.cls === "ht" ? "ET" : st.label.replace(/~/,"")}<small>en vivo</small></div>`
     : `<div class="mr-time">${horaDe(m)}</div>`;
@@ -1409,6 +1413,7 @@ function buildMatchCard(m){
         ${statKeys.filter(k=>k !== "goles").map(k=>`
           <div class="stat-row"><span>${TIPO_LABEL[k]}</span><b>${statTxt(m,k,"l")}</b><b>${statTxt(m,k,"v")}</b></div>`).join("")}
       </div>` : `<p class="bet-sub">Las estadísticas aparecen solas cuando empieza el partido.</p>`}
+      ${nBets && !MODO_STATS ? `<div class="mr-apuestas"><div class="mr-apuestas-tit">Tus apuestas</div>${betsPartido.slice().reverse().map(bet=>betCardHtml(bet, {compacta:true})).join("")}</div>` : ""}
       <div class="btn-row">
         <button class="btn-save" data-apostar="${m.id}">${MODO_STATS ? "Ver análisis del partido" : "Apostar a este partido"}</button>
       </div>
@@ -2687,17 +2692,8 @@ function barraCumplimiento(bet, r, m){
 }
 
 // ---------- Render apuestas (solo las de partidos activos; las de partidos terminados viven en Terminados) ----------
-function renderBets(){
-  const wrap = document.getElementById("bets-list");
-  const activas = state.bets.filter(bet=>{
-    return partidosDeBet(bet).some(id=>{ const m = state.matches.find(x=>x.id===id); return !m || !m.finPartido; });
-  });
-  if(activas.length === 0){
-    wrap.innerHTML = '<div class="empty">Todavía no agregaste ninguna apuesta.</div>';
-    return;
-  }
-  wrap.innerHTML = "";
-  activas.slice().reverse().forEach(bet=>{
+// Tarjeta de una apuesta (en Apuestas y, compacta, dentro de cada partido)
+function betCardHtml(bet, opts = {}){
     const r = evalBet(bet);
     const m = state.matches.find(x=>x.id===bet.matchId);
     const condTxt = condTxtFor(bet, m);
@@ -2734,13 +2730,11 @@ function renderBets(){
       if(prob.proyeccion !== undefined) subTxt = `Proyección a los 90': ${prob.proyeccion.toFixed(1)} (estimado)`;
     } else { badgeCls="pendiente"; badgeTxt="Pendiente"; totalVal="-"; }
 
-    const card = document.createElement("div");
-    card.className = "card bet-card";
-    card.innerHTML = `
-      <button class="del-x" data-del-bet="${bet.id}">✕</button>
+    return `<div class="card bet-card${opts.compacta ? " bet-card-partido" : ""}">
+      ${opts.compacta ? "" : `<button class="del-x" data-del-bet="${bet.id}">✕</button>`}
       <div class="bet-top">
         <div>
-          <div class="bet-teams">${m ? m.local+" vs "+m.visitante : "(partido eliminado)"}</div>
+          ${opts.compacta ? "" : `<div class="bet-teams">${m ? m.local+" vs "+m.visitante : "(partido eliminado)"}</div>`}
           <div class="bet-cond">${condTxt}</div>
         </div>
         <span class="badge ${badgeCls}">${badgeTxt}</span>
@@ -2754,9 +2748,19 @@ function renderBets(){
       ${barraCumplimiento(bet, r, m)}
       ${subTxt ? `<div class="bet-sub">${subTxt}</div>` : ""}
       ${bet.probCarga != null && r.estado !== "G" && r.estado !== "P" ? `<div class="bet-sub">Al cargarla: La Fija ${pctTxt(bet.probCarga)}${bet.probCasa != null ? ` · BetWarrior ${pctTxt(bet.probCasa)} → ${comparaTxt(bet.probCarga, bet.probCasa)}` : ""}</div>` : ""}
-    `;
-    wrap.appendChild(card);
+    </div>`;
+}
+
+function renderBets(){
+  const wrap = document.getElementById("bets-list");
+  const activas = state.bets.filter(bet=>{
+    return partidosDeBet(bet).some(id=>{ const m = state.matches.find(x=>x.id===id); return !m || !m.finPartido; });
   });
+  if(activas.length === 0){
+    wrap.innerHTML = '<div class="empty">Todavía no agregaste ninguna apuesta.</div>';
+    return;
+  }
+  wrap.innerHTML = activas.slice().reverse().map(bet=>betCardHtml(bet)).join("");
 
   wrap.querySelectorAll("[data-del-bet]").forEach(b=>{
     b.addEventListener("click", ()=>{
