@@ -74964,7 +74964,7 @@
           "v": 0
         },
         "faltas": {
-          "l": 6,
+          "l": 7,
           "v": 9
         }
       },
@@ -74974,15 +74974,35 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "sunderland-vs-crystal-palace",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "49'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadium of Light",
         "arbitro": "Andrew Madley"
+      },
+      "foto2T": {
+        "minuto": "49'",
+        "enPausa": false,
+        "corners": {
+          "l": 0,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 4
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 0
+        },
+        "faltas": {
+          "l": 7,
+          "v": 9
+        }
       }
     },
     {
@@ -75048,7 +75068,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "corners": {
@@ -75064,7 +75084,7 @@
           "v": 3
         },
         "faltas": {
-          "l": 1,
+          "l": 2,
           "v": 5
         }
       },
@@ -75074,15 +75094,35 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "brighton-vs-ipswich",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "50'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "American Express Community Stadium",
         "arbitro": "Adam Herczeg"
+      },
+      "foto2T": {
+        "minuto": "50'",
+        "enPausa": false,
+        "corners": {
+          "l": 7,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 4,
+          "v": 1
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 3
+        },
+        "faltas": {
+          "l": 2,
+          "v": 5
+        }
       }
     },
     {
@@ -75455,7 +75495,7 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 1,
@@ -75476,15 +75516,35 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "venezia-vs-monza",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "50'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 3, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Pierluigi Penzo",
         "arbitro": "Michael Fabbri"
+      },
+      "foto2T": {
+        "minuto": "50'",
+        "enPausa": false,
+        "corners": {
+          "l": 0,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 1
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 1,
+          "v": 3
+        }
       }
     },
     {
@@ -75505,7 +75565,7 @@
         },
         "corners": {
           "l": 4,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 4,
@@ -75526,15 +75586,35 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "torino-vs-cagliari",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "49'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico Grande Torino",
         "arbitro": "Davide Di Marco"
+      },
+      "foto2T": {
+        "minuto": "49'",
+        "enPausa": false,
+        "corners": {
+          "l": 4,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 4,
+          "v": 1
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 3
+        },
+        "faltas": {
+          "l": 4,
+          "v": 4
+        }
       }
     },
     {
