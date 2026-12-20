@@ -165,4 +165,4 @@ async function calibrarApi(apiGame, getJson, site, buildId, leagueId) {
   return { tz, delta, convertir: (fechaHora) => toArgentina(shiftMinutes(fechaHora, delta), tz) };
 }
 
-module.exports = { toArgentina, sourceTimezone, timezoneFromNextData, parseStartTime, fichaHoraArgentina, calibrarApi, AR_TZ };
+module.exports = { toArgentina, sourceTimezone, timezoneFromNextData, parseStartTime, fichaHoraArgentina, calibrarApi, AR_TZ, ESPN_LIGA, mismoEquipo };

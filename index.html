@@ -2624,6 +2624,13 @@ function evalBet(bet){
   if(bet.tipo === "ambos") return evalAmbosBet(bet, m);
   // partido terminado cuya ficha no publica faltas: no se puede resolver
   if(!conDato(m, bet.tipo) && m.finPartido) return {estado:"pendiente", total:"—", ganancia:0, match:m, sinDato:true};
+  // faltas al cierre: Promiedos y ESPN no coinciden -> queda para revisar
+  // (si con las dos fuentes la apuesta da lo mismo, se resuelve igual)
+  if(bet.tipo === "faltas" && m.finPartido && m.faltasRevisar){
+    const cumple = s=>{ const t = betTotal(bet, s); return bet.comparador === "mas" ? t > bet.linea : t < bet.linea; };
+    const a = cumple(m.faltasRevisar.promiedos), b2 = cumple(m.faltasRevisar.espn);
+    if(a !== b2) return {estado:"pendiente", total:betTotal(bet, m.stats.faltas), ganancia:0, match:m, revisar:m.faltasRevisar};
+  }
   // en el alargue ya no suma nada: se resuelve con los 90' (piso y techo si no hay dato exacto)
   const fin90 = m.finPartido || fueAlargue(m);
   const r90 = rango90(m, bet.tipo);
@@ -2698,6 +2705,7 @@ function renderBets(){
     let badgeCls, badgeTxt, subTxt = "", totalLabel = "Total real", totalVal = r.total;
     if(r.estado === "G"){ badgeCls="G"; badgeTxt="Ganada"; }
     else if(r.estado === "P"){ badgeCls="P"; badgeTxt="Perdida"; }
+    else if(r.revisar){ badgeCls="neutral"; badgeTxt="Revisar faltas"; subTxt = `Las fuentes no coinciden: Promiedos ${r.revisar.promiedos.l}-${r.revisar.promiedos.v}, ESPN ${r.revisar.espn.l}-${r.revisar.espn.v}. Queda pendiente hasta que coincidan o se corrija.`; }
     else if(r.sinDato){ badgeCls="neutral"; badgeTxt="Sin dato"; subTxt = "Promiedos no publicó las faltas de este partido"; }
     else if(r.sin90){ badgeCls="neutral"; badgeTxt="Sin dato del 90'"; totalLabel = "Al 90'"; subTxt = "Fue al alargue: se resuelve con los 90'"; }
     else if(bet.tipo === "combinada"){
@@ -2869,6 +2877,7 @@ function renderTerminados(){
           ${Object.keys(TIPO_LABEL).filter(k=>k !== "goles").map(k=>`
             <div class="stat-row"><span>${TIPO_LABEL[k]}</span><b>${statTxt(m,k,"l")}</b><b>${statTxt(m,k,"v")}</b></div>`).join("")}
         </div>
+        ${m.faltasRevisar ? `<div class="bet-sub">⚠️ Faltas para revisar: Promiedos ${m.faltasRevisar.promiedos.l}-${m.faltasRevisar.promiedos.v}, ESPN ${m.faltasRevisar.espn.l}-${m.faltasRevisar.espn.v}.</div>` : ""}
         ${fueAlargue(m) ? `<div class="bet-sub">Fue al alargue: las apuestas se resuelven con los 90'${(()=>{ const g = rango90(m,"goles"); return g.bajo === g.alto ? ` (${g.bajo.l}-${g.bajo.v})` : ""; })()}. Las estadísticas de arriba incluyen el alargue.</div>` : ""}
         ${betsDelPartido.map(bet=>{
           const r = evalBet(bet);
@@ -3854,6 +3863,8 @@ function mergeData(dataMatches){
     normFaltas(cur);
     if(dm.stats90) cur.stats90 = dm.stats90; else delete cur.stats90;
     if(dm.correccion) cur.correccion = dm.correccion; else delete cur.correccion;
+    if(dm.faltasRevisar) cur.faltasRevisar = dm.faltasRevisar; else delete cur.faltasRevisar;
+    if(dm.faltasVerificadas) cur.faltasVerificadas = dm.faltasVerificadas; else delete cur.faltasVerificadas;
   });
   return nuevos;
 }

@@ -87,6 +87,7 @@ const { emptyStats, statsFromStatistics, tiempoReglamentario } = require('./prom
 const { calibrarApi, fichaHoraArgentina } = require('./promiedos_time');
 const { collectTeams, saveTeams } = require('./teams_lib');
 const { actualizarTablas } = require('./tablas_lib');
+const { verificarFaltas } = require('./verificar_faltas');
 const EQUIPOS = {};
 // Conversor de horarios de la API a hora argentina (Promiedos responde en la zona
 // de quien pide; se calibra en cada corrida contra la ficha de un partido).
@@ -539,8 +540,14 @@ async function run() {
     const corr = JSON.parse(fs.readFileSync(path.join(path.dirname(OUTPUT_PATH), 'correcciones.json'), 'utf8'));
     for (const m of byId.values()) {
       if (corr[m.id]) m.correccion = corr[m.id]; else delete m.correccion;
+      // faltas corregidas a mano: mandan y cierran la diferencia entre fuentes
+      if (m.correccion?.faltas && m.stats) { m.stats.faltas = m.correccion.faltas; delete m.faltasRevisar; }
     }
   } catch (e) { /* sin correcciones */ }
+
+  // Faltas al cierre: se comparan con ESPN (ver scripts/verificar_faltas.js)
+  try { await verificarFaltas(byId, getJson, SITE, buildId); }
+  catch (e) { console.warn('No se pudieron verificar las faltas:', e.message || e); }
 
   // Apuestas que carga Claude desde acá (la app las importa una sola vez por dispositivo)
   let apuestasCargar = [];
