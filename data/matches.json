@@ -75102,11 +75102,11 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 3
+          "v": 4
         },
         "corners": {
           "l": 3,
-          "v": 4
+          "v": 5
         },
         "tirosArco": {
           "l": 6,
@@ -75117,8 +75117,8 @@
           "v": 3
         },
         "faltas": {
-          "l": 9,
-          "v": 10
+          "l": 11,
+          "v": 11
         }
       },
       "source": {
@@ -75129,7 +75129,7 @@
         "gameUrlName": "arsenal-vs-manchester-united",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "80'",
+        "minuto": "90'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75138,11 +75138,11 @@
         "arbitro": "Jarred Gillett"
       },
       "foto2T": {
-        "minuto": "80'",
+        "minuto": "90'",
         "enPausa": false,
         "corners": {
           "l": 3,
-          "v": 4
+          "v": 5
         },
         "tirosArco": {
           "l": 6,
@@ -75153,8 +75153,8 @@
           "v": 3
         },
         "faltas": {
-          "l": 9,
-          "v": 10
+          "l": 11,
+          "v": 11
         }
       }
     },
@@ -75265,7 +75265,7 @@
       "local": "Getafe CF",
       "visitante": "Levante UD",
       "fechaHora": "2026-12-20T14:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -75274,7 +75274,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 1,
@@ -75282,15 +75282,15 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "faltas": {
-          "l": 7,
-          "v": 2
+          "l": 9,
+          "v": 3
         }
       },
       "source": {
@@ -75299,9 +75299,9 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "getafe-vs-levante",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "39'",
+        "minuto": "45'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75315,7 +75315,7 @@
       "local": "Alavés",
       "visitante": "Elche CF",
       "fechaHora": "2026-12-20T14:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -75323,7 +75323,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
@@ -75339,8 +75339,8 @@
           "v": 4
         },
         "faltas": {
-          "l": 7,
-          "v": 4
+          "l": 9,
+          "v": 7
         }
       },
       "source": {
@@ -75349,9 +75349,9 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "alaves-vs-elche",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "39'",
+        "minuto": "45'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75581,19 +75581,19 @@
         },
         "corners": {
           "l": 2,
-          "v": 1
+          "v": 3
         },
         "tirosArco": {
           "l": 2,
-          "v": 1
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 3,
           "v": 2
         },
         "faltas": {
-          "l": 9,
-          "v": 6
+          "l": 11,
+          "v": 7
         }
       },
       "source": {
@@ -75604,7 +75604,7 @@
         "gameUrlName": "genoa-vs-udinese",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "53'",
+        "minuto": "63'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75613,23 +75613,23 @@
         "arbitro": "D. Doveri"
       },
       "foto2T": {
-        "minuto": "53'",
+        "minuto": "63'",
         "enPausa": false,
         "corners": {
           "l": 2,
-          "v": 1
+          "v": 3
         },
         "tirosArco": {
           "l": 2,
-          "v": 1
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 3,
           "v": 2
         },
         "faltas": {
-          "l": 9,
-          "v": 6
+          "l": 11,
+          "v": 7
         }
       }
     },
