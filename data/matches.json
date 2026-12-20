@@ -75016,7 +75016,7 @@
         },
         "faltas": {
           "l": 15,
-          "v": 11
+          "v": 12
         }
       },
       "source": {
@@ -75035,7 +75035,7 @@
         "estadio": "The City Ground",
         "arbitro": "Samuel Barrott"
       },
-      "faltasChequeo": "2026-12-20T15:58:51.269Z"
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehebjei",
@@ -75194,12 +75194,12 @@
       "local": "Celta de Vigo",
       "visitante": "Atlético de Madrid",
       "fechaHora": "2026-12-20T12:15",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 2,
@@ -75211,7 +75211,7 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
           "l": 2,
@@ -75219,7 +75219,7 @@
         },
         "faltas": {
           "l": 6,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -75228,9 +75228,9 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "celta-vigo-vs-atletico-madrid",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "44'",
+        "minuto": "45'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
