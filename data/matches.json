@@ -75610,12 +75610,12 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
           "l": 0,
-          "v": 3
+          "v": 5
         },
         "tirosArco": {
           "l": 3,
@@ -75627,7 +75627,7 @@
         },
         "faltas": {
           "l": 4,
-          "v": 4
+          "v": 6
         }
       },
       "source": {
@@ -75636,15 +75636,35 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "atalanta-vs-napoli",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "55'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 3, Disney+ Premium, Disney+ Estándar",
         "estadio": "New Balance Arena",
         "arbitro": "Maurizio Mariani"
+      },
+      "foto2T": {
+        "minuto": "55'",
+        "enPausa": false,
+        "corners": {
+          "l": 0,
+          "v": 5
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 4
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 2
+        },
+        "faltas": {
+          "l": 4,
+          "v": 6
+        }
       }
     },
     {
