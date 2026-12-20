@@ -611,7 +611,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -620,7 +621,11 @@
         "gameUrlName": "estudiantes-rio-cuarto-vs-san-martin-de-tucuman",
         "statusShort": "Por penales",
         "country": "Argentina",
-        "alargue": false
+        "alargue": false,
+        "sinFaltas": true,
+        "tv": "TyC Sports, TyC Sports Play",
+        "estadio": "Estadio Julio César Villagra",
+        "arbitro": "Yamil Possi"
       }
     },
     {
@@ -650,7 +655,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -658,7 +664,11 @@
         "leagueName": "Copa Argentina",
         "gameUrlName": "velez-sarsfield-vs-deportivo-armenio",
         "statusShort": "Final",
-        "country": "Argentina"
+        "country": "Argentina",
+        "sinFaltas": true,
+        "tv": "TyC Sports, TyC Sports Play",
+        "estadio": "Estadio Julio Humberto Grondona",
+        "arbitro": "Pablo Giménez"
       }
     },
     {
@@ -675,7 +685,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 1,
@@ -688,7 +698,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -696,7 +707,11 @@
         "leagueName": "Copa Argentina",
         "gameUrlName": "sarmiento-junin-vs-tristan-suarez",
         "statusShort": "Final",
-        "country": "Argentina"
+        "country": "Argentina",
+        "sinFaltas": true,
+        "tv": "TyC Sports, TyC Sports Play",
+        "estadio": "Estadio Julio Humberto Grondona",
+        "arbitro": "Gonzalo Pereira"
       }
     },
     {
@@ -726,7 +741,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -734,7 +750,11 @@
         "leagueName": "Copa Argentina",
         "gameUrlName": "gimnasia-la-plata-vs-camioneros",
         "statusShort": "Final",
-        "country": "Argentina"
+        "country": "Argentina",
+        "sinFaltas": true,
+        "tv": "TyC Sports, TyC Sports Play",
+        "estadio": "Estadio Florencio Sola",
+        "arbitro": "M. Macheroni"
       }
     },
     {
@@ -764,7 +784,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -773,7 +794,11 @@
         "gameUrlName": "gimnasia-mendoza-vs-gimnasia-y-tiro",
         "statusShort": "Por penales",
         "country": "Argentina",
-        "alargue": false
+        "alargue": false,
+        "sinFaltas": true,
+        "tv": "TyC Sports, TyC Sports Play",
+        "estadio": "Estadio Eduardo Gallardón",
+        "arbitro": "Nahuel Viñas"
       }
     },
     {
@@ -803,6 +828,10 @@
         "atajadas": {
           "l": 0,
           "v": 0
+        },
+        "faltas": {
+          "l": 15,
+          "v": 10
         }
       },
       "source": {
@@ -811,7 +840,10 @@
         "leagueName": "Copa Argentina",
         "gameUrlName": "acassuso-vs-gimnasia-la-plata",
         "statusShort": "Final",
-        "country": "Argentina"
+        "country": "Argentina",
+        "tv": "TyC Sports, TyC Sports Play",
+        "estadio": "Estadio Ciudad de Caseros",
+        "arbitro": "Juan Cruz Robledo"
       }
     },
     {
@@ -841,6 +873,10 @@
         "atajadas": {
           "l": 0,
           "v": 0
+        },
+        "faltas": {
+          "l": 18,
+          "v": 10
         }
       },
       "source": {
@@ -849,7 +885,10 @@
         "leagueName": "Copa Argentina",
         "gameUrlName": "deportivo-moron-vs-ferrocarril-midland",
         "statusShort": "Final",
-        "country": "Argentina"
+        "country": "Argentina",
+        "tv": "TyC Sports, TyC Sports Play",
+        "estadio": "Estadio Alfredo Martín Beranger",
+        "arbitro": "Fabricio Llobet"
       }
     },
     {
@@ -14401,7 +14440,8 @@
         "atajadas": {
           "l": 0,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -14410,7 +14450,11 @@
         "country": "Argentina",
         "gameUrlName": "ca-san-miguel-vs-central-norte",
         "statusShort": "Final",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Malvinas Argentinas",
+        "arbitro": "F. Acita"
       }
     },
     {
@@ -14440,7 +14484,8 @@
         "atajadas": {
           "l": 1,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -14449,7 +14494,11 @@
         "country": "Argentina",
         "gameUrlName": "atletico-rafaela-vs-almagro",
         "statusShort": "Final",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Nuevo Monumental",
+        "arbitro": "Felipe Viola"
       }
     },
     {
@@ -14479,7 +14528,8 @@
         "atajadas": {
           "l": 2,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -14488,7 +14538,11 @@
         "country": "Argentina",
         "gameUrlName": "godoy-cruz-vs-ciudad-de-bolivar",
         "statusShort": "Final",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Feliciano Gambarte",
+        "arbitro": "Juan Pafundi"
       }
     },
     {
@@ -14518,7 +14572,8 @@
         "atajadas": {
           "l": 4,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -14527,7 +14582,11 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-y-tiro-vs-colegiales",
         "statusShort": "Final",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio El Gigante del Norte",
+        "arbitro": "Álvaro Carranza"
       }
     },
     {
@@ -14557,7 +14616,8 @@
         "atajadas": {
           "l": 3,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -14566,7 +14626,11 @@
         "country": "Argentina",
         "gameUrlName": "all-boys-vs-mitre-sde",
         "statusShort": "Final",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Islas Malvinas",
+        "arbitro": "Maximiliano Manduca"
       }
     },
     {
@@ -14596,7 +14660,8 @@
         "atajadas": {
           "l": 3,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -14605,7 +14670,11 @@
         "country": "Argentina",
         "gameUrlName": "deportivo-moron-vs-defensores-de-belgrano",
         "statusShort": "Final",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Nuevo Francisco Urbano",
+        "arbitro": "Juan Pablo Loustau"
       }
     },
     {
@@ -14635,7 +14704,8 @@
         "atajadas": {
           "l": 6,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -14644,7 +14714,11 @@
         "country": "Argentina",
         "gameUrlName": "san-telmo-vs-ferro-carril-oeste",
         "statusShort": "Final",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Dr. Osvaldo Francisco Baletto",
+        "arbitro": "Lucas Cavallero"
       }
     },
     {
@@ -14674,7 +14748,8 @@
         "atajadas": {
           "l": 1,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -14683,7 +14758,11 @@
         "country": "Argentina",
         "gameUrlName": "acassuso-vs-chaco-for-ever",
         "statusShort": "Final",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio La Quema",
+        "arbitro": "Javier Alberto Delbarba"
       }
     },
     {
@@ -14713,7 +14792,8 @@
         "atajadas": {
           "l": 3,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -14722,7 +14802,11 @@
         "country": "Argentina",
         "gameUrlName": "agropecuario-vs-deportivo-maipu",
         "statusShort": "Final",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ofelia Rosenzuaig",
+        "arbitro": "Joaquín Gil"
       }
     },
     {
@@ -14752,7 +14836,8 @@
         "atajadas": {
           "l": 1,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -14761,7 +14846,11 @@
         "country": "Argentina",
         "gameUrlName": "tristan-suarez-vs-temperley",
         "statusShort": "Final",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio 20 de Octubre",
+        "arbitro": "Maximiliano Macheroni"
       }
     },
     {
@@ -14791,7 +14880,8 @@
         "atajadas": {
           "l": 1,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -14800,7 +14890,11 @@
         "country": "Argentina",
         "gameUrlName": "colon-vs-dep.-madryn",
         "statusShort": "Final",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Brigadier General Estanislao López",
+        "arbitro": "Pablo Giménez"
       }
     },
     {
@@ -14830,7 +14924,8 @@
         "atajadas": {
           "l": 4,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -14839,7 +14934,11 @@
         "country": "Argentina",
         "gameUrlName": "club-atletico-guemes-vs-nueva-chicago",
         "statusShort": "Final",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Arturo Jiya Miranda",
+        "arbitro": "Fabricio Llobet"
       }
     },
     {
@@ -14869,7 +14968,8 @@
         "atajadas": {
           "l": 1,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -14878,7 +14978,11 @@
         "country": "Argentina",
         "gameUrlName": "chacarita-juniors-vs-san-martin",
         "statusShort": "Final",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio de Chacarita Juniors",
+        "arbitro": "Bruno Amiconi"
       }
     },
     {
@@ -14908,7 +15012,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -14917,7 +15022,11 @@
         "country": "Argentina",
         "gameUrlName": "los-andes-vs-almirante-brown",
         "statusShort": "Final",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Eduardo Gallardón",
+        "arbitro": "Gonzalo Pereira"
       }
     },
     {
@@ -14947,7 +15056,8 @@
         "atajadas": {
           "l": 2,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -14956,7 +15066,11 @@
         "country": "Argentina",
         "gameUrlName": "racing-cordoba-vs-estudiantes-buenos-aires",
         "statusShort": "Final",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Miguel Sancho",
+        "arbitro": "Federico Benítez"
       }
     },
     {
@@ -14986,7 +15100,8 @@
         "atajadas": {
           "l": 1,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -14995,7 +15110,11 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-de-tucuman-vs-patronato",
         "statusShort": "Decisión de la Federación",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio La Ciudadela",
+        "arbitro": "C. Gareano"
       }
     },
     {
@@ -15012,7 +15131,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 4,
@@ -15025,7 +15144,8 @@
         "atajadas": {
           "l": 3,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15034,7 +15154,11 @@
         "country": "Argentina",
         "gameUrlName": "atlanta-vs-quilmes",
         "statusShort": "Final",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Don León Kolbovski",
+        "arbitro": "Juan Cruz Robledo"
       }
     },
     {
@@ -15064,7 +15188,8 @@
         "atajadas": {
           "l": 1,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15073,7 +15198,11 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-jujuy-vs-ferrocarril-midland",
         "statusShort": "Final",
-        "ronda": "Fecha 1"
+        "ronda": "Fecha 1",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "23 de Agosto (San Salvador de Jujuy)",
+        "arbitro": "Yamil Possi"
       }
     },
     {
@@ -15103,7 +15232,8 @@
         "atajadas": {
           "l": 6,
           "v": 7
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15112,7 +15242,11 @@
         "country": "Argentina",
         "gameUrlName": "acassuso-vs-racing-cordoba",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio La Quema",
+        "arbitro": "Pablo Giménez"
       }
     },
     {
@@ -15128,7 +15262,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "corners": {
@@ -15142,7 +15276,8 @@
         "atajadas": {
           "l": 4,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15151,7 +15286,11 @@
         "country": "Argentina",
         "gameUrlName": "nueva-chicago-vs-tristan-suarez",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio República de Mataderos",
+        "arbitro": "Felipe Viola"
       }
     },
     {
@@ -15167,8 +15306,8 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 3,
-          "v": 3
+          "l": 4,
+          "v": 7
         },
         "corners": {
           "l": 8,
@@ -15181,7 +15320,8 @@
         "atajadas": {
           "l": 7,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15190,7 +15330,11 @@
         "country": "Argentina",
         "gameUrlName": "almagro-vs-san-martin-de-tucuman",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Tres de Febrero",
+        "arbitro": "Juan Cruz Robledo"
       }
     },
     {
@@ -15220,7 +15364,8 @@
         "atajadas": {
           "l": 2,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15229,7 +15374,11 @@
         "country": "Argentina",
         "gameUrlName": "ferro-carril-oeste-vs-ca-san-miguel",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Arq. Ricardo Etcheverry (Buenos Aires)",
+        "arbitro": "Gonzalo Pereira"
       }
     },
     {
@@ -15259,7 +15408,8 @@
         "atajadas": {
           "l": 5,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15268,7 +15418,11 @@
         "country": "Argentina",
         "gameUrlName": "dep.-madryn-vs-deportivo-moron",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Abel Sastre",
+        "arbitro": "Fabricio Llobet"
       }
     },
     {
@@ -15298,7 +15452,8 @@
         "atajadas": {
           "l": 5,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15307,7 +15462,11 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-vs-club-atletico-guemes",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ingeniero Hilario Sánchez",
+        "arbitro": "Lucas Cavallero"
       }
     },
     {
@@ -15337,7 +15496,8 @@
         "atajadas": {
           "l": 3,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15346,7 +15506,11 @@
         "country": "Argentina",
         "gameUrlName": "deportivo-maipu-vs-atletico-rafaela",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Omar Higinio Sperdutti",
+        "arbitro": "F. Acita"
       }
     },
     {
@@ -15376,7 +15540,8 @@
         "atajadas": {
           "l": 4,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15385,7 +15550,11 @@
         "country": "Argentina",
         "gameUrlName": "patronato-vs-gimnasia-y-tiro",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Presbítero Bartolomé Grella",
+        "arbitro": "Juan Nebbietti"
       }
     },
     {
@@ -15415,7 +15584,8 @@
         "atajadas": {
           "l": 6,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15424,7 +15594,11 @@
         "country": "Argentina",
         "gameUrlName": "quilmes-vs-ferrocarril-midland",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Centenario Ciudad de Quilmes",
+        "arbitro": "Bruno Amiconi"
       }
     },
     {
@@ -15454,7 +15628,8 @@
         "atajadas": {
           "l": 4,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15463,7 +15638,11 @@
         "country": "Argentina",
         "gameUrlName": "chaco-for-ever-vs-san-telmo",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Juan Alberto García",
+        "arbitro": "Adrián Franklin"
       }
     },
     {
@@ -15479,7 +15658,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 3,
+          "l": 4,
           "v": 3
         },
         "corners": {
@@ -15493,7 +15672,8 @@
         "atajadas": {
           "l": 2,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15502,7 +15682,11 @@
         "country": "Argentina",
         "gameUrlName": "defensores-de-belgrano-vs-godoy-cruz",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Juan Pasquale",
+        "arbitro": "Edgardo Daniel Zamora"
       }
     },
     {
@@ -15532,7 +15716,8 @@
         "atajadas": {
           "l": 3,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15541,7 +15726,11 @@
         "country": "Argentina",
         "gameUrlName": "chacarita-juniors-vs-gimnasia-jujuy",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio de Chacarita Juniors",
+        "arbitro": "Juan Pablo Loustau"
       }
     },
     {
@@ -15557,7 +15746,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 5,
+          "l": 6,
           "v": 4
         },
         "corners": {
@@ -15571,7 +15760,8 @@
         "atajadas": {
           "l": 1,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15580,7 +15770,11 @@
         "country": "Argentina",
         "gameUrlName": "almirante-brown-vs-all-boys",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Fragata Presidente Sarmiento",
+        "arbitro": "Julián Jerez"
       }
     },
     {
@@ -15610,7 +15804,8 @@
         "atajadas": {
           "l": 4,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15619,7 +15814,11 @@
         "country": "Argentina",
         "gameUrlName": "ciudad-de-bolivar-vs-los-andes",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Municipal Eva Perón",
+        "arbitro": "Matías Ezequiel Billone Carpio"
       }
     },
     {
@@ -15649,7 +15848,8 @@
         "atajadas": {
           "l": 2,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15658,7 +15858,11 @@
         "country": "Argentina",
         "gameUrlName": "central-norte-vs-colon",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Padre Ernesto Martearena",
+        "arbitro": "Brian Ferreyra"
       }
     },
     {
@@ -15674,7 +15878,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 4,
+          "l": 5,
           "v": 5
         },
         "corners": {
@@ -15688,7 +15892,8 @@
         "atajadas": {
           "l": 4,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15697,7 +15902,11 @@
         "country": "Argentina",
         "gameUrlName": "temperley-vs-agropecuario",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Alfredo Martín Beranger",
+        "arbitro": "Jorge Broggi"
       }
     },
     {
@@ -15714,7 +15923,7 @@
         },
         "tarjetas": {
           "l": 4,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 4,
@@ -15727,7 +15936,8 @@
         "atajadas": {
           "l": 4,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15736,7 +15946,11 @@
         "country": "Argentina",
         "gameUrlName": "colegiales-vs-atlanta",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio de Colegiales",
+        "arbitro": "Maximiliano Macheroni"
       }
     },
     {
@@ -15766,7 +15980,8 @@
         "atajadas": {
           "l": 1,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15775,7 +15990,10 @@
         "country": "Argentina",
         "gameUrlName": "mitre-sde-vs-estudiantes-buenos-aires",
         "statusShort": "Final",
-        "ronda": "Fecha 2"
+        "ronda": "Fecha 2",
+        "sinFaltas": true,
+        "estadio": "Estadio Aurinegro",
+        "arbitro": "Álvaro Carranza"
       }
     },
     {
@@ -15805,7 +16023,8 @@
         "atajadas": {
           "l": 2,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15814,7 +16033,11 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-y-tiro-vs-almagro",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio El Gigante del Norte",
+        "arbitro": "Juan Pafundi"
       }
     },
     {
@@ -15844,7 +16067,8 @@
         "atajadas": {
           "l": 7,
           "v": 13
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15853,7 +16077,11 @@
         "country": "Argentina",
         "gameUrlName": "los-andes-vs-defensores-de-belgrano",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Eduardo Gallardón",
+        "arbitro": "Wenceslao Meneses"
       }
     },
     {
@@ -15883,7 +16111,8 @@
         "atajadas": {
           "l": 2,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15892,7 +16121,11 @@
         "country": "Argentina",
         "gameUrlName": "ca-san-miguel-vs-chaco-for-ever",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Malvinas Argentinas",
+        "arbitro": "Gabriel Andrés Gutiérrez"
       }
     },
     {
@@ -15908,7 +16141,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 4,
+          "l": 5,
           "v": 4
         },
         "corners": {
@@ -15922,7 +16155,8 @@
         "atajadas": {
           "l": 1,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15931,7 +16165,11 @@
         "country": "Argentina",
         "gameUrlName": "colon-vs-ferro-carril-oeste",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Brigadier General Estanislao López",
+        "arbitro": "Bruno Amiconi"
       }
     },
     {
@@ -15947,7 +16185,7 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "corners": {
@@ -15961,7 +16199,8 @@
         "atajadas": {
           "l": 3,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -15970,7 +16209,11 @@
         "country": "Argentina",
         "gameUrlName": "agropecuario-vs-nueva-chicago",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ofelia Rosenzuaig",
+        "arbitro": "Nahuel Viñas"
       }
     },
     {
@@ -16000,7 +16243,8 @@
         "atajadas": {
           "l": 2,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -16009,7 +16253,11 @@
         "country": "Argentina",
         "gameUrlName": "all-boys-vs-ciudad-de-bolivar",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Islas Malvinas",
+        "arbitro": "Lucas Comesaña"
       }
     },
     {
@@ -16026,7 +16274,7 @@
         },
         "tarjetas": {
           "l": 5,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 5,
@@ -16039,7 +16287,8 @@
         "atajadas": {
           "l": 1,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -16048,7 +16297,11 @@
         "country": "Argentina",
         "gameUrlName": "godoy-cruz-vs-dep.-madryn",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Feliciano Gambarte",
+        "arbitro": "M. Macheroni"
       }
     },
     {
@@ -16065,7 +16318,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 4
+          "v": 5
         },
         "corners": {
           "l": 3,
@@ -16078,7 +16331,8 @@
         "atajadas": {
           "l": 2,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -16087,7 +16341,11 @@
         "country": "Argentina",
         "gameUrlName": "deportivo-moron-vs-central-norte",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Nuevo Francisco Urbano",
+        "arbitro": "Javier Alberto Delbarba"
       }
     },
     {
@@ -16117,7 +16375,8 @@
         "atajadas": {
           "l": 6,
           "v": 9
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -16126,7 +16385,11 @@
         "country": "Argentina",
         "gameUrlName": "san-telmo-vs-acassuso",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Dr. Osvaldo Francisco Baletto",
+        "arbitro": "Joaquín Gil"
       }
     },
     {
@@ -16156,7 +16419,8 @@
         "atajadas": {
           "l": 0,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -16165,7 +16429,11 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-jujuy-vs-quilmes",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "23 de Agosto (San Salvador de Jujuy)",
+        "arbitro": "Maximiliano Manduca"
       }
     },
     {
@@ -16195,7 +16463,8 @@
         "atajadas": {
           "l": 0,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -16204,7 +16473,11 @@
         "country": "Argentina",
         "gameUrlName": "ferrocarril-midland-vs-colegiales",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ferrocarril Midland",
+        "arbitro": "Edgardo Daniel Zamora"
       }
     },
     {
@@ -16234,7 +16507,8 @@
         "atajadas": {
           "l": 1,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -16243,7 +16517,11 @@
         "country": "Argentina",
         "gameUrlName": "club-atletico-guemes-vs-chacarita-juniors",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Arturo Jiya Miranda",
+        "arbitro": "Yamil Possi"
       }
     },
     {
@@ -16259,8 +16537,8 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 0,
-          "v": 3
+          "l": 1,
+          "v": 4
         },
         "corners": {
           "l": 9,
@@ -16273,7 +16551,8 @@
         "atajadas": {
           "l": 3,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -16282,7 +16561,11 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-de-tucuman-vs-deportivo-maipu",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio La Ciudadela",
+        "arbitro": "Álvaro Carranza"
       }
     },
     {
@@ -16312,7 +16595,8 @@
         "atajadas": {
           "l": 3,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -16321,7 +16605,11 @@
         "country": "Argentina",
         "gameUrlName": "racing-cordoba-vs-mitre-sde",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Miguel Sancho",
+        "arbitro": "Jorge Nelson Sosa"
       }
     },
     {
@@ -16351,7 +16639,8 @@
         "atajadas": {
           "l": 2,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -16360,7 +16649,11 @@
         "country": "Argentina",
         "gameUrlName": "estudiantes-buenos-aires-vs-almirante-brown",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ciudad de Caseros",
+        "arbitro": "Felipe Viola"
       }
     },
     {
@@ -16390,7 +16683,8 @@
         "atajadas": {
           "l": 3,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -16399,7 +16693,11 @@
         "country": "Argentina",
         "gameUrlName": "atletico-rafaela-vs-temperley",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Nuevo Monumental",
+        "arbitro": "Juan Cruz Robledo"
       }
     },
     {
@@ -16429,7 +16727,8 @@
         "atajadas": {
           "l": 2,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -16438,7 +16737,11 @@
         "country": "Argentina",
         "gameUrlName": "tristan-suarez-vs-san-martin",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio 20 de Octubre",
+        "arbitro": "Federico Benítez"
       }
     },
     {
@@ -16455,7 +16758,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 4
+          "v": 5
         },
         "corners": {
           "l": 6,
@@ -16468,7 +16771,8 @@
         "atajadas": {
           "l": 2,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -16477,7 +16781,11 @@
         "country": "Argentina",
         "gameUrlName": "atlanta-vs-patronato",
         "statusShort": "Final",
-        "ronda": "Fecha 3"
+        "ronda": "Fecha 3",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Don León Kolbovski",
+        "arbitro": "Gastón Monzón Brizuela"
       }
     },
     {
@@ -17286,7 +17594,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 2
+          "v": 4
         },
         "corners": {
           "l": 6,
@@ -17299,7 +17607,8 @@
         "atajadas": {
           "l": 3,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17308,7 +17617,11 @@
         "country": "Argentina",
         "gameUrlName": "racing-cordoba-vs-almirante-brown",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Miguel Sancho",
+        "arbitro": "Maximiliano Manduca"
       }
     },
     {
@@ -17338,7 +17651,8 @@
         "atajadas": {
           "l": 2,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17347,7 +17661,11 @@
         "country": "Argentina",
         "gameUrlName": "atletico-rafaela-vs-san-martin",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Nuevo Monumental",
+        "arbitro": "Álvaro Carranza"
       }
     },
     {
@@ -17377,7 +17695,8 @@
         "atajadas": {
           "l": 2,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17386,7 +17705,11 @@
         "country": "Argentina",
         "gameUrlName": "los-andes-vs-central-norte",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Eduardo Gallardón",
+        "arbitro": "A. Penel"
       }
     },
     {
@@ -17416,7 +17739,8 @@
         "atajadas": {
           "l": 3,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17425,7 +17749,11 @@
         "country": "Argentina",
         "gameUrlName": "estudiantes-buenos-aires-vs-defensores-de-belgrano",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ciudad de Caseros",
+        "arbitro": "Gastón Monzón Brizuela"
       }
     },
     {
@@ -17455,7 +17783,8 @@
         "atajadas": {
           "l": 1,
           "v": 8
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17464,7 +17793,11 @@
         "country": "Argentina",
         "gameUrlName": "all-boys-vs-dep.-madryn",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Islas Malvinas",
+        "arbitro": "Nahuel Viñas"
       }
     },
     {
@@ -17494,7 +17827,8 @@
         "atajadas": {
           "l": 2,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17503,7 +17837,11 @@
         "country": "Argentina",
         "gameUrlName": "deportivo-moron-vs-chaco-for-ever",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Nuevo Francisco Urbano",
+        "arbitro": "Matías Ezequiel Billone Carpio"
       }
     },
     {
@@ -17519,7 +17857,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "corners": {
@@ -17533,7 +17871,8 @@
         "atajadas": {
           "l": 0,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17542,7 +17881,11 @@
         "country": "Argentina",
         "gameUrlName": "ca-san-miguel-vs-san-telmo",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Malvinas Argentinas",
+        "arbitro": "Nicolás Agustín Mastroieni"
       }
     },
     {
@@ -17572,7 +17915,8 @@
         "atajadas": {
           "l": 4,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17581,7 +17925,11 @@
         "country": "Argentina",
         "gameUrlName": "godoy-cruz-vs-ferro-carril-oeste",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Feliciano Gambarte",
+        "arbitro": "Bryan Gustavo Ferreyra"
       }
     },
     {
@@ -17597,8 +17945,8 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 4,
-          "v": 3
+          "l": 5,
+          "v": 4
         },
         "corners": {
           "l": 5,
@@ -17611,7 +17959,8 @@
         "atajadas": {
           "l": 1,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17620,7 +17969,11 @@
         "country": "Argentina",
         "gameUrlName": "tristan-suarez-vs-club-atletico-guemes",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio 20 de Octubre",
+        "arbitro": "F. Acita"
       }
     },
     {
@@ -17650,7 +18003,8 @@
         "atajadas": {
           "l": 1,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17659,7 +18013,11 @@
         "country": "Argentina",
         "gameUrlName": "colon-vs-acassuso",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Brigadier General Estanislao López",
+        "arbitro": "Gonzalo Pereira"
       }
     },
     {
@@ -17689,7 +18047,8 @@
         "atajadas": {
           "l": 5,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17698,7 +18057,11 @@
         "country": "Argentina",
         "gameUrlName": "quilmes-vs-patronato",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Centenario Ciudad de Quilmes",
+        "arbitro": "Juan Pablo Loustau"
       }
     },
     {
@@ -17728,7 +18091,8 @@
         "atajadas": {
           "l": 3,
           "v": 7
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17737,7 +18101,11 @@
         "country": "Argentina",
         "gameUrlName": "ferrocarril-midland-vs-almagro",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ferrocarril Midland",
+        "arbitro": "Jorge Broggi"
       }
     },
     {
@@ -17767,7 +18135,8 @@
         "atajadas": {
           "l": 4,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17776,7 +18145,11 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-y-tiro-vs-temperley",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio El Gigante del Norte",
+        "arbitro": "Pablo Giménez"
       }
     },
     {
@@ -17806,7 +18179,8 @@
         "atajadas": {
           "l": 6,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17815,7 +18189,11 @@
         "country": "Argentina",
         "gameUrlName": "agropecuario-vs-chacarita-juniors",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ofelia Rosenzuaig",
+        "arbitro": "Javier Alberto Delbarba"
       }
     },
     {
@@ -17845,7 +18223,8 @@
         "atajadas": {
           "l": 3,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17854,7 +18233,11 @@
         "country": "Argentina",
         "gameUrlName": "mitre-sde-vs-ciudad-de-bolivar",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Aurinegro",
+        "arbitro": "Juan Nebbietti"
       }
     },
     {
@@ -17884,7 +18267,8 @@
         "atajadas": {
           "l": 1,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17893,7 +18277,11 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-jujuy-vs-colegiales",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "23 de Agosto (San Salvador de Jujuy)",
+        "arbitro": "Fabricio Llobet"
       }
     },
     {
@@ -17923,7 +18311,8 @@
         "atajadas": {
           "l": 2,
           "v": 7
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17932,7 +18321,11 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-de-tucuman-vs-nueva-chicago",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio La Ciudadela",
+        "arbitro": "Lucas Cavallero"
       }
     },
     {
@@ -17949,7 +18342,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 3
+          "v": 5
         },
         "corners": {
           "l": 6,
@@ -17962,7 +18355,8 @@
         "atajadas": {
           "l": 3,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -17971,7 +18365,11 @@
         "country": "Argentina",
         "gameUrlName": "atlanta-vs-deportivo-maipu",
         "statusShort": "Final",
-        "ronda": "Fecha 5"
+        "ronda": "Fecha 5",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Don León Kolbovski",
+        "arbitro": "Felipe Viola"
       }
     },
     {
@@ -17988,7 +18386,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 0,
@@ -18001,7 +18399,8 @@
         "atajadas": {
           "l": 2,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18010,7 +18409,11 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-vs-san-martin-de-tucuman",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ingeniero Hilario Sánchez",
+        "arbitro": "Juan Nebbietti"
       }
     },
     {
@@ -18040,7 +18443,8 @@
         "atajadas": {
           "l": 1,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18049,7 +18453,11 @@
         "country": "Argentina",
         "gameUrlName": "almagro-vs-quilmes",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Tres de Febrero",
+        "arbitro": "Joaquín Gil"
       }
     },
     {
@@ -18079,7 +18487,8 @@
         "atajadas": {
           "l": 2,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18088,7 +18497,11 @@
         "country": "Argentina",
         "gameUrlName": "ca-san-miguel-vs-racing-cordoba",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Malvinas Argentinas",
+        "arbitro": "Juan Pablo Loustau"
       }
     },
     {
@@ -18118,7 +18531,8 @@
         "atajadas": {
           "l": 7,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18127,7 +18541,11 @@
         "country": "Argentina",
         "gameUrlName": "acassuso-vs-deportivo-moron",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio La Quema",
+        "arbitro": "Gabriel Andrés Gutiérrez"
       }
     },
     {
@@ -18157,7 +18575,8 @@
         "atajadas": {
           "l": 3,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18166,7 +18585,11 @@
         "country": "Argentina",
         "gameUrlName": "defensores-de-belgrano-vs-mitre-sde",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Juan Pasquale",
+        "arbitro": "Lucas Comesaña"
       }
     },
     {
@@ -18183,7 +18606,7 @@
         },
         "tarjetas": {
           "l": 5,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 1,
@@ -18196,7 +18619,8 @@
         "atajadas": {
           "l": 2,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18205,7 +18629,11 @@
         "country": "Argentina",
         "gameUrlName": "ciudad-de-bolivar-vs-almirante-brown",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Municipal Eva Perón",
+        "arbitro": "Federico Benítez"
       }
     },
     {
@@ -18221,7 +18649,7 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "corners": {
@@ -18235,7 +18663,8 @@
         "atajadas": {
           "l": 3,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18244,7 +18673,11 @@
         "country": "Argentina",
         "gameUrlName": "ferro-carril-oeste-vs-los-andes",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Arq. Ricardo Etcheverry (Buenos Aires)",
+        "arbitro": "Maximiliano Manduca"
       }
     },
     {
@@ -18261,7 +18694,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 4
+          "v": 5
         },
         "corners": {
           "l": 2,
@@ -18274,7 +18707,8 @@
         "atajadas": {
           "l": 5,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18283,7 +18717,11 @@
         "country": "Argentina",
         "gameUrlName": "dep.-madryn-vs-estudiantes-buenos-aires",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Abel Sastre",
+        "arbitro": "Lucas Cavallero"
       }
     },
     {
@@ -18300,7 +18738,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 5
+          "v": 6
         },
         "corners": {
           "l": 3,
@@ -18313,7 +18751,8 @@
         "atajadas": {
           "l": 2,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18322,7 +18761,11 @@
         "country": "Argentina",
         "gameUrlName": "tristan-suarez-vs-gimnasia-jujuy",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio 20 de Octubre",
+        "arbitro": "Juan Cruz Robledo"
       }
     },
     {
@@ -18339,7 +18782,7 @@
         },
         "tarjetas": {
           "l": 3,
-          "v": 3
+          "v": 4
         },
         "corners": {
           "l": 1,
@@ -18352,7 +18795,8 @@
         "atajadas": {
           "l": 3,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18361,7 +18805,11 @@
         "country": "Argentina",
         "gameUrlName": "chaco-for-ever-vs-godoy-cruz",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Juan Alberto García",
+        "arbitro": "Fabricio Llobet"
       }
     },
     {
@@ -18391,7 +18839,8 @@
         "atajadas": {
           "l": 5,
           "v": 7
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18400,7 +18849,11 @@
         "country": "Argentina",
         "gameUrlName": "san-telmo-vs-colon",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Dr. Osvaldo Francisco Baletto",
+        "arbitro": "F. Acita"
       }
     },
     {
@@ -18430,7 +18883,8 @@
         "atajadas": {
           "l": 5,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18439,7 +18893,11 @@
         "country": "Argentina",
         "gameUrlName": "chacarita-juniors-vs-atletico-rafaela",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio de Chacarita Juniors",
+        "arbitro": "Juan Pafundi"
       }
     },
     {
@@ -18469,7 +18927,8 @@
         "atajadas": {
           "l": 5,
           "v": 7
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18478,7 +18937,11 @@
         "country": "Argentina",
         "gameUrlName": "temperley-vs-atlanta",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Alfredo Martín Beranger",
+        "arbitro": "Edgardo Daniel Zamora"
       }
     },
     {
@@ -18508,7 +18971,8 @@
         "atajadas": {
           "l": 7,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18517,7 +18981,11 @@
         "country": "Argentina",
         "gameUrlName": "patronato-vs-colegiales",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Presbítero Bartolomé Grella",
+        "arbitro": "Yamil Possi"
       }
     },
     {
@@ -18547,7 +19015,8 @@
         "atajadas": {
           "l": 3,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18556,7 +19025,11 @@
         "country": "Argentina",
         "gameUrlName": "central-norte-vs-all-boys",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Padre Ernesto Martearena",
+        "arbitro": "Maximiliano Macheroni"
       }
     },
     {
@@ -18586,7 +19059,8 @@
         "atajadas": {
           "l": 4,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18595,7 +19069,11 @@
         "country": "Argentina",
         "gameUrlName": "club-atletico-guemes-vs-agropecuario",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Arturo Jiya Miranda",
+        "arbitro": "Jorge Nelson Sosa"
       }
     },
     {
@@ -18612,7 +19090,7 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 8,
@@ -18625,7 +19103,8 @@
         "atajadas": {
           "l": 4,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18634,7 +19113,11 @@
         "country": "Argentina",
         "gameUrlName": "deportivo-maipu-vs-ferrocarril-midland",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Omar Higinio Sperdutti",
+        "arbitro": "Matías Ezequiel Billone Carpio"
       }
     },
     {
@@ -18664,7 +19147,8 @@
         "atajadas": {
           "l": 6,
           "v": 8
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18673,7 +19157,11 @@
         "country": "Argentina",
         "gameUrlName": "nueva-chicago-vs-gimnasia-y-tiro",
         "statusShort": "Final",
-        "ronda": "Fecha 6"
+        "ronda": "Fecha 6",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio República de Mataderos",
+        "arbitro": "Javier Alberto Delbarba"
       }
     },
     {
@@ -18703,7 +19191,8 @@
         "atajadas": {
           "l": 4,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18712,7 +19201,11 @@
         "country": "Argentina",
         "gameUrlName": "ciudad-de-bolivar-vs-agropecuario",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Municipal Eva Perón",
+        "arbitro": "Matías Ezequiel Billone Carpio"
       }
     },
     {
@@ -18742,7 +19235,8 @@
         "atajadas": {
           "l": 3,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18751,7 +19245,11 @@
         "country": "Argentina",
         "gameUrlName": "chaco-for-ever-vs-gimnasia-jujuy",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Juan Alberto García",
+        "arbitro": "Álvaro Carranza"
       }
     },
     {
@@ -18781,7 +19279,8 @@
         "atajadas": {
           "l": 5,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18790,7 +19289,11 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-vs-racing-cordoba",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ingeniero Hilario Sánchez",
+        "arbitro": "Maximiliano Macheroni"
       }
     },
     {
@@ -18807,7 +19310,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 3
+          "v": 4
         },
         "corners": {
           "l": 4,
@@ -18820,7 +19323,8 @@
         "atajadas": {
           "l": 1,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18829,7 +19333,11 @@
         "country": "Argentina",
         "gameUrlName": "atlanta-vs-ferro-carril-oeste",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Don León Kolbovski",
+        "arbitro": "Pablo Giménez"
       }
     },
     {
@@ -18859,7 +19367,8 @@
         "atajadas": {
           "l": 6,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18868,7 +19377,11 @@
         "country": "Argentina",
         "gameUrlName": "almagro-vs-deportivo-moron",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Tres de Febrero",
+        "arbitro": "Bryan Gustavo Ferreyra"
       }
     },
     {
@@ -18898,7 +19411,8 @@
         "atajadas": {
           "l": 2,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18907,7 +19421,11 @@
         "country": "Argentina",
         "gameUrlName": "almirante-brown-vs-tristan-suarez",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Fragata Presidente Sarmiento",
+        "arbitro": "Javier Alberto Delbarba"
       }
     },
     {
@@ -18937,7 +19455,8 @@
         "atajadas": {
           "l": 5,
           "v": 8
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18946,7 +19465,11 @@
         "country": "Argentina",
         "gameUrlName": "colegiales-vs-ca-san-miguel",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio de Colegiales",
+        "arbitro": "Gonzalo Pereira"
       }
     },
     {
@@ -18962,8 +19485,8 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 2,
-          "v": 2
+          "l": 4,
+          "v": 4
         },
         "corners": {
           "l": 4,
@@ -18976,7 +19499,8 @@
         "atajadas": {
           "l": 4,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -18985,7 +19509,11 @@
         "country": "Argentina",
         "gameUrlName": "los-andes-vs-temperley",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Eduardo Gallardón",
+        "arbitro": "Bruno Amiconi"
       }
     },
     {
@@ -19015,7 +19543,8 @@
         "atajadas": {
           "l": 3,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19024,7 +19553,11 @@
         "country": "Argentina",
         "gameUrlName": "nueva-chicago-vs-all-boys",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio República de Mataderos",
+        "arbitro": "Juan Pafundi"
       }
     },
     {
@@ -19054,7 +19587,8 @@
         "atajadas": {
           "l": 4,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19063,7 +19597,11 @@
         "country": "Argentina",
         "gameUrlName": "dep.-madryn-vs-san-martin-de-tucuman",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Abel Sastre",
+        "arbitro": "Fabricio Llobet"
       }
     },
     {
@@ -19093,7 +19631,8 @@
         "atajadas": {
           "l": 5,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19102,7 +19641,11 @@
         "country": "Argentina",
         "gameUrlName": "chacarita-juniors-vs-estudiantes-buenos-aires",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio de Chacarita Juniors",
+        "arbitro": "Juan Pablo Loustau"
       }
     },
     {
@@ -19132,7 +19675,8 @@
         "atajadas": {
           "l": 9,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19141,7 +19685,11 @@
         "country": "Argentina",
         "gameUrlName": "patronato-vs-colon",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Presbítero Bartolomé Grella",
+        "arbitro": "Edgardo Daniel Zamora"
       }
     },
     {
@@ -19171,7 +19719,8 @@
         "atajadas": {
           "l": 8,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19180,7 +19729,11 @@
         "country": "Argentina",
         "gameUrlName": "san-telmo-vs-quilmes",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Dr. Osvaldo Francisco Baletto",
+        "arbitro": "Juan Cruz Robledo"
       }
     },
     {
@@ -19196,7 +19749,7 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 5,
+          "l": 6,
           "v": 2
         },
         "corners": {
@@ -19210,7 +19763,8 @@
         "atajadas": {
           "l": 4,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19219,7 +19773,11 @@
         "country": "Argentina",
         "gameUrlName": "club-atletico-guemes-vs-mitre-sde",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Arturo Jiya Miranda",
+        "arbitro": "Nahuel Viñas"
       }
     },
     {
@@ -19236,7 +19794,7 @@
         },
         "tarjetas": {
           "l": 5,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 1,
@@ -19249,7 +19807,8 @@
         "atajadas": {
           "l": 2,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19258,7 +19817,11 @@
         "country": "Argentina",
         "gameUrlName": "deportivo-maipu-vs-godoy-cruz",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Omar Higinio Sperdutti",
+        "arbitro": "Maximiliano Manduca"
       }
     },
     {
@@ -19275,7 +19838,7 @@
         },
         "tarjetas": {
           "l": 3,
-          "v": 5
+          "v": 7
         },
         "corners": {
           "l": 7,
@@ -19288,7 +19851,8 @@
         "atajadas": {
           "l": 3,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19297,7 +19861,11 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-y-tiro-vs-central-norte",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio El Gigante del Norte",
+        "arbitro": "Felipe Viola"
       }
     },
     {
@@ -19327,7 +19895,8 @@
         "atajadas": {
           "l": 1,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19336,7 +19905,11 @@
         "country": "Argentina",
         "gameUrlName": "defensores-de-belgrano-vs-atletico-rafaela",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Juan Pasquale",
+        "arbitro": "F. Acita"
       }
     },
     {
@@ -19366,7 +19939,8 @@
         "atajadas": {
           "l": 2,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19375,7 +19949,11 @@
         "country": "Argentina",
         "gameUrlName": "ferrocarril-midland-vs-acassuso",
         "statusShort": "Final",
-        "ronda": "Fecha 7"
+        "ronda": "Fecha 7",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ferrocarril Midland",
+        "arbitro": "Federico Benítez"
       }
     },
     {
@@ -19392,7 +19970,7 @@
         },
         "tarjetas": {
           "l": 6,
-          "v": 4
+          "v": 5
         },
         "corners": {
           "l": 2,
@@ -19405,7 +19983,8 @@
         "atajadas": {
           "l": 2,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19414,7 +19993,11 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-y-tiro-vs-san-martin",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio El Gigante del Norte",
+        "arbitro": "Edgardo Daniel Zamora"
       }
     },
     {
@@ -19444,7 +20027,8 @@
         "atajadas": {
           "l": 3,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19453,7 +20037,11 @@
         "country": "Argentina",
         "gameUrlName": "all-boys-vs-ferro-carril-oeste",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Islas Malvinas",
+        "arbitro": "Felipe Viola"
       }
     },
     {
@@ -19483,7 +20071,8 @@
         "atajadas": {
           "l": 5,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19492,7 +20081,11 @@
         "country": "Argentina",
         "gameUrlName": "estudiantes-buenos-aires-vs-central-norte",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ciudad de Caseros",
+        "arbitro": "Pablo Giménez"
       }
     },
     {
@@ -19522,7 +20115,8 @@
         "atajadas": {
           "l": 1,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19531,7 +20125,11 @@
         "country": "Argentina",
         "gameUrlName": "colegiales-vs-almagro",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio de Colegiales",
+        "arbitro": "Juan Pablo Loustau"
       }
     },
     {
@@ -19561,7 +20159,8 @@
         "atajadas": {
           "l": 0,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19570,7 +20169,11 @@
         "country": "Argentina",
         "gameUrlName": "ferrocarril-midland-vs-temperley",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ferrocarril Midland",
+        "arbitro": "Javier Alberto Delbarba"
       }
     },
     {
@@ -19586,7 +20189,7 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "corners": {
@@ -19600,7 +20203,8 @@
         "atajadas": {
           "l": 0,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19609,7 +20213,11 @@
         "country": "Argentina",
         "gameUrlName": "agropecuario-vs-tristan-suarez",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ofelia Rosenzuaig",
+        "arbitro": "Maximiliano Manduca"
       }
     },
     {
@@ -19639,7 +20247,8 @@
         "atajadas": {
           "l": 2,
           "v": 7
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19648,7 +20257,11 @@
         "country": "Argentina",
         "gameUrlName": "godoy-cruz-vs-acassuso",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Feliciano Gambarte",
+        "arbitro": "M. Macheroni"
       }
     },
     {
@@ -19664,7 +20277,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "corners": {
@@ -19678,7 +20291,8 @@
         "atajadas": {
           "l": 3,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19687,7 +20301,11 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-de-tucuman-vs-chacarita-juniors",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio La Ciudadela",
+        "arbitro": "Bryan Gustavo Ferreyra"
       }
     },
     {
@@ -19717,7 +20335,8 @@
         "atajadas": {
           "l": 4,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19726,7 +20345,11 @@
         "country": "Argentina",
         "gameUrlName": "colon-vs-ca-san-miguel",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Brigadier General Estanislao López",
+        "arbitro": "Nahuel Viñas"
       }
     },
     {
@@ -19756,7 +20379,8 @@
         "atajadas": {
           "l": 3,
           "v": 10
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19765,7 +20389,11 @@
         "country": "Argentina",
         "gameUrlName": "los-andes-vs-chaco-for-ever",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Eduardo Gallardón",
+        "arbitro": "Jorge Broggi"
       }
     },
     {
@@ -19795,7 +20423,8 @@
         "atajadas": {
           "l": 2,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19804,7 +20433,11 @@
         "country": "Argentina",
         "gameUrlName": "almirante-brown-vs-defensores-de-belgrano",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Fragata Presidente Sarmiento",
+        "arbitro": "Wenceslao Meneses"
       }
     },
     {
@@ -19834,7 +20467,8 @@
         "atajadas": {
           "l": 1,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19843,7 +20477,11 @@
         "country": "Argentina",
         "gameUrlName": "deportivo-moron-vs-san-telmo",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Nuevo Francisco Urbano",
+        "arbitro": "Gastón Monzón Brizuela"
       }
     },
     {
@@ -19873,7 +20511,8 @@
         "atajadas": {
           "l": 5,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19882,7 +20521,11 @@
         "country": "Argentina",
         "gameUrlName": "racing-cordoba-vs-ciudad-de-bolivar",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Miguel Sancho",
+        "arbitro": "Lucas Cavallero"
       }
     },
     {
@@ -19912,7 +20555,8 @@
         "atajadas": {
           "l": 1,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19921,7 +20565,11 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-jujuy-vs-patronato",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "23 de Agosto (San Salvador de Jujuy)",
+        "arbitro": "Federico Benítez"
       }
     },
     {
@@ -19951,7 +20599,8 @@
         "atajadas": {
           "l": 3,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19960,7 +20609,11 @@
         "country": "Argentina",
         "gameUrlName": "quilmes-vs-deportivo-maipu",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Centenario Ciudad de Quilmes",
+        "arbitro": "Julián Jerez"
       }
     },
     {
@@ -19990,7 +20643,8 @@
         "atajadas": {
           "l": 0,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -19999,7 +20653,11 @@
         "country": "Argentina",
         "gameUrlName": "mitre-sde-vs-dep.-madryn",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Aurinegro",
+        "arbitro": "Joaquín Gil"
       }
     },
     {
@@ -20029,7 +20687,8 @@
         "atajadas": {
           "l": 2,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20038,7 +20697,11 @@
         "country": "Argentina",
         "gameUrlName": "atletico-rafaela-vs-club-atletico-guemes",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Nuevo Monumental",
+        "arbitro": "Matías Ezequiel Billone Carpio"
       }
     },
     {
@@ -20054,7 +20717,7 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 3
         },
         "corners": {
@@ -20068,7 +20731,8 @@
         "atajadas": {
           "l": 4,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20077,7 +20741,11 @@
         "country": "Argentina",
         "gameUrlName": "atlanta-vs-nueva-chicago",
         "statusShort": "Final",
-        "ronda": "Fecha 8"
+        "ronda": "Fecha 8",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Don León Kolbovski",
+        "arbitro": "Juan Cruz Robledo"
       }
     },
     {
@@ -20107,7 +20775,8 @@
         "atajadas": {
           "l": 2,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20116,7 +20785,11 @@
         "country": "Argentina",
         "gameUrlName": "ca-san-miguel-vs-deportivo-moron",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Malvinas Argentinas",
+        "arbitro": "Juan Pafundi"
       }
     },
     {
@@ -20132,8 +20805,8 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 5,
-          "v": 3
+          "l": 6,
+          "v": 4
         },
         "corners": {
           "l": 5,
@@ -20146,7 +20819,8 @@
         "atajadas": {
           "l": 2,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20155,7 +20829,11 @@
         "country": "Argentina",
         "gameUrlName": "san-telmo-vs-godoy-cruz",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Dr. Osvaldo Francisco Baletto",
+        "arbitro": "Javier Alberto Delbarba"
       }
     },
     {
@@ -20171,7 +20849,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 4
         },
         "corners": {
@@ -20185,7 +20863,8 @@
         "atajadas": {
           "l": 3,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20194,7 +20873,11 @@
         "country": "Argentina",
         "gameUrlName": "almagro-vs-patronato",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Tres de Febrero",
+        "arbitro": "Juan Cruz Robledo"
       }
     },
     {
@@ -20210,7 +20893,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "corners": {
@@ -20224,7 +20907,8 @@
         "atajadas": {
           "l": 1,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20233,7 +20917,11 @@
         "country": "Argentina",
         "gameUrlName": "acassuso-vs-los-andes",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio La Quema",
+        "arbitro": "Nicolás Agustín Mastroieni"
       }
     },
     {
@@ -20249,7 +20937,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "corners": {
@@ -20263,7 +20951,8 @@
         "atajadas": {
           "l": 4,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20272,7 +20961,11 @@
         "country": "Argentina",
         "gameUrlName": "ferro-carril-oeste-vs-estudiantes-buenos-aires",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Arq. Ricardo Etcheverry (Buenos Aires)",
+        "arbitro": "F. Acita"
       }
     },
     {
@@ -20302,7 +20995,8 @@
         "atajadas": {
           "l": 4,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20311,7 +21005,11 @@
         "country": "Argentina",
         "gameUrlName": "defensores-de-belgrano-vs-ciudad-de-bolivar",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Juan Pasquale",
+        "arbitro": "A. Penel"
       }
     },
     {
@@ -20341,7 +21039,8 @@
         "atajadas": {
           "l": 2,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20350,7 +21049,11 @@
         "country": "Argentina",
         "gameUrlName": "chacarita-juniors-vs-gimnasia-y-tiro",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio de Chacarita Juniors",
+        "arbitro": "Fabricio Llobet"
       }
     },
     {
@@ -20367,7 +21070,7 @@
         },
         "tarjetas": {
           "l": 5,
-          "v": 3
+          "v": 4
         },
         "corners": {
           "l": 2,
@@ -20380,7 +21083,8 @@
         "atajadas": {
           "l": 7,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20389,7 +21093,11 @@
         "country": "Argentina",
         "gameUrlName": "temperley-vs-quilmes",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Alfredo Martín Beranger",
+        "arbitro": "Felipe Viola"
       }
     },
     {
@@ -20419,7 +21127,8 @@
         "atajadas": {
           "l": 3,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20428,7 +21137,11 @@
         "country": "Argentina",
         "gameUrlName": "dep.-madryn-vs-almirante-brown",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Abel Sastre",
+        "arbitro": "Maximiliano Manduca"
       }
     },
     {
@@ -20445,7 +21158,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 4,
@@ -20458,7 +21171,8 @@
         "atajadas": {
           "l": 3,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20467,7 +21181,11 @@
         "country": "Argentina",
         "gameUrlName": "agropecuario-vs-gimnasia-jujuy",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ofelia Rosenzuaig",
+        "arbitro": "Nahuel Viñas"
       }
     },
     {
@@ -20497,7 +21215,8 @@
         "atajadas": {
           "l": 2,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20506,7 +21225,11 @@
         "country": "Argentina",
         "gameUrlName": "chaco-for-ever-vs-all-boys",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Juan Alberto García",
+        "arbitro": "Federico Benítez"
       }
     },
     {
@@ -20536,7 +21259,8 @@
         "atajadas": {
           "l": 3,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20545,7 +21269,11 @@
         "country": "Argentina",
         "gameUrlName": "central-norte-vs-mitre-sde",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Padre Ernesto Martearena",
+        "arbitro": "Carlos Córdoba"
       }
     },
     {
@@ -20562,7 +21290,7 @@
         },
         "tarjetas": {
           "l": 3,
-          "v": 1
+          "v": 3
         },
         "corners": {
           "l": 4,
@@ -20575,7 +21303,8 @@
         "atajadas": {
           "l": 6,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20584,7 +21313,11 @@
         "country": "Argentina",
         "gameUrlName": "club-atletico-guemes-vs-san-martin-de-tucuman",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Arturo Jiya Miranda",
+        "arbitro": "Maximiliano Macheroni"
       }
     },
     {
@@ -20614,7 +21347,8 @@
         "atajadas": {
           "l": 4,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20623,7 +21357,11 @@
         "country": "Argentina",
         "gameUrlName": "deportivo-maipu-vs-colegiales",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Omar Higinio Sperdutti",
+        "arbitro": "Lucas Cavallero"
       }
     },
     {
@@ -20653,7 +21391,8 @@
         "atajadas": {
           "l": 2,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20662,7 +21401,11 @@
         "country": "Argentina",
         "gameUrlName": "colon-vs-racing-cordoba",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Brigadier General Estanislao López",
+        "arbitro": "Joaquín Gil"
       }
     },
     {
@@ -20692,7 +21435,8 @@
         "atajadas": {
           "l": 6,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20701,7 +21445,11 @@
         "country": "Argentina",
         "gameUrlName": "nueva-chicago-vs-ferrocarril-midland",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio República de Mataderos",
+        "arbitro": "Gonzalo Pereira"
       }
     },
     {
@@ -20731,7 +21479,8 @@
         "atajadas": {
           "l": 9,
           "v": 8
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20740,7 +21489,11 @@
         "country": "Argentina",
         "gameUrlName": "tristan-suarez-vs-atletico-rafaela",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio 20 de Octubre",
+        "arbitro": "Pablo Giménez"
       }
     },
     {
@@ -20770,7 +21523,8 @@
         "atajadas": {
           "l": 2,
           "v": 9
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20779,7 +21533,11 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-vs-atlanta",
         "statusShort": "Final",
-        "ronda": "Fecha 9"
+        "ronda": "Fecha 9",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ingeniero Hilario Sánchez",
+        "arbitro": "Bryan Gustavo Ferreyra"
       }
     },
     {
@@ -20795,7 +21553,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
+          "l": 3,
           "v": 4
         },
         "corners": {
@@ -20809,7 +21567,8 @@
         "atajadas": {
           "l": 0,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20818,7 +21577,11 @@
         "country": "Argentina",
         "gameUrlName": "los-andes-vs-san-telmo",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Eduardo Gallardón",
+        "arbitro": "Lucas Comesaña"
       }
     },
     {
@@ -20835,7 +21598,7 @@
         },
         "tarjetas": {
           "l": 3,
-          "v": 3
+          "v": 4
         },
         "corners": {
           "l": 5,
@@ -20848,7 +21611,8 @@
         "atajadas": {
           "l": 4,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20857,7 +21621,11 @@
         "country": "Argentina",
         "gameUrlName": "ferrocarril-midland-vs-san-martin",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ferrocarril Midland",
+        "arbitro": "Juan Cruz Robledo"
       }
     },
     {
@@ -20874,7 +21642,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 8,
@@ -20887,7 +21655,8 @@
         "atajadas": {
           "l": 1,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20896,7 +21665,11 @@
         "country": "Argentina",
         "gameUrlName": "all-boys-vs-acassuso",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Islas Malvinas",
+        "arbitro": "F. Acita"
       }
     },
     {
@@ -20926,7 +21699,8 @@
         "atajadas": {
           "l": 2,
           "v": 7
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20935,7 +21709,11 @@
         "country": "Argentina",
         "gameUrlName": "deportivo-moron-vs-colon",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Nuevo Francisco Urbano",
+        "arbitro": "Álvaro Carranza"
       }
     },
     {
@@ -20965,7 +21743,8 @@
         "atajadas": {
           "l": 1,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -20974,7 +21753,11 @@
         "country": "Argentina",
         "gameUrlName": "godoy-cruz-vs-ca-san-miguel",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Feliciano Gambarte",
+        "arbitro": "M. Billone"
       }
     },
     {
@@ -20991,7 +21774,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 8,
@@ -21004,7 +21787,8 @@
         "atajadas": {
           "l": 3,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21013,7 +21797,11 @@
         "country": "Argentina",
         "gameUrlName": "quilmes-vs-nueva-chicago",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Centenario Ciudad de Quilmes",
+        "arbitro": "Maximiliano Manduca"
       }
     },
     {
@@ -21043,7 +21831,8 @@
         "atajadas": {
           "l": 2,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21052,7 +21841,11 @@
         "country": "Argentina",
         "gameUrlName": "ciudad-de-bolivar-vs-dep.-madryn",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Municipal Eva Perón",
+        "arbitro": "Juan Nebbietti"
       }
     },
     {
@@ -21082,7 +21875,8 @@
         "atajadas": {
           "l": 7,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21091,7 +21885,11 @@
         "country": "Argentina",
         "gameUrlName": "patronato-vs-deportivo-maipu",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Presbítero Bartolomé Grella",
+        "arbitro": "Nahuel Viñas"
       }
     },
     {
@@ -21121,7 +21919,8 @@
         "atajadas": {
           "l": 4,
           "v": 2
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21130,7 +21929,11 @@
         "country": "Argentina",
         "gameUrlName": "colegiales-vs-temperley",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio de Colegiales",
+        "arbitro": "Daniel Alberto Zamora"
       }
     },
     {
@@ -21160,7 +21963,8 @@
         "atajadas": {
           "l": 1,
           "v": 1
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21169,7 +21973,11 @@
         "country": "Argentina",
         "gameUrlName": "almirante-brown-vs-central-norte",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Fragata Presidente Sarmiento",
+        "arbitro": "Julián Jerez"
       }
     },
     {
@@ -21199,7 +22007,8 @@
         "atajadas": {
           "l": 3,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21208,7 +22017,11 @@
         "country": "Argentina",
         "gameUrlName": "mitre-sde-vs-ferro-carril-oeste",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Aurinegro",
+        "arbitro": "Fabricio Llobet"
       }
     },
     {
@@ -21224,7 +22037,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "corners": {
@@ -21238,7 +22051,8 @@
         "atajadas": {
           "l": 1,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21247,7 +22061,11 @@
         "country": "Argentina",
         "gameUrlName": "estudiantes-buenos-aires-vs-chaco-for-ever",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ciudad de Caseros",
+        "arbitro": "Gabriel Andrés Gutiérrez"
       }
     },
     {
@@ -21277,7 +22095,8 @@
         "atajadas": {
           "l": 4,
           "v": 8
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21286,7 +22105,11 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-jujuy-vs-almagro",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "23 de Agosto (San Salvador de Jujuy)",
+        "arbitro": "Maximiliano Macheroni"
       }
     },
     {
@@ -21316,7 +22139,8 @@
         "atajadas": {
           "l": 4,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21325,7 +22149,11 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-de-tucuman-vs-tristan-suarez",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio La Ciudadela",
+        "arbitro": "Juan Pablo Loustau"
       }
     },
     {
@@ -21355,7 +22183,8 @@
         "atajadas": {
           "l": 3,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21364,7 +22193,11 @@
         "country": "Argentina",
         "gameUrlName": "racing-cordoba-vs-defensores-de-belgrano",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Miguel Sancho",
+        "arbitro": "Gonzalo Pereira"
       }
     },
     {
@@ -21381,7 +22214,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 4
+          "v": 5
         },
         "corners": {
           "l": 10,
@@ -21394,7 +22227,8 @@
         "atajadas": {
           "l": 2,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21403,7 +22237,11 @@
         "country": "Argentina",
         "gameUrlName": "gimnasia-y-tiro-vs-club-atletico-guemes",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio El Gigante del Norte",
+        "arbitro": "Lucas Cavallero"
       }
     },
     {
@@ -21433,7 +22271,8 @@
         "atajadas": {
           "l": 6,
           "v": 8
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21442,7 +22281,11 @@
         "country": "Argentina",
         "gameUrlName": "atletico-rafaela-vs-agropecuario",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Nuevo Monumental",
+        "arbitro": "Jorge Nelson Sosa"
       }
     },
     {
@@ -21472,7 +22315,8 @@
         "atajadas": {
           "l": 3,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21481,7 +22325,11 @@
         "country": "Argentina",
         "gameUrlName": "atlanta-vs-chacarita-juniors",
         "statusShort": "Final",
-        "ronda": "Fecha 10"
+        "ronda": "Fecha 10",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Don León Kolbovski",
+        "arbitro": "Pablo Dóvalo"
       }
     },
     {
@@ -21511,7 +22359,8 @@
         "atajadas": {
           "l": 7,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21520,7 +22369,11 @@
         "country": "Argentina",
         "gameUrlName": "ca-san-miguel-vs-los-andes",
         "statusShort": "Final",
-        "ronda": "Fecha 11"
+        "ronda": "Fecha 11",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Malvinas Argentinas",
+        "arbitro": "Juan Nebbietti"
       }
     },
     {
@@ -21536,7 +22389,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 3,
+          "l": 5,
           "v": 1
         },
         "corners": {
@@ -21550,7 +22403,8 @@
         "atajadas": {
           "l": 4,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21559,7 +22413,11 @@
         "country": "Argentina",
         "gameUrlName": "san-telmo-vs-all-boys",
         "statusShort": "Final",
-        "ronda": "Fecha 11"
+        "ronda": "Fecha 11",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Dr. Osvaldo Francisco Baletto",
+        "arbitro": "Juan Cruz Robledo"
       }
     },
     {
@@ -21589,7 +22447,8 @@
         "atajadas": {
           "l": 2,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21598,7 +22457,11 @@
         "country": "Argentina",
         "gameUrlName": "temperley-vs-patronato",
         "statusShort": "Final",
-        "ronda": "Fecha 11"
+        "ronda": "Fecha 11",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Alfredo Martín Beranger",
+        "arbitro": "Pablo Giménez"
       }
     },
     {
@@ -21628,7 +22491,8 @@
         "atajadas": {
           "l": 3,
           "v": 4
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21637,7 +22501,11 @@
         "country": "Argentina",
         "gameUrlName": "san-martin-vs-quilmes",
         "statusShort": "Final",
-        "ronda": "Fecha 11"
+        "ronda": "Fecha 11",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ingeniero Hilario Sánchez",
+        "arbitro": "M. Macheroni"
       }
     },
     {
@@ -21653,8 +22521,8 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 4,
-          "v": 2
+          "l": 5,
+          "v": 3
         },
         "corners": {
           "l": 11,
@@ -21667,7 +22535,8 @@
         "atajadas": {
           "l": 1,
           "v": 5
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21676,7 +22545,11 @@
         "country": "Argentina",
         "gameUrlName": "atletico-rafaela-vs-gimnasia-jujuy",
         "statusShort": "Final",
-        "ronda": "Fecha 11"
+        "ronda": "Fecha 11",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Nuevo Monumental",
+        "arbitro": "Javier Alberto Delbarba"
       }
     },
     {
@@ -21706,7 +22579,8 @@
         "atajadas": {
           "l": 2,
           "v": 6
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21715,7 +22589,11 @@
         "country": "Argentina",
         "gameUrlName": "deportivo-moron-vs-racing-cordoba",
         "statusShort": "Final",
-        "ronda": "Fecha 11"
+        "ronda": "Fecha 11",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Nuevo Francisco Urbano",
+        "arbitro": "Felipe Viola"
       }
     },
     {
@@ -21731,7 +22609,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 4
         },
         "corners": {
@@ -21745,7 +22623,8 @@
         "atajadas": {
           "l": 2,
           "v": 9
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21754,7 +22633,11 @@
         "country": "Argentina",
         "gameUrlName": "tristan-suarez-vs-gimnasia-y-tiro",
         "statusShort": "Final",
-        "ronda": "Fecha 11"
+        "ronda": "Fecha 11",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio 20 de Octubre",
+        "arbitro": "Juan Pafundi"
       }
     },
     {
@@ -21784,7 +22667,8 @@
         "atajadas": {
           "l": 4,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21793,7 +22677,11 @@
         "country": "Argentina",
         "gameUrlName": "nueva-chicago-vs-colegiales",
         "statusShort": "Final",
-        "ronda": "Fecha 11"
+        "ronda": "Fecha 11",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio República de Mataderos",
+        "arbitro": "F. Acita"
       }
     },
     {
@@ -21823,7 +22711,8 @@
         "atajadas": {
           "l": 2,
           "v": 0
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21832,7 +22721,11 @@
         "country": "Argentina",
         "gameUrlName": "acassuso-vs-estudiantes-buenos-aires",
         "statusShort": "Final",
-        "ronda": "Fecha 11"
+        "ronda": "Fecha 11",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio La Quema",
+        "arbitro": "Jorge Broggi"
       }
     },
     {
@@ -21862,7 +22755,8 @@
         "atajadas": {
           "l": 2,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21871,7 +22765,11 @@
         "country": "Argentina",
         "gameUrlName": "chacarita-juniors-vs-ferrocarril-midland",
         "statusShort": "Final",
-        "ronda": "Fecha 11"
+        "ronda": "Fecha 11",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio de Chacarita Juniors",
+        "arbitro": "Daniel Alberto Zamora"
       }
     },
     {
@@ -21945,7 +22843,8 @@
         "atajadas": {
           "l": 1,
           "v": 3
-        }
+        },
+        "faltas": null
       },
       "source": {
         "provider": "promiedos",
@@ -21954,7 +22853,11 @@
         "country": "Argentina",
         "gameUrlName": "agropecuario-vs-san-martin-de-tucuman",
         "statusShort": "Final",
-        "ronda": "Fecha 11"
+        "ronda": "Fecha 11",
+        "sinFaltas": true,
+        "tv": "LPF Play",
+        "estadio": "Estadio Ofelia Rosenzuaig",
+        "arbitro": "Adrián Franklin"
       }
     },
     {
@@ -74054,15 +74957,15 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "faltas": {
-          "l": 3,
-          "v": 4
+          "l": 4,
+          "v": 7
         }
       },
       "source": {
@@ -74073,7 +74976,7 @@
         "gameUrlName": "sunderland-vs-crystal-palace",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "26'",
+        "minuto": "34'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -74111,8 +75014,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 3,
-          "v": 1
+          "l": 5,
+          "v": 2
         }
       },
       "source": {
@@ -74123,7 +75026,7 @@
         "gameUrlName": "nottingham-forest-vs-everton",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "26'",
+        "minuto": "34'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -74149,20 +75052,20 @@
           "v": 1
         },
         "corners": {
-          "l": 3,
+          "l": 5,
           "v": 0
         },
         "tirosArco": {
-          "l": 2,
-          "v": 0
+          "l": 3,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
-          "v": 2
+          "l": 1,
+          "v": 3
         },
         "faltas": {
           "l": 0,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -74173,7 +75076,7 @@
         "gameUrlName": "brighton-vs-ipswich",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "25'",
+        "minuto": "33'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -74250,14 +75153,14 @@
         },
         "corners": {
           "l": 7,
-          "v": 3
+          "v": 5
         },
         "tirosArco": {
           "l": 7,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 4
         },
         "faltas": {
@@ -74273,7 +75176,7 @@
         "gameUrlName": "rayo-vallecano-vs-malaga",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "65'",
+        "minuto": "74'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -74282,18 +75185,18 @@
         "arbitro": "Adrián Cordero"
       },
       "foto2T": {
-        "minuto": "65'",
+        "minuto": "74'",
         "enPausa": false,
         "corners": {
           "l": 7,
-          "v": 3
+          "v": 5
         },
         "tirosArco": {
           "l": 7,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 4
         },
         "faltas": {
@@ -74563,10 +75466,10 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
@@ -74575,15 +75478,15 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
           "v": 0
         },
         "faltas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         }
       },
       "source": {
@@ -74594,7 +75497,7 @@
         "gameUrlName": "venezia-vs-monza",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "25'",
+        "minuto": "32'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -74612,28 +75515,28 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 1,
           "v": 1
         },
         "tirosArco": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "faltas": {
           "l": 3,
-          "v": 2
+          "v": 4
         }
       },
       "source": {
@@ -74644,7 +75547,7 @@
         "gameUrlName": "torino-vs-cagliari",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "24'",
+        "minuto": "32'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
