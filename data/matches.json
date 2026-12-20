@@ -75280,15 +75280,35 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "getafe-vs-levante",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "50'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio Coliseum",
         "arbitro": "José Luis Munuera Montero"
+      },
+      "foto2T": {
+        "minuto": "50'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 1
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 0
+        },
+        "faltas": {
+          "l": 9,
+          "v": 3
+        }
       }
     },
     {
@@ -75321,7 +75341,7 @@
         },
         "faltas": {
           "l": 9,
-          "v": 7
+          "v": 8
         }
       },
       "source": {
@@ -75330,15 +75350,35 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "alaves-vs-elche",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "52'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio de Mendizorroza",
         "arbitro": "José Sánchez"
+      },
+      "foto2T": {
+        "minuto": "52'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 4,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 4
+        },
+        "faltas": {
+          "l": 9,
+          "v": 8
+        }
       }
     },
     {
@@ -75554,7 +75594,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 1,
@@ -75566,15 +75606,15 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 5
+          "v": 7
         },
         "atajadas": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "faltas": {
           "l": 13,
-          "v": 8
+          "v": 9
         }
       },
       "source": {
@@ -75585,7 +75625,7 @@
         "gameUrlName": "genoa-vs-udinese",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "73'",
+        "minuto": "83'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75594,7 +75634,7 @@
         "arbitro": "D. Doveri"
       },
       "foto2T": {
-        "minuto": "73'",
+        "minuto": "83'",
         "enPausa": false,
         "corners": {
           "l": 2,
@@ -75602,15 +75642,15 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 5
+          "v": 7
         },
         "atajadas": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "faltas": {
           "l": 13,
-          "v": 8
+          "v": 9
         }
       }
     },
