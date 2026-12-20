@@ -74944,7 +74944,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "tarjetas": {
@@ -74952,20 +74952,20 @@
           "v": 2
         },
         "corners": {
-          "l": 0,
+          "l": 3,
           "v": 1
         },
         "tirosArco": {
-          "l": 0,
+          "l": 3,
           "v": 4
         },
         "atajadas": {
           "l": 2,
-          "v": 0
+          "v": 2
         },
         "faltas": {
-          "l": 7,
-          "v": 9
+          "l": 9,
+          "v": 10
         }
       },
       "source": {
@@ -74976,7 +74976,7 @@
         "gameUrlName": "sunderland-vs-crystal-palace",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "49'",
+        "minuto": "59'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -74985,23 +74985,23 @@
         "arbitro": "Andrew Madley"
       },
       "foto2T": {
-        "minuto": "49'",
+        "minuto": "59'",
         "enPausa": false,
         "corners": {
-          "l": 0,
+          "l": 3,
           "v": 1
         },
         "tirosArco": {
-          "l": 0,
+          "l": 3,
           "v": 4
         },
         "atajadas": {
           "l": 2,
-          "v": 0
+          "v": 2
         },
         "faltas": {
-          "l": 7,
-          "v": 9
+          "l": 9,
+          "v": 10
         }
       }
     },
@@ -75034,8 +75034,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 6,
-          "v": 5
+          "l": 8,
+          "v": 7
         }
       },
       "source": {
@@ -75044,15 +75044,35 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "nottingham-forest-vs-everton",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "55'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "The City Ground",
         "arbitro": "Samuel Barrott"
+      },
+      "foto2T": {
+        "minuto": "55'",
+        "enPausa": false,
+        "corners": {
+          "l": 3,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 2
+        },
+        "faltas": {
+          "l": 8,
+          "v": 7
+        }
       }
     },
     {
@@ -75064,7 +75084,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
@@ -75072,16 +75092,16 @@
           "v": 1
         },
         "corners": {
-          "l": 7,
+          "l": 8,
           "v": 0
         },
         "tirosArco": {
-          "l": 4,
-          "v": 1
+          "l": 6,
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
-          "v": 3
+          "l": 3,
+          "v": 4
         },
         "faltas": {
           "l": 2,
@@ -75096,7 +75116,7 @@
         "gameUrlName": "brighton-vs-ipswich",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "50'",
+        "minuto": "60'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75105,19 +75125,19 @@
         "arbitro": "Adam Herczeg"
       },
       "foto2T": {
-        "minuto": "50'",
+        "minuto": "60'",
         "enPausa": false,
         "corners": {
-          "l": 7,
+          "l": 8,
           "v": 0
         },
         "tirosArco": {
-          "l": 4,
-          "v": 1
+          "l": 6,
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
-          "v": 3
+          "l": 3,
+          "v": 4
         },
         "faltas": {
           "l": 2,
@@ -75255,7 +75275,7 @@
           "v": 0
         },
         "faltas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -75265,15 +75285,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "celta-vigo-vs-atletico-madrid",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "4'",
         "ronda": "Fecha 17",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Estadio Abanca-Balaídos",
-        "arbitro": "Juan Martínez",
-        "infoDia": "2026-12-20"
+        "arbitro": "Juan Martínez"
       }
     },
     {
@@ -75495,7 +75515,7 @@
         },
         "corners": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 1,
@@ -75518,7 +75538,7 @@
         "gameUrlName": "venezia-vs-monza",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "50'",
+        "minuto": "60'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75527,11 +75547,11 @@
         "arbitro": "Michael Fabbri"
       },
       "foto2T": {
-        "minuto": "50'",
+        "minuto": "60'",
         "enPausa": false,
         "corners": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 1,
@@ -75556,7 +75576,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
@@ -75564,20 +75584,20 @@
           "v": 1
         },
         "corners": {
-          "l": 4,
-          "v": 2
+          "l": 6,
+          "v": 3
         },
         "tirosArco": {
-          "l": 4,
+          "l": 6,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 3
+          "v": 4
         },
         "faltas": {
-          "l": 4,
-          "v": 4
+          "l": 6,
+          "v": 5
         }
       },
       "source": {
@@ -75588,7 +75608,7 @@
         "gameUrlName": "torino-vs-cagliari",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "49'",
+        "minuto": "59'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75597,23 +75617,23 @@
         "arbitro": "Davide Di Marco"
       },
       "foto2T": {
-        "minuto": "49'",
+        "minuto": "59'",
         "enPausa": false,
         "corners": {
-          "l": 4,
-          "v": 2
+          "l": 6,
+          "v": 3
         },
         "tirosArco": {
-          "l": 4,
+          "l": 6,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 3
+          "v": 4
         },
         "faltas": {
-          "l": 4,
-          "v": 4
+          "l": 6,
+          "v": 5
         }
       }
     },
