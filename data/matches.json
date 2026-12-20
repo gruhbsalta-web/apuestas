@@ -75247,7 +75247,7 @@
       "visitante": "Levante UD",
       "fechaHora": "2026-12-20T14:30",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
@@ -75280,36 +75280,17 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "getafe-vs-levante",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+9'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 17",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio Coliseum",
         "arbitro": "José Luis Munuera Montero"
       },
-      "foto2T": {
-        "minuto": "90+9'",
-        "enPausa": false,
-        "corners": {
-          "l": 4,
-          "v": 2
-        },
-        "tirosArco": {
-          "l": 2,
-          "v": 2
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 1
-        },
-        "faltas": {
-          "l": 15,
-          "v": 13
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehfahfc",
