@@ -75258,20 +75258,20 @@
           "v": 2
         },
         "corners": {
-          "l": 1,
+          "l": 3,
           "v": 2
         },
         "tirosArco": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "faltas": {
-          "l": 10,
-          "v": 7
+          "l": 12,
+          "v": 8
         }
       },
       "source": {
@@ -75282,7 +75282,7 @@
         "gameUrlName": "getafe-vs-levante",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "69'",
+        "minuto": "80'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75291,23 +75291,23 @@
         "arbitro": "José Luis Munuera Montero"
       },
       "foto2T": {
-        "minuto": "69'",
+        "minuto": "80'",
         "enPausa": false,
         "corners": {
-          "l": 1,
+          "l": 3,
           "v": 2
         },
         "tirosArco": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "faltas": {
-          "l": 10,
-          "v": 7
+          "l": 12,
+          "v": 8
         }
       }
     },
@@ -75328,20 +75328,20 @@
           "v": 0
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 1
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 4
+          "v": 5
         },
         "faltas": {
-          "l": 13,
-          "v": 10
+          "l": 14,
+          "v": 12
         }
       },
       "source": {
@@ -75352,7 +75352,7 @@
         "gameUrlName": "alaves-vs-elche",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "72'",
+        "minuto": "82'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75361,23 +75361,23 @@
         "arbitro": "José Sánchez"
       },
       "foto2T": {
-        "minuto": "72'",
+        "minuto": "82'",
         "enPausa": false,
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 1
         },
         "tirosArco": {
-          "l": 6,
+          "l": 7,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 4
+          "v": 5
         },
         "faltas": {
-          "l": 13,
-          "v": 10
+          "l": 14,
+          "v": 12
         }
       }
     },
