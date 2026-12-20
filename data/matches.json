@@ -75258,7 +75258,7 @@
           "v": 2
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "tirosArco": {
@@ -75282,7 +75282,7 @@
         "gameUrlName": "getafe-vs-levante",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "85'",
+        "minuto": "89'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75291,10 +75291,10 @@
         "arbitro": "José Luis Munuera Montero"
       },
       "foto2T": {
-        "minuto": "85'",
+        "minuto": "89'",
         "enPausa": false,
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "tirosArco": {
@@ -75352,7 +75352,7 @@
         "gameUrlName": "alaves-vs-elche",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "88'",
+        "minuto": "90+2'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75361,7 +75361,7 @@
         "arbitro": "José Sánchez"
       },
       "foto2T": {
-        "minuto": "88'",
+        "minuto": "90+2'",
         "enPausa": false,
         "corners": {
           "l": 6,
