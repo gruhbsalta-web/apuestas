@@ -68369,7 +68369,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -68386,11 +68386,11 @@
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 0
         },
         "faltas": {
           "l": 1,
-          "v": 2
+          "v": 1
         }
       },
       "source": {
@@ -68401,7 +68401,7 @@
         "gameUrlName": "fiorentina-vs-bologna",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "12'",
+        "minuto": "22'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
