@@ -75094,7 +75094,7 @@
       "visitante": "Manchester United",
       "fechaHora": "2026-12-20T13:30",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 3,
@@ -75105,8 +75105,8 @@
           "v": 4
         },
         "corners": {
-          "l": 3,
-          "v": 5
+          "l": 4,
+          "v": 6
         },
         "tirosArco": {
           "l": 6,
@@ -75118,7 +75118,7 @@
         },
         "faltas": {
           "l": 11,
-          "v": 11
+          "v": 12
         }
       },
       "source": {
@@ -75127,36 +75127,17 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "arsenal-vs-manchester-united",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 16",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Emirates Stadium",
         "arbitro": "Jarred Gillett"
       },
-      "foto2T": {
-        "minuto": "90'",
-        "enPausa": false,
-        "corners": {
-          "l": 3,
-          "v": 5
-        },
-        "tirosArco": {
-          "l": 6,
-          "v": 6
-        },
-        "atajadas": {
-          "l": 4,
-          "v": 3
-        },
-        "faltas": {
-          "l": 11,
-          "v": 11
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehfahee",
@@ -75573,7 +75554,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 1,
@@ -75585,15 +75566,15 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 3
+          "v": 5
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "faltas": {
-          "l": 11,
-          "v": 7
+          "l": 13,
+          "v": 8
         }
       },
       "source": {
@@ -75604,7 +75585,7 @@
         "gameUrlName": "genoa-vs-udinese",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "63'",
+        "minuto": "73'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75613,7 +75594,7 @@
         "arbitro": "D. Doveri"
       },
       "foto2T": {
-        "minuto": "63'",
+        "minuto": "73'",
         "enPausa": false,
         "corners": {
           "l": 2,
@@ -75621,15 +75602,15 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 3
+          "v": 5
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "faltas": {
-          "l": 11,
-          "v": 7
+          "l": 13,
+          "v": 8
         }
       }
     },
