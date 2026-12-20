@@ -75250,19 +75250,19 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
-          "l": 3,
-          "v": 2
+          "l": 4,
+          "v": 4
         },
         "corners": {
           "l": 4,
           "v": 2
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "atajadas": {
@@ -75270,8 +75270,8 @@
           "v": 1
         },
         "faltas": {
-          "l": 13,
-          "v": 9
+          "l": 15,
+          "v": 13
         }
       },
       "source": {
@@ -75282,7 +75282,7 @@
         "gameUrlName": "getafe-vs-levante",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "89'",
+        "minuto": "90+9'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75291,14 +75291,14 @@
         "arbitro": "José Luis Munuera Montero"
       },
       "foto2T": {
-        "minuto": "89'",
+        "minuto": "90+9'",
         "enPausa": false,
         "corners": {
           "l": 4,
           "v": 2
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "atajadas": {
@@ -75306,8 +75306,8 @@
           "v": 1
         },
         "faltas": {
-          "l": 13,
-          "v": 9
+          "l": 15,
+          "v": 13
         }
       }
     },
@@ -75317,7 +75317,7 @@
       "visitante": "Elche CF",
       "fechaHora": "2026-12-20T14:30",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
@@ -75325,7 +75325,7 @@
         },
         "tarjetas": {
           "l": 4,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 6,
@@ -75340,8 +75340,8 @@
           "v": 5
         },
         "faltas": {
-          "l": 16,
-          "v": 12
+          "l": 17,
+          "v": 13
         }
       },
       "source": {
@@ -75350,36 +75350,17 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "alaves-vs-elche",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+2'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 17",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio de Mendizorroza",
         "arbitro": "José Sánchez"
       },
-      "foto2T": {
-        "minuto": "90+2'",
-        "enPausa": false,
-        "corners": {
-          "l": 6,
-          "v": 1
-        },
-        "tirosArco": {
-          "l": 7,
-          "v": 2
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 5
-        },
-        "faltas": {
-          "l": 16,
-          "v": 12
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehfahei",
