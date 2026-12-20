@@ -16,10 +16,28 @@ function emptyStats() {
 // Promiedos no reporta atajadas de arquero en ningun lado de su API publica;
 // esa categoria queda siempre en 0 y es editable a mano en la app, igual que
 // cualquier otro dato que el usuario quiera corregir.
-function statsFromStatistics(statistics, goles) {
+// Tarjetas del minuto a minuto (amarilla 4, roja 5, doble amarilla 7), por equipo. El cuadro
+// de estadísticas de Promiedos se atrasa en vivo (20/12/2026: decía 1-0 con 3-2 amarillas
+// ya en el minuto a minuto); los eventos están al día.
+function tarjetasDeEventos(game) {
+  const ev = Array.isArray(game?.events) ? game.events : null;
+  if (!ev) return null;
+  const out = { l: 0, v: 0 };
+  ev.filter((st) => !st?.is_penalties_stage).forEach((st) => (st.rows || []).forEach((r) => (r.events || []).forEach((e) => {
+    if ([4, 5, 7].includes(e?.type)) out[e.team === 2 ? 'v' : 'l']++;
+  })));
+  return out;
+}
+
+function statsFromStatistics(statistics, goles, game) {
   const stats = emptyStats();
   stats.goles = goles;
-  if (!Array.isArray(statistics)) { stats.faltas = null; return stats; }
+  if (!Array.isArray(statistics)) {
+    stats.faltas = null;
+    const te = tarjetasDeEventos(game);
+    if (te) stats.tarjetas = te;
+    return stats;
+  }
 
   const byName = new Map(statistics.map((entry) => [entry?.name || '', entry]));
   const getPair = (name) => {
@@ -44,13 +62,16 @@ function statsFromStatistics(statistics, goles) {
   };
   stats.corners = { l: cornersL, v: cornersV };
   stats.tarjetas = { l: yellowL + redL, v: yellowV + redV };
+  // se toma lo que esté más al día: el minuto a minuto o el cuadro (nunca baja)
+  const te = tarjetasDeEventos(game);
+  if (te) stats.tarjetas = { l: Math.max(stats.tarjetas.l, te.l), v: Math.max(stats.tarjetas.v, te.v) };
   // Faltas cometidas por cada equipo (desde 20/12/2026). Si la ficha no las trae, quedan
   // sin dato (null) para que no cuenten como 0 en los promedios.
   stats.faltas = byName.has('Faltas') ? (([l, v]) => ({ l, v }))(getPair('Faltas')) : null;
   return stats;
 }
 
-module.exports = { emptyStats, statsFromStatistics };
+module.exports = { emptyStats, statsFromStatistics, tarjetasDeEventos };
 
 // ---------- Tiempo reglamentario (para resolver apuestas) ----------
 // Las apuestas se resuelven con los 90' (+ agregado). Si el partido va al alargue,

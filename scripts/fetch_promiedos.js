@@ -330,7 +330,7 @@ async function enrichWithDetail(match, buildId, previo, today) {
     // varios minutos): marcador, minuto y estado se toman de acá.
     actualizarDesdeFicha(match, data?.pageProps?.initialData?.game);
     const statistics = data?.pageProps?.initialData?.game?.statistics;
-    match.stats = statsFromStatistics(statistics, match._goles);
+    match.stats = statsFromStatistics(statistics, match._goles, data?.pageProps?.initialData?.game);
     tiempoReglamentario(match, data?.pageProps?.initialData?.game, previo);
     ponerInfo(match, infoDeFicha(data?.pageProps?.initialData?.game));
   } catch (error) {
@@ -467,7 +467,7 @@ async function run() {
       if (!game) continue;
       const league = leagues.find((l) => l.id === m.source.leagueId) || { id: m.source.leagueId, name: m.source.leagueName, country: m.source.country };
       const nuevo = normalizeMatch(game, league);
-      nuevo.stats = statsFromStatistics(game.statistics, nuevo._goles);
+      nuevo.stats = statsFromStatistics(game.statistics, nuevo._goles, game);
       tiempoReglamentario(nuevo, game, m);
       const exacta = fichaHoraArgentina(data);
       nuevo.fechaHora = exacta || m.fechaHora;
@@ -509,7 +509,8 @@ async function run() {
         const data = await getJson(`${SITE}/_next/data/${buildId}/game/${encodeURIComponent(m.source.gameUrlName)}/${gameId}.json`);
         const game = data?.pageProps?.initialData?.game;
         if (!game) continue;
-        const s = statsFromStatistics(game.statistics, m.stats.goles);
+        const s = statsFromStatistics(game.statistics, m.stats.goles, game);
+        m.stats.tarjetas = s.tarjetas; // de paso, tarjetas del minuto a minuto
         if (s.faltas) m.stats.faltas = s.faltas;
         else { m.stats.faltas = null; m.source = Object.assign({}, m.source, { sinFaltas: true }); }
         if (m.stats90 && m.source?.alargue) {

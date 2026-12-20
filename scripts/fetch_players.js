@@ -46,7 +46,7 @@ function matchRecord(ficha, league, country, fechaHora, ronda) {
     fechaHora,
     finPrimerTiempo: true,
     finPartido: true,
-    stats: statsFromStatistics(ficha.statistics, { l: Number(scores[0]) || 0, v: Number(scores[1]) || 0 }),
+    stats: statsFromStatistics(ficha.statistics, { l: Number(scores[0]) || 0, v: Number(scores[1]) || 0 }, ficha),
     source: {
       provider: 'promiedos',
       leagueId: league.id,
