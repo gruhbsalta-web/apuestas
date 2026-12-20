@@ -75207,7 +75207,7 @@
         },
         "corners": {
           "l": 2,
-          "v": 5
+          "v": 6
         },
         "tirosArco": {
           "l": 2,
@@ -75230,20 +75230,20 @@
         "gameUrlName": "celta-vigo-vs-atletico-madrid",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "46'",
+        "minuto": "55'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
-        "estadio": "Estadio Balaidos",
+        "estadio": "Estadio Abanca-Balaídos",
         "arbitro": "Juan Martínez"
       },
       "foto2T": {
-        "minuto": "46'",
+        "minuto": "55'",
         "enPausa": false,
         "corners": {
           "l": 2,
-          "v": 5
+          "v": 6
         },
         "tirosArco": {
           "l": 2,
