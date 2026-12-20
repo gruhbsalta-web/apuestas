@@ -74054,15 +74054,15 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "faltas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         }
       },
       "source": {
@@ -74073,7 +74073,7 @@
         "gameUrlName": "sunderland-vs-crystal-palace",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "4'",
+        "minuto": "16'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -74099,20 +74099,20 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 1
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "faltas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         }
       },
       "source": {
@@ -74123,7 +74123,7 @@
         "gameUrlName": "nottingham-forest-vs-everton",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "4'",
+        "minuto": "16'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -74146,23 +74146,23 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "faltas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -74173,7 +74173,7 @@
         "gameUrlName": "brighton-vs-ipswich",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "3'",
+        "minuto": "16'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -74241,7 +74241,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 3,
           "v": 1
         },
         "tarjetas": {
@@ -74249,16 +74249,16 @@
           "v": 2
         },
         "corners": {
-          "l": 4,
+          "l": 6,
           "v": 2
         },
         "tirosArco": {
-          "l": 2,
+          "l": 6,
           "v": 1
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 3
         },
         "faltas": {
           "l": 4,
@@ -74271,15 +74271,35 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "rayo-vallecano-vs-malaga",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "56'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Estadio de Vallecas",
         "arbitro": "Adrián Cordero"
+      },
+      "foto2T": {
+        "minuto": "56'",
+        "enPausa": false,
+        "corners": {
+          "l": 6,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 6,
+          "v": 1
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 3
+        },
+        "faltas": {
+          "l": 4,
+          "v": 2
+        }
       }
     },
     {
@@ -74574,7 +74594,7 @@
         "gameUrlName": "venezia-vs-monza",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "2'",
+        "minuto": "15'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -74596,22 +74616,25 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
-        "faltas": null
+        "faltas": {
+          "l": 3,
+          "v": 0
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -74621,7 +74644,7 @@
         "gameUrlName": "torino-vs-cagliari",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "2'",
+        "minuto": "15'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
