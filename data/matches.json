@@ -68389,8 +68389,8 @@
           "v": 0
         },
         "faltas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         }
       },
       "source": {
@@ -68399,15 +68399,15 @@
         "leagueName": "Serie A",
         "country": "Italia",
         "gameUrlName": "fiorentina-vs-bologna",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "5'",
         "ronda": "Fecha 16",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium",
         "estadio": "Stadio Artemio Franchi",
-        "arbitro": "Daniele Chiffi",
-        "infoDia": "2026-12-20"
+        "arbitro": "Daniele Chiffi"
       }
     },
     {
@@ -69557,6 +69557,42 @@
       "monto": 200,
       "cuota": 1.83,
       "cargada": "2026-12-12T16:56"
+    },
+    {
+      "id": "bw13482929914",
+      "bwId": "13482929914",
+      "matchId": "promiedos_ehdcfij",
+      "tipo": "goles",
+      "comparador": "mas",
+      "alcance": "combinado",
+      "linea": 2.5,
+      "monto": 200,
+      "cuota": 1.78,
+      "cargada": "2026-12-20T08:28"
+    },
+    {
+      "id": "bw13482930129",
+      "bwId": "13482930129",
+      "matchId": "promiedos_ehdcfij",
+      "tipo": "faltas",
+      "comparador": "mas",
+      "alcance": "local",
+      "linea": 11.5,
+      "monto": 164.43,
+      "cuota": 1.53,
+      "cargada": "2026-12-20T08:28"
+    },
+    {
+      "id": "bw13482934639",
+      "bwId": "13482934639",
+      "matchId": "promiedos_ehdcfij",
+      "tipo": "corners",
+      "comparador": "mas",
+      "alcance": "visitante",
+      "linea": 4.5,
+      "monto": 200,
+      "cuota": 2.08,
+      "cargada": "2026-12-20T08:30"
     }
   ]
 }
