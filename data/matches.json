@@ -73076,7 +73076,7 @@
       "local": "Rayo Vallecano",
       "visitante": "Málaga CF",
       "fechaHora": "2026-12-20T10:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -73110,9 +73110,9 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "rayo-vallecano-vs-malaga",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "43'",
+        "minuto": "45'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
