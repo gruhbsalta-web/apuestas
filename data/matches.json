@@ -75659,7 +75659,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -75671,15 +75671,15 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
           "v": 0
         },
         "faltas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 2
         }
       },
       "source": {
@@ -75688,15 +75688,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "chelsea-vs-aston-villa",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 16",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stamford Bridge",
-        "arbitro": "John Brooks",
-        "infoDia": "2026-12-21"
+        "arbitro": "John Brooks"
       }
     },
     {
@@ -75738,15 +75738,15 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "athletic-bilbao-vs-real-betis",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "8'",
         "ronda": "Fecha 17",
         "ganador": null,
+        "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio de San Mamés",
-        "arbitro": "Gil Manzano",
-        "infoDia": "2026-12-21"
+        "arbitro": "Gil Manzano"
       }
     },
     {
