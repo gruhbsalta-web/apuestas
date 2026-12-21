@@ -75654,7 +75654,7 @@
       "local": "Chelsea",
       "visitante": "Aston Villa",
       "fechaHora": "2026-12-21T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -75663,23 +75663,23 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 5,
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "faltas": {
-          "l": 4,
-          "v": 11
+          "l": 5,
+          "v": 12
         }
       },
       "source": {
@@ -75688,9 +75688,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "chelsea-vs-aston-villa",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "41'",
+        "minuto": "45'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75712,24 +75712,24 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 2
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "faltas": {
-          "l": 3,
-          "v": 1
+          "l": 5,
+          "v": 2
         }
       },
       "source": {
@@ -75740,7 +75740,7 @@
         "gameUrlName": "athletic-bilbao-vs-real-betis",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "39'",
+        "minuto": "45+4'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
