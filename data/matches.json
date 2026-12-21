@@ -75678,8 +75678,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 10,
-          "v": 20
+          "l": 11,
+          "v": 24
         }
       },
       "source": {
@@ -75690,7 +75690,7 @@
         "gameUrlName": "chelsea-vs-aston-villa",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "82'",
+        "minuto": "90+2'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75699,7 +75699,7 @@
         "arbitro": "John Brooks"
       },
       "foto2T": {
-        "minuto": "82'",
+        "minuto": "90+2'",
         "enPausa": false,
         "corners": {
           "l": 6,
@@ -75714,8 +75714,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 10,
-          "v": 20
+          "l": 11,
+          "v": 24
         }
       }
     },
@@ -75748,7 +75748,7 @@
           "v": 2
         },
         "faltas": {
-          "l": 6,
+          "l": 7,
           "v": 7
         }
       },
@@ -75760,7 +75760,7 @@
         "gameUrlName": "athletic-bilbao-vs-real-betis",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "77'",
+        "minuto": "87'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75769,7 +75769,7 @@
         "arbitro": "Gil Manzano"
       },
       "foto2T": {
-        "minuto": "77'",
+        "minuto": "87'",
         "enPausa": false,
         "corners": {
           "l": 5,
@@ -75784,7 +75784,7 @@
           "v": 2
         },
         "faltas": {
-          "l": 6,
+          "l": 7,
           "v": 7
         }
       }
