@@ -75663,10 +75663,10 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "tirosArco": {
@@ -75678,8 +75678,8 @@
           "v": 0
         },
         "faltas": {
-          "l": 2,
-          "v": 5
+          "l": 3,
+          "v": 8
         }
       },
       "source": {
@@ -75690,7 +75690,7 @@
         "gameUrlName": "chelsea-vs-aston-villa",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "20'",
+        "minuto": "30'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75720,15 +75720,15 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "faltas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         }
       },
@@ -75740,7 +75740,7 @@
         "gameUrlName": "athletic-bilbao-vs-real-betis",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "18'",
+        "minuto": "28'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
