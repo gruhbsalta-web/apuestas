@@ -75663,7 +75663,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 3
+          "v": 4
         },
         "corners": {
           "l": 5,
@@ -75679,7 +75679,7 @@
         },
         "faltas": {
           "l": 7,
-          "v": 13
+          "v": 16
         }
       },
       "source": {
@@ -75690,7 +75690,7 @@
         "gameUrlName": "chelsea-vs-aston-villa",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "52'",
+        "minuto": "62'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75699,7 +75699,7 @@
         "arbitro": "John Brooks"
       },
       "foto2T": {
-        "minuto": "52'",
+        "minuto": "62'",
         "enPausa": false,
         "corners": {
           "l": 5,
@@ -75715,7 +75715,7 @@
         },
         "faltas": {
           "l": 7,
-          "v": 13
+          "v": 16
         }
       }
     },
@@ -75728,19 +75728,19 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tarjetas": {
           "l": 2,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 4,
           "v": 0
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "atajadas": {
@@ -75748,8 +75748,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 5,
-          "v": 3
+          "l": 6,
+          "v": 4
         }
       },
       "source": {
@@ -75760,7 +75760,7 @@
         "gameUrlName": "athletic-bilbao-vs-real-betis",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "47'",
+        "minuto": "57'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75769,14 +75769,14 @@
         "arbitro": "Gil Manzano"
       },
       "foto2T": {
-        "minuto": "47'",
+        "minuto": "57'",
         "enPausa": false,
         "corners": {
           "l": 4,
           "v": 0
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "atajadas": {
@@ -75784,8 +75784,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 5,
-          "v": 3
+          "l": 6,
+          "v": 4
         }
       }
     },
