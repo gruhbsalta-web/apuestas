@@ -75706,7 +75706,7 @@
       "visitante": "Real Betis",
       "fechaHora": "2026-12-21T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
@@ -75714,7 +75714,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 5,
@@ -75739,36 +75739,17 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "athletic-bilbao-vs-real-betis",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+7'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 17",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio de San Mamés",
         "arbitro": "Gil Manzano"
       },
-      "foto2T": {
-        "minuto": "90+7'",
-        "enPausa": false,
-        "corners": {
-          "l": 5,
-          "v": 3
-        },
-        "tirosArco": {
-          "l": 4,
-          "v": 3
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 2
-        },
-        "faltas": {
-          "l": 7,
-          "v": 7
-        }
-      }
+      "faltasChequeo": "2026-12-21T22:02:15.960Z"
     },
     {
       "id": "promiedos_ejcbefb",
