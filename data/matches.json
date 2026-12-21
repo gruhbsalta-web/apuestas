@@ -75392,7 +75392,7 @@
         "estadio": "Estadio Abanca-Riazor",
         "arbitro": "Javier Alberola"
       },
-      "faltasChequeo": "2026-12-21T02:52:31.601Z"
+      "faltasChequeo": "2026-12-21T03:02:58.909Z"
     },
     {
       "id": "promiedos_ehdcfij",
@@ -75696,7 +75696,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stamford Bridge",
         "arbitro": "John Brooks",
-        "infoDia": "2026-12-20"
+        "infoDia": "2026-12-21"
       }
     },
     {
@@ -75745,7 +75745,8 @@
         "ganador": null,
         "tv": " , DSports",
         "estadio": "Estadio de San Mamés",
-        "infoDia": "2026-12-20"
+        "arbitro": "Gil Manzano",
+        "infoDia": "2026-12-21"
       }
     },
     {
@@ -75802,10 +75803,10 @@
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-20",
-    "h": "2026-12-20",
-    "bb": "2026-12-20",
-    "bh": "2026-12-20"
+    "fhc": "2026-12-21",
+    "h": "2026-12-21",
+    "bb": "2026-12-21",
+    "bh": "2026-12-21"
   },
   "apuestasCargar": [
     {
