@@ -75678,8 +75678,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 5,
-          "v": 12
+          "l": 7,
+          "v": 13
         }
       },
       "source": {
@@ -75688,15 +75688,35 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "chelsea-vs-aston-villa",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "52'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stamford Bridge",
         "arbitro": "John Brooks"
+      },
+      "foto2T": {
+        "minuto": "52'",
+        "enPausa": false,
+        "corners": {
+          "l": 5,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 2
+        },
+        "faltas": {
+          "l": 7,
+          "v": 13
+        }
       }
     },
     {
@@ -75738,15 +75758,35 @@
         "leagueName": "La Liga",
         "country": "España",
         "gameUrlName": "athletic-bilbao-vs-real-betis",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "47'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
         "tv": " , DSports",
         "estadio": "Estadio de San Mamés",
         "arbitro": "Gil Manzano"
+      },
+      "foto2T": {
+        "minuto": "47'",
+        "enPausa": false,
+        "corners": {
+          "l": 4,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 2
+        },
+        "faltas": {
+          "l": 5,
+          "v": 3
+        }
       }
     },
     {
