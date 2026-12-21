@@ -75666,7 +75666,7 @@
           "v": 5
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 0
         },
         "tirosArco": {
@@ -75678,8 +75678,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 8,
-          "v": 19
+          "l": 10,
+          "v": 20
         }
       },
       "source": {
@@ -75690,7 +75690,7 @@
         "gameUrlName": "chelsea-vs-aston-villa",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "72'",
+        "minuto": "82'",
         "ronda": "Fecha 16",
         "ganador": null,
         "alargue": false,
@@ -75699,10 +75699,10 @@
         "arbitro": "John Brooks"
       },
       "foto2T": {
-        "minuto": "72'",
+        "minuto": "82'",
         "enPausa": false,
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 0
         },
         "tirosArco": {
@@ -75714,8 +75714,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 8,
-          "v": 19
+          "l": 10,
+          "v": 20
         }
       }
     },
@@ -75736,8 +75736,8 @@
           "v": 1
         },
         "corners": {
-          "l": 4,
-          "v": 0
+          "l": 5,
+          "v": 1
         },
         "tirosArco": {
           "l": 4,
@@ -75749,7 +75749,7 @@
         },
         "faltas": {
           "l": 6,
-          "v": 6
+          "v": 7
         }
       },
       "source": {
@@ -75760,7 +75760,7 @@
         "gameUrlName": "athletic-bilbao-vs-real-betis",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "67'",
+        "minuto": "77'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75769,11 +75769,11 @@
         "arbitro": "Gil Manzano"
       },
       "foto2T": {
-        "minuto": "67'",
+        "minuto": "77'",
         "enPausa": false,
         "corners": {
-          "l": 4,
-          "v": 0
+          "l": 5,
+          "v": 1
         },
         "tirosArco": {
           "l": 4,
@@ -75785,7 +75785,7 @@
         },
         "faltas": {
           "l": 6,
-          "v": 6
+          "v": 7
         }
       }
     },
