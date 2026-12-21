@@ -804,7 +804,7 @@ const PAISES = [
   ]},
   { id: "España",     ligas: [ { id: "bb", nombre: "La Liga" } ]},
   { id: "Inglaterra", ligas: [ { id: "h",  nombre: "Premier League" } ]},
-  { id: "Italia",     ligas: [ { id: "bh", nombre: "Serie A" } ]},
+  { id: "Italia",     ligas: [ { id: "bh", nombre: "Serie A" }, { id: "cd", nombre: "Supercopa" } ]},
   { id: "Internacional", ligas: [ { id: "fhc", nombre: "Champions League" }, { id: "dij", nombre: "Copa Sudamericana" } ]}
 ];
 const LIGA_INFO = {};
@@ -1494,7 +1494,7 @@ function buildLigaSection(key, titulo, lista){
 }
 
 let partidosFiltroDia = "todos";
-const SOLO_SEMANA = new Set(["fhc", "dij", "hcif"]); // ligas que se muestran solo la semana en que juegan
+const SOLO_SEMANA = new Set(["fhc", "dij", "hcif", "cd"]); // ligas que se muestran solo la semana en que juegan
 function semanaActual(){
   const hoy = new Date(new Date().toLocaleString("en-US", {timeZone:"America/Argentina/Buenos_Aires"}));
   const lunes = new Date(hoy); lunes.setDate(hoy.getDate() - ((hoy.getDay() + 6) % 7));

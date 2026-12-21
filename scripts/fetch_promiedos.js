@@ -24,17 +24,18 @@ const COUNTRY_WHITELIST = ['Argentina', 'Inglaterra', 'España', 'Italia', 'Inte
 // Argentina: Liga Profesional, Primera Nacional, Copa Argentina y Trofeo de Campeones.
 // Europa (solo partidos, sin planteles): Premier League, La Liga y Serie A.
 // Internacional: Champions League y Copa Sudamericana.
-const LEAGUE_ID_INCLUDE = new Set(['hc', 'ebj', 'gea', 'h', 'bb', 'bh', 'fhc', 'dij', 'hcif']);
+const LEAGUE_ID_INCLUDE = new Set(['hc', 'ebj', 'gea', 'h', 'bb', 'bh', 'fhc', 'dij', 'hcif', 'cd']);
 const COUNTRY_BY_LEAGUE = {
   hc: 'Argentina', ebj: 'Argentina', gea: 'Argentina', hcif: 'Argentina',
-  h: 'Inglaterra', bb: 'España', bh: 'Italia',
+  h: 'Inglaterra', bb: 'España', bh: 'Italia', cd: 'Italia',
   fhc: 'Internacional', dij: 'Internacional'
 };
 // Si una liga no aparece en el menú de Promiedos (pasa con algunas copas), se agrega igual
 // con su dirección conocida.
 const LIGA_FIJA = {
   dij: { url_name: 'conmebol-sudamericana', name: 'Copa Sudamericana' },
-  hcif: { url_name: 'trofeo-de-campeones', name: 'Trofeo de Campeones' } // final única de fin de año (desde 19/12/2026)
+  hcif: { url_name: 'trofeo-de-campeones', name: 'Trofeo de Campeones' }, // final única de fin de año (desde 19/12/2026)
+  cd: { url_name: 'supercoppa-italiana', name: 'Supercopa de Italia' } // diciembre (desde 21/12/2026)
 };
 // Ligas puntuales que no queremos aunque su pais/categoria este en la
 // whitelist: reserva/amateur argentino (no estan en las listas de equipos
