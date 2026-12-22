@@ -75823,15 +75823,15 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "faltas": {
-          "l": 1,
-          "v": 1
+          "l": 4,
+          "v": 4
         }
       },
       "source": {
@@ -75842,7 +75842,7 @@
         "gameUrlName": "inter-milan-vs-lazio",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "17'",
+        "minuto": "27'",
         "ronda": "Partidos actuales",
         "ganador": null,
         "alargue": false,
