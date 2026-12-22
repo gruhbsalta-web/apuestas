@@ -75811,10 +75811,10 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
@@ -75823,15 +75823,15 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "atajadas": {
           "l": 1,
           "v": 0
         },
         "faltas": {
-          "l": 4,
-          "v": 4
+          "l": 5,
+          "v": 6
         }
       },
       "source": {
@@ -75842,7 +75842,7 @@
         "gameUrlName": "inter-milan-vs-lazio",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "27'",
+        "minuto": "37'",
         "ronda": "Partidos actuales",
         "ganador": null,
         "alargue": false,
