@@ -75807,7 +75807,7 @@
       "visitante": "Lazio",
       "fechaHora": "2026-12-22T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
@@ -75815,7 +75815,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 7,
@@ -75840,36 +75840,17 @@
         "leagueName": "Supercopa de Italia",
         "country": "Italia",
         "gameUrlName": "inter-milan-vs-lazio",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "89'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Partidos actuales",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "DSports",
         "estadio": "San Siro",
         "arbitro": "M. Guida"
       },
-      "foto2T": {
-        "minuto": "89'",
-        "enPausa": false,
-        "corners": {
-          "l": 7,
-          "v": 4
-        },
-        "tirosArco": {
-          "l": 5,
-          "v": 8
-        },
-        "atajadas": {
-          "l": 6,
-          "v": 4
-        },
-        "faltas": {
-          "l": 7,
-          "v": 16
-        }
-      }
+      "faltasChequeo": "2026-12-22T21:55:52.227Z"
     }
   ],
   "bets": [],
