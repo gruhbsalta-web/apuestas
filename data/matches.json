@@ -75811,7 +75811,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 1,
@@ -75823,15 +75823,15 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 2
+          "v": 4
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "faltas": {
-          "l": 5,
-          "v": 7
+          "l": 6,
+          "v": 8
         }
       },
       "source": {
@@ -75842,7 +75842,7 @@
         "gameUrlName": "inter-milan-vs-lazio",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "49'",
+        "minuto": "59'",
         "ronda": "Partidos actuales",
         "ganador": null,
         "alargue": false,
@@ -75851,7 +75851,7 @@
         "arbitro": "M. Guida"
       },
       "foto2T": {
-        "minuto": "49'",
+        "minuto": "59'",
         "enPausa": false,
         "corners": {
           "l": 3,
@@ -75859,15 +75859,15 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 2
+          "v": 4
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "faltas": {
-          "l": 5,
-          "v": 7
+          "l": 6,
+          "v": 8
         }
       }
     }
