@@ -75840,15 +75840,35 @@
         "leagueName": "Supercopa de Italia",
         "country": "Italia",
         "gameUrlName": "inter-milan-vs-lazio",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "49'",
         "ronda": "Partidos actuales",
         "ganador": null,
         "alargue": false,
         "tv": "DSports",
         "estadio": "San Siro",
         "arbitro": "M. Guida"
+      },
+      "foto2T": {
+        "minuto": "49'",
+        "enPausa": false,
+        "corners": {
+          "l": 3,
+          "v": 3
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 2
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 1
+        },
+        "faltas": {
+          "l": 5,
+          "v": 7
+        }
       }
     }
   ],
