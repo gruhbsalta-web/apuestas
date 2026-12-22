@@ -75830,8 +75830,8 @@
           "v": 0
         },
         "faltas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         }
       },
       "source": {
@@ -75840,15 +75840,15 @@
         "leagueName": "Supercopa de Italia",
         "country": "Italia",
         "gameUrlName": "inter-milan-vs-lazio",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "7'",
         "ronda": "Partidos actuales",
         "ganador": null,
-        "tv": " , DSports",
+        "alargue": false,
+        "tv": "DSports",
         "estadio": "San Siro",
-        "arbitro": "M. Guida",
-        "infoDia": "2026-12-22"
+        "arbitro": "M. Guida"
       }
     }
   ],
