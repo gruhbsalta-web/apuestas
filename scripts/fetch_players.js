@@ -125,6 +125,7 @@ function fechasARevisar(rounds, completo) {
 // v2: los goles de penal (evento tipo 3) cuentan como gol
 // v3: arqueros con goles recibidos, atajadas estimadas y vallas invictas
 const DATA_VERSION = 3;
+const TEMPORADA_MIN = 2027;
 
 // ¿Ya hay partidos argentinos terminados en este año? (matches.json lo escribe
 // fetch_promiedos.js justo antes en la misma vuelta)
@@ -256,16 +257,17 @@ async function run() {
   // Temporada (año calendario, como las ligas argentinas). Cuando aparece el primer
   // partido terminado del año nuevo, lo del año anterior ya quedó guardado en
   // data/archivo/argentina/<año>/ (scripts/archivar.js) y se empieza a contar de cero.
-  const anioActual = Number(todayInArgentina().slice(0, 4));
+  // TEMPORADA_MIN: la 2027 se abrió a pedido el 23/12/2026, con la 2026 ya archivada.
+  const anioActual = Math.max(TEMPORADA_MIN, Number(todayInArgentina().slice(0, 4)));
   if (!out.temporada) out.temporada = anioActual;
-  if (out.temporada < anioActual && hayTerminadosDelAnio(anioActual)) {
+  if (out.temporada < anioActual && (out.temporada < TEMPORADA_MIN || hayTerminadosDelAnio(anioActual))) {
     console.log(`Temporada nueva: ${out.temporada} -> ${anioActual}. La anterior queda en el archivo; se empieza de cero.`);
     out = emptyOutput();
     out.version = DATA_VERSION;
     out.temporada = anioActual;
   }
   // Barrido completo de todas las fechas: si nunca se hizo, o si el último no fue hoy
-  const barridoCompleto = !Object.keys(out.partidos || {}).length || (!RAPIDO && out.barridoCompleto !== todayInArgentina()) || process.env.BARRIDO_COMPLETO === '1';
+  const barridoCompleto = (!out.barridoCompleto && !Object.keys(out.partidos || {}).length) || (!RAPIDO && out.barridoCompleto !== todayInArgentina()) || process.env.BARRIDO_COMPLETO === '1';
   // buildId: de la página de Promiedos o, si no responde, el último guardado por fetch_promiedos
   let buildId = null;
   try {
@@ -291,11 +293,16 @@ async function run() {
   let partidosHistoricos = 0;
   let procesados = 0;
   let errores = 0;
+  let deTemporada = 0; // terminados de esta temporada que había que procesar
 
   for (const league of LEAGUES) {
     const page = await getJson(`${SITE}/_next/data/${buildId}/league/${league.slug}/${league.id}.json`);
     const todasLasFechas = roundKeysFromLeaguePage(page);
-    if (!todasLasFechas.length) throw new Error(`Sin fechas para ${league.nombre}: cambio el formato de Promiedos?`);
+    if (!todasLasFechas.length) {
+      // entre temporadas puede no haber fixture cargado
+      console.warn(`Sin fechas para ${league.nombre} (¿fixture sin publicar o cambió el formato de Promiedos?)`);
+      continue;
+    }
     const rounds = fechasARevisar(todasLasFechas, barridoCompleto);
     console.log(`${league.nombre}: ${rounds.length} de ${todasLasFechas.length} fechas (${rounds[0].nombre} .. ${rounds[rounds.length - 1].nombre})${barridoCompleto ? ' [barrido completo]' : ''}`);
 
@@ -339,6 +346,7 @@ async function run() {
         if (!terminado && !proximo) continue;
         // partidos de otra temporada (ej. en enero Promiedos todavía muestra las fechas de diciembre)
         if (terminado && fechaHora && Number(fechaHora.slice(0, 4)) !== out.temporada) continue;
+        if (terminado) deTemporada++;
         // Vuelta rápida (hay partidos en juego): solo se bajan las fichas de los
         // partidos en juego o por empezar; el resto conserva lo de la vuelta anterior.
         if (RAPIDO && proximo && !enVentana(game, fechaHora)) {
@@ -436,7 +444,7 @@ async function run() {
   fs.mkdirSync(path.dirname(OUTPUT_PATH), { recursive: true });
   fs.writeFileSync(OUTPUT_PATH, JSON.stringify(out), 'utf8');
   console.log(`Partidos nuevos procesados: ${procesados}. Total: ${Object.keys(out.partidos).length} partidos, ${Object.keys(out.jugadores).length} jugadores, ${Object.keys(out.entrenadores || {}).length} entrenadores. Errores: ${errores}.`);
-  if (procesados === 0 && Object.keys(out.partidos).length === 0) {
+  if (deTemporada > 0 && procesados === 0 && Object.keys(out.partidos).length === 0) {
     throw new Error('No se proceso ningun partido: revisar si cambio la API de Promiedos');
   }
 }

@@ -43,6 +43,9 @@ let cambios = 0;
 const anios = new Set();
 
 // Resultados: partidos argentinos terminados, por año
+// (Promiedos llama "Gimnasia y Esgrima" a tres clubes: se distinguen por la dirección de la ficha)
+const GIMNASIAS = { 'gimnasia-la-plata': 'Gimnasia La Plata', 'gimnasia-mendoza': 'Gimnasia de Mendoza', 'gimnasia-jujuy': 'Gimnasia de Jujuy' };
+const nombre = (m, i) => GIMNASIAS[String(m.source.gameUrlName || '').split('-vs-')[i]] || [m.local, m.visitante][i];
 const matches = leer('matches.json');
 const porAnio = {};
 for (const m of (matches && matches.matches) || []) {
@@ -54,9 +57,15 @@ for (const m of (matches && matches.matches) || []) {
     ligaNombre: m.source.leagueName,
     ronda: m.source.ronda || '',
     fechaHora: m.fechaHora,
-    local: m.local,
-    visitante: m.visitante,
-    stats: m.stats
+    local: nombre(m, 0),
+    visitante: nombre(m, 1),
+    stats: m.stats,
+    // para rearmar la fase final y resolver los 90'
+    ganador: m.source.ganador ?? null,
+    estado: m.source.statusShort || '',
+    alargue: !!m.source.alargue,
+    arbitro: m.source.arbitro || '',
+    ...(m.stats90 ? { stats90: m.stats90 } : {})
   });
 }
 for (const [anio, partidos] of Object.entries(porAnio)) {
@@ -80,16 +89,32 @@ if (players && players.temporada && Object.keys(players.jugadores || {}).length)
   anios.add(anio);
 }
 
-// Tablas: posiciones de las ligas argentinas (la del año en curso)
+// Tablas: posiciones de las ligas argentinas, en la temporada en curso (la de players.json).
+// Promiedos pone sus tablas en cero apenas termina el año (22/12/2026) y así pisó las finales
+// de 2026. Por eso, por liga:
+//   - tablas en cero no se archivan;
+//   - nunca se reemplaza lo guardado por algo con menos partidos jugados;
+//   - si son las mismas de la temporada anterior (todavía sin reiniciar), no se copian a la nueva.
 const tablas = leer('tablas.json');
-// (en enero, antes de que arranque la temporada nueva, Promiedos puede mostrar ya las
-// tablas nuevas en cero: no se pisan las posiciones finales del año anterior)
-const anioHoy = Number(new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Argentina/Buenos_Aires', year: 'numeric' }).format(new Date()));
-if (tablas && tablas.ligas && (!players?.temporada || players.temporada === anioHoy)) {
-  const anio = String(players?.temporada || anioHoy);
-  const ligas = Object.fromEntries(Object.entries(tablas.ligas).filter(([id]) => LIGAS.includes(id)));
-  if (Object.keys(ligas).length && guardar(path.join(BASE, anio, 'tablas.json'), { temporada: Number(anio), actualizado: ahora, ligas })) cambios++;
-  anios.add(anio);
+const jugados = (liga) => (liga?.grupos || []).flatMap((g) => g.tablas)
+  .filter((t) => !/promedio/i.test(t.nombre || ''))
+  .reduce((a, t) => a + t.filas.reduce((b, f) => b + (Number(f.valores.GamePlayed) || 0), 0), 0);
+const firma = (liga) => JSON.stringify((liga?.grupos || []).flatMap((g) => g.tablas).map((t) => t.filas.map((f) => [f.equipo, f.valores.GamePlayed, f.valores.Points])));
+const leerTablas = (anio) => { try { return JSON.parse(fs.readFileSync(path.join(BASE, String(anio), 'tablas.json'), 'utf8')).ligas || {}; } catch (e) { return {}; } };
+if (tablas && tablas.ligas && players?.temporada) {
+  const anio = String(players.temporada);
+  const guardadas = leerTablas(anio), anteriores = leerTablas(players.temporada - 1);
+  const ligas = { ...guardadas };
+  for (const [id, l] of Object.entries(tablas.ligas)) {
+    if (!LIGAS.includes(id)) continue;
+    const pj = jugados(l);
+    if (!pj || pj < jugados(guardadas[id]) || firma(l) === firma(anteriores[id])) continue;
+    ligas[id] = l;
+  }
+  if (Object.keys(ligas).length) {
+    if (guardar(path.join(BASE, anio, 'tablas.json'), { temporada: Number(anio), actualizado: ahora, ligas })) cambios++;
+    anios.add(anio);
+  }
 }
 
 // Índice de temporadas guardadas
