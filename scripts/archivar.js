@@ -5,6 +5,7 @@
 //   data/archivo/argentina/<año>/partidos.json   resultados y estadísticas (Liga Profesional, Primera Nacional, Copa Argentina)
 //   data/archivo/argentina/<año>/planteles.json  jugadores (con arqueros) y DT (Liga Profesional y Primera Nacional)
 //   data/archivo/argentina/<año>/tablas.json     posiciones
+//   data/archivo/argentina/<año>/fixture.json    Liga Profesional para el prode (goleadores, asistentes)
 //   data/archivo/argentina/indice.json           temporadas guardadas
 const fs = require('fs');
 const path = require('path');
@@ -77,6 +78,23 @@ for (const [anio, partidos] of Object.entries(porAnio)) {
   partidos.forEach((p) => porId.set(p.id, p));
   const lista = [...porId.values()].sort((a, b) => a.fechaHora.localeCompare(b.fechaHora));
   if (guardar(path.join(BASE, anio, 'partidos.json'), { temporada: Number(anio), actualizado: ahora, partidos: lista })) cambios++;
+  anios.add(anio);
+}
+
+// Pronósticos: resultados, goleadores y asistentes de la Liga Profesional (fixture.json solo
+// conserva el año en curso, y la tabla de los torneos de amigos se calcula con esto)
+const fixture = leer('fixture.json');
+const fixAnio = {};
+for (const p of (fixture && fixture.partidos) || []) {
+  if (p.estado === 3 && p.fechaHora) (fixAnio[p.fechaHora.slice(0, 4)] = fixAnio[p.fechaHora.slice(0, 4)] || []).push(p);
+}
+for (const [anio, partidos] of Object.entries(fixAnio)) {
+  let previos = [];
+  try { previos = JSON.parse(fs.readFileSync(path.join(BASE, anio, 'fixture.json'), 'utf8')).partidos || []; } catch (e) { /* nuevo */ }
+  const porId = new Map(previos.map((p) => [p.id, p]));
+  partidos.forEach((p) => porId.set(p.id, p));
+  const lista = [...porId.values()].sort((a, b) => a.fechaHora.localeCompare(b.fechaHora));
+  if (guardar(path.join(BASE, anio, 'fixture.json'), { temporada: Number(anio), actualizado: ahora, liga: 'hc', partidos: lista })) cambios++;
   anios.add(anio);
 }
 

@@ -4413,9 +4413,29 @@ async function cargarFirebase(){
 async function cargarFixture(){
   try{
     const r = await fetchDato("data/fixture.json");
-    if(r.ok) prode.fixture = await r.json();
+    if(r.ok){
+      const f = await r.json();
+      // las temporadas anteriores salen del archivo (fixture.json guarda solo el año en curso)
+      const previas = await Promise.all(temporadasArg().slice(1).map(y=>loadArchivo(y, "fixture")));
+      prode.fixture = Object.assign({}, f, {partidos: rotularFixture(f.partidos || [], previas.flatMap(a=>(a && a.partidos) || []))});
+    }
   }catch(e){}
   return prode.fixture;
+}
+// "Fecha 1" se repite en cada torneo y en cada año: se rotula para que no se mezclen (el cupo
+// de extras y la tabla son por fecha). De las que faltan jugar se muestran las dos próximas:
+// los días de las siguientes son provisorios hasta que la Liga los confirma.
+function rotularFixture(actuales, previos){
+  const porId = new Map(previos.map(p=>[p.id, p]));
+  actuales.forEach(p=>porId.set(p.id, p));
+  const temp = temporadaArg();
+  const lista = [...porId.values()].filter(p=>/^(fecha \d|octavos|cuartos|semi|final)/i.test(p.ronda || "")).map(p=>{
+    const y = anioDe(p), clausura = y >= 2027 && String(p.fechaHora).slice(5,7) >= "07";
+    return Object.assign({}, p, {temp: y, ronda: (clausura ? "Clausura · " : "") + p.ronda + (y < temp ? " · " + y : "")});
+  }).sort((a,b)=>String(a.fechaHora).localeCompare(String(b.fechaHora)));
+  const jugadas = new Set(lista.filter(p=>p.estado !== 1).map(p=>p.ronda));
+  const proximas = [...new Set(lista.map(p=>p.ronda))].filter(r=>!jugadas.has(r)).slice(0, 2);
+  return lista.filter(p=>jugadas.has(p.ronda) || proximas.includes(p.ronda));
 }
 
 // Nombre + PIN: por dentro es un usuario de Firebase con correo y contraseña derivados
@@ -4775,7 +4795,8 @@ async function renderProde(){
   if(Object.keys((playersData && playersData.jugadores) || {}).length < 1000) await loadArchivo(temporadaArg() - 1, "planteles");
   const t = prode.torneos.find(x=>x.id === prode.torneoSel) || null;
   if(t) await cargarMiembros(t);
-  const partidos = ((prode.fixture && prode.fixture.partidos) || []).filter(m=>m.ronda && m.local);
+  const prTemp = prode.temp || temporadaArg();
+  const partidos = ((prode.fixture && prode.fixture.partidos) || []).filter(m=>m.ronda && m.local && m.temp === prTemp);
   const rondas = [...new Set(partidos.map(m=>m.ronda))];
   if(!prode.ronda || !rondas.includes(prode.ronda)){
     const pendiente = partidos.find(m=>m.estado !== 3);
@@ -4812,6 +4833,7 @@ async function renderProde(){
     </div>`}
     <div class="team-stats-heading" style="margin-top:6px">Mis pronósticos</div>
     <p class="bet-sub" style="margin:-4px 0 10px">Valen para todos tus torneos y se pueden cambiar hasta 5 minutos antes de cada partido. Puntos: ${PRODE_PTS.exacto} exacto, ${PRODE_PTS.ganador} ganador o empate. Extras opcionales, 1 punto cada uno y hasta ${CUPO} por fecha: goleador (si hace al menos los goles que le pusiste), asistente (ídem), primer gol, primer tiempo exacto y roja (si decís que hay y la hay).</p>
+    ${chipsTemporada("data-pr-temp", prTemp)}
     <div class="chips" id="pr-rondas">${rondas.map(r=>`<button class="chip ${r === prode.ronda ? "active" : ""}" data-r="${escH(r)}">${escH(r)}</button>`).join("")}</div>
     ${!deRonda.length ? '<div class="empty">Todavía no hay partidos cargados. Aparecen solos con la próxima actualización.</div>' : ""}
     ${t ? tablaFecha(t, deRonda) : ""}
@@ -4824,6 +4846,9 @@ async function renderProde(){
   cont.querySelectorAll("[data-t]").forEach(b=>b.addEventListener("click", ()=>{ prode.torneoSel = b.dataset.t; renderProde(); }));
   cont.querySelectorAll("[data-accion]").forEach(b=>b.addEventListener("click", ()=>{
     prode.formTorneo = prode.formTorneo === b.dataset.accion ? null : b.dataset.accion; renderProde();
+  }));
+  cont.querySelectorAll("[data-pr-temp]").forEach(b=>b.addEventListener("click", ()=>{
+    const y = +b.dataset.prTemp; prode.temp = y === temporadaArg() ? null : y; prode.ronda = null; renderProde();
   }));
   cont.querySelectorAll("[data-r]").forEach(b=>b.addEventListener("click", ()=>{ prode.ronda = b.dataset.r; renderProde(); }));
   const ok = cont.querySelector("#pr-t-ok");
