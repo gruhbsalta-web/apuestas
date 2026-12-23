@@ -81,12 +81,12 @@ async function getText(url, tries = 3) {
 
 async function getJson(url) {
   const text = await getText(url);
-  return JSON.parse(text);
+  return distinguirClubes(JSON.parse(text));
 }
 
 const { emptyStats, statsFromStatistics, tiempoReglamentario } = require('./promiedos_stats');
 const { calibrarApi, fichaHoraArgentina } = require('./promiedos_time');
-const { collectTeams, saveTeams } = require('./teams_lib');
+const { distinguirClubes, collectTeams, saveTeams } = require('./teams_lib');
 const { actualizarTablas } = require('./tablas_lib');
 const { verificarFaltas } = require('./verificar_faltas');
 const EQUIPOS = {};

@@ -45,7 +45,9 @@ const anios = new Set();
 
 // Resultados: partidos argentinos terminados, por año
 // (Promiedos llama "Gimnasia y Esgrima" a tres clubes: se distinguen por la dirección de la ficha)
-const GIMNASIAS = { 'gimnasia-la-plata': 'Gimnasia La Plata', 'gimnasia-mendoza': 'Gimnasia de Mendoza', 'gimnasia-jujuy': 'Gimnasia de Jujuy' };
+const GIMNASIAS = { 'gimnasia-la-plata': 'Gimnasia La Plata', 'gimnasia-mendoza': 'Gimnasia de Mendoza', 'gimnasia-jujuy': 'Gimnasia de Jujuy',
+  // y "Estudiantes" a dos de la Primera Nacional
+  'estudiantes-buenos-aires': 'Estudiantes BA', 'estudiantes-rio-cuarto': 'Estudiantes RC' };
 const nombre = (m, i) => GIMNASIAS[String(m.source.gameUrlName || '').split('-vs-')[i]] || [m.local, m.visitante][i];
 const matches = leer('matches.json');
 const porAnio = {};

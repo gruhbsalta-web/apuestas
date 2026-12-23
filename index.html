@@ -839,18 +839,25 @@ function chipsTemporada(attr, sel){
 // Promiedos llama "Gimnasia y Esgrima" a tres clubes: se distinguen por id (tablas y
 // planteles) o por la dirección de la ficha (partidos).
 const GIMNASIAS = {iia:"Gimnasia La Plata", bbjbf:"Gimnasia de Mendoza", iib:"Gimnasia de Jujuy"};
-const GIM_SLUG = {"gimnasia-la-plata":GIMNASIAS.iia, "gimnasia-mendoza":GIMNASIAS.bbjbf, "gimnasia-jujuy":GIMNASIAS.iib};
+// Lo mismo con los dos "Estudiantes" de la Primera Nacional (Buenos Aires y Río Cuarto).
+const ESTUDIANTES = {hbbg:"Estudiantes BA", bheaf:"Estudiantes RC"};
+const CLUB_POR_ID = {...GIMNASIAS, ...ESTUDIANTES};
+const GIM_SLUG = {"estudiantes-buenos-aires":ESTUDIANTES.hbbg, "estudiantes-rio-cuarto":ESTUDIANTES.bheaf, "gimnasia-la-plata":GIMNASIAS.iia, "gimnasia-mendoza":GIMNASIAS.bbjbf, "gimnasia-jujuy":GIMNASIAS.iib};
 function normEquipos(m){
   const p = String((m && m.source && m.source.gameUrlName) || "").split("-vs-");
   if(p.length === 2){ m.local = GIM_SLUG[p[0]] || m.local; m.visitante = GIM_SLUG[p[1]] || m.visitante; }
   return m;
 }
 function normTablas(d){
-  Object.values((d && d.ligas) || {}).forEach(l=>l.grupos.forEach(g=>g.tablas.forEach(t=>t.filas.forEach(f=>{ f.equipo = GIMNASIAS[f.equipoId] || f.equipo; }))));
+  Object.values((d && d.ligas) || {}).forEach(l=>l.grupos.forEach(g=>g.tablas.forEach(t=>t.filas.forEach(f=>{ f.equipo = CLUB_POR_ID[f.equipoId] || f.equipo; }))));
   return d;
 }
 // En un partido de la Liga Profesional sin más datos, "Gimnasia y Esgrima" a secas es el de Mendoza
 function nombreGim(id, n){
+  if(n === "Estudiantes"){
+    const p = state.matches.find(x=>x.id === id), e = Object.values(ESTUDIANTES);
+    return (p && [p.local, p.visitante].find(x=>e.includes(x))) || n;
+  }
   if(!/^Gimnasia y Esgrima( La Plata)?$/.test(n || "")) return n;
   if(/La Plata/.test(n)) return GIMNASIAS.iia;
   const m = state.matches.find(x=>x.id === id), g = Object.values(GIMNASIAS);
@@ -858,7 +865,7 @@ function nombreGim(id, n){
 }
 function normPlanteles(d){
   if(!d) return d;
-  [d.jugadores, d.entrenadores].forEach(o=>Object.values(o || {}).forEach(p=>{ p.equipo = GIMNASIAS[p.equipoId] || p.equipo; }));
+  [d.jugadores, d.entrenadores].forEach(o=>Object.values(o || {}).forEach(p=>{ p.equipo = CLUB_POR_ID[p.equipoId] || p.equipo; }));
   Object.entries(d.alineaciones || {}).forEach(([id, porEq])=>{ d.alineaciones[id] = Object.fromEntries(Object.entries(porEq).map(([n, a])=>[nombreGim(id, n), a])); });
   Object.entries(d.ausentes || {}).forEach(([id, l])=>(l || []).forEach(a=>{ a.equipo = nombreGim(id, a.equipo); }));
   return d;
@@ -1411,7 +1418,7 @@ function loadTeams(){
   if(teamsLoaded) return Promise.resolve(teamsData);
   return fetchDato('data/teams.json')
     .then(r=> r.ok ? r.json() : {})
-    .then(d=>{ teamsData = d || {}; teamsLoaded = true; return teamsData; })
+    .then(d=>{ teamsData = {"Estudiantes BA":{id:"hbbg", corto:"Estudiantes BA", color:"#000000", texto:"#FFFFFF"}, ...(d || {})}; teamsLoaded = true; return teamsData; })
     .catch(()=>{ teamsLoaded = true; return teamsData; });
 }
 function hashHue(str){ let h = 0; for(const ch of String(str)) h = (h*31 + ch.charCodeAt(0)) % 360; return h; }

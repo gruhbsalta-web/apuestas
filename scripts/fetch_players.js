@@ -20,7 +20,7 @@ const path = require('path');
 const { playerLinesFromGame, missingFromGame, coachesFromGame, alineacionFromGame, datosProdeFromGame, normName } = require('./players_lib');
 const { statsFromStatistics } = require('./promiedos_stats');
 const { calibrarApi, fichaHoraArgentina } = require('./promiedos_time');
-const { collectTeams, saveTeams } = require('./teams_lib');
+const { distinguirClubes, collectTeams, saveTeams } = require('./teams_lib');
 
 const SITE = 'https://www.promiedos.com.ar';
 const API = 'https://api.promiedos.com.ar';
@@ -87,7 +87,7 @@ async function getText(url, tries = 3) {
     }
   }
 }
-const getJson = async (url) => JSON.parse(await getText(url));
+const getJson = async (url) => distinguirClubes(JSON.parse(await getText(url)));
 
 // "24-10-2026 19:30" -> "2026-10-24T19:30"
 function parseFechaHora(s) {

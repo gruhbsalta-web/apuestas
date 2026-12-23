@@ -7,6 +7,19 @@ const path = require('path');
 
 const TEAMS_PATH = process.env.TEAMS_OUTPUT || path.join(__dirname, '..', 'data', 'teams.json');
 
+// Promiedos llama "Estudiantes" a dos clubes de la Primera Nacional: se les pone el
+// nombre propio apenas llega el JSON, para que nada más abajo los mezcle.
+const NOMBRE_POR_ID = { hbbg: 'Estudiantes BA', bheaf: 'Estudiantes RC' };
+function distinguirClubes(o) {
+  if (!o || typeof o !== 'object') return o;
+  if (!Array.isArray(o) && o.name === 'Estudiantes' && NOMBRE_POR_ID[o.id]) {
+    o.name = NOMBRE_POR_ID[o.id];
+    if (o.short_name === 'Estudiantes') o.short_name = o.name;
+  }
+  Object.values(o).forEach(distinguirClubes);
+  return o;
+}
+
 function collectTeams(games, acc = {}) {
   (games || []).forEach((g) => (g?.teams || []).forEach((t) => {
     if (!t?.name) return;
@@ -32,4 +45,4 @@ function saveTeams(nuevos) {
   return Object.keys(ordered).length;
 }
 
-module.exports = { collectTeams, saveTeams };
+module.exports = { distinguirClubes, collectTeams, saveTeams };
