@@ -75802,6 +75802,356 @@
       }
     },
     {
+      "id": "promiedos_ehebjeb",
+      "local": "Aston Villa",
+      "visitante": "Leeds United",
+      "fechaHora": "2026-12-26T09:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "aston-villa-vs-leeds-united",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Villa Park",
+        "arbitro": "Robert Jones",
+        "infoDia": "2026-12-24"
+      }
+    },
+    {
+      "id": "promiedos_ehebjdc",
+      "local": "Tottenham",
+      "visitante": "Bournemouth",
+      "fechaHora": "2026-12-26T12:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "tottenham-vs-bournemouth",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "tv": "Disney+ Premium, Disney+ Estándar",
+        "estadio": "Tottenham Hotspur Stadium",
+        "arbitro": "Samuel Barrott",
+        "infoDia": "2026-12-24"
+      }
+    },
+    {
+      "id": "promiedos_ehebjdf",
+      "local": "Ipswich",
+      "visitante": "Brentford",
+      "fechaHora": "2026-12-26T12:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "ipswich-vs-brentford",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "tv": "Disney+ Premium, Disney+ Estándar",
+        "estadio": "Portman Road",
+        "arbitro": "Craig Pawson",
+        "infoDia": "2026-12-24"
+      }
+    },
+    {
+      "id": "promiedos_ehebjdh",
+      "local": "Fulham",
+      "visitante": "Brighton",
+      "fechaHora": "2026-12-26T12:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "fulham-vs-brighton",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Craven Cottage",
+        "arbitro": "Thomas Kirk",
+        "infoDia": "2026-12-24"
+      }
+    },
+    {
+      "id": "promiedos_ehebjdi",
+      "local": "Everton",
+      "visitante": "Sunderland",
+      "fechaHora": "2026-12-26T12:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "everton-vs-sunderland",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Hill Dickinson Stadium",
+        "arbitro": "Tony Harrington",
+        "infoDia": "2026-12-24"
+      }
+    },
+    {
+      "id": "promiedos_ehebjdg",
+      "local": "Hull City",
+      "visitante": "Liverpool",
+      "fechaHora": "2026-12-26T14:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "hull-city-vs-liverpool",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "MKM Stadium",
+        "arbitro": "Darren England",
+        "infoDia": "2026-12-24"
+      }
+    },
+    {
+      "id": "promiedos_ehebjdd",
+      "local": "Newcastle United",
+      "visitante": "Manchester City",
+      "fechaHora": "2026-12-26T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "newcastle-united-vs-manchester-city",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "St. James' Park",
+        "arbitro": "Stuart Attwell",
+        "infoDia": "2026-12-24"
+      }
+    },
+    {
       "id": "promiedos_eigjgbg",
       "local": "Inter Milan",
       "visitante": "Lazio",
@@ -75856,10 +76206,10 @@
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-23",
-    "h": "2026-12-23",
-    "bb": "2026-12-23",
-    "bh": "2026-12-23"
+    "fhc": "2026-12-24",
+    "h": "2026-12-24",
+    "bb": "2026-12-24",
+    "bh": "2026-12-24"
   },
   "apuestasCargar": [
     {
