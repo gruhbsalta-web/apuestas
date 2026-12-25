@@ -75848,7 +75848,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Villa Park",
         "arbitro": "Robert Jones",
-        "infoDia": "2026-12-24"
+        "infoDia": "2026-12-25"
       }
     },
     {
@@ -75898,7 +75898,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Tottenham Hotspur Stadium",
         "arbitro": "Samuel Barrott",
-        "infoDia": "2026-12-24"
+        "infoDia": "2026-12-25"
       }
     },
     {
@@ -75948,7 +75948,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Portman Road",
         "arbitro": "Craig Pawson",
-        "infoDia": "2026-12-24"
+        "infoDia": "2026-12-25"
       }
     },
     {
@@ -75998,7 +75998,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Craven Cottage",
         "arbitro": "Thomas Kirk",
-        "infoDia": "2026-12-24"
+        "infoDia": "2026-12-25"
       }
     },
     {
@@ -76048,7 +76048,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Hill Dickinson Stadium",
         "arbitro": "Tony Harrington",
-        "infoDia": "2026-12-24"
+        "infoDia": "2026-12-25"
       }
     },
     {
@@ -76098,7 +76098,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "MKM Stadium",
         "arbitro": "Darren England",
-        "infoDia": "2026-12-24"
+        "infoDia": "2026-12-25"
       }
     },
     {
@@ -76148,7 +76148,157 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "St. James' Park",
         "arbitro": "Stuart Attwell",
-        "infoDia": "2026-12-24"
+        "infoDia": "2026-12-25"
+      }
+    },
+    {
+      "id": "promiedos_ehebjea",
+      "local": "Coventry",
+      "visitante": "Chelsea",
+      "fechaHora": "2026-12-27T11:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "coventry-vs-chelsea",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Coventry Building Society Arena",
+        "arbitro": "Farai Hallam",
+        "infoDia": "2026-12-25"
+      }
+    },
+    {
+      "id": "promiedos_ehebjde",
+      "local": "Manchester United",
+      "visitante": "Nottingham Forest",
+      "fechaHora": "2026-12-27T13:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "manchester-united-vs-nottingham-forest",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Old Trafford",
+        "arbitro": "Andrew Madley",
+        "infoDia": "2026-12-25"
+      }
+    },
+    {
+      "id": "promiedos_ehebjdj",
+      "local": "Crystal Palace",
+      "visitante": "Arsenal",
+      "fechaHora": "2026-12-27T16:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "crystal-palace-vs-arsenal",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Selhurst Park",
+        "arbitro": "P. Tierney",
+        "infoDia": "2026-12-25"
       }
     },
     {
@@ -76206,10 +76356,10 @@
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-24",
-    "h": "2026-12-24",
+    "fhc": "2026-12-25",
+    "h": "2026-12-25",
     "bb": "2026-12-24",
-    "bh": "2026-12-24"
+    "bh": "2026-12-25"
   },
   "apuestasCargar": [
     {
