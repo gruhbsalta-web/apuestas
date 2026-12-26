@@ -75874,15 +75874,15 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "faltas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         }
       },
       "source": {
@@ -75891,15 +75891,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "tottenham-vs-bournemouth",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 17",
         "ganador": null,
+        "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Tottenham Hotspur Stadium",
-        "arbitro": "Samuel Barrott",
-        "infoDia": "2026-12-26"
+        "arbitro": "Samuel Barrott"
       }
     },
     {
@@ -75915,24 +75915,24 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "faltas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 2
         }
       },
       "source": {
@@ -75941,15 +75941,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "ipswich-vs-brentford",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 17",
         "ganador": null,
+        "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Portman Road",
-        "arbitro": "Craig Pawson",
-        "infoDia": "2026-12-26"
+        "arbitro": "Craig Pawson"
       }
     },
     {
@@ -75962,27 +75962,27 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
           "v": 0
         },
         "faltas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         }
       },
       "source": {
@@ -75991,15 +75991,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "fulham-vs-brighton",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 17",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Craven Cottage",
-        "arbitro": "Thomas Kirk",
-        "infoDia": "2026-12-26"
+        "arbitro": "Thomas Kirk"
       }
     },
     {
@@ -76020,19 +76020,19 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "faltas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -76041,15 +76041,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "everton-vs-sunderland",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 17",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Hill Dickinson Stadium",
-        "arbitro": "Tony Harrington",
-        "infoDia": "2026-12-26"
+        "arbitro": "Tony Harrington"
       }
     },
     {
