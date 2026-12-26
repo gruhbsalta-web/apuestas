@@ -75810,7 +75810,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -75822,7 +75822,7 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
@@ -75831,7 +75831,7 @@
         },
         "faltas": {
           "l": 0,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -75842,7 +75842,7 @@
         "gameUrlName": "aston-villa-vs-leeds-united",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "9'",
+        "minuto": "19'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
