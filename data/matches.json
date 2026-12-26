@@ -77128,11 +77128,11 @@
           "v": 0
         },
         "faltas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "tiros": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -77142,15 +77142,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "newcastle-united-vs-manchester-city",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "11'",
         "ronda": "Fecha 17",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "St. James' Park",
-        "arbitro": "Stuart Attwell",
-        "infoDia": "2026-12-26"
+        "arbitro": "Stuart Attwell"
       }
     },
     {
