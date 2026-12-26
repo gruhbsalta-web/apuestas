@@ -76095,15 +76095,35 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "hull-city-vs-liverpool",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "51'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "MKM Stadium",
         "arbitro": "Darren England"
+      },
+      "foto2T": {
+        "minuto": "51'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 7
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 6
+        },
+        "atajadas": {
+          "l": 5,
+          "v": 1
+        },
+        "faltas": {
+          "l": 3,
+          "v": 5
+        }
       }
     },
     {
