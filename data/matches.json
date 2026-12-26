@@ -75866,7 +75866,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 4,
@@ -75874,15 +75874,15 @@
         },
         "tirosArco": {
           "l": 4,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "faltas": {
-          "l": 11,
-          "v": 9
+          "l": 14,
+          "v": 11
         }
       },
       "source": {
@@ -75893,7 +75893,7 @@
         "gameUrlName": "tottenham-vs-bournemouth",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "71'",
+        "minuto": "81'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75902,7 +75902,7 @@
         "arbitro": "Samuel Barrott"
       },
       "foto2T": {
-        "minuto": "71'",
+        "minuto": "81'",
         "enPausa": false,
         "corners": {
           "l": 4,
@@ -75910,15 +75910,15 @@
         },
         "tirosArco": {
           "l": 4,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "faltas": {
-          "l": 11,
-          "v": 9
+          "l": 14,
+          "v": 11
         }
       }
     },
@@ -75952,7 +75952,7 @@
         },
         "faltas": {
           "l": 6,
-          "v": 9
+          "v": 10
         }
       },
       "source": {
@@ -75963,7 +75963,7 @@
         "gameUrlName": "ipswich-vs-brentford",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "70'",
+        "minuto": "80'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75972,7 +75972,7 @@
         "arbitro": "Craig Pawson"
       },
       "foto2T": {
-        "minuto": "70'",
+        "minuto": "80'",
         "enPausa": false,
         "corners": {
           "l": 2,
@@ -75988,7 +75988,7 @@
         },
         "faltas": {
           "l": 6,
-          "v": 9
+          "v": 10
         }
       }
     },
@@ -76006,23 +76006,23 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 10
         },
         "tirosArco": {
           "l": 1,
-          "v": 6
+          "v": 7
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "faltas": {
-          "l": 4,
-          "v": 13
+          "l": 5,
+          "v": 16
         }
       },
       "source": {
@@ -76033,7 +76033,7 @@
         "gameUrlName": "fulham-vs-brighton",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "70'",
+        "minuto": "80'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -76042,23 +76042,23 @@
         "arbitro": "Thomas Kirk"
       },
       "foto2T": {
-        "minuto": "70'",
+        "minuto": "80'",
         "enPausa": false,
         "corners": {
-          "l": 2,
+          "l": 3,
           "v": 10
         },
         "tirosArco": {
           "l": 1,
-          "v": 6
+          "v": 7
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "faltas": {
-          "l": 4,
-          "v": 13
+          "l": 5,
+          "v": 16
         }
       }
     },
@@ -76072,19 +76072,19 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 2,
           "v": 2
         },
         "corners": {
-          "l": 10,
-          "v": 1
+          "l": 11,
+          "v": 2
         },
         "tirosArco": {
           "l": 2,
-          "v": 4
+          "v": 5
         },
         "atajadas": {
           "l": 3,
@@ -76103,7 +76103,7 @@
         "gameUrlName": "everton-vs-sunderland",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "69'",
+        "minuto": "79'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -76112,15 +76112,15 @@
         "arbitro": "Tony Harrington"
       },
       "foto2T": {
-        "minuto": "69'",
+        "minuto": "79'",
         "enPausa": false,
         "corners": {
-          "l": 10,
-          "v": 1
+          "l": 11,
+          "v": 2
         },
         "tirosArco": {
           "l": 2,
-          "v": 4
+          "v": 5
         },
         "atajadas": {
           "l": 3,
