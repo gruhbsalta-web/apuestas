@@ -76069,12 +76069,12 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
           "l": 1,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
           "l": 1,
@@ -76085,8 +76085,8 @@
           "v": 1
         },
         "faltas": {
-          "l": 1,
-          "v": 4
+          "l": 2,
+          "v": 5
         }
       },
       "source": {
@@ -76097,7 +76097,7 @@
         "gameUrlName": "hull-city-vs-liverpool",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "29'",
+        "minuto": "38'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
