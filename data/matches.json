@@ -1022,6 +1022,10 @@
         "faltas": {
           "l": 10,
           "v": 7
+        },
+        "tiros": {
+          "l": 7,
+          "v": 18
         }
       },
       "source": {
@@ -1071,6 +1075,10 @@
         "faltas": {
           "l": 7,
           "v": 14
+        },
+        "tiros": {
+          "l": 10,
+          "v": 5
         }
       },
       "source": {
@@ -1120,6 +1128,10 @@
         "faltas": {
           "l": 6,
           "v": 14
+        },
+        "tiros": {
+          "l": 17,
+          "v": 16
         }
       },
       "source": {
@@ -1168,6 +1180,10 @@
         "faltas": {
           "l": 14,
           "v": 16
+        },
+        "tiros": {
+          "l": 9,
+          "v": 13
         }
       },
       "source": {
@@ -1216,6 +1232,10 @@
         "faltas": {
           "l": 13,
           "v": 7
+        },
+        "tiros": {
+          "l": 11,
+          "v": 25
         }
       },
       "source": {
@@ -1266,6 +1286,10 @@
         "faltas": {
           "l": 12,
           "v": 10
+        },
+        "tiros": {
+          "l": 12,
+          "v": 18
         }
       },
       "source": {
@@ -1314,6 +1338,10 @@
         "faltas": {
           "l": 9,
           "v": 15
+        },
+        "tiros": {
+          "l": 20,
+          "v": 8
         }
       },
       "source": {
@@ -1362,6 +1390,10 @@
         "faltas": {
           "l": 11,
           "v": 10
+        },
+        "tiros": {
+          "l": 17,
+          "v": 12
         }
       },
       "source": {
@@ -1410,6 +1442,10 @@
         "faltas": {
           "l": 13,
           "v": 13
+        },
+        "tiros": {
+          "l": 6,
+          "v": 10
         }
       },
       "source": {
@@ -1458,6 +1494,10 @@
         "faltas": {
           "l": 8,
           "v": 11
+        },
+        "tiros": {
+          "l": 13,
+          "v": 14
         }
       },
       "source": {
@@ -1506,6 +1546,10 @@
         "faltas": {
           "l": 13,
           "v": 12
+        },
+        "tiros": {
+          "l": 4,
+          "v": 17
         }
       },
       "source": {
@@ -1554,6 +1598,10 @@
         "faltas": {
           "l": 11,
           "v": 20
+        },
+        "tiros": {
+          "l": 15,
+          "v": 11
         }
       },
       "source": {
@@ -1604,6 +1652,10 @@
         "faltas": {
           "l": 8,
           "v": 14
+        },
+        "tiros": {
+          "l": 17,
+          "v": 7
         }
       },
       "source": {
@@ -1652,6 +1704,10 @@
         "faltas": {
           "l": 16,
           "v": 10
+        },
+        "tiros": {
+          "l": 15,
+          "v": 14
         }
       },
       "source": {
@@ -1698,6 +1754,10 @@
         },
         "faltas": {
           "l": 13,
+          "v": 9
+        },
+        "tiros": {
+          "l": 17,
           "v": 9
         }
       },
@@ -1749,6 +1809,10 @@
         "faltas": {
           "l": 18,
           "v": 10
+        },
+        "tiros": {
+          "l": 12,
+          "v": 13
         }
       },
       "source": {
@@ -1799,6 +1863,10 @@
         "faltas": {
           "l": 11,
           "v": 8
+        },
+        "tiros": {
+          "l": 14,
+          "v": 15
         }
       },
       "source": {
@@ -8105,6 +8173,10 @@
         "faltas": {
           "l": 15,
           "v": 14
+        },
+        "tiros": {
+          "l": 12,
+          "v": 13
         }
       },
       "source": {
@@ -8151,6 +8223,10 @@
         "faltas": {
           "l": 10,
           "v": 13
+        },
+        "tiros": {
+          "l": 13,
+          "v": 12
         }
       },
       "source": {
@@ -8197,6 +8273,10 @@
         "faltas": {
           "l": 9,
           "v": 15
+        },
+        "tiros": {
+          "l": 15,
+          "v": 8
         }
       },
       "source": {
@@ -8243,6 +8323,10 @@
         "faltas": {
           "l": 6,
           "v": 13
+        },
+        "tiros": {
+          "l": 22,
+          "v": 8
         }
       },
       "source": {
@@ -8289,6 +8373,10 @@
         "faltas": {
           "l": 10,
           "v": 12
+        },
+        "tiros": {
+          "l": 18,
+          "v": 9
         }
       },
       "source": {
@@ -8335,6 +8423,10 @@
         "faltas": {
           "l": 7,
           "v": 9
+        },
+        "tiros": {
+          "l": 8,
+          "v": 19
         }
       },
       "source": {
@@ -8381,6 +8473,10 @@
         "faltas": {
           "l": 12,
           "v": 15
+        },
+        "tiros": {
+          "l": 16,
+          "v": 10
         }
       },
       "source": {
@@ -8427,6 +8523,10 @@
         "faltas": {
           "l": 11,
           "v": 12
+        },
+        "tiros": {
+          "l": 21,
+          "v": 5
         }
       },
       "source": {
@@ -8473,6 +8573,10 @@
         "faltas": {
           "l": 18,
           "v": 13
+        },
+        "tiros": {
+          "l": 8,
+          "v": 18
         }
       },
       "source": {
@@ -8519,6 +8623,10 @@
         "faltas": {
           "l": 14,
           "v": 12
+        },
+        "tiros": {
+          "l": 11,
+          "v": 17
         }
       },
       "source": {
@@ -8565,6 +8673,10 @@
         "faltas": {
           "l": 8,
           "v": 21
+        },
+        "tiros": {
+          "l": 15,
+          "v": 4
         }
       },
       "source": {
@@ -8611,6 +8723,10 @@
         "faltas": {
           "l": 15,
           "v": 13
+        },
+        "tiros": {
+          "l": 23,
+          "v": 12
         }
       },
       "source": {
@@ -8657,6 +8773,10 @@
         "faltas": {
           "l": 13,
           "v": 15
+        },
+        "tiros": {
+          "l": 5,
+          "v": 9
         }
       },
       "source": {
@@ -8702,6 +8822,10 @@
         },
         "faltas": {
           "l": 15,
+          "v": 14
+        },
+        "tiros": {
+          "l": 16,
           "v": 14
         }
       },
@@ -8749,6 +8873,10 @@
         "faltas": {
           "l": 20,
           "v": 8
+        },
+        "tiros": {
+          "l": 6,
+          "v": 13
         }
       },
       "source": {
@@ -8795,6 +8923,10 @@
         "faltas": {
           "l": 11,
           "v": 10
+        },
+        "tiros": {
+          "l": 17,
+          "v": 13
         }
       },
       "source": {
@@ -8841,6 +8973,10 @@
         "faltas": {
           "l": 11,
           "v": 14
+        },
+        "tiros": {
+          "l": 13,
+          "v": 13
         }
       },
       "source": {
@@ -8887,6 +9023,10 @@
         "faltas": {
           "l": 12,
           "v": 20
+        },
+        "tiros": {
+          "l": 13,
+          "v": 5
         }
       },
       "source": {
@@ -8933,6 +9073,10 @@
         "faltas": {
           "l": 7,
           "v": 5
+        },
+        "tiros": {
+          "l": 17,
+          "v": 12
         }
       },
       "source": {
@@ -8979,6 +9123,10 @@
         "faltas": {
           "l": 12,
           "v": 17
+        },
+        "tiros": {
+          "l": 10,
+          "v": 9
         }
       },
       "source": {
@@ -9025,6 +9173,10 @@
         "faltas": {
           "l": 13,
           "v": 12
+        },
+        "tiros": {
+          "l": 12,
+          "v": 18
         }
       },
       "source": {
@@ -9071,6 +9223,10 @@
         "faltas": {
           "l": 11,
           "v": 11
+        },
+        "tiros": {
+          "l": 14,
+          "v": 10
         }
       },
       "source": {
@@ -9117,6 +9273,10 @@
         "faltas": {
           "l": 18,
           "v": 12
+        },
+        "tiros": {
+          "l": 16,
+          "v": 15
         }
       },
       "source": {
@@ -9163,6 +9323,10 @@
         "faltas": {
           "l": 12,
           "v": 8
+        },
+        "tiros": {
+          "l": 19,
+          "v": 12
         }
       },
       "source": {
@@ -9209,6 +9373,10 @@
         "faltas": {
           "l": 10,
           "v": 6
+        },
+        "tiros": {
+          "l": 18,
+          "v": 11
         }
       },
       "source": {
@@ -9255,6 +9423,10 @@
         "faltas": {
           "l": 12,
           "v": 7
+        },
+        "tiros": {
+          "l": 13,
+          "v": 2
         }
       },
       "source": {
@@ -9301,6 +9473,10 @@
         "faltas": {
           "l": 10,
           "v": 13
+        },
+        "tiros": {
+          "l": 8,
+          "v": 7
         }
       },
       "source": {
@@ -9347,6 +9523,10 @@
         "faltas": {
           "l": 16,
           "v": 11
+        },
+        "tiros": {
+          "l": 12,
+          "v": 8
         }
       },
       "source": {
@@ -9393,6 +9573,10 @@
         "faltas": {
           "l": 6,
           "v": 19
+        },
+        "tiros": {
+          "l": 18,
+          "v": 15
         }
       },
       "source": {
@@ -9439,6 +9623,10 @@
         "faltas": {
           "l": 6,
           "v": 7
+        },
+        "tiros": {
+          "l": 11,
+          "v": 10
         }
       },
       "source": {
@@ -9484,6 +9672,10 @@
         },
         "faltas": {
           "l": 19,
+          "v": 14
+        },
+        "tiros": {
+          "l": 8,
           "v": 14
         }
       },
@@ -9531,6 +9723,10 @@
         "faltas": {
           "l": 14,
           "v": 15
+        },
+        "tiros": {
+          "l": 15,
+          "v": 13
         }
       },
       "source": {
@@ -9577,6 +9773,10 @@
         "faltas": {
           "l": 10,
           "v": 7
+        },
+        "tiros": {
+          "l": 10,
+          "v": 9
         }
       },
       "source": {
@@ -9623,6 +9823,10 @@
         "faltas": {
           "l": 14,
           "v": 9
+        },
+        "tiros": {
+          "l": 15,
+          "v": 20
         }
       },
       "source": {
@@ -9669,6 +9873,10 @@
         "faltas": {
           "l": 15,
           "v": 9
+        },
+        "tiros": {
+          "l": 11,
+          "v": 12
         }
       },
       "source": {
@@ -9714,6 +9922,10 @@
         },
         "faltas": {
           "l": 10,
+          "v": 11
+        },
+        "tiros": {
+          "l": 18,
           "v": 11
         }
       },
@@ -9761,6 +9973,10 @@
         "faltas": {
           "l": 15,
           "v": 15
+        },
+        "tiros": {
+          "l": 12,
+          "v": 10
         }
       },
       "source": {
@@ -9807,6 +10023,10 @@
         "faltas": {
           "l": 12,
           "v": 11
+        },
+        "tiros": {
+          "l": 9,
+          "v": 15
         }
       },
       "source": {
@@ -9853,6 +10073,10 @@
         "faltas": {
           "l": 15,
           "v": 15
+        },
+        "tiros": {
+          "l": 25,
+          "v": 12
         }
       },
       "source": {
@@ -9898,6 +10122,10 @@
         "faltas": {
           "l": 5,
           "v": 16
+        },
+        "tiros": {
+          "l": 15,
+          "v": 19
         }
       },
       "source": {
@@ -9944,6 +10172,10 @@
         "faltas": {
           "l": 16,
           "v": 7
+        },
+        "tiros": {
+          "l": 9,
+          "v": 19
         }
       },
       "source": {
@@ -9990,6 +10222,10 @@
         "faltas": {
           "l": 14,
           "v": 15
+        },
+        "tiros": {
+          "l": 23,
+          "v": 8
         }
       },
       "source": {
@@ -10036,6 +10272,10 @@
         "faltas": {
           "l": 17,
           "v": 13
+        },
+        "tiros": {
+          "l": 12,
+          "v": 11
         }
       },
       "source": {
@@ -10082,6 +10322,10 @@
         "faltas": {
           "l": 4,
           "v": 12
+        },
+        "tiros": {
+          "l": 16,
+          "v": 16
         }
       },
       "source": {
@@ -10128,6 +10372,10 @@
         "faltas": {
           "l": 16,
           "v": 10
+        },
+        "tiros": {
+          "l": 14,
+          "v": 15
         }
       },
       "source": {
@@ -10174,6 +10422,10 @@
         "faltas": {
           "l": 4,
           "v": 13
+        },
+        "tiros": {
+          "l": 24,
+          "v": 10
         }
       },
       "source": {
@@ -10220,6 +10472,10 @@
         "faltas": {
           "l": 10,
           "v": 11
+        },
+        "tiros": {
+          "l": 18,
+          "v": 6
         }
       },
       "source": {
@@ -10265,6 +10521,10 @@
         },
         "faltas": {
           "l": 13,
+          "v": 11
+        },
+        "tiros": {
+          "l": 12,
           "v": 11
         }
       },
@@ -10312,6 +10572,10 @@
         "faltas": {
           "l": 15,
           "v": 13
+        },
+        "tiros": {
+          "l": 10,
+          "v": 9
         }
       },
       "source": {
@@ -10358,6 +10622,10 @@
         "faltas": {
           "l": 9,
           "v": 17
+        },
+        "tiros": {
+          "l": 5,
+          "v": 9
         }
       },
       "source": {
@@ -10404,6 +10672,10 @@
         "faltas": {
           "l": 12,
           "v": 10
+        },
+        "tiros": {
+          "l": 30,
+          "v": 8
         }
       },
       "source": {
@@ -10450,6 +10722,10 @@
         "faltas": {
           "l": 12,
           "v": 17
+        },
+        "tiros": {
+          "l": 19,
+          "v": 8
         }
       },
       "source": {
@@ -10496,6 +10772,10 @@
         "faltas": {
           "l": 17,
           "v": 12
+        },
+        "tiros": {
+          "l": 15,
+          "v": 5
         }
       },
       "source": {
@@ -10542,6 +10822,10 @@
         "faltas": {
           "l": 10,
           "v": 21
+        },
+        "tiros": {
+          "l": 8,
+          "v": 14
         }
       },
       "source": {
@@ -10588,6 +10872,10 @@
         "faltas": {
           "l": 7,
           "v": 18
+        },
+        "tiros": {
+          "l": 16,
+          "v": 13
         }
       },
       "source": {
@@ -10633,6 +10921,10 @@
         },
         "faltas": {
           "l": 14,
+          "v": 10
+        },
+        "tiros": {
+          "l": 16,
           "v": 10
         }
       },
@@ -10680,6 +10972,10 @@
         "faltas": {
           "l": 14,
           "v": 10
+        },
+        "tiros": {
+          "l": 23,
+          "v": 16
         }
       },
       "source": {
@@ -10726,6 +11022,10 @@
         "faltas": {
           "l": 15,
           "v": 11
+        },
+        "tiros": {
+          "l": 18,
+          "v": 14
         }
       },
       "source": {
@@ -10772,6 +11072,10 @@
         "faltas": {
           "l": 16,
           "v": 6
+        },
+        "tiros": {
+          "l": 26,
+          "v": 10
         }
       },
       "source": {
@@ -10818,6 +11122,10 @@
         "faltas": {
           "l": 4,
           "v": 9
+        },
+        "tiros": {
+          "l": 18,
+          "v": 23
         }
       },
       "source": {
@@ -10864,6 +11172,10 @@
         "faltas": {
           "l": 9,
           "v": 11
+        },
+        "tiros": {
+          "l": 23,
+          "v": 6
         }
       },
       "source": {
@@ -10910,6 +11222,10 @@
         "faltas": {
           "l": 12,
           "v": 9
+        },
+        "tiros": {
+          "l": 22,
+          "v": 13
         }
       },
       "source": {
@@ -10956,6 +11272,10 @@
         "faltas": {
           "l": 8,
           "v": 22
+        },
+        "tiros": {
+          "l": 14,
+          "v": 6
         }
       },
       "source": {
@@ -11002,6 +11322,10 @@
         "faltas": {
           "l": 14,
           "v": 15
+        },
+        "tiros": {
+          "l": 22,
+          "v": 8
         }
       },
       "source": {
@@ -11048,6 +11372,10 @@
         "faltas": {
           "l": 7,
           "v": 12
+        },
+        "tiros": {
+          "l": 10,
+          "v": 9
         }
       },
       "source": {
@@ -11094,6 +11422,10 @@
         "faltas": {
           "l": 12,
           "v": 16
+        },
+        "tiros": {
+          "l": 9,
+          "v": 11
         }
       },
       "source": {
@@ -11139,6 +11471,10 @@
         },
         "faltas": {
           "l": 11,
+          "v": 14
+        },
+        "tiros": {
+          "l": 13,
           "v": 14
         }
       },
@@ -11186,6 +11522,10 @@
         "faltas": {
           "l": 14,
           "v": 16
+        },
+        "tiros": {
+          "l": 18,
+          "v": 10
         }
       },
       "source": {
@@ -11232,6 +11572,10 @@
         "faltas": {
           "l": 15,
           "v": 15
+        },
+        "tiros": {
+          "l": 8,
+          "v": 9
         }
       },
       "source": {
@@ -11277,6 +11621,10 @@
         },
         "faltas": {
           "l": 10,
+          "v": 7
+        },
+        "tiros": {
+          "l": 16,
           "v": 7
         }
       },
@@ -11324,6 +11672,10 @@
         "faltas": {
           "l": 13,
           "v": 10
+        },
+        "tiros": {
+          "l": 7,
+          "v": 13
         }
       },
       "source": {
@@ -11370,6 +11722,10 @@
         "faltas": {
           "l": 12,
           "v": 15
+        },
+        "tiros": {
+          "l": 12,
+          "v": 9
         }
       },
       "source": {
@@ -11416,6 +11772,10 @@
         "faltas": {
           "l": 18,
           "v": 11
+        },
+        "tiros": {
+          "l": 21,
+          "v": 14
         }
       },
       "source": {
@@ -11462,6 +11822,10 @@
         "faltas": {
           "l": 15,
           "v": 19
+        },
+        "tiros": {
+          "l": 10,
+          "v": 20
         }
       },
       "source": {
@@ -11508,6 +11872,10 @@
         "faltas": {
           "l": 14,
           "v": 8
+        },
+        "tiros": {
+          "l": 18,
+          "v": 15
         }
       },
       "source": {
@@ -11554,6 +11922,10 @@
         "faltas": {
           "l": 6,
           "v": 9
+        },
+        "tiros": {
+          "l": 13,
+          "v": 18
         }
       },
       "source": {
@@ -17672,7 +18044,11 @@
           "l": 3,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -17716,7 +18092,11 @@
           "l": 1,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 4,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -17760,7 +18140,11 @@
           "l": 0,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -17804,7 +18188,11 @@
           "l": 7,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 18
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -17848,7 +18236,11 @@
           "l": 6,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 4,
+          "v": 12
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -17892,7 +18284,11 @@
           "l": 2,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -17936,7 +18332,11 @@
           "l": 0,
           "v": 8
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 17,
+          "v": 3
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -17980,7 +18380,11 @@
           "l": 2,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -18024,7 +18428,11 @@
           "l": 7,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 17
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -18068,7 +18476,11 @@
           "l": 0,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 15,
+          "v": 1
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -18112,7 +18524,11 @@
           "l": 3,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -18156,7 +18572,11 @@
           "l": 1,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -18200,7 +18620,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 3,
+          "v": 2
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -18244,7 +18668,11 @@
           "l": 5,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 12
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -18288,7 +18716,11 @@
           "l": 0,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 13,
+          "v": 2
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -18332,7 +18764,11 @@
           "l": 3,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 14,
+          "v": 11
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -18376,7 +18812,11 @@
           "l": 3,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 8
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -18420,7 +18860,11 @@
           "l": 1,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 2
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24052,7 +24496,11 @@
           "l": 3,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 14
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24096,7 +24544,11 @@
           "l": 2,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24183,7 +24635,11 @@
           "l": 1,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24227,7 +24683,11 @@
           "l": 3,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24271,7 +24731,11 @@
           "l": 3,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24315,7 +24779,11 @@
           "l": 6,
           "v": 8
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 14,
+          "v": 15
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24359,7 +24827,11 @@
           "l": 2,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24403,7 +24875,11 @@
           "l": 0,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 5,
+          "v": 0
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24447,7 +24923,11 @@
           "l": 2,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 25,
+          "v": 8
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24491,7 +24971,11 @@
           "l": 9,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 21
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24535,7 +25019,11 @@
           "l": 5,
           "v": 8
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 16,
+          "v": 10
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24579,7 +25067,11 @@
           "l": 3,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24623,7 +25115,11 @@
           "l": 2,
           "v": 7
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 17,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24667,7 +25163,11 @@
           "l": 4,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 15,
+          "v": 11
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24711,7 +25211,11 @@
           "l": 1,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 2
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24755,7 +25259,11 @@
           "l": 5,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 13,
+          "v": 14
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24799,7 +25307,11 @@
           "l": 3,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 4,
+          "v": 10
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24843,7 +25355,11 @@
           "l": 3,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 14,
+          "v": 8
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24887,7 +25403,11 @@
           "l": 4,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 12
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24931,7 +25451,11 @@
           "l": 4,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 5,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -24975,7 +25499,11 @@
           "l": 6,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 22,
+          "v": 14
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25019,7 +25547,11 @@
           "l": 7,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 14,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25063,7 +25595,11 @@
           "l": 8,
           "v": 7
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 13
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25107,7 +25643,11 @@
           "l": 6,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25151,7 +25691,11 @@
           "l": 4,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 10
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25195,7 +25739,11 @@
           "l": 1,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25239,7 +25787,11 @@
           "l": 3,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 8
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25283,7 +25835,11 @@
           "l": 3,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 14,
+          "v": 12
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25327,7 +25883,11 @@
           "l": 8,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 13
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25371,7 +25931,11 @@
           "l": 6,
           "v": 7
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 19,
+          "v": 16
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25415,7 +25979,11 @@
           "l": 5,
           "v": 8
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 14,
+          "v": 10
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25459,7 +26027,11 @@
           "l": 5,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25503,7 +26075,11 @@
           "l": 3,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 20,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25547,7 +26123,11 @@
           "l": 5,
           "v": 9
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 18,
+          "v": 8
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25591,7 +26171,11 @@
           "l": 3,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25635,7 +26219,11 @@
           "l": 4,
           "v": 8
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25679,7 +26267,11 @@
           "l": 1,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25723,7 +26315,11 @@
           "l": 2,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 0,
+          "v": 3
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25767,7 +26363,11 @@
           "l": 4,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25811,7 +26411,11 @@
           "l": 3,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25855,7 +26459,11 @@
           "l": 1,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 13,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25899,7 +26507,11 @@
           "l": 3,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25943,7 +26555,11 @@
           "l": 2,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -25987,7 +26603,11 @@
           "l": 8,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 12
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26031,7 +26651,11 @@
           "l": 2,
           "v": 8
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 16,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26075,7 +26699,11 @@
           "l": 2,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26119,7 +26747,11 @@
           "l": 8,
           "v": 12
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 19,
+          "v": 13
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26163,7 +26795,11 @@
           "l": 5,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26207,7 +26843,11 @@
           "l": 3,
           "v": 7
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 14,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26251,7 +26891,11 @@
           "l": 1,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26295,7 +26939,11 @@
           "l": 4,
           "v": 9
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 15,
+          "v": 11
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26339,7 +26987,11 @@
           "l": 3,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26383,7 +27035,11 @@
           "l": 2,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26427,7 +27083,11 @@
           "l": 3,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26471,7 +27131,11 @@
           "l": 1,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 0,
+          "v": 2
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26515,7 +27179,11 @@
           "l": 1,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 13,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26559,7 +27227,11 @@
           "l": 5,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 10
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26603,7 +27275,11 @@
           "l": 7,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 16
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26647,7 +27323,11 @@
           "l": 5,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26691,7 +27371,11 @@
           "l": 2,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 5,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26735,7 +27419,11 @@
           "l": 1,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26779,7 +27467,11 @@
           "l": 2,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 17,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26823,7 +27515,11 @@
           "l": 2,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 16,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26867,7 +27563,11 @@
           "l": 0,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 1
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26911,7 +27611,11 @@
           "l": 4,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 11
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26955,7 +27659,11 @@
           "l": 3,
           "v": 9
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 17,
+          "v": 14
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -26999,7 +27707,11 @@
           "l": 5,
           "v": 7
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 8
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27043,7 +27755,11 @@
           "l": 4,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27087,7 +27803,11 @@
           "l": 1,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 3
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27131,7 +27851,11 @@
           "l": 2,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 3
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27175,7 +27899,11 @@
           "l": 1,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27219,7 +27947,11 @@
           "l": 3,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 3
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27263,7 +27995,11 @@
           "l": 0,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 1
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27307,7 +28043,11 @@
           "l": 0,
           "v": 8
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 16,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27351,7 +28091,11 @@
           "l": 2,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27395,7 +28139,11 @@
           "l": 1,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 16,
+          "v": 13
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27439,7 +28187,11 @@
           "l": 4,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 8
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27483,7 +28235,11 @@
           "l": 1,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 4,
+          "v": 0
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27527,7 +28283,11 @@
           "l": 1,
           "v": 8
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 15,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27571,7 +28331,11 @@
           "l": 3,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27615,7 +28379,11 @@
           "l": 4,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 8
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27659,7 +28427,11 @@
           "l": 3,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27703,7 +28475,11 @@
           "l": 2,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27747,7 +28523,11 @@
           "l": 3,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27791,7 +28571,11 @@
           "l": 2,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 2,
+          "v": 8
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27835,7 +28619,11 @@
           "l": 2,
           "v": 8
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 13,
+          "v": 8
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27879,7 +28667,11 @@
           "l": 2,
           "v": 7
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 14,
+          "v": 10
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27923,7 +28715,11 @@
           "l": 3,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 14,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -27967,7 +28763,11 @@
           "l": 0,
           "v": 8
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 14,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28011,7 +28811,11 @@
           "l": 3,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 15,
+          "v": 10
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28055,7 +28859,11 @@
           "l": 1,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28099,7 +28907,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 3
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28143,7 +28955,11 @@
           "l": 6,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 15
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28187,7 +29003,11 @@
           "l": 9,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 12
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28231,7 +29051,11 @@
           "l": 4,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 11
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28275,7 +29099,11 @@
           "l": 0,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28319,7 +29147,11 @@
           "l": 2,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28363,7 +29195,11 @@
           "l": 4,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 3,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28407,7 +29243,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 4,
+          "v": 2
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28451,7 +29291,11 @@
           "l": 8,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 14,
+          "v": 23
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28495,7 +29339,11 @@
           "l": 3,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28539,7 +29387,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 1,
+          "v": 1
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28583,7 +29435,11 @@
           "l": 0,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 2
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28627,7 +29483,11 @@
           "l": 0,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 3
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28671,7 +29531,11 @@
           "l": 4,
           "v": 7
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28763,7 +29627,11 @@
           "l": 2,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28807,7 +29675,11 @@
           "l": 3,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 11
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28851,7 +29723,11 @@
           "l": 4,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 11
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28895,7 +29771,11 @@
           "l": 2,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28939,7 +29819,11 @@
           "l": 4,
           "v": 7
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 11
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -28983,7 +29867,11 @@
           "l": 4,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29027,7 +29915,11 @@
           "l": 2,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29071,7 +29963,11 @@
           "l": 1,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29115,7 +30011,11 @@
           "l": 0,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 4,
+          "v": 1
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29159,7 +30059,11 @@
           "l": 5,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 10
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29203,7 +30107,11 @@
           "l": 6,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 11
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29247,7 +30155,11 @@
           "l": 2,
           "v": 8
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 14,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29291,7 +30203,11 @@
           "l": 4,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 10
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29335,7 +30251,11 @@
           "l": 0,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 2
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29379,7 +30299,11 @@
           "l": 8,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 11
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29423,7 +30347,11 @@
           "l": 1,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 15,
+          "v": 3
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29467,7 +30395,11 @@
           "l": 3,
           "v": 8
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 16,
+          "v": 8
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29511,7 +30443,11 @@
           "l": 3,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 2,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29555,7 +30491,11 @@
           "l": 4,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 8
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29599,7 +30539,11 @@
           "l": 2,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29643,7 +30587,11 @@
           "l": 2,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 4,
+          "v": 3
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29687,7 +30635,11 @@
           "l": 2,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29731,7 +30683,11 @@
           "l": 1,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29775,7 +30731,11 @@
           "l": 4,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29819,7 +30779,11 @@
           "l": 4,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 15
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29863,7 +30827,11 @@
           "l": 2,
           "v": 8
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 15,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29907,7 +30875,11 @@
           "l": 0,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 2
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29951,7 +30923,11 @@
           "l": 6,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 16
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -29995,7 +30971,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 2,
+          "v": 1
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30039,7 +31019,11 @@
           "l": 3,
           "v": 9
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 15,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30083,7 +31067,11 @@
           "l": 2,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 8
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30127,7 +31115,11 @@
           "l": 3,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30171,7 +31163,11 @@
           "l": 3,
           "v": 7
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 14,
+          "v": 8
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30215,7 +31211,11 @@
           "l": 2,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 3
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30259,7 +31259,11 @@
           "l": 2,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 3
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30303,7 +31307,11 @@
           "l": 4,
           "v": 7
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 13,
+          "v": 11
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30347,7 +31355,11 @@
           "l": 4,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 19,
+          "v": 15
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30391,7 +31403,11 @@
           "l": 1,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30435,7 +31451,11 @@
           "l": 4,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 15,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30479,7 +31499,11 @@
           "l": 4,
           "v": 7
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 15,
+          "v": 14
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30523,7 +31547,11 @@
           "l": 3,
           "v": 7
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30567,7 +31595,11 @@
           "l": 0,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 1
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30611,7 +31643,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 1,
+          "v": 0
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30655,7 +31691,11 @@
           "l": 9,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 14
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30699,7 +31739,11 @@
           "l": 2,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 10
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30743,7 +31787,11 @@
           "l": 2,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 13,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30787,7 +31835,11 @@
           "l": 2,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 15,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30831,7 +31883,11 @@
           "l": 4,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 14
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30875,7 +31931,11 @@
           "l": 6,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30919,7 +31979,11 @@
           "l": 0,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 1
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -30963,7 +32027,11 @@
           "l": 5,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -31007,7 +32075,11 @@
           "l": 0,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -31051,7 +32123,11 @@
           "l": 3,
           "v": 7
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 21,
+          "v": 8
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -31095,7 +32171,11 @@
           "l": 2,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -31139,7 +32219,11 @@
           "l": 0,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 1,
+          "v": 0
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -31183,7 +32267,11 @@
           "l": 1,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -31227,7 +32315,11 @@
           "l": 1,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 10
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -31271,7 +32363,11 @@
           "l": 2,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -31315,7 +32411,11 @@
           "l": 4,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -31359,7 +32459,11 @@
           "l": 1,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 5,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -31403,7 +32507,11 @@
           "l": 0,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 3
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -31447,7 +32555,11 @@
           "l": 1,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -31491,7 +32603,11 @@
           "l": 0,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 14,
+          "v": 2
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -31535,7 +32651,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 3,
+          "v": 1
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -31963,7 +33083,11 @@
           "l": 1,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32007,7 +33131,11 @@
           "l": 0,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 1
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32051,7 +33179,11 @@
           "l": 1,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 3
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32095,7 +33227,11 @@
           "l": 6,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32139,7 +33275,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 1
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32183,7 +33323,11 @@
           "l": 0,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 1
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32227,7 +33371,11 @@
           "l": 5,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32271,7 +33419,11 @@
           "l": 6,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 16,
+          "v": 11
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32315,7 +33467,11 @@
           "l": 2,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32359,7 +33515,11 @@
           "l": 3,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 16,
+          "v": 10
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32403,7 +33563,11 @@
           "l": 1,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 13,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32447,7 +33611,11 @@
           "l": 1,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32491,7 +33659,11 @@
           "l": 3,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 11
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32535,7 +33707,11 @@
           "l": 1,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 3
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32579,7 +33755,11 @@
           "l": 5,
           "v": 8
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 16,
+          "v": 13
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32623,7 +33803,11 @@
           "l": 2,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 3
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32667,7 +33851,11 @@
           "l": 6,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 10
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32711,7 +33899,11 @@
           "l": 5,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 10
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32755,7 +33947,11 @@
           "l": 7,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 13
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32799,7 +33995,11 @@
           "l": 2,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32843,7 +34043,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 5,
+          "v": 3
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32887,7 +34091,11 @@
           "l": 1,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 2,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32931,7 +34139,11 @@
           "l": 1,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -32975,7 +34187,11 @@
           "l": 3,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 12
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33019,7 +34235,11 @@
           "l": 9,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 22
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33063,7 +34283,11 @@
           "l": 3,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 15,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33107,7 +34331,11 @@
           "l": 3,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33151,7 +34379,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 4,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33195,7 +34427,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 1,
+          "v": 0
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33239,7 +34475,11 @@
           "l": 0,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 1
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33283,7 +34523,11 @@
           "l": 5,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 14,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33327,7 +34571,11 @@
           "l": 5,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 9
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33370,7 +34618,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 0
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33414,7 +34666,11 @@
           "l": 0,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 15,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33458,7 +34714,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33502,7 +34762,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 1,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33545,7 +34809,11 @@
           "l": 2,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33589,7 +34857,11 @@
           "l": 0,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 1
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33633,7 +34905,11 @@
           "l": 1,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 14,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33677,7 +34953,11 @@
           "l": 2,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 16,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33721,7 +35001,11 @@
           "l": 1,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 3
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33765,7 +35049,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33809,7 +35097,11 @@
           "l": 2,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 15,
+          "v": 10
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33853,7 +35145,11 @@
           "l": 1,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 5
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33896,7 +35192,11 @@
           "l": 2,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 6,
+          "v": 10
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33940,7 +35240,11 @@
           "l": 2,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -33984,7 +35288,11 @@
           "l": 3,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34028,7 +35336,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 2,
+          "v": 2
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34072,7 +35384,11 @@
           "l": 2,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 8
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34116,7 +35432,11 @@
           "l": 3,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 13,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34160,7 +35480,11 @@
           "l": 2,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34203,7 +35527,11 @@
           "l": 2,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34247,7 +35575,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34291,7 +35623,11 @@
           "l": 4,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 15
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34335,7 +35671,11 @@
           "l": 2,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 1,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34379,7 +35719,11 @@
           "l": 2,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34423,7 +35767,11 @@
           "l": 4,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 13,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34467,7 +35815,11 @@
           "l": 2,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34510,7 +35862,11 @@
           "l": 2,
           "v": 5
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 17,
+          "v": 11
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34553,7 +35909,11 @@
           "l": 3,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34597,7 +35957,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 4,
+          "v": 2
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34641,7 +36005,11 @@
           "l": 0,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 12,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34685,7 +36053,11 @@
           "l": 4,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 11
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34728,7 +36100,11 @@
           "l": 3,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 13,
+          "v": 4
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34772,7 +36148,11 @@
           "l": 4,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 12
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34816,7 +36196,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 5,
+          "v": 2
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34860,7 +36244,11 @@
           "l": 3,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 10,
+          "v": 10
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34904,7 +36292,11 @@
           "l": 1,
           "v": 3
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 8,
+          "v": 8
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34948,7 +36340,11 @@
           "l": 0,
           "v": 0
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -34991,7 +36387,11 @@
           "l": 2,
           "v": 1
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 7,
+          "v": 11
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -35035,7 +36435,11 @@
           "l": 4,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 11
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -35078,7 +36482,11 @@
           "l": 0,
           "v": 2
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 7
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -35122,7 +36530,11 @@
           "l": 3,
           "v": 4
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 9,
+          "v": 6
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -35166,7 +36578,11 @@
           "l": 4,
           "v": 6
         },
-        "faltas": null
+        "faltas": null,
+        "tiros": {
+          "l": 11,
+          "v": 12
+        }
       },
       "source": {
         "provider": "promiedos",
@@ -55615,6 +57031,10 @@
         "faltas": {
           "l": 16,
           "v": 13
+        },
+        "tiros": {
+          "l": 18,
+          "v": 6
         }
       },
       "source": {
@@ -55663,6 +57083,10 @@
         "faltas": {
           "l": 18,
           "v": 18
+        },
+        "tiros": {
+          "l": 13,
+          "v": 6
         }
       },
       "source": {
@@ -55711,6 +57135,10 @@
         "faltas": {
           "l": 14,
           "v": 14
+        },
+        "tiros": {
+          "l": 17,
+          "v": 12
         }
       },
       "source": {
@@ -55758,6 +57186,10 @@
         "faltas": {
           "l": 17,
           "v": 7
+        },
+        "tiros": {
+          "l": 16,
+          "v": 4
         }
       },
       "source": {
@@ -55805,6 +57237,10 @@
         "faltas": {
           "l": 17,
           "v": 12
+        },
+        "tiros": {
+          "l": 8,
+          "v": 11
         }
       },
       "source": {
@@ -55853,6 +57289,10 @@
         "faltas": {
           "l": 17,
           "v": 11
+        },
+        "tiros": {
+          "l": 15,
+          "v": 5
         }
       },
       "source": {
@@ -56109,6 +57549,10 @@
         "faltas": {
           "l": 14,
           "v": 13
+        },
+        "tiros": {
+          "l": 8,
+          "v": 15
         }
       },
       "source": {
@@ -66450,6 +67894,10 @@
         "faltas": {
           "l": 7,
           "v": 11
+        },
+        "tiros": {
+          "l": 10,
+          "v": 8
         }
       },
       "source": {
@@ -66500,6 +67948,10 @@
         "faltas": {
           "l": 8,
           "v": 10
+        },
+        "tiros": {
+          "l": 13,
+          "v": 9
         }
       },
       "source": {
@@ -66550,6 +68002,10 @@
         "faltas": {
           "l": 8,
           "v": 8
+        },
+        "tiros": {
+          "l": 19,
+          "v": 12
         }
       },
       "source": {
@@ -66600,6 +68056,10 @@
         "faltas": {
           "l": 10,
           "v": 12
+        },
+        "tiros": {
+          "l": 19,
+          "v": 8
         }
       },
       "source": {
@@ -66650,6 +68110,10 @@
         "faltas": {
           "l": 13,
           "v": 11
+        },
+        "tiros": {
+          "l": 19,
+          "v": 7
         }
       },
       "source": {
@@ -66700,6 +68164,10 @@
         "faltas": {
           "l": 6,
           "v": 13
+        },
+        "tiros": {
+          "l": 16,
+          "v": 12
         }
       },
       "source": {
@@ -66750,6 +68218,10 @@
         "faltas": {
           "l": 9,
           "v": 13
+        },
+        "tiros": {
+          "l": 23,
+          "v": 5
         }
       },
       "source": {
@@ -66800,6 +68272,10 @@
         "faltas": {
           "l": 12,
           "v": 16
+        },
+        "tiros": {
+          "l": 20,
+          "v": 12
         }
       },
       "source": {
@@ -66850,6 +68326,10 @@
         "faltas": {
           "l": 14,
           "v": 11
+        },
+        "tiros": {
+          "l": 11,
+          "v": 16
         }
       },
       "source": {
@@ -66900,6 +68380,10 @@
         "faltas": {
           "l": 10,
           "v": 12
+        },
+        "tiros": {
+          "l": 13,
+          "v": 10
         }
       },
       "source": {
@@ -66950,6 +68434,10 @@
         "faltas": {
           "l": 9,
           "v": 11
+        },
+        "tiros": {
+          "l": 31,
+          "v": 8
         }
       },
       "source": {
@@ -67000,6 +68488,10 @@
         "faltas": {
           "l": 4,
           "v": 12
+        },
+        "tiros": {
+          "l": 15,
+          "v": 6
         }
       },
       "source": {
@@ -67050,6 +68542,10 @@
         "faltas": {
           "l": 13,
           "v": 5
+        },
+        "tiros": {
+          "l": 9,
+          "v": 15
         }
       },
       "source": {
@@ -67100,6 +68596,10 @@
         "faltas": {
           "l": 16,
           "v": 12
+        },
+        "tiros": {
+          "l": 14,
+          "v": 8
         }
       },
       "source": {
@@ -67150,6 +68650,10 @@
         "faltas": {
           "l": 9,
           "v": 11
+        },
+        "tiros": {
+          "l": 12,
+          "v": 12
         }
       },
       "source": {
@@ -67200,6 +68704,10 @@
         "faltas": {
           "l": 15,
           "v": 12
+        },
+        "tiros": {
+          "l": 15,
+          "v": 6
         }
       },
       "source": {
@@ -67250,6 +68758,10 @@
         "faltas": {
           "l": 11,
           "v": 8
+        },
+        "tiros": {
+          "l": 22,
+          "v": 4
         }
       },
       "source": {
@@ -67300,6 +68812,10 @@
         "faltas": {
           "l": 19,
           "v": 11
+        },
+        "tiros": {
+          "l": 22,
+          "v": 2
         }
       },
       "source": {
@@ -67350,6 +68866,10 @@
         "faltas": {
           "l": 13,
           "v": 4
+        },
+        "tiros": {
+          "l": 21,
+          "v": 11
         }
       },
       "source": {
@@ -67400,6 +68920,10 @@
         "faltas": {
           "l": 9,
           "v": 11
+        },
+        "tiros": {
+          "l": 17,
+          "v": 12
         }
       },
       "source": {
@@ -67450,6 +68974,10 @@
         "faltas": {
           "l": 13,
           "v": 15
+        },
+        "tiros": {
+          "l": 14,
+          "v": 6
         }
       },
       "source": {
@@ -67500,6 +69028,10 @@
         "faltas": {
           "l": 16,
           "v": 10
+        },
+        "tiros": {
+          "l": 7,
+          "v": 11
         }
       },
       "source": {
@@ -67550,6 +69082,10 @@
         "faltas": {
           "l": 9,
           "v": 6
+        },
+        "tiros": {
+          "l": 8,
+          "v": 17
         }
       },
       "source": {
@@ -67600,6 +69136,10 @@
         "faltas": {
           "l": 11,
           "v": 10
+        },
+        "tiros": {
+          "l": 12,
+          "v": 13
         }
       },
       "source": {
@@ -67650,6 +69190,10 @@
         "faltas": {
           "l": 11,
           "v": 8
+        },
+        "tiros": {
+          "l": 19,
+          "v": 14
         }
       },
       "source": {
@@ -67700,6 +69244,10 @@
         "faltas": {
           "l": 10,
           "v": 10
+        },
+        "tiros": {
+          "l": 15,
+          "v": 3
         }
       },
       "source": {
@@ -67749,6 +69297,10 @@
         "faltas": {
           "l": 12,
           "v": 5
+        },
+        "tiros": {
+          "l": 31,
+          "v": 13
         }
       },
       "source": {
@@ -67799,6 +69351,10 @@
         "faltas": {
           "l": 11,
           "v": 11
+        },
+        "tiros": {
+          "l": 15,
+          "v": 10
         }
       },
       "source": {
@@ -67849,6 +69405,10 @@
         "faltas": {
           "l": 10,
           "v": 6
+        },
+        "tiros": {
+          "l": 13,
+          "v": 10
         }
       },
       "source": {
@@ -67899,6 +69459,10 @@
         "faltas": {
           "l": 15,
           "v": 17
+        },
+        "tiros": {
+          "l": 8,
+          "v": 7
         }
       },
       "source": {
@@ -67949,6 +69513,10 @@
         "faltas": {
           "l": 8,
           "v": 7
+        },
+        "tiros": {
+          "l": 25,
+          "v": 14
         }
       },
       "source": {
@@ -67999,6 +69567,10 @@
         "faltas": {
           "l": 16,
           "v": 16
+        },
+        "tiros": {
+          "l": 13,
+          "v": 7
         }
       },
       "source": {
@@ -68049,6 +69621,10 @@
         "faltas": {
           "l": 12,
           "v": 10
+        },
+        "tiros": {
+          "l": 15,
+          "v": 8
         }
       },
       "source": {
@@ -68099,6 +69675,10 @@
         "faltas": {
           "l": 23,
           "v": 8
+        },
+        "tiros": {
+          "l": 23,
+          "v": 6
         }
       },
       "source": {
@@ -68149,6 +69729,10 @@
         "faltas": {
           "l": 16,
           "v": 9
+        },
+        "tiros": {
+          "l": 31,
+          "v": 19
         }
       },
       "source": {
@@ -68199,6 +69783,10 @@
         "faltas": {
           "l": 14,
           "v": 9
+        },
+        "tiros": {
+          "l": 15,
+          "v": 15
         }
       },
       "source": {
@@ -68243,9 +69831,14 @@
           "corners",
           "tirosArco",
           "atajadas",
-          "faltas"
+          "faltas",
+          "tiros"
         ],
         "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
           "l": 0,
           "v": 0
         }
@@ -68282,6 +69875,10 @@
         "faltas": {
           "l": 11,
           "v": 9
+        },
+        "tiros": {
+          "l": 14,
+          "v": 14
         }
       },
       "source": {
@@ -68332,6 +69929,10 @@
         "faltas": {
           "l": 9,
           "v": 9
+        },
+        "tiros": {
+          "l": 39,
+          "v": 6
         }
       },
       "source": {
@@ -68381,6 +69982,10 @@
         },
         "faltas": {
           "l": 7,
+          "v": 11
+        },
+        "tiros": {
+          "l": 22,
           "v": 11
         }
       },
@@ -68432,6 +70037,10 @@
         "faltas": {
           "l": 11,
           "v": 10
+        },
+        "tiros": {
+          "l": 15,
+          "v": 5
         }
       },
       "source": {
@@ -68482,6 +70091,10 @@
         "faltas": {
           "l": 7,
           "v": 8
+        },
+        "tiros": {
+          "l": 22,
+          "v": 10
         }
       },
       "source": {
@@ -68532,6 +70145,10 @@
         "faltas": {
           "l": 8,
           "v": 21
+        },
+        "tiros": {
+          "l": 13,
+          "v": 6
         }
       },
       "source": {
@@ -68582,6 +70199,10 @@
         "faltas": {
           "l": 4,
           "v": 8
+        },
+        "tiros": {
+          "l": 21,
+          "v": 2
         }
       },
       "source": {
@@ -68632,6 +70253,10 @@
         "faltas": {
           "l": 10,
           "v": 6
+        },
+        "tiros": {
+          "l": 29,
+          "v": 7
         }
       },
       "source": {
@@ -68682,6 +70307,10 @@
         "faltas": {
           "l": 14,
           "v": 3
+        },
+        "tiros": {
+          "l": 10,
+          "v": 18
         }
       },
       "source": {
@@ -68732,6 +70361,10 @@
         "faltas": {
           "l": 17,
           "v": 11
+        },
+        "tiros": {
+          "l": 12,
+          "v": 5
         }
       },
       "source": {
@@ -68782,6 +70415,10 @@
         "faltas": {
           "l": 7,
           "v": 11
+        },
+        "tiros": {
+          "l": 11,
+          "v": 18
         }
       },
       "source": {
@@ -68832,6 +70469,10 @@
         "faltas": {
           "l": 9,
           "v": 9
+        },
+        "tiros": {
+          "l": 11,
+          "v": 16
         }
       },
       "source": {
@@ -68882,6 +70523,10 @@
         "faltas": {
           "l": 10,
           "v": 16
+        },
+        "tiros": {
+          "l": 9,
+          "v": 3
         }
       },
       "source": {
@@ -68932,6 +70577,10 @@
         "faltas": {
           "l": 11,
           "v": 11
+        },
+        "tiros": {
+          "l": 14,
+          "v": 7
         }
       },
       "source": {
@@ -68982,6 +70631,10 @@
         "faltas": {
           "l": 12,
           "v": 9
+        },
+        "tiros": {
+          "l": 14,
+          "v": 14
         }
       },
       "source": {
@@ -69032,6 +70685,10 @@
         "faltas": {
           "l": 12,
           "v": 17
+        },
+        "tiros": {
+          "l": 22,
+          "v": 8
         }
       },
       "source": {
@@ -80268,24 +81925,24 @@
           "v": 0
         },
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 5
         },
         "atajadas": {
           "l": 3,
-          "v": 2
+          "v": 3
         },
         "faltas": {
           "l": 10,
-          "v": 10
+          "v": 11
         },
         "tiros": {
-          "l": 7,
-          "v": 7
+          "l": 10,
+          "v": 8
         }
       },
       "source": {
@@ -80296,7 +81953,7 @@
         "gameUrlName": "newcastle-united-vs-manchester-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "62'",
+        "minuto": "70'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -80305,27 +81962,27 @@
         "arbitro": "Stuart Attwell"
       },
       "foto2T": {
-        "minuto": "62'",
+        "minuto": "70'",
         "enPausa": false,
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 2
         },
         "tirosArco": {
-          "l": 3,
+          "l": 4,
           "v": 5
         },
         "atajadas": {
           "l": 3,
-          "v": 2
+          "v": 3
         },
         "faltas": {
           "l": 10,
-          "v": 10
+          "v": 11
         },
         "tiros": {
-          "l": 7,
-          "v": 7
+          "l": 10,
+          "v": 8
         }
       }
     },
