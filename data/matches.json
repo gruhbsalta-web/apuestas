@@ -75814,7 +75814,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "corners": {
@@ -75830,7 +75830,7 @@
           "v": 0
         },
         "faltas": {
-          "l": 1,
+          "l": 2,
           "v": 6
         }
       },
@@ -75842,7 +75842,7 @@
         "gameUrlName": "aston-villa-vs-leeds-united",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "30'",
+        "minuto": "40'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
