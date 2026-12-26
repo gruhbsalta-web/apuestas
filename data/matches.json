@@ -75807,7 +75807,7 @@
       "visitante": "Leeds United",
       "fechaHora": "2026-12-26T09:30",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
@@ -75818,7 +75818,7 @@
           "v": 2
         },
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 5
         },
         "tirosArco": {
@@ -75830,7 +75830,7 @@
           "v": 4
         },
         "faltas": {
-          "l": 8,
+          "l": 9,
           "v": 13
         }
       },
@@ -75840,36 +75840,17 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "aston-villa-vs-leeds-united",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+2'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 17",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Villa Park",
         "arbitro": "Robert Jones"
       },
-      "foto2T": {
-        "minuto": "90+2'",
-        "enPausa": false,
-        "corners": {
-          "l": 4,
-          "v": 5
-        },
-        "tirosArco": {
-          "l": 6,
-          "v": 4
-        },
-        "atajadas": {
-          "l": 4,
-          "v": 4
-        },
-        "faltas": {
-          "l": 8,
-          "v": 13
-        }
-      }
+      "faltasChequeo": "2026-12-26T14:21:55.686Z"
     },
     {
       "id": "promiedos_ehebjdc",
