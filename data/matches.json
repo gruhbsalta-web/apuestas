@@ -76062,19 +76062,19 @@
       "visitante": "Liverpool",
       "fechaHora": "2026-12-26T14:30",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
           "v": 1
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "corners": {
           "l": 2,
-          "v": 7
+          "v": 8
         },
         "tirosArco": {
           "l": 3,
@@ -76085,7 +76085,7 @@
           "v": 2
         },
         "faltas": {
-          "l": 7,
+          "l": 8,
           "v": 10
         }
       },
@@ -76095,9 +76095,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "hull-city-vs-liverpool",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+1'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -76105,26 +76105,7 @@
         "estadio": "MKM Stadium",
         "arbitro": "Darren England"
       },
-      "foto2T": {
-        "minuto": "90+1'",
-        "enPausa": false,
-        "corners": {
-          "l": 2,
-          "v": 7
-        },
-        "tirosArco": {
-          "l": 3,
-          "v": 7
-        },
-        "atajadas": {
-          "l": 6,
-          "v": 2
-        },
-        "faltas": {
-          "l": 7,
-          "v": 10
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehebjdd",
