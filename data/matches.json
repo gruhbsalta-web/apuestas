@@ -75819,7 +75819,7 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -75831,7 +75831,7 @@
         },
         "faltas": {
           "l": 0,
-          "v": 0
+          "v": 3
         }
       },
       "source": {
@@ -75840,15 +75840,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "aston-villa-vs-leeds-united",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "9'",
         "ronda": "Fecha 17",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Villa Park",
-        "arbitro": "Robert Jones",
-        "infoDia": "2026-12-26"
+        "arbitro": "Robert Jones"
       }
     },
     {
