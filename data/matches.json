@@ -78712,24 +78712,24 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tirosArco": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "faltas": {
-          "l": 5,
-          "v": 5
+          "l": 7,
+          "v": 7
         },
         "tiros": {
           "l": 3,
-          "v": 3
+          "v": 4
         }
       },
       "source": {
@@ -78740,7 +78740,7 @@
         "gameUrlName": "newcastle-united-vs-manchester-city",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "29'",
+        "minuto": "41'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
