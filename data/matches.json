@@ -75819,19 +75819,19 @@
         },
         "corners": {
           "l": 3,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
-          "l": 2,
+          "l": 4,
           "v": 2
         },
         "atajadas": {
           "l": 2,
-          "v": 0
+          "v": 2
         },
         "faltas": {
-          "l": 3,
-          "v": 8
+          "l": 4,
+          "v": 9
         }
       },
       "source": {
@@ -75842,7 +75842,7 @@
         "gameUrlName": "aston-villa-vs-leeds-united",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "62'",
+        "minuto": "72'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75851,23 +75851,23 @@
         "arbitro": "Robert Jones"
       },
       "foto2T": {
-        "minuto": "62'",
+        "minuto": "72'",
         "enPausa": false,
         "corners": {
           "l": 3,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
-          "l": 2,
+          "l": 4,
           "v": 2
         },
         "atajadas": {
           "l": 2,
-          "v": 0
+          "v": 2
         },
         "faltas": {
-          "l": 3,
-          "v": 8
+          "l": 4,
+          "v": 9
         }
       }
     },
