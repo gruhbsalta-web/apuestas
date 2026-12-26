@@ -75858,7 +75858,7 @@
       "visitante": "Bournemouth",
       "fechaHora": "2026-12-26T12:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
@@ -75869,7 +75869,7 @@
           "v": 2
         },
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 4
         },
         "tirosArco": {
@@ -75881,7 +75881,7 @@
           "v": 3
         },
         "faltas": {
-          "l": 15,
+          "l": 18,
           "v": 12
         }
       },
@@ -75891,36 +75891,17 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "tottenham-vs-bournemouth",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90+1'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 17",
-        "ganador": null,
+        "ganador": 1,
         "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Tottenham Hotspur Stadium",
         "arbitro": "Samuel Barrott"
       },
-      "foto2T": {
-        "minuto": "90+1'",
-        "enPausa": false,
-        "corners": {
-          "l": 4,
-          "v": 4
-        },
-        "tirosArco": {
-          "l": 4,
-          "v": 3
-        },
-        "atajadas": {
-          "l": 3,
-          "v": 3
-        },
-        "faltas": {
-          "l": 15,
-          "v": 12
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehebjdf",
@@ -75928,7 +75909,7 @@
       "visitante": "Brentford",
       "fechaHora": "2026-12-26T12:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
@@ -75940,7 +75921,7 @@
         },
         "corners": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "tirosArco": {
           "l": 1,
@@ -75951,8 +75932,8 @@
           "v": 1
         },
         "faltas": {
-          "l": 8,
-          "v": 12
+          "l": 10,
+          "v": 14
         }
       },
       "source": {
@@ -75961,9 +75942,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "ipswich-vs-brentford",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -75971,26 +75952,7 @@
         "estadio": "Portman Road",
         "arbitro": "Craig Pawson"
       },
-      "foto2T": {
-        "minuto": "90'",
-        "enPausa": false,
-        "corners": {
-          "l": 2,
-          "v": 2
-        },
-        "tirosArco": {
-          "l": 1,
-          "v": 1
-        },
-        "atajadas": {
-          "l": 1,
-          "v": 1
-        },
-        "faltas": {
-          "l": 8,
-          "v": 12
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehebjdh",
@@ -75998,30 +75960,30 @@
       "visitante": "Brighton",
       "fechaHora": "2026-12-26T12:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
           "v": 4
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 11
         },
         "tirosArco": {
-          "l": 2,
-          "v": 7
+          "l": 3,
+          "v": 8
         },
         "atajadas": {
-          "l": 3,
-          "v": 2
+          "l": 4,
+          "v": 3
         },
         "faltas": {
-          "l": 6,
+          "l": 7,
           "v": 18
         }
       },
@@ -76031,36 +75993,17 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "fulham-vs-brighton",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 17",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Craven Cottage",
         "arbitro": "Thomas Kirk"
       },
-      "foto2T": {
-        "minuto": "90'",
-        "enPausa": false,
-        "corners": {
-          "l": 3,
-          "v": 11
-        },
-        "tirosArco": {
-          "l": 2,
-          "v": 7
-        },
-        "atajadas": {
-          "l": 3,
-          "v": 2
-        },
-        "faltas": {
-          "l": 6,
-          "v": 18
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehebjdi",
@@ -76068,19 +76011,19 @@
       "visitante": "Sunderland",
       "fechaHora": "2026-12-26T12:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
           "v": 2
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "corners": {
           "l": 11,
-          "v": 2
+          "v": 4
         },
         "tirosArco": {
           "l": 2,
@@ -76091,7 +76034,7 @@
           "v": 2
         },
         "faltas": {
-          "l": 9,
+          "l": 10,
           "v": 8
         }
       },
@@ -76101,36 +76044,17 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "everton-vs-sunderland",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "89'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 17",
-        "ganador": null,
+        "ganador": 2,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Hill Dickinson Stadium",
         "arbitro": "Tony Harrington"
       },
-      "foto2T": {
-        "minuto": "89'",
-        "enPausa": false,
-        "corners": {
-          "l": 11,
-          "v": 2
-        },
-        "tirosArco": {
-          "l": 2,
-          "v": 5
-        },
-        "atajadas": {
-          "l": 3,
-          "v": 2
-        },
-        "faltas": {
-          "l": 9,
-          "v": 8
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehebjdg",
