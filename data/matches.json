@@ -76069,7 +76069,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "corners": {
@@ -76085,8 +76085,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 4,
-          "v": 7
+          "l": 6,
+          "v": 8
         }
       },
       "source": {
@@ -76097,7 +76097,7 @@
         "gameUrlName": "hull-city-vs-liverpool",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "71'",
+        "minuto": "81'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -76106,7 +76106,7 @@
         "arbitro": "Darren England"
       },
       "foto2T": {
-        "minuto": "71'",
+        "minuto": "81'",
         "enPausa": false,
         "corners": {
           "l": 2,
@@ -76121,8 +76121,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 4,
-          "v": 7
+          "l": 6,
+          "v": 8
         }
       }
     },
