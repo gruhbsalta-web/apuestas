@@ -76061,12 +76061,12 @@
       "local": "Hull City",
       "visitante": "Liverpool",
       "fechaHora": "2026-12-26T14:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 1,
@@ -76074,18 +76074,18 @@
         },
         "corners": {
           "l": 1,
-          "v": 4
+          "v": 7
         },
         "tirosArco": {
           "l": 1,
-          "v": 3
+          "v": 6
         },
         "atajadas": {
-          "l": 3,
+          "l": 5,
           "v": 1
         },
         "faltas": {
-          "l": 2,
+          "l": 3,
           "v": 5
         }
       },
@@ -76095,9 +76095,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "hull-city-vs-liverpool",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "38'",
+        "minuto": "45'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
