@@ -76138,6 +76138,10 @@
         "faltas": {
           "l": 0,
           "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
         }
       },
       "source": {
@@ -76186,6 +76190,10 @@
           "v": 0
         },
         "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
           "l": 0,
           "v": 0
         }
@@ -76238,6 +76246,10 @@
         "faltas": {
           "l": 0,
           "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
         }
       },
       "source": {
@@ -76286,6 +76298,10 @@
           "v": 0
         },
         "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
           "l": 0,
           "v": 0
         }
@@ -77192,6 +77208,30 @@
       "monto": 200,
       "cuota": 2.08,
       "cargada": "2026-12-20T08:30"
+    },
+    {
+      "id": "bw13499361669",
+      "bwId": "13499361669",
+      "matchId": "promiedos_ehebjdd",
+      "tipo": "tiros",
+      "comparador": "mas",
+      "alcance": "visitante",
+      "linea": 15.5,
+      "monto": 200,
+      "cuota": 1.88,
+      "cargada": "2026-12-26T16:55"
+    },
+    {
+      "id": "bw13499360486",
+      "bwId": "13499360486",
+      "matchId": "promiedos_ehebjdd",
+      "tipo": "tiros",
+      "comparador": "mas",
+      "alcance": "local",
+      "linea": 11.5,
+      "monto": 200,
+      "cuota": 1.68,
+      "cargada": "2026-12-26T16:55"
     }
   ]
 }
