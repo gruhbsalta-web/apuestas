@@ -76074,19 +76074,19 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "faltas": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -76095,15 +76095,15 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "hull-city-vs-liverpool",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "8'",
         "ronda": "Fecha 17",
         "ganador": null,
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "MKM Stadium",
-        "arbitro": "Darren England",
-        "infoDia": "2026-12-26"
+        "arbitro": "Darren England"
       }
     },
     {
