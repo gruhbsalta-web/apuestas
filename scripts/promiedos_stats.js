@@ -9,7 +9,8 @@ function emptyStats() {
     corners: { l: 0, v: 0 },
     tirosArco: { l: 0, v: 0 },
     atajadas: { l: 0, v: 0 },
-    faltas: { l: 0, v: 0 }
+    faltas: { l: 0, v: 0 },
+    tiros: { l: 0, v: 0 }
   };
 }
 
@@ -34,6 +35,7 @@ function statsFromStatistics(statistics, goles, game) {
   stats.goles = goles;
   if (!Array.isArray(statistics)) {
     stats.faltas = null;
+    stats.tiros = null;
     const te = tarjetasDeEventos(game);
     if (te) stats.tarjetas = te;
     return stats;
@@ -68,6 +70,8 @@ function statsFromStatistics(statistics, goles, game) {
   // Faltas cometidas por cada equipo (desde 20/12/2026). Si la ficha no las trae, quedan
   // sin dato (null) para que no cuenten como 0 en los promedios.
   stats.faltas = byName.has('Faltas') ? (([l, v]) => ({ l, v }))(getPair('Faltas')) : null;
+  // Tiros totales ("Total Remates", desde 26/12/2026): igual que las faltas, null si no vienen
+  stats.tiros = byName.has('Total Remates') ? (([l, v]) => ({ l, v }))(getPair('Total Remates')) : null;
   return stats;
 }
 
@@ -128,7 +132,8 @@ function tiempoReglamentario(match, game, previo) {
     corners: Object.assign({}, m.stats.corners),
     tirosArco: Object.assign({}, m.stats.tirosArco),
     atajadas: Object.assign({}, m.stats.atajadas),
-    faltas: m.stats.faltas ? Object.assign({}, m.stats.faltas) : null
+    faltas: m.stats.faltas ? Object.assign({}, m.stats.faltas) : null,
+    tiros: m.stats.tiros ? Object.assign({}, m.stats.tiros) : null
   });
   if (!alargue) {
     delete match.stats90;
@@ -149,8 +154,9 @@ function tiempoReglamentario(match, game, previo) {
     tirosArco: f ? f.tirosArco : { l: 0, v: 0 },
     atajadas: f ? f.atajadas : { l: 0, v: 0 },
     faltas: f && f.faltas ? f.faltas : { l: 0, v: 0 },
+    tiros: f && f.tiros ? f.tiros : { l: 0, v: 0 },
     foto: f ? f.minuto : null,
-    aprox: exacta && f.faltas ? [] : exacta ? ['faltas'] : ['corners', 'tirosArco', 'atajadas', 'faltas']
+    aprox: exacta ? [...(f.faltas ? [] : ['faltas']), ...(f.tiros ? [] : ['tiros'])] : ['corners', 'tirosArco', 'atajadas', 'faltas', 'tiros']
   };
   return match;
 }

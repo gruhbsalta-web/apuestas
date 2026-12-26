@@ -501,7 +501,8 @@ async function run() {
   // completar la temporada. Si la ficha no las publica se marca para no volver a pedirla.
   if (process.env.RAPIDO !== '1' && process.env.UNA_VEZ !== 'true') {
     const FALTAS_FIN = Date.now() + FALTAS_SEGUNDOS * 1000;
-    const sinFaltas = [...byId.values()].filter((m) => m.finPartido && m.stats && m.stats.faltas === undefined && !m.source?.sinFaltas && m.source?.gameUrlName)
+    const sinFaltas = [...byId.values()].filter((m) => m.finPartido && m.stats && m.source?.gameUrlName &&
+      ((m.stats.faltas === undefined && !m.source?.sinFaltas) || (m.stats.tiros === undefined && !m.source?.sinTiros)))
       .sort((a, b) => String(b.fechaHora || '').localeCompare(String(a.fechaHora || '')));
     let hechas = 0;
     for (const m of sinFaltas) {
@@ -513,19 +514,25 @@ async function run() {
         if (!game) continue;
         const s = statsFromStatistics(game.statistics, m.stats.goles, game);
         m.stats.tarjetas = s.tarjetas; // de paso, tarjetas del minuto a minuto
-        if (s.faltas) m.stats.faltas = s.faltas;
-        else { m.stats.faltas = null; m.source = Object.assign({}, m.source, { sinFaltas: true }); }
+        if (m.stats.faltas === undefined) {
+          if (s.faltas) m.stats.faltas = s.faltas;
+          else { m.stats.faltas = null; m.source = Object.assign({}, m.source, { sinFaltas: true }); }
+        }
+        // tiros totales (desde 26/12/2026), mismo completado
+        if (s.tiros) m.stats.tiros = s.tiros;
+        else { m.stats.tiros = null; m.source = Object.assign({}, m.source, { sinTiros: true }); }
         if (m.stats90 && m.source?.alargue) {
-          // sin foto del 2do tiempo con faltas: a los 90' no hay dato exacto
-          m.stats90.faltas = { l: 0, v: 0 };
-          m.stats90.aprox = [...new Set([...(m.stats90.aprox || []), 'faltas'])];
+          // sin foto del 2do tiempo con faltas/tiros: a los 90' no hay dato exacto
+          if (!m.stats90.faltas) m.stats90.faltas = { l: 0, v: 0 };
+          m.stats90.tiros = { l: 0, v: 0 };
+          m.stats90.aprox = [...new Set([...(m.stats90.aprox || []), 'faltas', 'tiros'])];
         }
         if (!m.source?.arbitro) ponerInfo(m, infoDeFicha(game));
         hechas++;
         if (DELAY_MS > 0) await sleep(DELAY_MS);
       } catch (e) { /* se reintenta en la próxima vuelta */ }
     }
-    if (sinFaltas.length) console.log(`Faltas completadas: ${hechas} de ${sinFaltas.length} partidos terminados que no las tenían.`);
+    if (sinFaltas.length) console.log(`Faltas/tiros completados: ${hechas} de ${sinFaltas.length} partidos terminados que no los tenían.`);
   }
 
   let historico = existing.historico;
