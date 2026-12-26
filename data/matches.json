@@ -81937,12 +81937,12 @@
           "v": 4
         },
         "faltas": {
-          "l": 10,
-          "v": 13
+          "l": 12,
+          "v": 14
         },
         "tiros": {
           "l": 12,
-          "v": 8
+          "v": 11
         }
       },
       "source": {
@@ -81953,7 +81953,7 @@
         "gameUrlName": "newcastle-united-vs-manchester-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "82'",
+        "minuto": "90+2'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -81962,7 +81962,7 @@
         "arbitro": "Stuart Attwell"
       },
       "foto2T": {
-        "minuto": "82'",
+        "minuto": "90+2'",
         "enPausa": false,
         "corners": {
           "l": 6,
@@ -81977,12 +81977,12 @@
           "v": 4
         },
         "faltas": {
-          "l": 10,
-          "v": 13
+          "l": 12,
+          "v": 14
         },
         "tiros": {
           "l": 12,
-          "v": 8
+          "v": 11
         }
       }
     },
