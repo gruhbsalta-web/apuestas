@@ -80268,7 +80268,7 @@
           "v": 0
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "tirosArco": {
@@ -80280,12 +80280,12 @@
           "v": 2
         },
         "faltas": {
-          "l": 9,
-          "v": 8
+          "l": 10,
+          "v": 10
         },
         "tiros": {
-          "l": 5,
-          "v": 6
+          "l": 7,
+          "v": 7
         }
       },
       "source": {
@@ -80296,7 +80296,7 @@
         "gameUrlName": "newcastle-united-vs-manchester-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "52'",
+        "minuto": "62'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
@@ -80305,10 +80305,10 @@
         "arbitro": "Stuart Attwell"
       },
       "foto2T": {
-        "minuto": "52'",
+        "minuto": "62'",
         "enPausa": false,
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 2
         },
         "tirosArco": {
@@ -80320,12 +80320,12 @@
           "v": 2
         },
         "faltas": {
-          "l": 9,
-          "v": 8
+          "l": 10,
+          "v": 10
         },
         "tiros": {
-          "l": 5,
-          "v": 6
+          "l": 7,
+          "v": 7
         }
       }
     },
