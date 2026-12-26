@@ -80269,23 +80269,23 @@
         },
         "corners": {
           "l": 3,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 3,
-          "v": 4
+          "v": 5
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 2
         },
         "faltas": {
-          "l": 8,
+          "l": 9,
           "v": 8
         },
         "tiros": {
           "l": 5,
-          "v": 5
+          "v": 6
         }
       },
       "source": {
@@ -80294,15 +80294,39 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "newcastle-united-vs-manchester-city",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "52'",
         "ronda": "Fecha 17",
         "ganador": null,
         "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "St. James' Park",
         "arbitro": "Stuart Attwell"
+      },
+      "foto2T": {
+        "minuto": "52'",
+        "enPausa": false,
+        "corners": {
+          "l": 3,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 3,
+          "v": 5
+        },
+        "atajadas": {
+          "l": 3,
+          "v": 2
+        },
+        "faltas": {
+          "l": 9,
+          "v": 8
+        },
+        "tiros": {
+          "l": 5,
+          "v": 6
+        }
       }
     },
     {
