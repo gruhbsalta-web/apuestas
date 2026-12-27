@@ -82791,7 +82791,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
@@ -82807,11 +82807,11 @@
           "v": 1
         },
         "faltas": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "tiros": {
-          "l": 6,
+          "l": 7,
           "v": 1
         }
       },
@@ -82823,7 +82823,7 @@
         "gameUrlName": "manchester-united-vs-nottingham-forest",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "26'",
+        "minuto": "32'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
@@ -82895,7 +82895,7 @@
           "e": 5,
           "v": 1.377,
           "casa": "DraftKings",
-          "hora": "2026-12-27T16:56:24.980Z",
+          "hora": "2026-12-27T17:02:19.157Z",
           "linea": 2.5,
           "mas": 1.588,
           "menos": 2.35
