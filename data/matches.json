@@ -82783,7 +82783,7 @@
       "local": "Manchester United",
       "visitante": "Nottingham Forest",
       "fechaHora": "2026-12-27T13:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -82808,7 +82808,7 @@
         },
         "faltas": {
           "l": 5,
-          "v": 6
+          "v": 7
         },
         "tiros": {
           "l": 7,
@@ -82821,9 +82821,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "manchester-united-vs-nottingham-forest",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+1'",
+        "minuto": "45'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
@@ -82895,7 +82895,7 @@
           "e": 5,
           "v": 1.377,
           "casa": "DraftKings",
-          "hora": "2026-12-27T16:56:24.980Z",
+          "hora": "2026-12-27T17:26:27.797Z",
           "linea": 2.5,
           "mas": 1.588,
           "menos": 2.35
