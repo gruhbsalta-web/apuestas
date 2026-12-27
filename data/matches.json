@@ -82799,19 +82799,19 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "faltas": {
-          "l": 0,
-          "v": 2
+          "l": 2,
+          "v": 3
         },
         "tiros": {
-          "l": 5,
+          "l": 6,
           "v": 1
         }
       },
@@ -82823,7 +82823,7 @@
         "gameUrlName": "manchester-united-vs-nottingham-forest",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "16'",
+        "minuto": "26'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
@@ -82895,10 +82895,10 @@
           "e": 5,
           "v": 1.377,
           "casa": "DraftKings",
-          "hora": "2026-12-27T16:26:33.978Z",
+          "hora": "2026-12-27T16:56:24.980Z",
           "linea": 2.5,
-          "mas": 1.571,
-          "menos": 2.4
+          "mas": 1.588,
+          "menos": 2.35
         },
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Selhurst Park",
