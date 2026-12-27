@@ -82795,7 +82795,7 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 4,
           "v": 0
         },
         "tirosArco": {
@@ -82808,10 +82808,10 @@
         },
         "faltas": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "tiros": {
-          "l": 0,
+          "l": 5,
           "v": 1
         }
       },
@@ -82823,7 +82823,7 @@
         "gameUrlName": "manchester-united-vs-nottingham-forest",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "6'",
+        "minuto": "16'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
