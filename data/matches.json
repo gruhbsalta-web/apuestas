@@ -82849,7 +82849,7 @@
       "visitante": "Arsenal",
       "fechaHora": "2026-12-27T16:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
@@ -82872,8 +82872,8 @@
           "v": 0
         },
         "faltas": {
-          "l": 13,
-          "v": 12
+          "l": 14,
+          "v": 13
         },
         "tiros": {
           "l": 6,
@@ -82886,9 +82886,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "crystal-palace-vs-arsenal",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "88'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
@@ -82906,30 +82906,7 @@
         "estadio": "Selhurst Park",
         "arbitro": "P. Tierney"
       },
-      "foto2T": {
-        "minuto": "88'",
-        "enPausa": false,
-        "corners": {
-          "l": 1,
-          "v": 9
-        },
-        "tirosArco": {
-          "l": 1,
-          "v": 7
-        },
-        "atajadas": {
-          "l": 6,
-          "v": 0
-        },
-        "faltas": {
-          "l": 13,
-          "v": 12
-        },
-        "tiros": {
-          "l": 6,
-          "v": 9
-        }
-      }
+      "faltasChequeo": "2026-12-27T20:52:47.750Z"
     },
     {
       "id": "promiedos_ehebjcc",
