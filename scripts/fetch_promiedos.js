@@ -89,6 +89,7 @@ const { calibrarApi, fichaHoraArgentina } = require('./promiedos_time');
 const { distinguirClubes, collectTeams, saveTeams } = require('./teams_lib');
 const { actualizarTablas } = require('./tablas_lib');
 const { verificarFaltas } = require('./verificar_faltas');
+const { cuotasEspn } = require('./cuotas_espn');
 const EQUIPOS = {};
 // Conversor de horarios de la API a hora argentina (Promiedos responde en la zona
 // de quien pide; se calibra en cada corrida contra la ficha de un partido).
@@ -298,6 +299,8 @@ function actualizarDesdeFicha(match, g) {
 }
 
 async function enrichWithDetail(match, buildId, previo, today) {
+  // cuotas del mercado de antes del partido: se conservan (ver scripts/cuotas_espn.js)
+  if (previo?.source?.cuotas) match.source = Object.assign({}, match.source, { cuotas: previo.source.cuotas });
   if (!match._needsDetail || !match._gameUrlName) {
     match.stats.goles = match._goles;
     // Programados: la ficha se baja una vez por día para el canal de TV (cambia poco)
@@ -552,6 +555,12 @@ async function run() {
       if (m.correccion?.faltas && m.stats) { m.stats.faltas = m.correccion.faltas; delete m.faltasRevisar; }
     }
   } catch (e) { /* sin correcciones */ }
+
+  // Cuotas del mercado de los próximos partidos (ver scripts/cuotas_espn.js)
+  if (process.env.RAPIDO !== '1') {
+    try { await cuotasEspn(byId, getJson); }
+    catch (e) { console.warn('No se pudieron traer las cuotas:', e.message || e); }
+  }
 
   // Faltas al cierre: se comparan con ESPN (ver scripts/verificar_faltas.js)
   try { await verificarFaltas(byId, getJson, SITE, buildId); }

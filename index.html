@@ -1099,8 +1099,52 @@ function factorArbitro(m, k){
   });
   return _arbCache.f[ck] = {f: (rel + ARB_K) / (n + ARB_K), n, nombre: m.source.arbitro};
 }
+// Goles según el mercado (desde 27/12/2026): si el partido tiene cuotas de antes del
+// inicio (m.source.cuotas: 1X2 y total, DraftKings vía ESPN), se buscan los goles
+// esperados de cada equipo que reproducen esas cuotas sin el margen de la casa (mínimos
+// cuadrados sobre P(local), P(visitante) y P(más de la línea), con la misma
+// distribución que usa la app). Así ganador, ambos marcan, total y las combinadas o
+// "Crea tu apuesta" de esos mercados salen como los calcula la casa.
+let _mercadoCache = {};
+function golesDeMercado(m, r){
+  const c = m && m.source && m.source.cuotas;
+  if(!c || !(c.l > 1) || !(c.e > 1) || !(c.v > 1)) return null;
+  const ck = m.id + "|" + c.hora + "|" + r;
+  if(_mercadoCache[ck]) return _mercadoCache[ck];
+  const s3 = 1/c.l + 1/c.e + 1/c.v;
+  const p1 = (1/c.l) / s3, p2 = (1/c.v) / s3;
+  let po = null;
+  if(c.linea > 0 && c.mas > 1 && c.menos > 1) po = (1/c.mas) / (1/c.mas + 1/c.menos);
+  const MAX = 15;
+  const err = (dl, dv)=>{
+    let g = 0, pe = 0, mas = 0;
+    for(let i=0;i<=MAX;i++) for(let j=0;j<=MAX;j++){
+      const q = dl[i] * dv[j];
+      if(i > j) g += q; else if(j > i) pe += q;
+      if(po != null && i + j > c.linea) mas += q;
+    }
+    return (g - p1) ** 2 + (pe - p2) ** 2 + (po != null ? (mas - po) ** 2 : 0);
+  };
+  const rango = (lo, hi, paso)=>{ const v = []; for(let x = Math.max(0.05, lo); x <= hi + 1e-9; x += paso) v.push(+x.toFixed(3)); return v; };
+  const busca = (vl, vv)=>{
+    const dl = vl.map(x=>distrib(x, r, MAX)), dv = vv.map(x=>distrib(x, r, MAX));
+    let mejor = {e: Infinity};
+    vl.forEach((xl, a)=>vv.forEach((xv, b2)=>{ const e = err(dl[a], dv[b2]); if(e < mejor.e) mejor = {e, l: xl, v: xv}; }));
+    return mejor;
+  };
+  const g1 = busca(rango(0.15, 4.5, 0.05), rango(0.15, 4.5, 0.05));
+  const fin = busca(rango(g1.l - 0.05, g1.l + 0.05, 0.01), rango(g1.v - 0.05, g1.v + 0.05, 0.01));
+  return _mercadoCache[ck] = {l: fin.l, v: fin.v, p1, p2, po, c};
+}
 function esperados(m, k){
   const b = baseLiga(ligaDe(m))[k];
+  if(k === "goles"){
+    const mk = golesDeMercado(m, b.r);
+    if(mk){
+      const L = fuerza(m.local, k, m.fechaHora, b), V = fuerza(m.visitante, k, m.fechaHora, b);
+      return {l: mk.l, v: mk.v, r: b.r, nl: L.n, nv: V.n, mercado: mk};
+    }
+  }
   const L = fuerza(m.local, k, m.fechaHora, b), V = fuerza(m.visitante, k, m.fechaHora, b);
   const A = factorArbitro(m, k);
   return {l: b.ml * L.at * V.de * A.f, v: b.mv * V.at * L.de * A.f, r: b.r, nl: L.n, nv: V.n, arb: A};
@@ -1214,6 +1258,12 @@ function pctTxt(p){ const v = Math.round(p * 100); return (v >= 100 && p < 1 ? 9
 function asegurarProbCarga(){
   let cambio = false;
   state.bets.forEach(b=>{
+    // si llegaron las cuotas del mercado antes de que empiece, el % de goles se rehace con ellas
+    const mm = state.matches.find(x=>x.id === b.matchId);
+    const deGoles = ["goles","ganador","ambos"].includes(b.tipo) || (b.tipo === "combinada" && (b.selecciones || []).some(x=>["goles","ganador","ambos"].includes(x.tipo)));
+    if(deGoles && b.probCarga != null && !b.probMercado && mm && !mm.finPartido && mm.source && mm.source.statusEnum !== 2 && mm.source.cuotas){
+      b.probCarga = null; b.probMercado = true;
+    }
     if(b.probCarga != null && b.probCasa != null) return;
     const m = state.matches.find(x=>x.id === b.matchId);
     if(!m) return;
@@ -1273,6 +1323,7 @@ function renderProbForm(){
   box.innerHTML = `<b class="pct">${pctTxt(r.p)}</b> La Fija (estadísticas${empezo ? " + lo que va del partido" : ""}) · cuota justa ${(1/Math.max(r.p, 0.001)).toFixed(2)}
     ${casa ? `<br><b class="pct">${pctTxt(casa.p)}</b> BetWarrior sin su margen (${Math.round(casa.margen*100)}% ${casa.como})<br>${comparaTxt(r.p, casa.p)}` : ""}
     <br><small>Base: ${r.nl} partidos de ${escH(m.local)} y ${r.nv} de ${escH(m.visitante)} esta temporada${Math.min(r.nl, r.nv) < 5 ? " (pocos datos, tomalo con cuidado)" : ""}.</small>
+    ${(["goles","ganador","ambos","combinada"].includes(tipo)) && esperados(m, "goles").mercado ? (()=>{ const mk = esperados(m, "goles").mercado, c = mk.c; return `<br><small>Goles según las cuotas del mercado (${escH(c.casa || "")}): 1 ${c.l} · X ${c.e} · 2 ${c.v}${c.linea ? ` · más/menos ${c.linea}: ${c.mas}/${c.menos}` : ""} → ${mk.l.toFixed(2)} a ${mk.v.toFixed(2)} goles esperados.</small>`; })() : ""}
     ${tipo === "faltas" ? `<br><small>Proyección: ${r.esp.toFixed(1)} faltas en el partido.${r.arb && r.arb.nombre ? ` Árbitro ${escH(r.arb.nombre)}: ${r.arb.n ? `${r.arb.f >= 1 ? "+" : ""}${Math.round((r.arb.f - 1) * 100)}% (${r.arb.n} ${r.arb.n === 1 ? "partido" : "partidos"} suyos guardados)` : "sin partidos suyos guardados, no ajusta"}.` : " Sin árbitro designado todavía."}</small>` : ""}`;
 }
 ["sel-tipo","sel-comp","sel-alcance","sel-match"].forEach(id=>document.getElementById(id).addEventListener("change", ()=>setTimeout(renderProbForm, 0)));
