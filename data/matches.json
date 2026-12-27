@@ -82857,10 +82857,10 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 1
+          "v": 3
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 4
         },
         "tirosArco": {
@@ -82872,11 +82872,11 @@
           "v": 0
         },
         "faltas": {
-          "l": 9,
-          "v": 7
+          "l": 11,
+          "v": 9
         },
         "tiros": {
-          "l": 3,
+          "l": 4,
           "v": 5
         }
       },
@@ -82888,7 +82888,7 @@
         "gameUrlName": "crystal-palace-vs-arsenal",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "49'",
+        "minuto": "59'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
@@ -82907,10 +82907,10 @@
         "arbitro": "P. Tierney"
       },
       "foto2T": {
-        "minuto": "49'",
+        "minuto": "59'",
         "enPausa": false,
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 4
         },
         "tirosArco": {
@@ -82922,11 +82922,11 @@
           "v": 0
         },
         "faltas": {
-          "l": 9,
-          "v": 7
+          "l": 11,
+          "v": 9
         },
         "tiros": {
-          "l": 3,
+          "l": 4,
           "v": 5
         }
       }
