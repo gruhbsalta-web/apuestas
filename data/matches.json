@@ -82848,7 +82848,7 @@
       "local": "Crystal Palace",
       "visitante": "Arsenal",
       "fechaHora": "2026-12-27T16:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -82872,7 +82872,7 @@
           "v": 0
         },
         "faltas": {
-          "l": 8,
+          "l": 9,
           "v": 5
         },
         "tiros": {
@@ -82886,9 +82886,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "crystal-palace-vs-arsenal",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+1'",
+        "minuto": "45'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
@@ -82958,7 +82958,17 @@
         "tv": "Disney+ Estándar",
         "estadio": "Tottenham Hotspur Stadium",
         "arbitro": "Jarred Gillett",
-        "infoDia": "2026-12-27"
+        "infoDia": "2026-12-27",
+        "cuotas": {
+          "l": 2.8,
+          "e": 3.4,
+          "v": 2.55,
+          "casa": "DraftKings",
+          "hora": "2026-12-27T19:56:24.789Z",
+          "linea": 2.5,
+          "mas": 1.769,
+          "menos": 2.05
+        }
       }
     },
     {
@@ -83012,7 +83022,17 @@
         "tv": "Disney+ Estándar",
         "estadio": "MKM Stadium",
         "arbitro": "Thomas Bramall",
-        "infoDia": "2026-12-27"
+        "infoDia": "2026-12-27",
+        "cuotas": {
+          "l": 4.7,
+          "e": 3.65,
+          "v": 1.8,
+          "casa": "DraftKings",
+          "hora": "2026-12-27T19:56:24.789Z",
+          "linea": 2.5,
+          "mas": 2.05,
+          "menos": 1.769
+        }
       }
     },
     {
