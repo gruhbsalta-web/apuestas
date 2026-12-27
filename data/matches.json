@@ -82796,7 +82796,7 @@
         },
         "corners": {
           "l": 7,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 3,
@@ -82808,11 +82808,11 @@
         },
         "faltas": {
           "l": 9,
-          "v": 12
+          "v": 13
         },
         "tiros": {
           "l": 14,
-          "v": 10
+          "v": 12
         }
       },
       "source": {
@@ -82823,7 +82823,7 @@
         "gameUrlName": "manchester-united-vs-nottingham-forest",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "78'",
+        "minuto": "88'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
@@ -82842,11 +82842,11 @@
         "arbitro": "Andrew Madley"
       },
       "foto2T": {
-        "minuto": "78'",
+        "minuto": "88'",
         "enPausa": false,
         "corners": {
           "l": 7,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
           "l": 3,
@@ -82858,11 +82858,11 @@
         },
         "faltas": {
           "l": 9,
-          "v": 12
+          "v": 13
         },
         "tiros": {
           "l": 14,
-          "v": 10
+          "v": 12
         }
       }
     },
