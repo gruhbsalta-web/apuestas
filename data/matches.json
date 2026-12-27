@@ -82856,7 +82856,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
@@ -82872,8 +82872,8 @@
           "v": 0
         },
         "faltas": {
-          "l": 1,
-          "v": 0
+          "l": 3,
+          "v": 1
         },
         "tiros": {
           "l": 1,
@@ -82888,7 +82888,7 @@
         "gameUrlName": "crystal-palace-vs-arsenal",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "6'",
+        "minuto": "16'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
