@@ -82719,18 +82719,18 @@
       "visitante": "Chelsea",
       "fechaHora": "2026-12-27T11:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 1,
           "v": 3
         },
         "tarjetas": {
-          "l": 1,
-          "v": 2
+          "l": 2,
+          "v": 3
         },
         "corners": {
-          "l": 3,
+          "l": 5,
           "v": 1
         },
         "tirosArco": {
@@ -82742,12 +82742,12 @@
           "v": 3
         },
         "faltas": {
-          "l": 12,
-          "v": 9
+          "l": 15,
+          "v": 11
         },
         "tiros": {
-          "l": 10,
-          "v": 12
+          "l": 11,
+          "v": 13
         }
       },
       "source": {
@@ -82756,11 +82756,11 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "coventry-vs-chelsea",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "89'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 17",
-        "ganador": null,
+        "ganador": 2,
         "cuotas": {
           "l": 5.5,
           "e": 4.3,
@@ -82776,30 +82776,7 @@
         "estadio": "Coventry Building Society Arena",
         "arbitro": "Farai Hallam"
       },
-      "foto2T": {
-        "minuto": "89'",
-        "enPausa": false,
-        "corners": {
-          "l": 3,
-          "v": 1
-        },
-        "tirosArco": {
-          "l": 4,
-          "v": 4
-        },
-        "atajadas": {
-          "l": 1,
-          "v": 3
-        },
-        "faltas": {
-          "l": 12,
-          "v": 9
-        },
-        "tiros": {
-          "l": 10,
-          "v": 12
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehebjde",
@@ -82850,11 +82827,11 @@
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
-          "l": 2.05,
-          "e": 3.65,
-          "v": 3.45,
+          "l": 2,
+          "e": 3.7,
+          "v": 3.65,
           "casa": "DraftKings",
-          "hora": "2026-12-27T15:26:28.456Z",
+          "hora": "2026-12-27T15:56:31.283Z",
           "linea": 2.5,
           "mas": 1.606,
           "menos": 2.3
@@ -82918,7 +82895,7 @@
           "e": 4.9,
           "v": 1.392,
           "casa": "DraftKings",
-          "hora": "2026-12-27T15:26:28.456Z",
+          "hora": "2026-12-27T15:56:31.283Z",
           "linea": 2.5,
           "mas": 1.606,
           "menos": 2.35
