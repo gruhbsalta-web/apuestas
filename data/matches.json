@@ -82787,19 +82787,19 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 2
         },
         "corners": {
-          "l": 6,
+          "l": 7,
           "v": 0
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "atajadas": {
@@ -82807,12 +82807,12 @@
           "v": 1
         },
         "faltas": {
-          "l": 5,
-          "v": 8
+          "l": 6,
+          "v": 10
         },
         "tiros": {
-          "l": 10,
-          "v": 2
+          "l": 12,
+          "v": 3
         }
       },
       "source": {
@@ -82823,7 +82823,7 @@
         "gameUrlName": "manchester-united-vs-nottingham-forest",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "49'",
+        "minuto": "58'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
@@ -82842,14 +82842,14 @@
         "arbitro": "Andrew Madley"
       },
       "foto2T": {
-        "minuto": "49'",
+        "minuto": "58'",
         "enPausa": false,
         "corners": {
-          "l": 6,
+          "l": 7,
           "v": 0
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "atajadas": {
@@ -82857,12 +82857,12 @@
           "v": 1
         },
         "faltas": {
-          "l": 5,
-          "v": 8
+          "l": 6,
+          "v": 10
         },
         "tiros": {
-          "l": 10,
-          "v": 2
+          "l": 12,
+          "v": 3
         }
       }
     },
