@@ -82761,20 +82761,20 @@
         "minuto": "",
         "ronda": "Fecha 17",
         "ganador": null,
-        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
-        "estadio": "Coventry Building Society Arena",
-        "arbitro": "Farai Hallam",
-        "infoDia": "2026-12-27",
         "cuotas": {
           "l": 5,
           "e": 4.2,
           "v": 1.645,
           "casa": "DraftKings",
-          "hora": "2026-12-27T11:26:15.794Z",
+          "hora": "2026-12-27T11:30:09.245Z",
           "linea": 2.5,
           "mas": 1.606,
           "menos": 2.3
-        }
+        },
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Coventry Building Society Arena",
+        "arbitro": "Farai Hallam",
+        "infoDia": "2026-12-27"
       }
     },
     {
@@ -82825,20 +82825,20 @@
         "minuto": "",
         "ronda": "Fecha 17",
         "ganador": null,
-        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
-        "estadio": "Old Trafford",
-        "arbitro": "Andrew Madley",
-        "infoDia": "2026-12-27",
         "cuotas": {
           "l": 2.05,
           "e": 3.65,
           "v": 3.45,
           "casa": "DraftKings",
-          "hora": "2026-12-27T11:26:15.794Z",
+          "hora": "2026-12-27T11:30:09.245Z",
           "linea": 2.5,
           "mas": 1.667,
           "menos": 2.25
-        }
+        },
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Old Trafford",
+        "arbitro": "Andrew Madley",
+        "infoDia": "2026-12-27"
       }
     },
     {
@@ -82889,20 +82889,20 @@
         "minuto": "",
         "ronda": "Fecha 17",
         "ganador": null,
-        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
-        "estadio": "Selhurst Park",
-        "arbitro": "P. Tierney",
-        "infoDia": "2026-12-27",
         "cuotas": {
           "l": 8,
           "e": 4.9,
           "v": 1.392,
           "casa": "DraftKings",
-          "hora": "2026-12-27T11:26:15.794Z",
+          "hora": "2026-12-27T11:30:09.245Z",
           "linea": 2.5,
           "mas": 1.606,
           "menos": 2.35
-        }
+        },
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Selhurst Park",
+        "arbitro": "P. Tierney",
+        "infoDia": "2026-12-27"
       }
     },
     {
