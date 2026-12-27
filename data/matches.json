@@ -82800,19 +82800,19 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "faltas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tiros": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -82821,9 +82821,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "manchester-united-vs-nottingham-forest",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "6'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
@@ -82836,10 +82836,10 @@
           "mas": 1.588,
           "menos": 2.35
         },
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Old Trafford",
-        "arbitro": "Andrew Madley",
-        "infoDia": "2026-12-27"
+        "arbitro": "Andrew Madley"
       }
     },
     {
