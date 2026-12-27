@@ -82718,7 +82718,7 @@
       "local": "Coventry",
       "visitante": "Chelsea",
       "fechaHora": "2026-12-27T11:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -82742,12 +82742,12 @@
           "v": 1
         },
         "faltas": {
-          "l": 6,
+          "l": 7,
           "v": 3
         },
         "tiros": {
           "l": 5,
-          "v": 6
+          "v": 7
         }
       },
       "source": {
@@ -82756,9 +82756,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "coventry-vs-chelsea",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "40'",
+        "minuto": "45'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
