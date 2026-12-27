@@ -2846,9 +2846,26 @@ function barraCumplimiento(bet, r, m){
   if(r.estado === "G") return barra(1, "ok", "<b>Cumplida</b>", bet.tipo === "combinada" ? r.total : "");
   if(r.estado === "P") return barra(1, "mal", "<b>No se cumplió</b>", bet.tipo === "combinada" ? r.total : "");
   if(bet.tipo === "combinada"){
+    // avance de cada selección (desde 27/12/2026): en "Más de X" cuenta lo que lleva sobre lo
+    // que necesita, así la barra avanza con cada tiro, corner, etc. y no solo al cumplirse
     const sels = bet.selecciones || [], n = sels.length || 1;
     const g = (r.partes || []).filter(x=>x.estado === "G").length;
-    return barra(g / n, "", `<b>${g} de ${sels.length}</b> selecciones`, g < sels.length ? `faltan ${sels.length - g}` : "");
+    let suma = 0, lleva = 0, meta = 0, todasMas = true;
+    sels.forEach((x, i)=>{
+      const rx = r.partes && r.partes[i];
+      if(rx && rx.estado === "G"){ suma += 1; }
+      const esMas = x.comparador === "mas" && x.tipo !== "ganador" && x.tipo !== "ambos" && rx && typeof rx.total === "number";
+      if(esMas){
+        const mt = Math.floor(x.linea) + 1;
+        lleva += Math.min(rx.total, mt); meta += mt;
+        if(!(rx.estado === "G")) suma += Math.min(1, rx.total / mt);
+      } else {
+        todasMas = false;
+        if(!(rx && rx.estado === "G")){ const mx = state.matches.find(y=>y.id === x.matchId); suma += mx ? (matchStatus(mx).frac || 0) * 0.5 : 0; }
+      }
+    });
+    if(todasMas && meta > 0) return barra(suma / n, "", `<b>${lleva} de ${meta}</b> en total · ${g} de ${sels.length} selecciones`, lleva < meta ? `faltan ${meta - lleva}` : "");
+    return barra(suma / n, "", `<b>${g} de ${sels.length}</b> selecciones`, g < sels.length ? `faltan ${sels.length - g}` : "");
   }
   if(!m) return "";
   const st = matchStatus(m), reloj = st.frac || 0;
@@ -2893,7 +2910,8 @@ function betCardHtml(bet, opts = {}){
       subTxt = (bet.selecciones || []).map((x, i)=>{
         const rx = r.partes && r.partes[i], mx = state.matches.find(y=>y.id === x.matchId);
         const marca = rx && rx.estado === "G" ? "✅" : rx && rx.estado === "P" ? "❌" : "⏳";
-        const lleva = x.tipo !== "ganador" && x.tipo !== "ambos" && rx && typeof rx.total === "number" ? ` (va ${rx.total})` : "";
+        const lleva = x.tipo !== "ganador" && x.tipo !== "ambos" && rx && typeof rx.total === "number"
+          ? (x.comparador === "mas" && rx.estado !== "G" ? ` (va ${rx.total} de ${Math.floor(x.linea) + 1}, faltan ${Math.floor(x.linea) + 1 - rx.total})` : ` (va ${rx.total})`) : "";
         return `${marca} ${condTxtFor(x, mx)}${lleva}`;
       }).join("<br>");
     }
