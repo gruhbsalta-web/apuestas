@@ -849,6 +849,31 @@
       "monto": 200,
       "cuota": 1.68,
       "cargada": "2026-12-26T16:55"
+    },
+    {
+      "id": "bw13501734855",
+      "bwId": "13501734855",
+      "matchId": "promiedos_ehebjde",
+      "tipo": "combinada",
+      "selecciones": [
+        {
+          "matchId": "promiedos_ehebjde",
+          "tipo": "tirosArco",
+          "comparador": "mas",
+          "alcance": "local",
+          "linea": 6.5
+        },
+        {
+          "matchId": "promiedos_ehebjde",
+          "tipo": "tirosArco",
+          "comparador": "mas",
+          "alcance": "visitante",
+          "linea": 4.5
+        }
+      ],
+      "monto": 230,
+      "cuota": 4.25,
+      "cargada": "2026-12-27T13:13"
     }
   ]
 }
