@@ -82735,19 +82735,19 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "faltas": {
-          "l": 9,
-          "v": 7
+          "l": 10,
+          "v": 8
         },
         "tiros": {
           "l": 7,
-          "v": 10
+          "v": 11
         }
       },
       "source": {
@@ -82758,7 +82758,7 @@
         "gameUrlName": "coventry-vs-chelsea",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "66'",
+        "minuto": "69'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
@@ -82777,7 +82777,7 @@
         "arbitro": "Farai Hallam"
       },
       "foto2T": {
-        "minuto": "66'",
+        "minuto": "69'",
         "enPausa": false,
         "corners": {
           "l": 2,
@@ -82785,19 +82785,19 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "faltas": {
-          "l": 9,
-          "v": 7
+          "l": 10,
+          "v": 8
         },
         "tiros": {
           "l": 7,
-          "v": 10
+          "v": 11
         }
       }
     },
@@ -82854,10 +82854,10 @@
           "e": 3.65,
           "v": 3.45,
           "casa": "DraftKings",
-          "hora": "2026-12-27T15:23:02.577Z",
+          "hora": "2026-12-27T15:26:28.456Z",
           "linea": 2.5,
-          "mas": 1.645,
-          "menos": 2.25
+          "mas": 1.606,
+          "menos": 2.3
         },
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Old Trafford",
@@ -82918,7 +82918,7 @@
           "e": 4.9,
           "v": 1.392,
           "casa": "DraftKings",
-          "hora": "2026-12-27T15:23:02.577Z",
+          "hora": "2026-12-27T15:26:28.456Z",
           "linea": 2.5,
           "mas": 1.606,
           "menos": 2.35
