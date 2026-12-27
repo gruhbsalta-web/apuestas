@@ -82872,11 +82872,11 @@
           "v": 0
         },
         "faltas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tiros": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -82886,9 +82886,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "crystal-palace-vs-arsenal",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "6'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
@@ -82901,10 +82901,10 @@
           "mas": 1.645,
           "menos": 2.25
         },
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Selhurst Park",
-        "arbitro": "P. Tierney",
-        "infoDia": "2026-12-27"
+        "arbitro": "P. Tierney"
       }
     },
     {
