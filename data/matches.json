@@ -82796,23 +82796,23 @@
         },
         "corners": {
           "l": 7,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 3,
-          "v": 1
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 3,
           "v": 1
         },
         "faltas": {
-          "l": 6,
-          "v": 10
+          "l": 8,
+          "v": 11
         },
         "tiros": {
           "l": 12,
-          "v": 3
+          "v": 8
         }
       },
       "source": {
@@ -82823,7 +82823,7 @@
         "gameUrlName": "manchester-united-vs-nottingham-forest",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "58'",
+        "minuto": "69'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
@@ -82842,27 +82842,27 @@
         "arbitro": "Andrew Madley"
       },
       "foto2T": {
-        "minuto": "58'",
+        "minuto": "69'",
         "enPausa": false,
         "corners": {
           "l": 7,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 3,
-          "v": 1
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 3,
           "v": 1
         },
         "faltas": {
-          "l": 6,
-          "v": 10
+          "l": 8,
+          "v": 11
         },
         "tiros": {
           "l": 12,
-          "v": 3
+          "v": 8
         }
       }
     },
@@ -82915,14 +82915,14 @@
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
-          "l": 8.5,
-          "e": 5,
-          "v": 1.377,
+          "l": 7.5,
+          "e": 4.8,
+          "v": 1.417,
           "casa": "DraftKings",
-          "hora": "2026-12-27T17:26:27.797Z",
+          "hora": "2026-12-27T17:56:29.067Z",
           "linea": 2.5,
-          "mas": 1.588,
-          "menos": 2.35
+          "mas": 1.667,
+          "menos": 2.2
         },
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Selhurst Park",
