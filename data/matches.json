@@ -82722,7 +82722,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 3
         },
         "tarjetas": {
@@ -82734,19 +82734,19 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 2,
+          "l": 4,
           "v": 4
         },
         "atajadas": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "faltas": {
           "l": 10,
-          "v": 8
+          "v": 9
         },
         "tiros": {
-          "l": 7,
+          "l": 10,
           "v": 11
         }
       },
@@ -82758,7 +82758,7 @@
         "gameUrlName": "coventry-vs-chelsea",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "69'",
+        "minuto": "79'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
@@ -82777,26 +82777,26 @@
         "arbitro": "Farai Hallam"
       },
       "foto2T": {
-        "minuto": "69'",
+        "minuto": "79'",
         "enPausa": false,
         "corners": {
           "l": 2,
           "v": 1
         },
         "tirosArco": {
-          "l": 2,
+          "l": 4,
           "v": 4
         },
         "atajadas": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "faltas": {
           "l": 10,
-          "v": 8
+          "v": 9
         },
         "tiros": {
-          "l": 7,
+          "l": 10,
           "v": 11
         }
       }
