@@ -82861,23 +82861,23 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "faltas": {
-          "l": 3,
-          "v": 1
+          "l": 5,
+          "v": 3
         },
         "tiros": {
-          "l": 1,
-          "v": 0
+          "l": 2,
+          "v": 1
         }
       },
       "source": {
@@ -82888,7 +82888,7 @@
         "gameUrlName": "crystal-palace-vs-arsenal",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "16'",
+        "minuto": "27'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
