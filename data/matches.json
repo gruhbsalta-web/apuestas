@@ -82764,7 +82764,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Coventry Building Society Arena",
         "arbitro": "Farai Hallam",
-        "infoDia": "2026-12-26"
+        "infoDia": "2026-12-27"
       }
     },
     {
@@ -82818,7 +82818,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Old Trafford",
         "arbitro": "Andrew Madley",
-        "infoDia": "2026-12-26"
+        "infoDia": "2026-12-27"
       }
     },
     {
@@ -82872,7 +82872,169 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Selhurst Park",
         "arbitro": "P. Tierney",
-        "infoDia": "2026-12-26"
+        "infoDia": "2026-12-27"
+      }
+    },
+    {
+      "id": "promiedos_ehebjcc",
+      "local": "Tottenham",
+      "visitante": "Brighton",
+      "fechaHora": "2026-12-29T16:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "tottenham-vs-brighton",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 18",
+        "ganador": null,
+        "tv": "Disney+ Estándar",
+        "estadio": "Tottenham Hotspur Stadium",
+        "arbitro": "Jarred Gillett",
+        "infoDia": "2026-12-27"
+      }
+    },
+    {
+      "id": "promiedos_ehebjcg",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "fechaHora": "2026-12-29T16:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "hull-city-vs-leeds-united",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 18",
+        "ganador": null,
+        "tv": "Disney+ Estándar",
+        "estadio": "MKM Stadium",
+        "arbitro": "Thomas Bramall",
+        "infoDia": "2026-12-27"
+      }
+    },
+    {
+      "id": "promiedos_ehebjci",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "fechaHora": "2026-12-29T17:15",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "everton-vs-manchester-city",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 18",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Estándar",
+        "estadio": "Hill Dickinson Stadium",
+        "arbitro": "Chris Kavanagh",
+        "infoDia": "2026-12-27"
       }
     },
     {
@@ -82934,10 +83096,10 @@
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-26",
-    "h": "2026-12-26",
-    "bb": "2026-12-26",
-    "bh": "2026-12-26"
+    "fhc": "2026-12-27",
+    "h": "2026-12-27",
+    "bb": "2026-12-27",
+    "bh": "2026-12-27"
   },
   "apuestasCargar": [
     {
