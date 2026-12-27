@@ -82784,7 +82784,7 @@
       "visitante": "Nottingham Forest",
       "fechaHora": "2026-12-27T13:30",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
@@ -82800,19 +82800,19 @@
         },
         "tirosArco": {
           "l": 3,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 1
         },
         "faltas": {
           "l": 9,
-          "v": 13
+          "v": 14
         },
         "tiros": {
-          "l": 14,
-          "v": 12
+          "l": 16,
+          "v": 13
         }
       },
       "source": {
@@ -82821,11 +82821,11 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "manchester-united-vs-nottingham-forest",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "88'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 17",
-        "ganador": null,
+        "ganador": 1,
         "cuotas": {
           "l": 1.952,
           "e": 3.75,
@@ -82841,30 +82841,7 @@
         "estadio": "Old Trafford",
         "arbitro": "Andrew Madley"
       },
-      "foto2T": {
-        "minuto": "88'",
-        "enPausa": false,
-        "corners": {
-          "l": 7,
-          "v": 2
-        },
-        "tirosArco": {
-          "l": 3,
-          "v": 3
-        },
-        "atajadas": {
-          "l": 3,
-          "v": 1
-        },
-        "faltas": {
-          "l": 9,
-          "v": 13
-        },
-        "tiros": {
-          "l": 14,
-          "v": 12
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehebjdj",
@@ -82916,10 +82893,10 @@
         "ganador": null,
         "cuotas": {
           "l": 7.5,
-          "e": 4.8,
-          "v": 1.417,
+          "e": 4.6,
+          "v": 1.435,
           "casa": "DraftKings",
-          "hora": "2026-12-27T17:56:29.067Z",
+          "hora": "2026-12-27T18:26:27.248Z",
           "linea": 2.5,
           "mas": 1.667,
           "menos": 2.2
