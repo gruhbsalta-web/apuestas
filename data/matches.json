@@ -82787,7 +82787,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 0,
           "v": 0
         },
         "tarjetas": {
@@ -82795,7 +82795,7 @@
           "v": 0
         },
         "corners": {
-          "l": 4,
+          "l": 5,
           "v": 0
         },
         "tirosArco": {
@@ -82804,15 +82804,15 @@
         },
         "atajadas": {
           "l": 1,
-          "v": 0
+          "v": 1
         },
         "faltas": {
-          "l": 3,
-          "v": 4
+          "l": 5,
+          "v": 6
         },
         "tiros": {
           "l": 7,
-          "v": 1
+          "v": 2
         }
       },
       "source": {
@@ -82823,7 +82823,7 @@
         "gameUrlName": "manchester-united-vs-nottingham-forest",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "36'",
+        "minuto": "45+1'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
