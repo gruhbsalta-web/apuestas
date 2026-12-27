@@ -82734,19 +82734,19 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "faltas": {
-          "l": 7,
-          "v": 3
+          "l": 8,
+          "v": 4
         },
         "tiros": {
-          "l": 5,
+          "l": 6,
           "v": 7
         }
       },
@@ -82756,9 +82756,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "coventry-vs-chelsea",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "49'",
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
@@ -82775,6 +82775,30 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Coventry Building Society Arena",
         "arbitro": "Farai Hallam"
+      },
+      "foto2T": {
+        "minuto": "49'",
+        "enPausa": false,
+        "corners": {
+          "l": 2,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 1
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 2
+        },
+        "faltas": {
+          "l": 8,
+          "v": 4
+        },
+        "tiros": {
+          "l": 6,
+          "v": 7
+        }
       }
     },
     {
