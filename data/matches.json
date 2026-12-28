@@ -82961,15 +82961,15 @@
           "e": 3.4,
           "v": 2.55,
           "casa": "DraftKings",
-          "hora": "2026-12-28T02:53:40.289Z",
+          "hora": "2026-12-28T03:04:22.957Z",
           "linea": 2.5,
           "mas": 1.833,
           "menos": 1.952
         },
-        "tv": "Disney+ Estándar",
+        "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Tottenham Hotspur Stadium",
         "arbitro": "Jarred Gillett",
-        "infoDia": "2026-12-27"
+        "infoDia": "2026-12-28"
       }
     },
     {
@@ -83021,19 +83021,19 @@
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
-          "l": 4.7,
-          "e": 3.65,
-          "v": 1.8,
+          "l": 4.5,
+          "e": 3.6,
+          "v": 1.833,
           "casa": "DraftKings",
-          "hora": "2026-12-28T02:53:40.289Z",
+          "hora": "2026-12-28T03:04:22.957Z",
           "linea": 2.5,
           "mas": 2.05,
           "menos": 1.769
         },
-        "tv": "Disney+ Estándar",
+        "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "MKM Stadium",
         "arbitro": "Thomas Bramall",
-        "infoDia": "2026-12-27"
+        "infoDia": "2026-12-28"
       }
     },
     {
@@ -83089,15 +83089,393 @@
           "e": 4.2,
           "v": 1.667,
           "casa": "DraftKings",
-          "hora": "2026-12-28T02:53:40.289Z",
+          "hora": "2026-12-28T03:04:22.957Z",
           "linea": 2.5,
           "mas": 1.606,
           "menos": 2.3
         },
-        "tv": "ESPN, Disney+ Estándar",
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Hill Dickinson Stadium",
         "arbitro": "Chris Kavanagh",
-        "infoDia": "2026-12-27"
+        "infoDia": "2026-12-28"
+      }
+    },
+    {
+      "id": "promiedos_ehebjcd",
+      "local": "Newcastle United",
+      "visitante": "Nottingham Forest",
+      "fechaHora": "2026-12-30T16:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "newcastle-united-vs-nottingham-forest",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 18",
+        "ganador": null,
+        "tv": "Disney+ Estándar",
+        "estadio": "St. James' Park",
+        "arbitro": "Simon Hooper",
+        "infoDia": "2026-12-28"
+      }
+    },
+    {
+      "id": "promiedos_ehebjce",
+      "local": "Manchester United",
+      "visitante": "Sunderland",
+      "fechaHora": "2026-12-30T16:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "manchester-united-vs-sunderland",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 18",
+        "ganador": null,
+        "tv": "Disney+ Estándar",
+        "estadio": "Old Trafford",
+        "arbitro": "Stuart Attwell",
+        "infoDia": "2026-12-28"
+      }
+    },
+    {
+      "id": "promiedos_ehebjch",
+      "local": "Fulham",
+      "visitante": "Arsenal",
+      "fechaHora": "2026-12-30T16:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "fulham-vs-arsenal",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 18",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Estándar",
+        "estadio": "Craven Cottage",
+        "arbitro": "Craig Pawson",
+        "infoDia": "2026-12-28"
+      }
+    },
+    {
+      "id": "promiedos_ehebjcj",
+      "local": "Crystal Palace",
+      "visitante": "Bournemouth",
+      "fechaHora": "2026-12-30T16:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "crystal-palace-vs-bournemouth",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 18",
+        "ganador": null,
+        "tv": "Disney+ Estándar",
+        "estadio": "Selhurst Park",
+        "arbitro": "Andrew Kitchen",
+        "infoDia": "2026-12-28"
+      }
+    },
+    {
+      "id": "promiedos_ehebjda",
+      "local": "Coventry",
+      "visitante": "Brentford",
+      "fechaHora": "2026-12-30T16:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "coventry-vs-brentford",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 18",
+        "ganador": null,
+        "tv": "Disney+ Estándar",
+        "estadio": "Coventry Building Society Arena",
+        "arbitro": "Joshua Smith",
+        "infoDia": "2026-12-28"
+      }
+    },
+    {
+      "id": "promiedos_ehebjcf",
+      "local": "Ipswich",
+      "visitante": "Chelsea",
+      "fechaHora": "2026-12-30T17:15",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "ipswich-vs-chelsea",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 18",
+        "ganador": null,
+        "tv": "Disney+ Estándar",
+        "estadio": "Portman Road",
+        "arbitro": "Darren England",
+        "infoDia": "2026-12-28"
+      }
+    },
+    {
+      "id": "promiedos_ehebjdb",
+      "local": "Aston Villa",
+      "visitante": "Liverpool",
+      "fechaHora": "2026-12-30T17:15",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "aston-villa-vs-liverpool",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 18",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Villa Park",
+        "arbitro": "Andrew Madley",
+        "infoDia": "2026-12-28"
       }
     },
     {
@@ -83159,10 +83537,10 @@
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-27",
-    "h": "2026-12-27",
-    "bb": "2026-12-27",
-    "bh": "2026-12-27"
+    "fhc": "2026-12-28",
+    "h": "2026-12-28",
+    "bb": "2026-12-28",
+    "bh": "2026-12-28"
   },
   "apuestasCargar": [
     {
