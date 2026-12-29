@@ -83044,7 +83044,7 @@
       "visitante": "Manchester City",
       "fechaHora": "2026-12-29T17:15",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 0,
@@ -83059,20 +83059,20 @@
           "v": 4
         },
         "tirosArco": {
-          "l": 2,
+          "l": 3,
           "v": 1
         },
         "atajadas": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "faltas": {
-          "l": 10,
-          "v": 8
+          "l": 11,
+          "v": 9
         },
         "tiros": {
-          "l": 9,
-          "v": 8
+          "l": 11,
+          "v": 9
         }
       },
       "source": {
@@ -83081,9 +83081,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "everton-vs-manchester-city",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "85'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83101,30 +83101,7 @@
         "estadio": "Hill Dickinson Stadium",
         "arbitro": "Chris Kavanagh"
       },
-      "foto2T": {
-        "minuto": "85'",
-        "enPausa": false,
-        "corners": {
-          "l": 4,
-          "v": 4
-        },
-        "tirosArco": {
-          "l": 2,
-          "v": 1
-        },
-        "atajadas": {
-          "l": 1,
-          "v": 2
-        },
-        "faltas": {
-          "l": 10,
-          "v": 8
-        },
-        "tiros": {
-          "l": 9,
-          "v": 8
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehebjcd",
