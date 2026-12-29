@@ -82925,24 +82925,24 @@
           "v": 3
         },
         "corners": {
-          "l": 1,
+          "l": 3,
           "v": 4
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 4
         },
         "atajadas": {
           "l": 3,
-          "v": 0
+          "v": 1
         },
         "faltas": {
           "l": 6,
-          "v": 12
+          "v": 14
         },
         "tiros": {
-          "l": 3,
-          "v": 13
+          "l": 6,
+          "v": 14
         }
       },
       "source": {
@@ -82953,7 +82953,7 @@
         "gameUrlName": "tottenham-vs-brighton",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "63'",
+        "minuto": "74'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -82972,27 +82972,27 @@
         "arbitro": "Jarred Gillett"
       },
       "foto2T": {
-        "minuto": "63'",
+        "minuto": "74'",
         "enPausa": false,
         "corners": {
-          "l": 1,
+          "l": 3,
           "v": 4
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 4
         },
         "atajadas": {
           "l": 3,
-          "v": 0
+          "v": 1
         },
         "faltas": {
           "l": 6,
-          "v": 12
+          "v": 14
         },
         "tiros": {
-          "l": 3,
-          "v": 13
+          "l": 6,
+          "v": 14
         }
       }
     },
@@ -83025,12 +83025,12 @@
           "v": 1
         },
         "faltas": {
-          "l": 8,
-          "v": 1
+          "l": 9,
+          "v": 2
         },
         "tiros": {
           "l": 1,
-          "v": 11
+          "v": 12
         }
       },
       "source": {
@@ -83041,7 +83041,7 @@
         "gameUrlName": "hull-city-vs-leeds-united",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "60'",
+        "minuto": "70'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83060,7 +83060,7 @@
         "arbitro": "Thomas Bramall"
       },
       "foto2T": {
-        "minuto": "60'",
+        "minuto": "70'",
         "enPausa": false,
         "corners": {
           "l": 0,
@@ -83075,12 +83075,12 @@
           "v": 1
         },
         "faltas": {
-          "l": 8,
-          "v": 1
+          "l": 9,
+          "v": 2
         },
         "tiros": {
           "l": 1,
-          "v": 11
+          "v": 12
         }
       }
     },
@@ -83101,7 +83101,7 @@
           "v": 1
         },
         "corners": {
-          "l": 1,
+          "l": 4,
           "v": 1
         },
         "tirosArco": {
@@ -83113,11 +83113,11 @@
           "v": 2
         },
         "faltas": {
-          "l": 4,
-          "v": 4
+          "l": 5,
+          "v": 5
         },
         "tiros": {
-          "l": 4,
+          "l": 6,
           "v": 2
         }
       },
@@ -83129,7 +83129,7 @@
         "gameUrlName": "everton-vs-manchester-city",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "34'",
+        "minuto": "44'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83201,7 +83201,7 @@
           "e": 3.55,
           "v": 3.4,
           "casa": "DraftKings",
-          "hora": "2026-12-29T20:29:53.764Z",
+          "hora": "2026-12-29T21:00:03.566Z",
           "linea": 2.5,
           "mas": 1.8,
           "menos": 2
@@ -83265,7 +83265,7 @@
           "e": 4.5,
           "v": 5.25,
           "casa": "DraftKings",
-          "hora": "2026-12-29T20:29:53.764Z",
+          "hora": "2026-12-29T21:00:03.566Z",
           "linea": 2.5,
           "mas": 1.667,
           "menos": 2.2
@@ -83329,7 +83329,7 @@
           "e": 4.5,
           "v": 1.5,
           "casa": "DraftKings",
-          "hora": "2026-12-29T20:29:53.764Z",
+          "hora": "2026-12-29T21:00:03.566Z",
           "linea": 2.5,
           "mas": 1.8,
           "menos": 2
@@ -83393,7 +83393,7 @@
           "e": 3.8,
           "v": 1.952,
           "casa": "DraftKings",
-          "hora": "2026-12-29T20:29:53.764Z",
+          "hora": "2026-12-29T21:00:03.566Z",
           "linea": 2.5,
           "mas": 1.69,
           "menos": 2.15
@@ -83457,7 +83457,7 @@
           "e": 4.1,
           "v": 1.741,
           "casa": "DraftKings",
-          "hora": "2026-12-29T20:29:53.764Z",
+          "hora": "2026-12-29T21:00:03.566Z",
           "linea": 2.5,
           "mas": 1.588,
           "menos": 2.35
@@ -83521,7 +83521,7 @@
           "e": 4.3,
           "v": 1.645,
           "casa": "DraftKings",
-          "hora": "2026-12-29T20:29:53.764Z",
+          "hora": "2026-12-29T21:00:03.566Z",
           "linea": 2.5,
           "mas": 1.625,
           "menos": 2.3
@@ -83585,7 +83585,7 @@
           "e": 3.9,
           "v": 2.55,
           "casa": "DraftKings",
-          "hora": "2026-12-29T20:29:53.764Z",
+          "hora": "2026-12-29T21:00:03.566Z",
           "linea": 3.5,
           "mas": 2.05,
           "menos": 1.741
