@@ -82913,7 +82913,7 @@
       "local": "Tottenham",
       "visitante": "Brighton",
       "fechaHora": "2026-12-29T16:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -82922,11 +82922,11 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 0,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
           "l": 1,
@@ -82937,12 +82937,12 @@
           "v": 0
         },
         "faltas": {
-          "l": 5,
-          "v": 7
+          "l": 6,
+          "v": 8
         },
         "tiros": {
           "l": 2,
-          "v": 10
+          "v": 12
         }
       },
       "source": {
@@ -82951,9 +82951,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "tottenham-vs-brighton",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "40'",
+        "minuto": "45'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -82977,12 +82977,12 @@
       "local": "Hull City",
       "visitante": "Leeds United",
       "fechaHora": "2026-12-29T16:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "tarjetas": {
           "l": 1,
@@ -82990,23 +82990,23 @@
         },
         "corners": {
           "l": 0,
-          "v": 5
+          "v": 7
         },
         "tirosArco": {
           "l": 1,
-          "v": 3
+          "v": 4
         },
         "atajadas": {
           "l": 1,
           "v": 1
         },
         "faltas": {
-          "l": 5,
-          "v": 0
+          "l": 7,
+          "v": 1
         },
         "tiros": {
           "l": 1,
-          "v": 8
+          "v": 10
         }
       },
       "source": {
@@ -83015,9 +83015,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "hull-city-vs-leeds-united",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "40'",
+        "minuto": "45'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83065,7 +83065,7 @@
           "v": 0
         },
         "faltas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tiros": {
@@ -83079,9 +83079,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "everton-vs-manchester-city",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "4'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83094,10 +83094,10 @@
           "mas": 1.588,
           "menos": 2.35
         },
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Hill Dickinson Stadium",
-        "arbitro": "Chris Kavanagh",
-        "infoDia": "2026-12-29"
+        "arbitro": "Chris Kavanagh"
       }
     },
     {
