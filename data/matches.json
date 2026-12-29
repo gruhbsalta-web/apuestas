@@ -82938,10 +82938,10 @@
         },
         "faltas": {
           "l": 6,
-          "v": 10
+          "v": 12
         },
         "tiros": {
-          "l": 2,
+          "l": 3,
           "v": 13
         }
       },
@@ -82953,7 +82953,7 @@
         "gameUrlName": "tottenham-vs-brighton",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "53'",
+        "minuto": "63'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -82972,7 +82972,7 @@
         "arbitro": "Jarred Gillett"
       },
       "foto2T": {
-        "minuto": "53'",
+        "minuto": "63'",
         "enPausa": false,
         "corners": {
           "l": 1,
@@ -82988,10 +82988,10 @@
         },
         "faltas": {
           "l": 6,
-          "v": 10
+          "v": 12
         },
         "tiros": {
-          "l": 2,
+          "l": 3,
           "v": 13
         }
       }
@@ -83041,7 +83041,7 @@
         "gameUrlName": "hull-city-vs-leeds-united",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "50'",
+        "minuto": "60'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83060,7 +83060,7 @@
         "arbitro": "Thomas Bramall"
       },
       "foto2T": {
-        "minuto": "50'",
+        "minuto": "60'",
         "enPausa": false,
         "corners": {
           "l": 0,
@@ -83101,23 +83101,23 @@
           "v": 1
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tirosArco": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "faltas": {
           "l": 4,
-          "v": 3
+          "v": 4
         },
         "tiros": {
-          "l": 1,
+          "l": 4,
           "v": 2
         }
       },
@@ -83129,7 +83129,7 @@
         "gameUrlName": "everton-vs-manchester-city",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "24'",
+        "minuto": "34'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
