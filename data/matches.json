@@ -83060,19 +83060,19 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "faltas": {
-          "l": 9,
+          "l": 10,
           "v": 7
         },
         "tiros": {
           "l": 8,
-          "v": 4
+          "v": 7
         }
       },
       "source": {
@@ -83083,7 +83083,7 @@
         "gameUrlName": "everton-vs-manchester-city",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "65'",
+        "minuto": "75'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83102,7 +83102,7 @@
         "arbitro": "Chris Kavanagh"
       },
       "foto2T": {
-        "minuto": "65'",
+        "minuto": "75'",
         "enPausa": false,
         "corners": {
           "l": 4,
@@ -83110,19 +83110,19 @@
         },
         "tirosArco": {
           "l": 2,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "faltas": {
-          "l": 9,
+          "l": 10,
           "v": 7
         },
         "tiros": {
           "l": 8,
-          "v": 4
+          "v": 7
         }
       }
     },
