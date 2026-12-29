@@ -82921,7 +82921,7 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 3
         },
         "corners": {
@@ -82929,20 +82929,20 @@
           "v": 4
         },
         "tirosArco": {
-          "l": 2,
-          "v": 4
+          "l": 3,
+          "v": 5
         },
         "atajadas": {
-          "l": 3,
-          "v": 1
+          "l": 4,
+          "v": 2
         },
         "faltas": {
           "l": 6,
-          "v": 14
+          "v": 15
         },
         "tiros": {
-          "l": 6,
-          "v": 14
+          "l": 9,
+          "v": 15
         }
       },
       "source": {
@@ -82953,7 +82953,7 @@
         "gameUrlName": "tottenham-vs-brighton",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "74'",
+        "minuto": "84'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -82972,27 +82972,27 @@
         "arbitro": "Jarred Gillett"
       },
       "foto2T": {
-        "minuto": "74'",
+        "minuto": "84'",
         "enPausa": false,
         "corners": {
           "l": 3,
           "v": 4
         },
         "tirosArco": {
-          "l": 2,
-          "v": 4
+          "l": 3,
+          "v": 5
         },
         "atajadas": {
-          "l": 3,
-          "v": 1
+          "l": 4,
+          "v": 2
         },
         "faltas": {
           "l": 6,
-          "v": 14
+          "v": 15
         },
         "tiros": {
-          "l": 6,
-          "v": 14
+          "l": 9,
+          "v": 15
         }
       }
     },
@@ -83006,10 +83006,10 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 3
+          "v": 4
         },
         "tarjetas": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "corners": {
@@ -83018,19 +83018,19 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 4
+          "v": 5
         },
         "atajadas": {
           "l": 1,
           "v": 1
         },
         "faltas": {
-          "l": 9,
-          "v": 2
+          "l": 11,
+          "v": 3
         },
         "tiros": {
           "l": 1,
-          "v": 12
+          "v": 14
         }
       },
       "source": {
@@ -83041,7 +83041,7 @@
         "gameUrlName": "hull-city-vs-leeds-united",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "70'",
+        "minuto": "80'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83060,7 +83060,7 @@
         "arbitro": "Thomas Bramall"
       },
       "foto2T": {
-        "minuto": "70'",
+        "minuto": "80'",
         "enPausa": false,
         "corners": {
           "l": 0,
@@ -83068,19 +83068,19 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 4
+          "v": 5
         },
         "atajadas": {
           "l": 1,
           "v": 1
         },
         "faltas": {
-          "l": 9,
-          "v": 2
+          "l": 11,
+          "v": 3
         },
         "tiros": {
           "l": 1,
-          "v": 12
+          "v": 14
         }
       }
     },
@@ -83089,7 +83089,7 @@
       "local": "Everton",
       "visitante": "Manchester City",
       "fechaHora": "2026-12-29T17:15",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -83113,7 +83113,7 @@
           "v": 2
         },
         "faltas": {
-          "l": 5,
+          "l": 6,
           "v": 5
         },
         "tiros": {
@@ -83127,9 +83127,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "everton-vs-manchester-city",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "44'",
+        "minuto": "45'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
