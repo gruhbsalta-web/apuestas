@@ -82926,7 +82926,7 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 1,
@@ -82938,11 +82938,11 @@
         },
         "faltas": {
           "l": 2,
-          "v": 1
+          "v": 4
         },
         "tiros": {
           "l": 1,
-          "v": 4
+          "v": 5
         }
       },
       "source": {
@@ -82953,7 +82953,7 @@
         "gameUrlName": "tottenham-vs-brighton",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "10'",
+        "minuto": "20'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -82990,23 +82990,23 @@
         },
         "corners": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "faltas": {
           "l": 1,
           "v": 0
         },
         "tiros": {
-          "l": 0,
-          "v": 1
+          "l": 1,
+          "v": 2
         }
       },
       "source": {
@@ -83017,7 +83017,7 @@
         "gameUrlName": "hull-city-vs-leeds-united",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "9'",
+        "minuto": "20'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
