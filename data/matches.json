@@ -82917,7 +82917,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -82929,7 +82929,7 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
@@ -82937,12 +82937,12 @@
           "v": 0
         },
         "faltas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "tiros": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 4
         }
       },
       "source": {
@@ -82951,9 +82951,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "tottenham-vs-brighton",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -82966,10 +82966,10 @@
           "mas": 1.833,
           "menos": 1.952
         },
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Tottenham Hotspur Stadium",
-        "arbitro": "Jarred Gillett",
-        "infoDia": "2026-12-29"
+        "arbitro": "Jarred Gillett"
       }
     },
     {
@@ -82982,7 +82982,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -82990,23 +82990,23 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
           "l": 0,
           "v": 0
         },
         "faltas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tiros": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -83015,9 +83015,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "hull-city-vs-leeds-united",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "9'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83030,10 +83030,10 @@
           "mas": 1.952,
           "menos": 1.833
         },
+        "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "MKM Stadium",
-        "arbitro": "Thomas Bramall",
-        "infoDia": "2026-12-29"
+        "arbitro": "Thomas Bramall"
       }
     },
     {
