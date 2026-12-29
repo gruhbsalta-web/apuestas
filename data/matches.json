@@ -82922,10 +82922,10 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 4
         },
         "tirosArco": {
@@ -82938,11 +82938,11 @@
         },
         "faltas": {
           "l": 6,
-          "v": 8
+          "v": 10
         },
         "tiros": {
           "l": 2,
-          "v": 12
+          "v": 13
         }
       },
       "source": {
@@ -82951,9 +82951,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "tottenham-vs-brighton",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "53'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -82970,6 +82970,30 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Tottenham Hotspur Stadium",
         "arbitro": "Jarred Gillett"
+      },
+      "foto2T": {
+        "minuto": "53'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 4
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 4
+        },
+        "atajadas": {
+          "l": 3,
+          "v": 0
+        },
+        "faltas": {
+          "l": 6,
+          "v": 10
+        },
+        "tiros": {
+          "l": 2,
+          "v": 13
+        }
       }
     },
     {
@@ -82985,7 +83009,7 @@
           "v": 3
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "corners": {
@@ -83001,12 +83025,12 @@
           "v": 1
         },
         "faltas": {
-          "l": 7,
+          "l": 8,
           "v": 1
         },
         "tiros": {
           "l": 1,
-          "v": 10
+          "v": 11
         }
       },
       "source": {
@@ -83015,9 +83039,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "hull-city-vs-leeds-united",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "50'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83034,6 +83058,30 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "MKM Stadium",
         "arbitro": "Thomas Bramall"
+      },
+      "foto2T": {
+        "minuto": "50'",
+        "enPausa": false,
+        "corners": {
+          "l": 0,
+          "v": 7
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 4
+        },
+        "atajadas": {
+          "l": 1,
+          "v": 1
+        },
+        "faltas": {
+          "l": 8,
+          "v": 1
+        },
+        "tiros": {
+          "l": 1,
+          "v": 11
+        }
       }
     },
     {
@@ -83050,11 +83098,11 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -83065,12 +83113,12 @@
           "v": 0
         },
         "faltas": {
-          "l": 3,
-          "v": 1
+          "l": 4,
+          "v": 3
         },
         "tiros": {
-          "l": 0,
-          "v": 1
+          "l": 1,
+          "v": 2
         }
       },
       "source": {
@@ -83081,7 +83129,7 @@
         "gameUrlName": "everton-vs-manchester-city",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "14'",
+        "minuto": "24'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
