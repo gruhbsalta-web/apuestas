@@ -82921,8 +82921,8 @@
           "v": 1
         },
         "tarjetas": {
-          "l": 3,
-          "v": 3
+          "l": 4,
+          "v": 4
         },
         "corners": {
           "l": 3,
@@ -82937,11 +82937,11 @@
           "v": 2
         },
         "faltas": {
-          "l": 6,
-          "v": 15
+          "l": 8,
+          "v": 17
         },
         "tiros": {
-          "l": 9,
+          "l": 11,
           "v": 15
         }
       },
@@ -82953,7 +82953,7 @@
         "gameUrlName": "tottenham-vs-brighton",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "84'",
+        "minuto": "90+3'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -82972,7 +82972,7 @@
         "arbitro": "Jarred Gillett"
       },
       "foto2T": {
-        "minuto": "84'",
+        "minuto": "90+3'",
         "enPausa": false,
         "corners": {
           "l": 3,
@@ -82987,11 +82987,11 @@
           "v": 2
         },
         "faltas": {
-          "l": 6,
-          "v": 15
+          "l": 8,
+          "v": 17
         },
         "tiros": {
-          "l": 9,
+          "l": 11,
           "v": 15
         }
       }
@@ -83006,31 +83006,31 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 4
+          "v": 5
         },
         "tarjetas": {
           "l": 3,
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 7
         },
         "tirosArco": {
-          "l": 1,
-          "v": 5
+          "l": 2,
+          "v": 6
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "faltas": {
-          "l": 11,
-          "v": 3
+          "l": 13,
+          "v": 4
         },
         "tiros": {
-          "l": 1,
-          "v": 14
+          "l": 2,
+          "v": 15
         }
       },
       "source": {
@@ -83041,7 +83041,7 @@
         "gameUrlName": "hull-city-vs-leeds-united",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "80'",
+        "minuto": "90'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83060,27 +83060,27 @@
         "arbitro": "Thomas Bramall"
       },
       "foto2T": {
-        "minuto": "80'",
+        "minuto": "90'",
         "enPausa": false,
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 7
         },
         "tirosArco": {
-          "l": 1,
-          "v": 5
+          "l": 2,
+          "v": 6
         },
         "atajadas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "faltas": {
-          "l": 11,
-          "v": 3
+          "l": 13,
+          "v": 4
         },
         "tiros": {
-          "l": 1,
-          "v": 14
+          "l": 2,
+          "v": 15
         }
       }
     },
