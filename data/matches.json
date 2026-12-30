@@ -83120,24 +83120,24 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 3,
+          "v": 1
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
-          "v": 0
+          "l": 2,
+          "v": 1
         },
         "faltas": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 2
         },
         "tiros": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 4
         }
       },
       "source": {
@@ -83146,9 +83146,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "newcastle-united-vs-nottingham-forest",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83161,10 +83161,10 @@
           "mas": 1.769,
           "menos": 2.05
         },
+        "alargue": false,
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "St. James' Park",
-        "arbitro": "Simon Hooper",
-        "infoDia": "2026-12-30"
+        "arbitro": "Simon Hooper"
       }
     },
     {
@@ -83176,7 +83176,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -83188,7 +83188,7 @@
           "v": 0
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
@@ -83196,11 +83196,11 @@
           "v": 0
         },
         "faltas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tiros": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -83210,9 +83210,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "manchester-united-vs-sunderland",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83225,10 +83225,10 @@
           "mas": 1.645,
           "menos": 2.25
         },
+        "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Old Trafford",
-        "arbitro": "Stuart Attwell",
-        "infoDia": "2026-12-30"
+        "arbitro": "Stuart Attwell"
       }
     },
     {
@@ -83249,7 +83249,7 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -83265,7 +83265,7 @@
         },
         "tiros": {
           "l": 0,
-          "v": 0
+          "v": 1
         }
       },
       "source": {
@@ -83274,9 +83274,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "fulham-vs-arsenal",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83289,10 +83289,10 @@
           "mas": 1.909,
           "menos": 1.87
         },
+        "alargue": false,
         "tv": "ESPN, ESPN 3, Disney+ Premium, Disney+ Estándar",
         "estadio": "Craven Cottage",
-        "arbitro": "Craig Pawson",
-        "infoDia": "2026-12-30"
+        "arbitro": "Craig Pawson"
       }
     },
     {
@@ -83309,27 +83309,27 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "tirosArco": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "atajadas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "faltas": {
           "l": 0,
-          "v": 0
+          "v": 2
         },
         "tiros": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         }
       },
       "source": {
@@ -83338,9 +83338,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "crystal-palace-vs-bournemouth",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83353,10 +83353,10 @@
           "mas": 1.8,
           "menos": 2
         },
+        "alargue": false,
         "tv": "ESPN 4, Disney+ Premium, Disney+ Estándar",
         "estadio": "Selhurst Park",
-        "arbitro": "Andrew Kitchen",
-        "infoDia": "2026-12-30"
+        "arbitro": "Andrew Kitchen"
       }
     },
     {
@@ -83369,7 +83369,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -83377,23 +83377,23 @@
         },
         "corners": {
           "l": 0,
-          "v": 0
+          "v": 3
         },
         "tirosArco": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "faltas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tiros": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 3
         }
       },
       "source": {
@@ -83402,9 +83402,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "coventry-vs-brentford",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "10'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83417,10 +83417,10 @@
           "mas": 1.645,
           "menos": 2.25
         },
+        "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Coventry Building Society Arena",
-        "arbitro": "Joshua Smith",
-        "infoDia": "2026-12-30"
+        "arbitro": "Joshua Smith"
       }
     },
     {
