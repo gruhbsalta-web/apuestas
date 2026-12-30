@@ -83236,7 +83236,7 @@
         "gameUrlName": "manchester-united-vs-sunderland",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "81'",
+        "minuto": "82'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83255,7 +83255,7 @@
         "arbitro": "Stuart Attwell"
       },
       "foto2T": {
-        "minuto": "81'",
+        "minuto": "82'",
         "enPausa": false,
         "corners": {
           "l": 1,
@@ -83324,7 +83324,7 @@
         "gameUrlName": "fulham-vs-arsenal",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "82'",
+        "minuto": "83'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83343,7 +83343,7 @@
         "arbitro": "Craig Pawson"
       },
       "foto2T": {
-        "minuto": "82'",
+        "minuto": "83'",
         "enPausa": false,
         "corners": {
           "l": 1,
@@ -83412,7 +83412,7 @@
         "gameUrlName": "crystal-palace-vs-bournemouth",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "76'",
+        "minuto": "77'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83431,7 +83431,7 @@
         "arbitro": "Andrew Kitchen"
       },
       "foto2T": {
-        "minuto": "76'",
+        "minuto": "77'",
         "enPausa": false,
         "corners": {
           "l": 2,
@@ -83612,7 +83612,7 @@
       "local": "Aston Villa",
       "visitante": "Liverpool",
       "fechaHora": "2026-12-30T17:15",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -83650,9 +83650,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "aston-villa-vs-liverpool",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "45+9'",
+        "minuto": "45'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83724,7 +83724,7 @@
           "e": 3.65,
           "v": 4.6,
           "casa": "DraftKings",
-          "hora": "2026-12-30T20:59:53.722Z",
+          "hora": "2026-12-30T21:10:22.912Z",
           "linea": 2.5,
           "mas": 2.05,
           "menos": 1.769
