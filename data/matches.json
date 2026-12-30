@@ -83108,7 +83108,7 @@
       "local": "Newcastle United",
       "visitante": "Nottingham Forest",
       "fechaHora": "2026-12-30T16:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -83121,7 +83121,7 @@
         },
         "corners": {
           "l": 6,
-          "v": 3
+          "v": 4
         },
         "tirosArco": {
           "l": 7,
@@ -83132,7 +83132,7 @@
           "v": 5
         },
         "faltas": {
-          "l": 4,
+          "l": 5,
           "v": 4
         },
         "tiros": {
@@ -83146,9 +83146,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "newcastle-united-vs-nottingham-forest",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "40'",
+        "minuto": "45'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83172,7 +83172,7 @@
       "local": "Manchester United",
       "visitante": "Sunderland",
       "fechaHora": "2026-12-30T16:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
@@ -83196,8 +83196,8 @@
           "v": 1
         },
         "faltas": {
-          "l": 8,
-          "v": 8
+          "l": 9,
+          "v": 9
         },
         "tiros": {
           "l": 2,
@@ -83210,9 +83210,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "manchester-united-vs-sunderland",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "40'",
+        "minuto": "45'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83236,12 +83236,12 @@
       "local": "Fulham",
       "visitante": "Arsenal",
       "fechaHora": "2026-12-30T16:30",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 0,
@@ -83253,7 +83253,7 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 5
+          "v": 6
         },
         "atajadas": {
           "l": 4,
@@ -83261,11 +83261,11 @@
         },
         "faltas": {
           "l": 4,
-          "v": 4
+          "v": 6
         },
         "tiros": {
-          "l": 4,
-          "v": 7
+          "l": 5,
+          "v": 8
         }
       },
       "source": {
@@ -83274,9 +83274,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "fulham-vs-arsenal",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "40'",
+        "minuto": "45'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83309,7 +83309,7 @@
         },
         "tarjetas": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "corners": {
           "l": 1,
@@ -83324,12 +83324,12 @@
           "v": 0
         },
         "faltas": {
-          "l": 3,
+          "l": 4,
           "v": 6
         },
         "tiros": {
-          "l": 3,
-          "v": 7
+          "l": 4,
+          "v": 10
         }
       },
       "source": {
@@ -83340,7 +83340,7 @@
         "gameUrlName": "crystal-palace-vs-bournemouth",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "40'",
+        "minuto": "45+5'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83369,7 +83369,7 @@
       "stats": {
         "goles": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 1,
@@ -83380,20 +83380,20 @@
           "v": 7
         },
         "tirosArco": {
-          "l": 4,
-          "v": 3
+          "l": 5,
+          "v": 4
         },
         "atajadas": {
           "l": 2,
-          "v": 3
+          "v": 4
         },
         "faltas": {
-          "l": 5,
+          "l": 6,
           "v": 5
         },
         "tiros": {
-          "l": 6,
-          "v": 8
+          "l": 7,
+          "v": 9
         }
       },
       "source": {
@@ -83404,7 +83404,7 @@
         "gameUrlName": "coventry-vs-brentford",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "40'",
+        "minuto": "45+5'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83453,7 +83453,7 @@
         },
         "faltas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tiros": {
           "l": 0,
@@ -83466,9 +83466,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "ipswich-vs-chelsea",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "5'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83481,10 +83481,10 @@
           "mas": 1.8,
           "menos": 2
         },
+        "alargue": false,
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Portman Road",
-        "arbitro": "Darren England",
-        "infoDia": "2026-12-30"
+        "arbitro": "Darren England"
       }
     },
     {
@@ -83530,9 +83530,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "aston-villa-vs-liverpool",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "4'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83545,10 +83545,10 @@
           "mas": 2.05,
           "menos": 1.769
         },
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Villa Park",
-        "arbitro": "Andrew Madley",
-        "infoDia": "2026-12-30"
+        "arbitro": "Andrew Madley"
       }
     },
     {
