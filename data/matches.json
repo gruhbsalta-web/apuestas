@@ -83152,13 +83152,13 @@
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
-          "l": 1.952,
+          "l": 1.909,
           "e": 3.65,
-          "v": 3.8,
+          "v": 3.9,
           "casa": "DraftKings",
-          "hora": "2026-12-30T18:30:02.219Z",
+          "hora": "2026-12-30T19:00:00.438Z",
           "linea": 2.5,
-          "mas": 1.741,
+          "mas": 1.769,
           "menos": 2.05
         },
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
@@ -83216,14 +83216,14 @@
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
-          "l": 1.526,
-          "e": 4.3,
-          "v": 6,
+          "l": 1.513,
+          "e": 4.4,
+          "v": 6.5,
           "casa": "DraftKings",
-          "hora": "2026-12-30T18:30:02.219Z",
+          "hora": "2026-12-30T19:00:00.438Z",
           "linea": 2.5,
-          "mas": 1.741,
-          "menos": 2.05
+          "mas": 1.645,
+          "menos": 2.25
         },
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Old Trafford",
@@ -83280,11 +83280,11 @@
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
-          "l": 6,
+          "l": 6.5,
           "e": 4.1,
-          "v": 1.556,
+          "v": 1.541,
           "casa": "DraftKings",
-          "hora": "2026-12-30T18:30:02.219Z",
+          "hora": "2026-12-30T19:00:00.438Z",
           "linea": 2.5,
           "mas": 1.952,
           "menos": 1.833
@@ -83345,13 +83345,13 @@
         "ganador": null,
         "cuotas": {
           "l": 3.6,
-          "e": 3.5,
+          "e": 3.6,
           "v": 2.05,
           "casa": "DraftKings",
-          "hora": "2026-12-30T18:30:02.219Z",
+          "hora": "2026-12-30T19:00:00.438Z",
           "linea": 2.5,
-          "mas": 1.8,
-          "menos": 2
+          "mas": 1.769,
+          "menos": 2.05
         },
         "tv": "ESPN 4, Disney+ Premium, Disney+ Estándar",
         "estadio": "Selhurst Park",
@@ -83412,9 +83412,9 @@
           "e": 4,
           "v": 1.741,
           "casa": "DraftKings",
-          "hora": "2026-12-30T18:30:02.219Z",
+          "hora": "2026-12-30T19:00:00.438Z",
           "linea": 2.5,
-          "mas": 1.625,
+          "mas": 1.606,
           "menos": 2.3
         },
         "tv": "Disney+ Premium, Disney+ Estándar",
@@ -83476,7 +83476,7 @@
           "e": 3.95,
           "v": 1.69,
           "casa": "DraftKings",
-          "hora": "2026-12-30T18:30:02.219Z",
+          "hora": "2026-12-30T19:00:00.438Z",
           "linea": 2.5,
           "mas": 1.769,
           "menos": 2.05
@@ -83540,7 +83540,7 @@
           "e": 3.75,
           "v": 2.65,
           "casa": "DraftKings",
-          "hora": "2026-12-30T18:30:02.219Z",
+          "hora": "2026-12-30T19:00:00.438Z",
           "linea": 3.5,
           "mas": 2,
           "menos": 1.833
