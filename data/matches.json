@@ -83113,7 +83113,7 @@
       "stats": {
         "goles": {
           "l": 2,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 1,
@@ -83121,14 +83121,14 @@
         },
         "corners": {
           "l": 6,
-          "v": 4
+          "v": 6
         },
         "tirosArco": {
           "l": 7,
-          "v": 3
+          "v": 5
         },
         "atajadas": {
-          "l": 3,
+          "l": 4,
           "v": 5
         },
         "faltas": {
@@ -83137,7 +83137,7 @@
         },
         "tiros": {
           "l": 9,
-          "v": 7
+          "v": 10
         }
       },
       "source": {
@@ -83146,9 +83146,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "newcastle-united-vs-nottingham-forest",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "51'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83165,6 +83165,30 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "St. James' Park",
         "arbitro": "Simon Hooper"
+      },
+      "foto2T": {
+        "minuto": "51'",
+        "enPausa": false,
+        "corners": {
+          "l": 6,
+          "v": 6
+        },
+        "tirosArco": {
+          "l": 7,
+          "v": 5
+        },
+        "atajadas": {
+          "l": 4,
+          "v": 5
+        },
+        "faltas": {
+          "l": 5,
+          "v": 4
+        },
+        "tiros": {
+          "l": 9,
+          "v": 10
+        }
       }
     },
     {
@@ -83196,8 +83220,8 @@
           "v": 1
         },
         "faltas": {
-          "l": 9,
-          "v": 9
+          "l": 10,
+          "v": 10
         },
         "tiros": {
           "l": 2,
@@ -83210,9 +83234,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "manchester-united-vs-sunderland",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "51'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83229,6 +83253,30 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Old Trafford",
         "arbitro": "Stuart Attwell"
+      },
+      "foto2T": {
+        "minuto": "51'",
+        "enPausa": false,
+        "corners": {
+          "l": 0,
+          "v": 2
+        },
+        "tirosArco": {
+          "l": 2,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 1
+        },
+        "faltas": {
+          "l": 10,
+          "v": 10
+        },
+        "tiros": {
+          "l": 2,
+          "v": 2
+        }
       }
     },
     {
@@ -83264,7 +83312,7 @@
           "v": 6
         },
         "tiros": {
-          "l": 5,
+          "l": 6,
           "v": 8
         }
       },
@@ -83274,9 +83322,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "fulham-vs-arsenal",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "52'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83293,6 +83341,30 @@
         "tv": "ESPN, ESPN 3, Disney+ Premium, Disney+ Estándar",
         "estadio": "Craven Cottage",
         "arbitro": "Craig Pawson"
+      },
+      "foto2T": {
+        "minuto": "52'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 4
+        },
+        "tirosArco": {
+          "l": 1,
+          "v": 6
+        },
+        "atajadas": {
+          "l": 4,
+          "v": 0
+        },
+        "faltas": {
+          "l": 4,
+          "v": 6
+        },
+        "tiros": {
+          "l": 6,
+          "v": 8
+        }
       }
     },
     {
@@ -83338,9 +83410,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "crystal-palace-vs-bournemouth",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "46'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83357,6 +83429,30 @@
         "tv": "ESPN 4, Disney+ Premium, Disney+ Estándar",
         "estadio": "Selhurst Park",
         "arbitro": "Andrew Kitchen"
+      },
+      "foto2T": {
+        "minuto": "46'",
+        "enPausa": false,
+        "corners": {
+          "l": 1,
+          "v": 3
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 3
+        },
+        "atajadas": {
+          "l": 3,
+          "v": 0
+        },
+        "faltas": {
+          "l": 4,
+          "v": 7
+        },
+        "tiros": {
+          "l": 4,
+          "v": 11
+        }
       }
     },
     {
@@ -83392,7 +83488,7 @@
           "v": 5
         },
         "tiros": {
-          "l": 7,
+          "l": 8,
           "v": 9
         }
       },
@@ -83402,9 +83498,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "coventry-vs-brentford",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "50'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83421,6 +83517,30 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Coventry Building Society Arena",
         "arbitro": "Joshua Smith"
+      },
+      "foto2T": {
+        "minuto": "50'",
+        "enPausa": false,
+        "corners": {
+          "l": 0,
+          "v": 7
+        },
+        "tirosArco": {
+          "l": 5,
+          "v": 4
+        },
+        "atajadas": {
+          "l": 2,
+          "v": 4
+        },
+        "faltas": {
+          "l": 6,
+          "v": 5
+        },
+        "tiros": {
+          "l": 8,
+          "v": 9
+        }
       }
     },
     {
@@ -83445,19 +83565,19 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 0
+          "v": 2
         },
         "atajadas": {
-          "l": 0,
+          "l": 2,
           "v": 1
         },
         "faltas": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "tiros": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 4
         }
       },
       "source": {
@@ -83468,7 +83588,7 @@
         "gameUrlName": "ipswich-vs-chelsea",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "15'",
+        "minuto": "25'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83496,7 +83616,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -83504,24 +83624,24 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "tirosArco": {
-          "l": 1,
+          "l": 4,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 3
         },
         "faltas": {
           "l": 0,
-          "v": 2
+          "v": 3
         },
         "tiros": {
-          "l": 2,
-          "v": 1
+          "l": 6,
+          "v": 3
         }
       },
       "source": {
@@ -83532,7 +83652,7 @@
         "gameUrlName": "aston-villa-vs-liverpool",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "14'",
+        "minuto": "24'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83599,10 +83719,6 @@
         "minuto": "",
         "ronda": "Fecha 19",
         "ganador": null,
-        "tv": "ESPN, Disney+ Estándar",
-        "estadio": "Elland Road",
-        "arbitro": "Farai Hallam",
-        "infoDia": "2026-12-30",
         "cuotas": {
           "l": 1.8,
           "e": 3.65,
@@ -83612,7 +83728,11 @@
           "linea": 2.5,
           "mas": 2.05,
           "menos": 1.769
-        }
+        },
+        "tv": "ESPN, Disney+ Estándar",
+        "estadio": "Elland Road",
+        "arbitro": "Farai Hallam",
+        "infoDia": "2026-12-30"
       }
     },
     {
