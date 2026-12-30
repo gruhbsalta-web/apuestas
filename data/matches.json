@@ -83457,7 +83457,7 @@
           "v": 1
         },
         "faltas": {
-          "l": 9,
+          "l": 10,
           "v": 8
         },
         "tiros": {
@@ -83491,17 +83491,7 @@
         "estadio": "Portman Road",
         "arbitro": "Darren England"
       },
-      "faltasChequeo": "2026-12-30T22:08:21.792Z",
-      "faltasRevisar": {
-        "promiedos": {
-          "l": 9,
-          "v": 8
-        },
-        "espn": {
-          "l": 10,
-          "v": 8
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehebjdb",
@@ -83532,8 +83522,8 @@
           "v": 5
         },
         "faltas": {
-          "l": 8,
-          "v": 11
+          "l": 9,
+          "v": 12
         },
         "tiros": {
           "l": 18,
@@ -83566,7 +83556,7 @@
         "estadio": "Villa Park",
         "arbitro": "Andrew Madley"
       },
-      "faltasChequeo": "2026-12-30T22:18:17.656Z"
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehebjbg",
@@ -83617,11 +83607,11 @@
         "ronda": "Fecha 19",
         "ganador": null,
         "cuotas": {
-          "l": 1.8,
-          "e": 3.65,
+          "l": 1.833,
+          "e": 3.55,
           "v": 4.6,
           "casa": "DraftKings",
-          "hora": "2026-12-30T22:10:23.569Z",
+          "hora": "2026-12-30T22:48:19.446Z",
           "linea": 2.5,
           "mas": 2.05,
           "menos": 1.769
