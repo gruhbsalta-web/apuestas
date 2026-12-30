@@ -83509,7 +83509,7 @@
       "visitante": "Liverpool",
       "fechaHora": "2026-12-30T17:15",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 2,
@@ -83525,10 +83525,10 @@
         },
         "tirosArco": {
           "l": 7,
-          "v": 7
+          "v": 9
         },
         "atajadas": {
-          "l": 2,
+          "l": 4,
           "v": 5
         },
         "faltas": {
@@ -83537,7 +83537,7 @@
         },
         "tiros": {
           "l": 18,
-          "v": 19
+          "v": 21
         }
       },
       "source": {
@@ -83546,11 +83546,11 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "aston-villa-vs-liverpool",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 18",
-        "ganador": null,
+        "ganador": 2,
         "cuotas": {
           "l": 2.6,
           "e": 3.7,
@@ -83566,30 +83566,7 @@
         "estadio": "Villa Park",
         "arbitro": "Andrew Madley"
       },
-      "foto2T": {
-        "minuto": "90'",
-        "enPausa": false,
-        "corners": {
-          "l": 9,
-          "v": 5
-        },
-        "tirosArco": {
-          "l": 7,
-          "v": 7
-        },
-        "atajadas": {
-          "l": 2,
-          "v": 5
-        },
-        "faltas": {
-          "l": 8,
-          "v": 11
-        },
-        "tiros": {
-          "l": 18,
-          "v": 19
-        }
-      }
+      "faltasChequeo": "2026-12-30T22:18:17.656Z"
     },
     {
       "id": "promiedos_ehebjbg",
