@@ -83112,31 +83112,31 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 3,
+          "l": 4,
           "v": 3
         },
         "tirosArco": {
-          "l": 3,
+          "l": 6,
           "v": 3
         },
         "atajadas": {
           "l": 3,
-          "v": 2
+          "v": 4
         },
         "faltas": {
           "l": 3,
-          "v": 2
+          "v": 4
         },
         "tiros": {
-          "l": 3,
+          "l": 7,
           "v": 6
         }
       },
@@ -83148,7 +83148,7 @@
         "gameUrlName": "newcastle-united-vs-nottingham-forest",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "20'",
+        "minuto": "30'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83180,28 +83180,28 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 2,
           "v": 0
         },
         "corners": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "tirosArco": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "faltas": {
-          "l": 2,
-          "v": 2
+          "l": 5,
+          "v": 6
         },
         "tiros": {
-          "l": 1,
-          "v": 1
+          "l": 2,
+          "v": 2
         }
       },
       "source": {
@@ -83212,7 +83212,7 @@
         "gameUrlName": "manchester-united-vs-sunderland",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "20'",
+        "minuto": "30'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83253,19 +83253,19 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 0
+          "v": 4
         },
         "atajadas": {
-          "l": 0,
+          "l": 3,
           "v": 0
         },
         "faltas": {
-          "l": 2,
-          "v": 1
+          "l": 4,
+          "v": 4
         },
         "tiros": {
-          "l": 1,
-          "v": 2
+          "l": 3,
+          "v": 6
         }
       },
       "source": {
@@ -83276,7 +83276,7 @@
         "gameUrlName": "fulham-vs-arsenal",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "20'",
+        "minuto": "30'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83308,7 +83308,7 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "corners": {
@@ -83317,19 +83317,19 @@
         },
         "tirosArco": {
           "l": 0,
-          "v": 1
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 3,
           "v": 0
         },
         "faltas": {
-          "l": 1,
-          "v": 3
+          "l": 2,
+          "v": 4
         },
         "tiros": {
           "l": 1,
-          "v": 2
+          "v": 6
         }
       },
       "source": {
@@ -83340,7 +83340,7 @@
         "gameUrlName": "crystal-palace-vs-bournemouth",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "20'",
+        "minuto": "29'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83368,7 +83368,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 1
         },
         "tarjetas": {
@@ -83377,23 +83377,23 @@
         },
         "corners": {
           "l": 0,
-          "v": 3
+          "v": 5
         },
         "tirosArco": {
-          "l": 1,
-          "v": 2
+          "l": 2,
+          "v": 3
         },
         "atajadas": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "faltas": {
-          "l": 3,
-          "v": 1
+          "l": 5,
+          "v": 4
         },
         "tiros": {
-          "l": 1,
-          "v": 5
+          "l": 2,
+          "v": 7
         }
       },
       "source": {
@@ -83404,7 +83404,7 @@
         "gameUrlName": "coventry-vs-brentford",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "20'",
+        "minuto": "30'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83476,7 +83476,7 @@
           "e": 3.95,
           "v": 1.69,
           "casa": "DraftKings",
-          "hora": "2026-12-30T19:29:52.657Z",
+          "hora": "2026-12-30T19:59:53.326Z",
           "linea": 2.5,
           "mas": 1.8,
           "menos": 2
@@ -83540,10 +83540,10 @@
           "e": 3.7,
           "v": 2.55,
           "casa": "DraftKings",
-          "hora": "2026-12-30T19:29:52.657Z",
+          "hora": "2026-12-30T19:59:53.326Z",
           "linea": 3.5,
           "mas": 2.05,
-          "menos": 1.741
+          "menos": 1.769
         },
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Villa Park",
