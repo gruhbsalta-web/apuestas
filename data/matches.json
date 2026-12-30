@@ -83446,7 +83446,7 @@
         },
         "corners": {
           "l": 1,
-          "v": 7
+          "v": 8
         },
         "tirosArco": {
           "l": 1,
@@ -83457,7 +83457,7 @@
           "v": 1
         },
         "faltas": {
-          "l": 4,
+          "l": 6,
           "v": 8
         },
         "tiros": {
@@ -83473,7 +83473,7 @@
         "gameUrlName": "ipswich-vs-chelsea",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "68'",
+        "minuto": "78'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83492,11 +83492,11 @@
         "arbitro": "Darren England"
       },
       "foto2T": {
-        "minuto": "68'",
+        "minuto": "78'",
         "enPausa": false,
         "corners": {
           "l": 1,
-          "v": 7
+          "v": 8
         },
         "tirosArco": {
           "l": 1,
@@ -83507,7 +83507,7 @@
           "v": 1
         },
         "faltas": {
-          "l": 4,
+          "l": 6,
           "v": 8
         },
         "tiros": {
@@ -83526,31 +83526,31 @@
       "stats": {
         "goles": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 2,
           "v": 1
         },
         "corners": {
-          "l": 7,
-          "v": 3
+          "l": 8,
+          "v": 4
         },
         "tirosArco": {
           "l": 7,
-          "v": 5
+          "v": 6
         },
         "atajadas": {
           "l": 4,
           "v": 5
         },
         "faltas": {
-          "l": 5,
-          "v": 6
+          "l": 6,
+          "v": 8
         },
         "tiros": {
-          "l": 16,
-          "v": 15
+          "l": 17,
+          "v": 17
         }
       },
       "source": {
@@ -83561,7 +83561,7 @@
         "gameUrlName": "aston-villa-vs-liverpool",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "60'",
+        "minuto": "70'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83580,27 +83580,27 @@
         "arbitro": "Andrew Madley"
       },
       "foto2T": {
-        "minuto": "60'",
+        "minuto": "70'",
         "enPausa": false,
         "corners": {
-          "l": 7,
-          "v": 3
+          "l": 8,
+          "v": 4
         },
         "tirosArco": {
           "l": 7,
-          "v": 5
+          "v": 6
         },
         "atajadas": {
           "l": 4,
           "v": 5
         },
         "faltas": {
-          "l": 5,
-          "v": 6
+          "l": 6,
+          "v": 8
         },
         "tiros": {
-          "l": 16,
-          "v": 15
+          "l": 17,
+          "v": 17
         }
       }
     },
