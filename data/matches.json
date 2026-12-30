@@ -83113,7 +83113,7 @@
       "stats": {
         "goles": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "tarjetas": {
           "l": 1,
@@ -83121,14 +83121,14 @@
         },
         "corners": {
           "l": 6,
-          "v": 6
+          "v": 7
         },
         "tirosArco": {
           "l": 7,
-          "v": 6
+          "v": 8
         },
         "atajadas": {
-          "l": 5,
+          "l": 6,
           "v": 5
         },
         "faltas": {
@@ -83136,8 +83136,8 @@
           "v": 5
         },
         "tiros": {
-          "l": 9,
-          "v": 13
+          "l": 10,
+          "v": 17
         }
       },
       "source": {
@@ -83148,7 +83148,7 @@
         "gameUrlName": "newcastle-united-vs-nottingham-forest",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "61'",
+        "minuto": "71'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83167,18 +83167,18 @@
         "arbitro": "Simon Hooper"
       },
       "foto2T": {
-        "minuto": "61'",
+        "minuto": "71'",
         "enPausa": false,
         "corners": {
           "l": 6,
-          "v": 6
+          "v": 7
         },
         "tirosArco": {
           "l": 7,
-          "v": 6
+          "v": 8
         },
         "atajadas": {
-          "l": 5,
+          "l": 6,
           "v": 5
         },
         "faltas": {
@@ -83186,8 +83186,8 @@
           "v": 5
         },
         "tiros": {
-          "l": 9,
-          "v": 13
+          "l": 10,
+          "v": 17
         }
       }
     },
@@ -83200,32 +83200,32 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "tarjetas": {
-          "l": 4,
-          "v": 1
+          "l": 5,
+          "v": 2
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "tirosArco": {
-          "l": 2,
+          "l": 4,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "faltas": {
-          "l": 11,
-          "v": 12
+          "l": 12,
+          "v": 13
         },
         "tiros": {
-          "l": 5,
-          "v": 3
+          "l": 8,
+          "v": 4
         }
       },
       "source": {
@@ -83236,7 +83236,7 @@
         "gameUrlName": "manchester-united-vs-sunderland",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "61'",
+        "minuto": "71'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83255,27 +83255,27 @@
         "arbitro": "Stuart Attwell"
       },
       "foto2T": {
-        "minuto": "61'",
+        "minuto": "71'",
         "enPausa": false,
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "tirosArco": {
-          "l": 2,
+          "l": 4,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "faltas": {
-          "l": 11,
-          "v": 12
+          "l": 12,
+          "v": 13
         },
         "tiros": {
-          "l": 5,
-          "v": 3
+          "l": 8,
+          "v": 4
         }
       }
     },
@@ -83301,19 +83301,19 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 7
+          "v": 8
         },
         "atajadas": {
-          "l": 5,
+          "l": 6,
           "v": 0
         },
         "faltas": {
-          "l": 6,
-          "v": 6
+          "l": 7,
+          "v": 7
         },
         "tiros": {
-          "l": 6,
-          "v": 10
+          "l": 7,
+          "v": 14
         }
       },
       "source": {
@@ -83324,7 +83324,7 @@
         "gameUrlName": "fulham-vs-arsenal",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "62'",
+        "minuto": "72'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83343,7 +83343,7 @@
         "arbitro": "Craig Pawson"
       },
       "foto2T": {
-        "minuto": "62'",
+        "minuto": "72'",
         "enPausa": false,
         "corners": {
           "l": 1,
@@ -83351,19 +83351,19 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 7
+          "v": 8
         },
         "atajadas": {
-          "l": 5,
+          "l": 6,
           "v": 0
         },
         "faltas": {
-          "l": 6,
-          "v": 6
+          "l": 7,
+          "v": 7
         },
         "tiros": {
-          "l": 6,
-          "v": 10
+          "l": 7,
+          "v": 14
         }
       }
     },
@@ -83396,11 +83396,11 @@
           "v": 0
         },
         "faltas": {
-          "l": 6,
-          "v": 7
+          "l": 8,
+          "v": 9
         },
         "tiros": {
-          "l": 4,
+          "l": 5,
           "v": 14
         }
       },
@@ -83412,7 +83412,7 @@
         "gameUrlName": "crystal-palace-vs-bournemouth",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "56'",
+        "minuto": "66'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83431,7 +83431,7 @@
         "arbitro": "Andrew Kitchen"
       },
       "foto2T": {
-        "minuto": "56'",
+        "minuto": "66'",
         "enPausa": false,
         "corners": {
           "l": 1,
@@ -83446,11 +83446,11 @@
           "v": 0
         },
         "faltas": {
-          "l": 6,
-          "v": 7
+          "l": 8,
+          "v": 9
         },
         "tiros": {
-          "l": 4,
+          "l": 5,
           "v": 14
         }
       }
@@ -83468,28 +83468,28 @@
           "v": 2
         },
         "tarjetas": {
-          "l": 1,
+          "l": 2,
           "v": 0
         },
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 8
         },
         "tirosArco": {
           "l": 5,
-          "v": 4
+          "v": 5
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 4
         },
         "faltas": {
-          "l": 7,
-          "v": 6
+          "l": 9,
+          "v": 7
         },
         "tiros": {
           "l": 11,
-          "v": 9
+          "v": 10
         }
       },
       "source": {
@@ -83500,7 +83500,7 @@
         "gameUrlName": "coventry-vs-brentford",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "60'",
+        "minuto": "70'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83519,27 +83519,27 @@
         "arbitro": "Joshua Smith"
       },
       "foto2T": {
-        "minuto": "60'",
+        "minuto": "70'",
         "enPausa": false,
         "corners": {
-          "l": 0,
+          "l": 1,
           "v": 8
         },
         "tirosArco": {
           "l": 5,
-          "v": 4
+          "v": 5
         },
         "atajadas": {
-          "l": 2,
+          "l": 3,
           "v": 4
         },
         "faltas": {
-          "l": 7,
-          "v": 6
+          "l": 9,
+          "v": 7
         },
         "tiros": {
           "l": 11,
-          "v": 9
+          "v": 10
         }
       }
     },
@@ -83553,7 +83553,7 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "tarjetas": {
           "l": 0,
@@ -83561,11 +83561,11 @@
         },
         "corners": {
           "l": 1,
-          "v": 0
+          "v": 2
         },
         "tirosArco": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "atajadas": {
           "l": 2,
@@ -83573,11 +83573,11 @@
         },
         "faltas": {
           "l": 1,
-          "v": 6
+          "v": 7
         },
         "tiros": {
           "l": 2,
-          "v": 4
+          "v": 8
         }
       },
       "source": {
@@ -83588,7 +83588,7 @@
         "gameUrlName": "ipswich-vs-chelsea",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "35'",
+        "minuto": "45'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83620,11 +83620,11 @@
           "v": 0
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "corners": {
-          "l": 5,
+          "l": 6,
           "v": 1
         },
         "tirosArco": {
@@ -83636,12 +83636,12 @@
           "v": 4
         },
         "faltas": {
-          "l": 0,
+          "l": 2,
           "v": 3
         },
         "tiros": {
-          "l": 11,
-          "v": 4
+          "l": 13,
+          "v": 6
         }
       },
       "source": {
@@ -83652,7 +83652,7 @@
         "gameUrlName": "aston-villa-vs-liverpool",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "34'",
+        "minuto": "44'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83724,7 +83724,7 @@
           "e": 3.65,
           "v": 4.6,
           "casa": "DraftKings",
-          "hora": "2026-12-30T20:29:51.620Z",
+          "hora": "2026-12-30T20:59:53.722Z",
           "linea": 2.5,
           "mas": 2.05,
           "menos": 1.769
