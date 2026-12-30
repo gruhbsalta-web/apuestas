@@ -83438,10 +83438,10 @@
       "stats": {
         "goles": {
           "l": 0,
-          "v": 2
+          "v": 4
         },
         "tarjetas": {
-          "l": 0,
+          "l": 1,
           "v": 2
         },
         "corners": {
@@ -83450,19 +83450,19 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 11
+          "v": 13
         },
         "atajadas": {
           "l": 9,
           "v": 1
         },
         "faltas": {
-          "l": 6,
+          "l": 8,
           "v": 8
         },
         "tiros": {
           "l": 4,
-          "v": 20
+          "v": 22
         }
       },
       "source": {
@@ -83473,7 +83473,7 @@
         "gameUrlName": "ipswich-vs-chelsea",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "78'",
+        "minuto": "88'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83492,7 +83492,7 @@
         "arbitro": "Darren England"
       },
       "foto2T": {
-        "minuto": "78'",
+        "minuto": "88'",
         "enPausa": false,
         "corners": {
           "l": 1,
@@ -83500,19 +83500,19 @@
         },
         "tirosArco": {
           "l": 1,
-          "v": 11
+          "v": 13
         },
         "atajadas": {
           "l": 9,
           "v": 1
         },
         "faltas": {
-          "l": 6,
+          "l": 8,
           "v": 8
         },
         "tiros": {
           "l": 4,
-          "v": 20
+          "v": 22
         }
       }
     },
@@ -83526,31 +83526,31 @@
       "stats": {
         "goles": {
           "l": 2,
-          "v": 2
+          "v": 3
         },
         "tarjetas": {
           "l": 2,
-          "v": 1
+          "v": 2
         },
         "corners": {
-          "l": 8,
-          "v": 4
+          "l": 9,
+          "v": 5
         },
         "tirosArco": {
           "l": 7,
-          "v": 6
+          "v": 7
         },
         "atajadas": {
           "l": 4,
           "v": 5
         },
         "faltas": {
-          "l": 6,
-          "v": 8
+          "l": 7,
+          "v": 10
         },
         "tiros": {
-          "l": 17,
-          "v": 17
+          "l": 18,
+          "v": 19
         }
       },
       "source": {
@@ -83561,7 +83561,7 @@
         "gameUrlName": "aston-villa-vs-liverpool",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "70'",
+        "minuto": "80'",
         "ronda": "Fecha 18",
         "ganador": null,
         "cuotas": {
@@ -83580,27 +83580,27 @@
         "arbitro": "Andrew Madley"
       },
       "foto2T": {
-        "minuto": "70'",
+        "minuto": "80'",
         "enPausa": false,
         "corners": {
-          "l": 8,
-          "v": 4
+          "l": 9,
+          "v": 5
         },
         "tirosArco": {
           "l": 7,
-          "v": 6
+          "v": 7
         },
         "atajadas": {
           "l": 4,
           "v": 5
         },
         "faltas": {
-          "l": 6,
-          "v": 8
+          "l": 7,
+          "v": 10
         },
         "tiros": {
-          "l": 17,
-          "v": 17
+          "l": 18,
+          "v": 19
         }
       }
     },
