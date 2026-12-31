@@ -83611,15 +83611,875 @@
           "e": 3.55,
           "v": 4.6,
           "casa": "DraftKings",
-          "hora": "2026-12-31T02:48:50.684Z",
+          "hora": "2026-12-31T03:19:39.714Z",
           "linea": 2.5,
           "mas": 2.05,
           "menos": 1.769
         },
-        "tv": "ESPN, Disney+ Estándar",
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Elland Road",
         "arbitro": "Farai Hallam",
-        "infoDia": "2026-12-30"
+        "infoDia": "2026-12-31"
+      }
+    },
+    {
+      "id": "promiedos_ehebjbi",
+      "local": "Brighton",
+      "visitante": "Manchester United",
+      "fechaHora": "2027-01-02T09:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "brighton-vs-manchester-united",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 19",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Estándar",
+        "estadio": "American Express Community Stadium",
+        "arbitro": "P. Tierney",
+        "infoDia": "2026-12-31"
+      }
+    },
+    {
+      "id": "promiedos_ehebjbc",
+      "local": "Sunderland",
+      "visitante": "Hull City",
+      "fechaHora": "2027-01-02T12:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "sunderland-vs-hull-city",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 19",
+        "ganador": null,
+        "tv": "Disney+ Estándar",
+        "estadio": "Stadium of Light",
+        "arbitro": "Samuel Barrott",
+        "infoDia": "2026-12-31"
+      }
+    },
+    {
+      "id": "promiedos_ehebjbd",
+      "local": "Nottingham Forest",
+      "visitante": "Fulham",
+      "fechaHora": "2027-01-02T12:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "nottingham-forest-vs-fulham",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 19",
+        "ganador": null,
+        "tv": "Disney+ Estándar",
+        "estadio": "The City Ground",
+        "arbitro": "Jarred Gillett",
+        "infoDia": "2026-12-31"
+      }
+    },
+    {
+      "id": "promiedos_ehebjbf",
+      "local": "Liverpool",
+      "visitante": "Coventry",
+      "fechaHora": "2027-01-02T12:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "liverpool-vs-coventry",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 19",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Estándar",
+        "estadio": "Anfield",
+        "arbitro": "Tony Harrington",
+        "infoDia": "2026-12-31"
+      }
+    },
+    {
+      "id": "promiedos_ehebjbj",
+      "local": "Brentford",
+      "visitante": "Crystal Palace",
+      "fechaHora": "2027-01-02T12:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "brentford-vs-crystal-palace",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 19",
+        "ganador": null,
+        "tv": "Disney+ Estándar",
+        "estadio": "Gtech Community Stadium",
+        "arbitro": "Lewis Smith",
+        "infoDia": "2026-12-31"
+      }
+    },
+    {
+      "id": "promiedos_ehebjca",
+      "local": "Arsenal",
+      "visitante": "Ipswich",
+      "fechaHora": "2027-01-02T12:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "arsenal-vs-ipswich",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 19",
+        "ganador": null,
+        "tv": "Disney+ Estándar",
+        "estadio": "Emirates Stadium",
+        "arbitro": "Robert Jones",
+        "infoDia": "2026-12-31"
+      }
+    },
+    {
+      "id": "promiedos_ehebjcb",
+      "local": "Bournemouth",
+      "visitante": "Aston Villa",
+      "fechaHora": "2027-01-02T14:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "h",
+        "leagueName": "Premier League",
+        "country": "Inglaterra",
+        "gameUrlName": "bournemouth-vs-aston-villa",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 19",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Estándar",
+        "estadio": "Vitality Stadium",
+        "arbitro": "Simon Hooper",
+        "infoDia": "2026-12-31"
+      }
+    },
+    {
+      "id": "promiedos_ehfahdf",
+      "local": "Rayo Vallecano",
+      "visitante": "Atlético de Madrid",
+      "fechaHora": "2027-01-02T10:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bb",
+        "leagueName": "La Liga",
+        "country": "España",
+        "gameUrlName": "rayo-vallecano-vs-atletico-madrid",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 18",
+        "ganador": null,
+        "tv": "DSports",
+        "estadio": "Estadio de Vallecas",
+        "infoDia": "2026-12-31"
+      }
+    },
+    {
+      "id": "promiedos_ehfahdi",
+      "local": "Levante UD",
+      "visitante": "Valencia CF",
+      "fechaHora": "2027-01-02T12:15",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bb",
+        "leagueName": "La Liga",
+        "country": "España",
+        "gameUrlName": "levante-vs-valencia",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 18",
+        "ganador": null,
+        "tv": "DSports",
+        "estadio": "Estadio Ciudad de Valencia",
+        "infoDia": "2026-12-31"
+      }
+    },
+    {
+      "id": "promiedos_ehfahdd",
+      "local": "Real Sociedad",
+      "visitante": "Osasuna",
+      "fechaHora": "2027-01-02T14:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bb",
+        "leagueName": "La Liga",
+        "country": "España",
+        "gameUrlName": "real-sociedad-vs-osasuna",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 18",
+        "ganador": null,
+        "tv": "ESPN 3, Disney+ Premium",
+        "estadio": "Estadio Municipal de Anoeta",
+        "infoDia": "2026-12-31"
+      }
+    },
+    {
+      "id": "promiedos_ehfahdj",
+      "local": "RCD Espanyol",
+      "visitante": "FC Barcelona",
+      "fechaHora": "2027-01-02T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bb",
+        "leagueName": "La Liga",
+        "country": "España",
+        "gameUrlName": "espanyol-vs-barcelona",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 18",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Premium",
+        "estadio": "RCDE Stadium",
+        "infoDia": "2026-12-31"
+      }
+    },
+    {
+      "id": "promiedos_ehdcfhj",
+      "local": "Cagliari",
+      "visitante": "Genoa",
+      "fechaHora": "2027-01-02T08:30",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bh",
+        "leagueName": "Serie A",
+        "country": "Italia",
+        "gameUrlName": "cagliari-vs-genoa",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Unipol Domus",
+        "arbitro": "Valerio Crezzini",
+        "infoDia": "2026-12-31"
+      }
+    },
+    {
+      "id": "promiedos_ehdcfhc",
+      "local": "Torino",
+      "visitante": "Venezia",
+      "fechaHora": "2027-01-02T11:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bh",
+        "leagueName": "Serie A",
+        "country": "Italia",
+        "gameUrlName": "torino-vs-venezia",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "tv": "Disney+ Premium, Disney+ Estándar",
+        "estadio": "Stadio Olimpico Grande Torino",
+        "arbitro": "Claudio Giuseppe Allegretta",
+        "infoDia": "2026-12-31"
+      }
+    },
+    {
+      "id": "promiedos_ehdcfhh",
+      "local": "Fiorentina",
+      "visitante": "Lazio",
+      "fechaHora": "2027-01-02T11:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bh",
+        "leagueName": "Serie A",
+        "country": "Italia",
+        "gameUrlName": "fiorentina-vs-lazio",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Stadio Artemio Franchi",
+        "arbitro": "L. Pairetto",
+        "infoDia": "2026-12-31"
+      }
+    },
+    {
+      "id": "promiedos_ehdcfhd",
+      "local": "AS Roma",
+      "visitante": "Frosinone",
+      "fechaHora": "2027-01-02T14:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bh",
+        "leagueName": "Serie A",
+        "country": "Italia",
+        "gameUrlName": "as-roma-vs-frosinone",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Stadio Olimpico (Rome)",
+        "arbitro": "Michael Fabbri",
+        "infoDia": "2026-12-31"
+      }
+    },
+    {
+      "id": "promiedos_ehdcfhf",
+      "local": "Monza",
+      "visitante": "AC Milan",
+      "fechaHora": "2027-01-02T16:45",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bh",
+        "leagueName": "Serie A",
+        "country": "Italia",
+        "gameUrlName": "monza-vs-ac-milan",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 17",
+        "ganador": null,
+        "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
+        "estadio": "U-Power Stadium",
+        "arbitro": "M. Guida",
+        "infoDia": "2026-12-31"
       }
     },
     {
@@ -83681,10 +84541,10 @@
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2026-12-30",
-    "h": "2026-12-30",
-    "bb": "2026-12-30",
-    "bh": "2026-12-30"
+    "fhc": "2026-12-31",
+    "h": "2026-12-31",
+    "bb": "2026-12-31",
+    "bh": "2026-12-31"
   },
   "apuestasCargar": [
     {
