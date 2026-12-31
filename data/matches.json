@@ -83611,7 +83611,7 @@
           "e": 3.55,
           "v": 4.6,
           "casa": "DraftKings",
-          "hora": "2026-12-31T11:30:10.871Z",
+          "hora": "2026-12-31T12:00:13.398Z",
           "linea": 2.5,
           "mas": 2.05,
           "menos": 1.741
@@ -84260,20 +84260,20 @@
         "minuto": "",
         "ronda": "Fecha 17",
         "ganador": null,
-        "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
-        "estadio": "Unipol Domus",
-        "arbitro": "Valerio Crezzini",
-        "infoDia": "2026-12-31",
         "cuotas": {
           "l": 2.65,
           "e": 2.9,
           "v": 2.75,
           "casa": "DraftKings",
-          "hora": "2026-12-31T11:30:10.871Z",
+          "hora": "2026-12-31T12:00:13.398Z",
           "linea": 2.5,
           "mas": 2.45,
           "menos": 1.541
-        }
+        },
+        "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Unipol Domus",
+        "arbitro": "Valerio Crezzini",
+        "infoDia": "2026-12-31"
       }
     },
     {
