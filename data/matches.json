@@ -83611,7 +83611,7 @@
           "e": 3.55,
           "v": 4.6,
           "casa": "DraftKings",
-          "hora": "2026-12-31T15:01:00.435Z",
+          "hora": "2026-12-31T15:31:01.127Z",
           "linea": 2.5,
           "mas": 2.05,
           "menos": 1.741
@@ -83675,7 +83675,7 @@
           "e": 4.2,
           "v": 3.9,
           "casa": "DraftKings",
-          "hora": "2026-12-31T15:01:00.435Z",
+          "hora": "2026-12-31T15:31:01.127Z",
           "linea": 3.5,
           "mas": 2.3,
           "menos": 1.625
@@ -83734,20 +83734,20 @@
         "minuto": "",
         "ronda": "Fecha 19",
         "ganador": null,
-        "tv": "Disney+ Estándar",
-        "estadio": "Stadium of Light",
-        "arbitro": "Samuel Barrott",
-        "infoDia": "2026-12-31",
         "cuotas": {
           "l": 2.05,
           "e": 3.3,
           "v": 3.95,
           "casa": "DraftKings",
-          "hora": "2026-12-31T15:01:00.435Z",
+          "hora": "2026-12-31T15:31:01.127Z",
           "linea": 2.5,
           "mas": 2.25,
           "menos": 1.667
-        }
+        },
+        "tv": "Disney+ Estándar",
+        "estadio": "Stadium of Light",
+        "arbitro": "Samuel Barrott",
+        "infoDia": "2026-12-31"
       }
     },
     {
@@ -83798,20 +83798,20 @@
         "minuto": "",
         "ronda": "Fecha 19",
         "ganador": null,
-        "tv": "Disney+ Estándar",
-        "estadio": "The City Ground",
-        "arbitro": "Jarred Gillett",
-        "infoDia": "2026-12-31",
         "cuotas": {
           "l": 1.909,
           "e": 3.5,
           "v": 4.2,
           "casa": "DraftKings",
-          "hora": "2026-12-31T15:01:00.435Z",
+          "hora": "2026-12-31T15:31:01.127Z",
           "linea": 2.5,
           "mas": 2,
           "menos": 1.833
-        }
+        },
+        "tv": "Disney+ Estándar",
+        "estadio": "The City Ground",
+        "arbitro": "Jarred Gillett",
+        "infoDia": "2026-12-31"
       }
     },
     {
@@ -83862,20 +83862,20 @@
         "minuto": "",
         "ronda": "Fecha 19",
         "ganador": null,
-        "tv": "ESPN, Disney+ Estándar",
-        "estadio": "Anfield",
-        "arbitro": "Tony Harrington",
-        "infoDia": "2026-12-31",
         "cuotas": {
           "l": 1.235,
           "e": 7,
           "v": 10.5,
           "casa": "DraftKings",
-          "hora": "2026-12-31T15:01:00.435Z",
+          "hora": "2026-12-31T15:31:01.127Z",
           "linea": 3.5,
           "mas": 1.87,
           "menos": 1.952
-        }
+        },
+        "tv": "ESPN, Disney+ Estándar",
+        "estadio": "Anfield",
+        "arbitro": "Tony Harrington",
+        "infoDia": "2026-12-31"
       }
     },
     {
@@ -83926,20 +83926,20 @@
         "minuto": "",
         "ronda": "Fecha 19",
         "ganador": null,
-        "tv": "Disney+ Estándar",
-        "estadio": "Gtech Community Stadium",
-        "arbitro": "Lewis Smith",
-        "infoDia": "2026-12-31",
         "cuotas": {
           "l": 1.625,
           "e": 4.3,
           "v": 4.9,
           "casa": "DraftKings",
-          "hora": "2026-12-31T15:01:00.435Z",
+          "hora": "2026-12-31T15:31:01.127Z",
           "linea": 3.5,
           "mas": 2.4,
           "menos": 1.571
-        }
+        },
+        "tv": "Disney+ Estándar",
+        "estadio": "Gtech Community Stadium",
+        "arbitro": "Lewis Smith",
+        "infoDia": "2026-12-31"
       }
     },
     {
@@ -83990,20 +83990,20 @@
         "minuto": "",
         "ronda": "Fecha 19",
         "ganador": null,
-        "tv": "Disney+ Estándar",
-        "estadio": "Emirates Stadium",
-        "arbitro": "Robert Jones",
-        "infoDia": "2026-12-31",
         "cuotas": {
           "l": 1.174,
           "e": 8,
           "v": 14,
           "casa": "DraftKings",
-          "hora": "2026-12-31T15:01:00.435Z",
+          "hora": "2026-12-31T15:31:01.127Z",
           "linea": 3.5,
           "mas": 2.1,
           "menos": 1.741
-        }
+        },
+        "tv": "Disney+ Estándar",
+        "estadio": "Emirates Stadium",
+        "arbitro": "Robert Jones",
+        "infoDia": "2026-12-31"
       }
     },
     {
@@ -84113,7 +84113,7 @@
           "e": 4,
           "v": 1.69,
           "casa": "DraftKings",
-          "hora": "2026-12-31T15:01:00.435Z",
+          "hora": "2026-12-31T15:31:01.127Z",
           "linea": 2.5,
           "mas": 1.714,
           "menos": 2.1
@@ -84173,7 +84173,17 @@
         "ganador": null,
         "tv": "DSports",
         "estadio": "Estadio Ciudad de Valencia",
-        "infoDia": "2026-12-31"
+        "infoDia": "2026-12-31",
+        "cuotas": {
+          "l": 2.65,
+          "e": 3.3,
+          "v": 2.7,
+          "casa": "DraftKings",
+          "hora": "2026-12-31T15:31:01.127Z",
+          "linea": 2.5,
+          "mas": 1.952,
+          "menos": 1.87
+        }
       }
     },
     {
@@ -84335,7 +84345,7 @@
           "e": 2.9,
           "v": 2.75,
           "casa": "DraftKings",
-          "hora": "2026-12-31T15:01:00.435Z",
+          "hora": "2026-12-31T15:31:01.127Z",
           "linea": 2.5,
           "mas": 2.45,
           "menos": 1.541
@@ -84399,7 +84409,7 @@
           "e": 3.15,
           "v": 3.2,
           "casa": "DraftKings",
-          "hora": "2026-12-31T15:01:00.435Z",
+          "hora": "2026-12-31T15:31:01.127Z",
           "linea": 2.5,
           "mas": 2,
           "menos": 1.8
@@ -84463,9 +84473,9 @@
           "e": 3.7,
           "v": 1.952,
           "casa": "DraftKings",
-          "hora": "2026-12-31T15:01:00.435Z",
+          "hora": "2026-12-31T15:31:01.127Z",
           "linea": 2.5,
-          "mas": 1.588,
+          "mas": 1.571,
           "menos": 2.35
         },
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
