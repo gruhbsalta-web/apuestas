@@ -83564,7 +83564,7 @@
       "visitante": "Everton",
       "fechaHora": "2027-01-01T17:00",
       "finPrimerTiempo": true,
-      "finPartido": false,
+      "finPartido": true,
       "stats": {
         "goles": {
           "l": 3,
@@ -83572,7 +83572,7 @@
         },
         "tarjetas": {
           "l": 1,
-          "v": 2
+          "v": 3
         },
         "corners": {
           "l": 9,
@@ -83587,12 +83587,12 @@
           "v": 3
         },
         "faltas": {
-          "l": 7,
-          "v": 5
+          "l": 8,
+          "v": 7
         },
         "tiros": {
           "l": 14,
-          "v": 8
+          "v": 10
         }
       },
       "source": {
@@ -83601,11 +83601,11 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "leeds-united-vs-everton",
-        "statusShort": "2°",
-        "statusEnum": 2,
-        "minuto": "90'",
+        "statusShort": "Final",
+        "statusEnum": 3,
+        "minuto": "",
         "ronda": "Fecha 19",
-        "ganador": null,
+        "ganador": 1,
         "cuotas": {
           "l": 1.8,
           "e": 3.45,
@@ -83621,30 +83621,7 @@
         "estadio": "Elland Road",
         "arbitro": "Farai Hallam"
       },
-      "foto2T": {
-        "minuto": "90'",
-        "enPausa": false,
-        "corners": {
-          "l": 9,
-          "v": 1
-        },
-        "tirosArco": {
-          "l": 6,
-          "v": 2
-        },
-        "atajadas": {
-          "l": 1,
-          "v": 3
-        },
-        "faltas": {
-          "l": 7,
-          "v": 5
-        },
-        "tiros": {
-          "l": 14,
-          "v": 8
-        }
-      }
+      "faltasVerificadas": "espn"
     },
     {
       "id": "promiedos_ehebjbi",
