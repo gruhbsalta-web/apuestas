@@ -83563,11 +83563,11 @@
       "local": "Leeds United",
       "visitante": "Everton",
       "fechaHora": "2027-01-01T17:00",
-      "finPrimerTiempo": false,
+      "finPrimerTiempo": true,
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 2,
+          "l": 3,
           "v": 0
         },
         "tarjetas": {
@@ -83579,20 +83579,20 @@
           "v": 1
         },
         "tirosArco": {
-          "l": 3,
+          "l": 5,
           "v": 0
         },
         "atajadas": {
           "l": 0,
-          "v": 1
+          "v": 2
         },
         "faltas": {
           "l": 1,
           "v": 1
         },
         "tiros": {
-          "l": 5,
-          "v": 0
+          "l": 7,
+          "v": 2
         }
       },
       "source": {
@@ -83601,9 +83601,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "leeds-united-vs-everton",
-        "statusShort": "1°",
+        "statusShort": "ET",
         "statusEnum": 2,
-        "minuto": "39'",
+        "minuto": "45'",
         "ronda": "Fecha 19",
         "ganador": null,
         "cuotas": {
