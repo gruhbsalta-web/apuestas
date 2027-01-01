@@ -83567,7 +83567,7 @@
       "finPartido": false,
       "stats": {
         "goles": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "tarjetas": {
@@ -83575,11 +83575,11 @@
           "v": 0
         },
         "corners": {
-          "l": 1,
+          "l": 2,
           "v": 1
         },
         "tirosArco": {
-          "l": 0,
+          "l": 1,
           "v": 0
         },
         "atajadas": {
@@ -83591,7 +83591,7 @@
           "v": 0
         },
         "tiros": {
-          "l": 1,
+          "l": 2,
           "v": 0
         }
       },
@@ -83603,7 +83603,7 @@
         "gameUrlName": "leeds-united-vs-everton",
         "statusShort": "1°",
         "statusEnum": 2,
-        "minuto": "9'",
+        "minuto": "19'",
         "ronda": "Fecha 19",
         "ganador": null,
         "cuotas": {
