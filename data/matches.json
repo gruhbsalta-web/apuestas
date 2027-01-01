@@ -83611,7 +83611,7 @@
           "e": 3.5,
           "v": 4.6,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
+          "hora": "2027-01-01T14:00:58.769Z",
           "linea": 2.5,
           "mas": 2.15,
           "menos": 1.69
@@ -83675,7 +83675,7 @@
           "e": 4,
           "v": 3.95,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
+          "hora": "2027-01-01T14:00:58.769Z",
           "linea": 3.5,
           "mas": 2.35,
           "menos": 1.606
@@ -83739,7 +83739,7 @@
           "e": 3.3,
           "v": 3.95,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
+          "hora": "2027-01-01T14:00:58.769Z",
           "linea": 2.5,
           "mas": 2.25,
           "menos": 1.645
@@ -83803,7 +83803,7 @@
           "e": 3.6,
           "v": 4.2,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
+          "hora": "2027-01-01T14:00:58.769Z",
           "linea": 2.5,
           "mas": 2,
           "menos": 1.8
@@ -83867,7 +83867,7 @@
           "e": 7,
           "v": 10.5,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
+          "hora": "2027-01-01T14:00:58.769Z",
           "linea": 3.5,
           "mas": 1.87,
           "menos": 1.909
@@ -83931,10 +83931,10 @@
           "e": 4.3,
           "v": 5.25,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
-          "linea": 3.5,
-          "mas": 2.4,
-          "menos": 1.571
+          "hora": "2027-01-01T14:00:58.769Z",
+          "linea": 2.5,
+          "mas": 1.588,
+          "menos": 2.35
         },
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Gtech Community Stadium",
@@ -83991,11 +83991,11 @@
         "ronda": "Fecha 19",
         "ganador": null,
         "cuotas": {
-          "l": 1.174,
+          "l": 1.167,
           "e": 8,
-          "v": 14,
+          "v": 15,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
+          "hora": "2027-01-01T14:00:58.769Z",
           "linea": 3.5,
           "mas": 2.1,
           "menos": 1.741
@@ -84059,7 +84059,7 @@
           "e": 3.7,
           "v": 3,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
+          "hora": "2027-01-01T14:00:58.769Z",
           "linea": 2.5,
           "mas": 1.571,
           "menos": 2.4
@@ -84123,7 +84123,7 @@
           "e": 4,
           "v": 1.69,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
+          "hora": "2027-01-01T14:00:58.769Z",
           "linea": 2.5,
           "mas": 1.714,
           "menos": 2.1
@@ -84186,7 +84186,7 @@
           "e": 3.3,
           "v": 2.7,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
+          "hora": "2027-01-01T14:00:58.769Z",
           "linea": 2.5,
           "mas": 2.05,
           "menos": 1.769
@@ -84249,7 +84249,7 @@
           "e": 4.2,
           "v": 4.9,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
+          "hora": "2027-01-01T14:00:58.769Z",
           "linea": 2.5,
           "mas": 1.588,
           "menos": 2.35
@@ -84312,7 +84312,7 @@
           "e": 8,
           "v": 1.167,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
+          "hora": "2027-01-01T14:00:58.769Z",
           "linea": 3.5,
           "mas": 1.714,
           "menos": 2.15
@@ -84375,7 +84375,7 @@
           "e": 2.9,
           "v": 2.85,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
+          "hora": "2027-01-01T14:00:58.769Z",
           "linea": 2.5,
           "mas": 2.4,
           "menos": 1.556
@@ -84439,7 +84439,7 @@
           "e": 3.15,
           "v": 3.2,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
+          "hora": "2027-01-01T14:00:58.769Z",
           "linea": 2.5,
           "mas": 2,
           "menos": 1.8
@@ -84499,11 +84499,11 @@
         "ronda": "Fecha 17",
         "ganador": null,
         "cuotas": {
-          "l": 3.45,
-          "e": 3.75,
-          "v": 1.909,
+          "l": 3.3,
+          "e": 3.7,
+          "v": 1.952,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
+          "hora": "2027-01-01T14:00:58.769Z",
           "linea": 2.5,
           "mas": 1.588,
           "menos": 2.35
@@ -84567,7 +84567,7 @@
           "e": 5,
           "v": 5,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
+          "hora": "2027-01-01T14:00:58.769Z",
           "linea": 4.5,
           "mas": 2.25,
           "menos": 1.645
@@ -84631,7 +84631,7 @@
           "e": 3.7,
           "v": 1.769,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
+          "hora": "2027-01-01T14:00:58.769Z",
           "linea": 2.5,
           "mas": 1.741,
           "menos": 2.05
@@ -84693,7 +84693,17 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stamford Bridge",
         "arbitro": "Chris Kavanagh",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-01",
+        "cuotas": {
+          "l": 1.769,
+          "e": 4.1,
+          "v": 4.2,
+          "casa": "DraftKings",
+          "hora": "2027-01-01T14:00:58.769Z",
+          "linea": 3.5,
+          "mas": 2.4,
+          "menos": 1.588
+        }
       }
     },
     {
@@ -84803,7 +84813,7 @@
           "e": 3.85,
           "v": 3.7,
           "casa": "DraftKings",
-          "hora": "2027-01-01T13:30:59.082Z",
+          "hora": "2027-01-01T14:00:58.769Z",
           "linea": 2.5,
           "mas": 1.571,
           "menos": 2.4
@@ -85130,7 +85140,17 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Bluenergy Stadium",
         "arbitro": "Ermanno Feliciani",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-01",
+        "cuotas": {
+          "l": 3.25,
+          "e": 3.55,
+          "v": 2.05,
+          "casa": "DraftKings",
+          "hora": "2027-01-01T14:00:58.769Z",
+          "linea": 2.5,
+          "mas": 1.645,
+          "menos": 2.2
+        }
       }
     },
     {
@@ -85184,7 +85204,17 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Giuseppe Sinigaglia",
         "arbitro": "D. Doveri",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-01",
+        "cuotas": {
+          "l": 1.235,
+          "e": 6,
+          "v": 9.5,
+          "casa": "DraftKings",
+          "hora": "2027-01-01T14:00:58.769Z",
+          "linea": 3.5,
+          "mas": 2.2,
+          "menos": 1.667
+        }
       }
     },
     {
