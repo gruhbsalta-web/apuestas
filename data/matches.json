@@ -83575,8 +83575,8 @@
           "v": 0
         },
         "corners": {
-          "l": 0,
-          "v": 0
+          "l": 1,
+          "v": 1
         },
         "tirosArco": {
           "l": 0,
@@ -83591,7 +83591,7 @@
           "v": 0
         },
         "tiros": {
-          "l": 0,
+          "l": 1,
           "v": 0
         }
       },
@@ -83601,9 +83601,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "leeds-united-vs-everton",
-        "statusShort": "Prog.",
-        "statusEnum": 1,
-        "minuto": "",
+        "statusShort": "1°",
+        "statusEnum": 2,
+        "minuto": "9'",
         "ronda": "Fecha 19",
         "ganador": null,
         "cuotas": {
@@ -83616,10 +83616,10 @@
           "mas": 2.35,
           "menos": 1.606
         },
+        "alargue": false,
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Elland Road",
-        "arbitro": "Farai Hallam",
-        "infoDia": "2027-01-01"
+        "arbitro": "Farai Hallam"
       }
     },
     {
@@ -85369,10 +85369,6 @@
         "minuto": "",
         "ronda": "Fecha 17",
         "ganador": null,
-        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
-        "estadio": "Stadio Renato Dall'Ara",
-        "arbitro": "F. Maresca",
-        "infoDia": "2027-01-01",
         "cuotas": {
           "l": 3.85,
           "e": 3.3,
@@ -85382,7 +85378,11 @@
           "linea": 2.5,
           "mas": 2.1,
           "menos": 1.741
-        }
+        },
+        "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
+        "estadio": "Stadio Renato Dall'Ara",
+        "arbitro": "F. Maresca",
+        "infoDia": "2027-01-01"
       }
     },
     {
