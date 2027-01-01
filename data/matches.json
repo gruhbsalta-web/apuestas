@@ -83572,10 +83572,10 @@
         },
         "tarjetas": {
           "l": 0,
-          "v": 0
+          "v": 1
         },
         "corners": {
-          "l": 5,
+          "l": 7,
           "v": 1
         },
         "tirosArco": {
@@ -83588,10 +83588,10 @@
         },
         "faltas": {
           "l": 1,
-          "v": 1
+          "v": 2
         },
         "tiros": {
-          "l": 7,
+          "l": 8,
           "v": 2
         }
       },
@@ -83601,9 +83601,9 @@
         "leagueName": "Premier League",
         "country": "Inglaterra",
         "gameUrlName": "leeds-united-vs-everton",
-        "statusShort": "ET",
+        "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "45'",
+        "minuto": "50'",
         "ronda": "Fecha 19",
         "ganador": null,
         "cuotas": {
@@ -83620,6 +83620,30 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Elland Road",
         "arbitro": "Farai Hallam"
+      },
+      "foto2T": {
+        "minuto": "50'",
+        "enPausa": false,
+        "corners": {
+          "l": 7,
+          "v": 1
+        },
+        "tirosArco": {
+          "l": 5,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 2
+        },
+        "faltas": {
+          "l": 1,
+          "v": 2
+        },
+        "tiros": {
+          "l": 8,
+          "v": 2
+        }
       }
     },
     {
