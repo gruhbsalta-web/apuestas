@@ -83587,8 +83587,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 1,
-          "v": 2
+          "l": 2,
+          "v": 3
         },
         "tiros": {
           "l": 8,
@@ -83603,7 +83603,7 @@
         "gameUrlName": "leeds-united-vs-everton",
         "statusShort": "2°",
         "statusEnum": 2,
-        "minuto": "50'",
+        "minuto": "60'",
         "ronda": "Fecha 19",
         "ganador": null,
         "cuotas": {
@@ -83622,7 +83622,7 @@
         "arbitro": "Farai Hallam"
       },
       "foto2T": {
-        "minuto": "50'",
+        "minuto": "60'",
         "enPausa": false,
         "corners": {
           "l": 7,
@@ -83637,8 +83637,8 @@
           "v": 2
         },
         "faltas": {
-          "l": 1,
-          "v": 2
+          "l": 2,
+          "v": 3
         },
         "tiros": {
           "l": 8,
