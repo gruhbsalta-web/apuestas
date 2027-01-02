@@ -83676,7 +83676,7 @@
           "e": 4.1,
           "v": 4.1,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 3.5,
           "mas": 2.3,
           "menos": 1.625
@@ -83684,7 +83684,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "American Express Community Stadium",
         "arbitro": "P. Tierney",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -83740,7 +83740,7 @@
           "e": 3.2,
           "v": 4.2,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 2.5,
           "mas": 2.4,
           "menos": 1.571
@@ -83748,7 +83748,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadium of Light",
         "arbitro": "Samuel Barrott",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -83804,7 +83804,7 @@
           "e": 3.55,
           "v": 4.4,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 2.5,
           "mas": 2,
           "menos": 1.8
@@ -83812,7 +83812,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "The City Ground",
         "arbitro": "Jarred Gillett",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -83868,7 +83868,7 @@
           "e": 7,
           "v": 11,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 3.5,
           "mas": 1.87,
           "menos": 1.952
@@ -83876,7 +83876,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Anfield",
         "arbitro": "Tony Harrington",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -83932,7 +83932,7 @@
           "e": 4.3,
           "v": 5.5,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 2.5,
           "mas": 1.588,
           "menos": 2.35
@@ -83940,7 +83940,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Gtech Community Stadium",
         "arbitro": "Lewis Smith",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -83996,7 +83996,7 @@
           "e": 8.5,
           "v": 17,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 3.5,
           "mas": 2.05,
           "menos": 1.741
@@ -84004,7 +84004,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Emirates Stadium",
         "arbitro": "Robert Jones",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -84060,7 +84060,7 @@
           "e": 3.65,
           "v": 3.1,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 2.5,
           "mas": 1.588,
           "menos": 2.4
@@ -84068,7 +84068,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Vitality Stadium",
         "arbitro": "Simon Hooper",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -84124,14 +84124,15 @@
           "e": 4,
           "v": 1.69,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 2.5,
           "mas": 1.741,
           "menos": 2.1
         },
         "tv": "DSports",
         "estadio": "Estadio de Vallecas",
-        "infoDia": "2027-01-01"
+        "arbitro": "Carlos Muñiz",
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -84187,14 +84188,15 @@
           "e": 3.25,
           "v": 2.8,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 2.5,
           "mas": 2.05,
           "menos": 1.769
         },
         "tv": "DSports",
         "estadio": "Estadio Ciudad de Valencia",
-        "infoDia": "2027-01-01"
+        "arbitro": "Alejandro Quintero",
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -84250,14 +84252,15 @@
           "e": 4.3,
           "v": 5,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 2.5,
           "mas": 1.588,
           "menos": 2.4
         },
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio Municipal de Anoeta",
-        "infoDia": "2027-01-01"
+        "arbitro": "Isidro Díaz de Mera Escuderos",
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -84313,14 +84316,15 @@
           "e": 8,
           "v": 1.174,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 3.5,
           "mas": 1.645,
           "menos": 2.25
         },
         "tv": "ESPN, Disney+ Premium",
         "estadio": "RCDE Stadium",
-        "infoDia": "2027-01-01"
+        "arbitro": "Javier Alberola",
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -84376,7 +84380,7 @@
           "e": 2.9,
           "v": 2.85,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 2.5,
           "mas": 2.4,
           "menos": 1.571
@@ -84384,7 +84388,7 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Unipol Domus",
         "arbitro": "Valerio Crezzini",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -84440,7 +84444,7 @@
           "e": 3.15,
           "v": 3.2,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 2.5,
           "mas": 2,
           "menos": 1.8
@@ -84448,7 +84452,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico Grande Torino",
         "arbitro": "Claudio Giuseppe Allegretta",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -84504,7 +84508,7 @@
           "e": 3.7,
           "v": 2,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 2.5,
           "mas": 1.588,
           "menos": 2.35
@@ -84512,7 +84516,7 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Artemio Franchi",
         "arbitro": "L. Pairetto",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -84568,7 +84572,7 @@
           "e": 5.25,
           "v": 5.25,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 4.5,
           "mas": 2.05,
           "menos": 1.769
@@ -84576,7 +84580,7 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Olimpico (Rome)",
         "arbitro": "Michael Fabbri",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -84632,15 +84636,15 @@
           "e": 3.65,
           "v": 1.8,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 2.5,
           "mas": 1.769,
           "menos": 2.05
         },
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "U-Power Stadium",
-        "arbitro": "M. Guida",
-        "infoDia": "2027-01-01"
+        "arbitro": "Marco Guida",
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -84696,7 +84700,7 @@
           "e": 4.1,
           "v": 4.2,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 3.5,
           "mas": 2.4,
           "menos": 1.588
@@ -84704,7 +84708,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stamford Bridge",
         "arbitro": "Chris Kavanagh",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -84760,7 +84764,7 @@
           "e": 4.1,
           "v": 4.6,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 2.5,
           "mas": 1.606,
           "menos": 2.35
@@ -84768,7 +84772,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Etihad Stadium",
         "arbitro": "Andrew Madley",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -84824,14 +84828,14 @@
           "e": 3.85,
           "v": 3.7,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 2.5,
           "mas": 1.571,
           "menos": 2.4
         },
         "tv": "DSports",
         "estadio": "Estadio de la Cerámica",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -84887,14 +84891,14 @@
           "e": 12,
           "v": 23,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 3.5,
           "mas": 1.833,
           "menos": 1.952
         },
         "tv": "DSports",
         "estadio": "Santiago Bernabéu",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -84950,14 +84954,14 @@
           "e": 4.4,
           "v": 1.714,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 3.5,
           "mas": 2.05,
           "menos": 1.769
         },
         "tv": "ESPN 2, Disney+ Premium",
         "estadio": "Campos de Sport de El Sardinero",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -85013,14 +85017,14 @@
           "e": 3.6,
           "v": 2.75,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 2.5,
           "mas": 1.741,
           "menos": 2.1
         },
         "tv": "DSports",
         "estadio": "Estadio La Rosaleda",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -85073,7 +85077,7 @@
         "ganador": null,
         "tv": "ESPN 3, Disney+ Premium",
         "estadio": "Estadio Abanca-Balaídos",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -85127,7 +85131,7 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "San Siro Stadium",
         "arbitro": "Marco Di Bello",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -85183,7 +85187,7 @@
           "e": 3.55,
           "v": 2.05,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 2.5,
           "mas": 1.645,
           "menos": 2.2
@@ -85191,7 +85195,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Bluenergy Stadium",
         "arbitro": "Ermanno Feliciani",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -85247,7 +85251,7 @@
           "e": 6,
           "v": 9.5,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 3.5,
           "mas": 2.2,
           "menos": 1.667
@@ -85255,7 +85259,7 @@
         "tv": "ESPN 2, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Giuseppe Sinigaglia",
         "arbitro": "D. Doveri",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -85311,7 +85315,7 @@
           "e": 4.7,
           "v": 1.385,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 2.5,
           "mas": 1.645,
           "menos": 2.2
@@ -85319,7 +85323,7 @@
         "tv": "Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Ennio Tardini",
         "arbitro": "Federico La Penna",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -85375,7 +85379,7 @@
           "e": 3.3,
           "v": 1.952,
           "casa": "DraftKings",
-          "hora": "2027-01-02T02:56:25.967Z",
+          "hora": "2027-01-02T03:27:09.712Z",
           "linea": 2.5,
           "mas": 2.1,
           "menos": 1.741
@@ -85383,7 +85387,60 @@
         "tv": "ESPN, Disney+ Premium, Disney+ Estándar",
         "estadio": "Stadio Renato Dall'Ara",
         "arbitro": "F. Maresca",
-        "infoDia": "2027-01-01"
+        "infoDia": "2027-01-02"
+      }
+    },
+    {
+      "id": "promiedos_ehfahea",
+      "local": "Real Betis",
+      "visitante": "Alavés",
+      "fechaHora": "2027-01-04T17:00",
+      "finPrimerTiempo": false,
+      "finPartido": false,
+      "stats": {
+        "goles": {
+          "l": 0,
+          "v": 0
+        },
+        "tarjetas": {
+          "l": 0,
+          "v": 0
+        },
+        "corners": {
+          "l": 0,
+          "v": 0
+        },
+        "tirosArco": {
+          "l": 0,
+          "v": 0
+        },
+        "atajadas": {
+          "l": 0,
+          "v": 0
+        },
+        "faltas": {
+          "l": 0,
+          "v": 0
+        },
+        "tiros": {
+          "l": 0,
+          "v": 0
+        }
+      },
+      "source": {
+        "provider": "promiedos",
+        "leagueId": "bb",
+        "leagueName": "La Liga",
+        "country": "España",
+        "gameUrlName": "real-betis-vs-alaves",
+        "statusShort": "Prog.",
+        "statusEnum": 1,
+        "minuto": "",
+        "ronda": "Fecha 18",
+        "ganador": null,
+        "tv": "ESPN, Disney+ Premium",
+        "estadio": "Estadio La Cartuja de Sevilla",
+        "infoDia": "2027-01-02"
       }
     },
     {
@@ -85445,10 +85502,10 @@
   "bets": [],
   "capitalInicial": 0,
   "historico": {
-    "fhc": "2027-01-01",
-    "h": "2027-01-01",
-    "bb": "2027-01-01",
-    "bh": "2027-01-01"
+    "fhc": "2027-01-02",
+    "h": "2027-01-02",
+    "bb": "2027-01-02",
+    "bh": "2027-01-02"
   },
   "apuestasCargar": [
     {
